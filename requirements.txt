@@ -1,0 +1,42 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# DEPENDENCIAS DEL PROYECTO
+# Proyecto: RAG Text-to-SQL para Análisis Bibliométrico
+# Universidad Nacional de Colombia
+# ─────────────────────────────────────────────────────────────────────────────
+# Instalar con:  pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── LLM / Orquestación ───────────────────────────────────────────────────────
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-ollama==0.3.3
+langgraph==0.4.1
+
+# ── Base de datos ────────────────────────────────────────────────────────────
+# SQLite viene en stdlib; solo necesitamos el driver y utilidades
+sqlalchemy==2.0.40           # ORM / introspección de esquema
+sqlparse==0.5.3              # Validación y formateo de SQL
+
+# ── Ingesta del Excel ────────────────────────────────────────────────────────
+openpyxl==3.1.5              # Lectura de .xlsx
+pandas==2.2.3                # Transformación tabular
+
+# ── Vector store ─────────────────────────────────────────────────────────────
+chromadb==1.0.7
+
+# ── NER en español ───────────────────────────────────────────────────────────
+spacy==3.8.5
+# Después de instalar spacy, ejecutar:
+#   python -m spacy download es_core_news_sm
+
+# ── Utilidades ───────────────────────────────────────────────────────────────
+python-dotenv==1.1.0         # Carga de .env
+numpy==1.26.4                # Operaciones vectoriales (compatibilidad chromadb)
+tqdm==4.67.1                 # Barras de progreso en ingesta
+
+# ── Interfaz web ─────────────────────────────────────────────────────────────
+streamlit==1.44.1
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest==8.3.5
+pytest-cov==6.1.0            # Reporte de cobertura

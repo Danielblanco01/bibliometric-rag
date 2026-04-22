@@ -1,0 +1,13 @@
+# No copiar al contexto de build de Docker
+.git/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+data/raw/
+data/db/
+chroma_db/
+.pytest_cache/
+htmlcov/
+*.db

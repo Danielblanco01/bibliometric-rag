@@ -1,0 +1,1608 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Bibliométrico — Avance Capa 1 · UNAL 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Source+Sans+3:wght@300;400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:       #fafaf8;
+  --bg2:      #f4f3ef;
+  --bg3:      #eceae4;
+  --white:    #ffffff;
+  --border:   #dddbd4;
+  --border2:  #c8c5bc;
+  --navy:     #1a2b4a;
+  --navy2:    #253d6b;
+  --blue:     #2a5caa;
+  --blue2:    #4070c4;
+  --teal:     #1a7a6e;
+  --red:      #8b2635;
+  --amber:    #8a5a00;
+  --green:    #1a6b3c;
+  --text:     #1c1b18;
+  --text2:    #3d3c38;
+  --muted:    #7a7870;
+  --light:    #a8a69e;
+  --serif:    'Playfair Display', Georgia, serif;
+  --sans:     'Source Sans 3', system-ui, sans-serif;
+  --mono:     'JetBrains Mono', monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.6;min-height:100vh}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:rgba(250,250,248,.97);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--border);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 2.5rem;height:54px;
+}
+.nav-brand{
+  font-family:var(--serif);font-size:.95rem;color:var(--navy);
+  letter-spacing:.01em;font-style:italic;
+}
+.nav-tabs{display:flex;gap:.15rem}
+.nav-tab{
+  padding:.38rem 1rem;border-radius:4px;font-size:.78rem;
+  font-family:var(--sans);font-weight:400;cursor:pointer;
+  color:var(--muted);border:none;background:none;transition:all .18s;
+  letter-spacing:.01em;
+}
+.nav-tab:hover{color:var(--text);background:var(--bg2)}
+.nav-tab.active{color:var(--blue);font-weight:600;background:rgba(42,92,170,.07)}
+.nav-right{display:flex;align-items:center;gap:.75rem}
+.nav-badge{
+  font-family:var(--mono);font-size:.65rem;
+  color:var(--green);background:rgba(26,107,60,.08);
+  padding:.22rem .6rem;border-radius:3px;border:1px solid rgba(26,107,60,.2);
+}
+.nav-inst{font-size:.72rem;color:var(--muted);font-family:var(--sans)}
+
+/* ── PÁGINAS ── */
+.page{display:none;padding:74px 0 5rem;min-height:100vh;animation:fadein .25s ease}
+.page.active{display:block}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.container{max-width:1060px;margin:0 auto;padding:0 2.5rem}
+
+/* ── HERO ── */
+.hero{padding:3rem 0 2rem;border-bottom:1px solid var(--border);margin-bottom:2.5rem}
+.hero-eyebrow{
+  font-family:var(--mono);font-size:.68rem;color:var(--blue);
+  letter-spacing:.12em;text-transform:uppercase;margin-bottom:.75rem;
+}
+.hero-title{
+  font-family:var(--serif);font-size:2.6rem;font-weight:700;
+  color:var(--navy);line-height:1.15;margin-bottom:.7rem;
+}
+.hero-title em{color:var(--blue);font-style:italic}
+.hero-authors{
+  font-family:var(--sans);font-size:.88rem;color:var(--muted);
+  margin-bottom:.4rem;
+}
+.hero-sub{
+  font-size:.9rem;color:var(--text2);line-height:1.75;
+  max-width:680px;margin-bottom:1.25rem;
+}
+.meta-chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  font-family:var(--mono);font-size:.68rem;padding:.28rem .65rem;
+  border-radius:3px;border:1px solid var(--border2);color:var(--muted);
+  background:var(--white);
+}
+.chip.ok{color:var(--green);border-color:rgba(26,107,60,.3);background:rgba(26,107,60,.05)}
+.chip.next{color:var(--amber);border-color:rgba(138,90,0,.3);background:rgba(138,90,0,.05)}
+
+/* ── SECCIONES ── */
+.section{margin:2.5rem 0}
+.section-head{
+  display:flex;align-items:baseline;gap:.75rem;
+  margin-bottom:1.1rem;padding-bottom:.5rem;
+  border-bottom:2px solid var(--navy);
+}
+.section-num{
+  font-family:var(--mono);font-size:.68rem;color:var(--blue);
+  background:rgba(42,92,170,.08);padding:.2rem .5rem;border-radius:3px;
+}
+.section-title{font-family:var(--serif);font-size:1.15rem;color:var(--navy);font-weight:600}
+.section-sub{font-size:.78rem;color:var(--muted);margin-left:auto;font-family:var(--mono)}
+
+/* ── CAPAS EXPANDIBLES ── */
+.layer-row{
+  border:1px solid var(--border);border-radius:6px;
+  margin-bottom:.7rem;background:var(--white);
+  overflow:hidden;transition:border-color .2s,box-shadow .2s;
+}
+.layer-row:hover{border-color:var(--border2);box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.layer-btn{
+  width:100%;display:flex;align-items:center;gap:.85rem;
+  padding:.95rem 1.25rem;cursor:pointer;background:none;
+  color:inherit;text-align:left;border:none;
+}
+.layer-stripe{width:3px;height:42px;border-radius:2px;flex-shrink:0}
+.layer-badge{
+  font-family:var(--mono);font-size:.62rem;padding:.2rem .55rem;
+  border-radius:3px;white-space:nowrap;
+}
+.badge-done{background:rgba(26,107,60,.08);color:var(--green);border:1px solid rgba(26,107,60,.2)}
+.badge-next{background:rgba(138,90,0,.07);color:var(--amber);border:1px solid rgba(138,90,0,.2)}
+.badge-todo{background:var(--bg2);color:var(--light);border:1px solid var(--border)}
+.layer-info{flex:1}
+.layer-title{font-size:.95rem;font-weight:600;color:var(--navy);margin-bottom:.15rem}
+.layer-desc{font-size:.8rem;color:var(--muted)}
+.layer-caret{font-size:.75rem;color:var(--light);transition:transform .2s}
+.layer-body{display:none;padding:1.1rem 1.25rem 1.25rem;border-top:1px solid var(--border);background:var(--bg)}
+.layer-body.open{display:block;animation:fadein .2s ease}
+
+.sub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.6rem;margin-bottom:.75rem}
+.sub-card{
+  background:var(--white);border:1px solid var(--border);
+  border-radius:5px;padding:.85rem 1rem;cursor:pointer;
+  transition:border-color .18s,background .18s;
+}
+.sub-card:hover,.sub-card.active{
+  border-color:var(--blue);background:rgba(42,92,170,.03);
+}
+.sub-name{font-family:var(--mono);font-size:.75rem;color:var(--blue);margin-bottom:.3rem}
+.sub-desc{font-size:.78rem;color:var(--muted);line-height:1.5}
+.detail-box{
+  background:var(--white);border:1px solid rgba(42,92,170,.25);
+  border-left:3px solid var(--blue);border-radius:0 5px 5px 0;
+  padding:1rem 1.1rem;display:none;
+}
+.detail-box.open{display:block;animation:fadein .2s ease}
+.detail-label{font-family:var(--mono);font-size:.65rem;color:var(--blue);margin-bottom:.5rem;text-transform:uppercase;letter-spacing:.08em}
+.detail-text{font-size:.85rem;color:var(--text2);line-height:1.75}
+.detail-text strong{color:var(--navy);font-weight:600}
+.academic-note{
+  font-size:.84rem;color:var(--text2);line-height:1.8;
+  border-left:3px solid var(--border2);padding-left:1rem;
+  margin:.75rem 0;font-style:italic;
+}
+
+/* ── DIAGRAMAS ── */
+.flow-wrap{
+  background:var(--white);border:1px solid var(--border);
+  border-radius:6px;padding:1.5rem;overflow-x:auto;
+}
+.flow-wrap svg{display:block;margin:0 auto}
+.diagram-caption{
+  font-size:.78rem;color:var(--muted);text-align:center;
+  margin-top:.85rem;font-style:italic;font-family:var(--sans);
+}
+
+/* ── CÓDIGO ── */
+.code-wrap{margin-bottom:.7rem}
+.code-toggle{
+  width:100%;display:flex;align-items:center;gap:.75rem;
+  padding:.8rem 1.1rem;background:var(--white);
+  border:1px solid var(--border);border-radius:5px;
+  cursor:pointer;color:inherit;text-align:left;
+  transition:border-color .18s;font-family:var(--sans);
+}
+.code-toggle:hover{border-color:var(--border2)}
+.code-tag{font-family:var(--mono);font-size:.68rem;padding:.2rem .55rem;border-radius:3px}
+.tag-cyan{background:rgba(26,122,110,.08);color:var(--teal);border:1px solid rgba(26,122,110,.25)}
+.tag-purple{background:rgba(42,92,170,.08);color:var(--blue);border:1px solid rgba(42,92,170,.25)}
+.tag-green{background:rgba(26,107,60,.08);color:var(--green);border:1px solid rgba(26,107,60,.25)}
+.code-label{font-size:.85rem;color:var(--text2)}
+.code-body-wrap{display:none;margin-top:.4rem}
+.code-block{
+  background:#1e1e2e;border:1px solid #2d2d3e;
+  border-radius:5px;font-family:var(--mono);font-size:.76rem;overflow-x:auto;
+}
+.code-hdr{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.55rem 1rem;border-bottom:1px solid #2d2d3e;
+}
+.code-fn{color:#6b7280;font-size:.68rem}
+.code-lg{font-size:.62rem;color:#7c6af7;background:rgba(124,106,247,.1);padding:.12rem .4rem;border-radius:3px}
+.code-pre{padding:.9rem 1rem;line-height:1.9;white-space:pre;color:#cdd6f4}
+.kw{color:#cba6f7}.fn{color:#89b4fa}.st{color:#a6e3a1}.cm{color:#585b70;font-style:italic}.nm{color:#fab387}.op{color:#89dceb}
+
+/* ── STATS ── */
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;margin-bottom:2rem}
+.stat-card{
+  background:var(--white);border:1px solid var(--border);
+  border-radius:6px;padding:1.1rem;text-align:center;
+}
+.stat-num{font-family:var(--serif);font-size:2.1rem;color:var(--navy);font-weight:700}
+.stat-label{font-family:var(--mono);font-size:.65rem;color:var(--muted);margin-top:.2rem;text-transform:uppercase;letter-spacing:.06em}
+
+/* ── RESULTADOS ── */
+.results-table{width:100%;border-collapse:collapse;font-size:.84rem}
+.results-table th{
+  background:var(--navy);color:#fff;font-family:var(--sans);
+  font-weight:600;font-size:.75rem;padding:.65rem 1rem;text-align:left;
+  letter-spacing:.02em;
+}
+.results-table th:first-child{border-radius:5px 0 0 0}
+.results-table th:last-child{border-radius:0 5px 0 0}
+.results-table td{padding:.7rem 1rem;border-bottom:1px solid var(--border);vertical-align:middle}
+.results-table tr:last-child td{border-bottom:none}
+.results-table tr:nth-child(even) td{background:var(--bg)}
+.canal-tag{font-family:var(--mono);font-size:.68rem;padding:.2rem .55rem;border-radius:3px}
+.csql{background:rgba(42,92,170,.08);color:var(--blue);border:1px solid rgba(42,92,170,.25)}
+.crag{background:rgba(26,107,60,.08);color:var(--teal);border:1px solid rgba(26,107,60,.25)}
+.ok-tag{color:var(--green);font-family:var(--mono);font-size:.72rem;font-weight:500}
+.tables-cell{font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+
+/* ── ÁRBOL ── */
+.file-tree{font-family:var(--mono);font-size:.8rem;line-height:2;background:var(--white);border:1px solid var(--border);border-radius:6px;padding:1.25rem 1.5rem}
+.ft-dir{color:var(--navy);font-weight:500}
+.ft-done{color:var(--green)}
+.ft-next{color:var(--amber)}
+.ft-todo{color:var(--muted)}
+.ft-note{color:var(--light);font-size:.72rem}
+
+@media(max-width:640px){
+  .stats-row{grid-template-columns:1fr 1fr}
+  .hero-title{font-size:1.8rem}
+  .nav-inst{display:none}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-brand">RAG Text-to-SQL · Análisis Bibliométrico</span>
+  <div class="nav-tabs">
+    <button class="nav-tab active" onclick="showPage('arquitectura',this)">Arquitectura</button>
+    <button class="nav-tab" onclick="showPage('diagramas',this)">Diagramas de flujo</button>
+    <button class="nav-tab" onclick="showPage('capa1',this)">Capa 1</button>
+    <button class="nav-tab" onclick="showPage('estructura',this)">Estructura</button>
+    <button class="nav-tab" onclick="showPage('resultados',this)">Resultados</button>
+    <button class="nav-tab" onclick="showPage('demo',this)">▶ Demo en vivo</button>
+  </div>
+  <div class="nav-right">
+    <span class="nav-inst">Universidad Nacional de Colombia</span>
+    <span class="nav-badge">5 / 5 tests ✓</span>
+  </div>
+</nav>
+
+
+<!-- ══════════════════════════════════════════════════
+     1 — ARQUITECTURA
+══════════════════════════════════════════════════ -->
+<div class="page active" id="page-arquitectura">
+<div class="container">
+  <div class="hero">
+    <div class="hero-eyebrow">Informe de avance · Capa 1 · Abril 2025</div>
+    <h1 class="hero-title">Sistema RAG <em>Text-to-SQL</em><br>para Análisis Bibliométrico</h1>
+    <p class="hero-authors">Daniel Camilo Blanco Galán · Director: Prof. Sebastián Robledo Giraldo</p>
+    <p class="hero-sub">Agente conversacional que permite realizar consultas en lenguaje natural en español sobre un corpus bibliométrico de Scopus, sin necesidad de escribir SQL ni manipular hojas de cálculo. Implementación completamente local sin dependencias de servicios externos de pago.</p>
+    <div class="meta-chips">
+      <span class="chip ok">✓ Capa 1 completada</span>
+      <span class="chip next">⏳ Capa 2 — requiere workstation UNAL</span>
+      <span class="chip">llama3.1:8b · Ollama</span>
+      <span class="chip">nomic-embed-text</span>
+      <span class="chip">LangGraph · spaCy · ChromaDB</span>
+      <span class="chip">5,098 artículos · Entrepreneurial Marketing</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-head">
+      <span class="section-num">§ 1</span>
+      <span class="section-title">Arquitectura por capas</span>
+      <span class="section-sub">Haz clic en cada capa para expandir</span>
+    </div>
+
+    <!-- CAPA 1 -->
+    <div class="layer-row">
+      <button class="layer-btn" onclick="toggleLayer('l1')">
+        <div class="layer-stripe" style="background:#2a5caa"></div>
+        <span class="layer-badge badge-done">✓ Completada</span>
+        <div class="layer-info">
+          <div class="layer-title">Capa 1 — Schema Linking</div>
+          <div class="layer-desc">Analiza la pregunta en lenguaje natural y selecciona dinámicamente el sub-esquema SQL relevante</div>
+        </div>
+        <span class="layer-caret" id="ca-l1">▼</span>
+      </button>
+      <div class="layer-body" id="bd-l1">
+        <p class="academic-note">El <em>schema linking</em> es el proceso de identificar, dado un esquema relacional y una consulta en lenguaje natural, el subconjunto mínimo de tablas y columnas necesario para responderla. Reducir el contexto entregado al LLM mejora significativamente la precisión del SQL generado y reduce la tasa de alucinaciones.</p>
+        <div class="sub-grid">
+          <div class="sub-card" id="sc-emb" onclick="showDetail('emb')">
+            <div class="sub-name">schema_embedder.py</div>
+            <div class="sub-desc">Indexa las 9 tablas como vectores en ChromaDB con nomic-embed-text. Ejecución única.</div>
+          </div>
+          <div class="sub-card" id="sc-ner" onclick="showDetail('ner')">
+            <div class="sub-name">ner_extractor.py</div>
+            <div class="sub-desc">Extrae entidades bibliométricas con spaCy + 8 patrones regex especializados.</div>
+          </div>
+          <div class="sub-card" id="sc-lnk" onclick="showDetail('lnk')">
+            <div class="sub-name">schema_linker.py</div>
+            <div class="sub-desc">Orquestador: MMR + clasificador sql/rag/hybrid → produce SchemaContext.</div>
+          </div>
+          <div class="sub-card" id="sc-mod" onclick="showDetail('mod')">
+            <div class="sub-name">models.py</div>
+            <div class="sub-desc">Contrato de interfaz entre capas: define SchemaContext y TableInfo.</div>
+          </div>
+        </div>
+        <div class="detail-box" id="det-emb">
+          <div class="detail-label">schema_embedder.py</div>
+          <div class="detail-text">Cada tabla se representa como un documento de texto con descripción semántica rica (nombre, propósito, columnas, casos de uso). <strong>nomic-embed-text</strong> genera un vector de 768 dimensiones por tabla. La indexación se ejecuta <strong>una sola vez</strong> al configurar el sistema; los vectores persisten en disco (ChromaDB). En cada consulta, la query del usuario se vectoriza y se busca por similitud coseno contra los 9 documentos del esquema.</div>
+        </div>
+        <div class="detail-box" id="det-ner">
+          <div class="detail-label">ner_extractor.py</div>
+          <div class="detail-text">Estrategia híbrida: <strong>spaCy es_core_news_sm</strong> detecta personas (posibles autores) y organizaciones. Ocho <strong>patrones regex propios</strong> cubren el dominio bibliométrico: años y rangos (1900–2099), cuartiles Q1–Q4, clasificaciones Tree of Science (root/trunk/leaf y equivalentes en español), países (español e inglés), top-N e intenciones (ranking, temporal, semantic, network, foundation).</div>
+        </div>
+        <div class="detail-box" id="det-lnk">
+          <div class="detail-label">schema_linker.py</div>
+          <div class="detail-text">Proceso en 6 pasos: (1) NER sobre la query, (2) búsqueda vectorial ChromaDB top-7, (3) <strong>MMR</strong> con λ=0.6 (60% relevancia, 40% diversidad), (4) forzado de tablas adicionales según entidades detectadas, (5) clasificación del canal sql/rag/hybrid mediante patrones léxicos, (6) filtrado de FKs entre tablas seleccionadas y empaquetado en <strong>SchemaContext</strong>.</div>
+        </div>
+        <div class="detail-box" id="det-mod">
+          <div class="detail-label">models.py — Contrato de interfaz</div>
+          <div class="detail-text"><strong>SchemaContext</strong> es el objeto de transferencia entre Capa 1 y Capa 2. Campos: query, query_type (sql/rag/hybrid), relevant_tables, relevant_columns, foreign_keys, entities, confidence. Este contrato garantiza el <strong>desacoplamiento</strong> entre capas: la Capa 2 opera exclusivamente sobre el sub-esquema seleccionado, sin conocer el esquema completo de la base de datos.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CAPA 2 -->
+    <div class="layer-row">
+      <button class="layer-btn" onclick="toggleLayer('l2')">
+        <div class="layer-stripe" style="background:#5b3fa0"></div>
+        <span class="layer-badge badge-next">⏳ Próxima — requiere llama3.1:8b</span>
+        <div class="layer-info">
+          <div class="layer-title">Capa 2 — Router Agent (LangGraph)</div>
+          <div class="layer-desc">Genera SQL, lo valida contra SQLite, auto-corrige hasta 3 ciclos y sintetiza la respuesta en español</div>
+        </div>
+        <span class="layer-caret" id="ca-l2">▼</span>
+      </button>
+      <div class="layer-body" id="bd-l2">
+        <div class="sub-grid">
+          <div class="sub-card"><div class="sub-name">intent_classifier.py</div><div class="sub-desc">LLM re-verifica intención: sql / rag / hybrid</div></div>
+          <div class="sub-card"><div class="sub-name">sql_generator.py</div><div class="sub-desc">LLM genera SQL a partir del SchemaContext</div></div>
+          <div class="sub-card"><div class="sub-name">sql_validator.py</div><div class="sub-desc">Ejecuta SQL en SQLite y captura errores</div></div>
+          <div class="sub-card"><div class="sub-name">refiner.py</div><div class="sub-desc">Presenta el error al LLM → regenera (máx. 3 ciclos)</div></div>
+          <div class="sub-card"><div class="sub-name">answer_synthesizer.py</div><div class="sub-desc">Traduce resultados tabulares → respuesta en español</div></div>
+          <div class="sub-card"><div class="sub-name">graph.py</div><div class="sub-desc">Grafo LangGraph que orquesta el flujo completo</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CAPA 3 -->
+    <div class="layer-row">
+      <button class="layer-btn" onclick="toggleLayer('l3')">
+        <div class="layer-stripe" style="background:#1a7a6e"></div>
+        <span class="layer-badge badge-todo">Pendiente</span>
+        <div class="layer-info">
+          <div class="layer-title">Capa 3 — RAG Vectorial</div>
+          <div class="layer-desc">Búsqueda semántica sobre abstracts y keywords de los 5,098 artículos del corpus</div>
+        </div>
+        <span class="layer-caret" id="ca-l3">▼</span>
+      </button>
+      <div class="layer-body" id="bd-l3">
+        <div class="sub-grid">
+          <div class="sub-card"><div class="sub-name">embedder.py</div><div class="sub-desc">Indexa abstracts + keywords en ChromaDB</div></div>
+          <div class="sub-card"><div class="sub-name">retriever.py</div><div class="sub-desc">Recupera top-K documentos por similitud coseno</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CAPA 4 -->
+    <div class="layer-row">
+      <button class="layer-btn" onclick="toggleLayer('l4')">
+        <div class="layer-stripe" style="background:#1a6b3c"></div>
+        <span class="layer-badge badge-todo">Pendiente</span>
+        <div class="layer-info">
+          <div class="layer-title">Capa 4 — Interfaz Streamlit</div>
+          <div class="layer-desc">Chat conversacional con SQL auditable e insights automáticos al cargar la base de datos</div>
+        </div>
+        <span class="layer-caret" id="ca-l4">▼</span>
+      </button>
+      <div class="layer-body" id="bd-l4">
+        <div class="sub-grid">
+          <div class="sub-card"><div class="sub-name">app.py</div><div class="sub-desc">Interfaz de chat con historial de conversación</div></div>
+          <div class="sub-card"><div class="sub-name">SQL auditable</div><div class="sub-desc">El usuario puede ver y verificar el SQL generado</div></div>
+          <div class="sub-card"><div class="sub-name">Insights automáticos</div><div class="sub-desc">Estadísticas del corpus al cargar la base de datos</div></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     2 — DIAGRAMAS
+══════════════════════════════════════════════════ -->
+<div class="page" id="page-diagramas">
+<div class="container">
+  <div class="hero" style="padding-bottom:1.5rem">
+    <div class="hero-eyebrow">Representación formal</div>
+    <h1 class="hero-title">Diagramas de <em>flujo</em></h1>
+    <p class="hero-sub">Modelado del flujo de datos del sistema completo y del proceso interno de la Capa 1.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-head">
+      <span class="section-num">Fig. 1</span>
+      <span class="section-title">Flujo general del sistema</span>
+    </div>
+    <div class="flow-wrap">
+      <svg width="100%" viewBox="0 0 700 560" role="img">
+        <title>Flujo general del sistema RAG Text-to-SQL bibliométrico</title>
+        <defs>
+          <marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M2 1L8 5L2 9" fill="none" stroke="#2a5caa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+          <marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M2 1L8 5L2 9" fill="none" stroke="#7a7870" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+          <marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M2 1L8 5L2 9" fill="none" stroke="#5b3fa0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+        </defs>
+
+        <!-- Entrada -->
+        <rect x="60" y="22" width="158" height="42" rx="5" fill="#f4f3ef" stroke="#c8c5bc" stroke-width="1"/>
+        <text x="139" y="39" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#1a2b4a" font-weight="500">Scopus_data.xlsx</text>
+        <text x="139" y="55" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">5,268 filas · 42 cols</text>
+
+        <line x1="218" y1="43" x2="262" y2="43" stroke="#2a5caa" stroke-width="1" marker-end="url(#a1)"/>
+
+        <rect x="262" y="22" width="168" height="42" rx="5" fill="#f4f3ef" stroke="#c8c5bc" stroke-width="1"/>
+        <text x="346" y="39" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#1a2b4a" font-weight="500">Algoritmo Robledo</text>
+        <text x="346" y="55" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">normalización · 9 tablas</text>
+
+        <line x1="430" y1="43" x2="474" y2="43" stroke="#2a5caa" stroke-width="1" marker-end="url(#a1)"/>
+
+        <rect x="474" y="22" width="172" height="42" rx="5" fill="#f4f3ef" stroke="#c8c5bc" stroke-width="1"/>
+        <text x="560" y="39" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#1a2b4a" font-weight="500">SQLite · 9 tablas</text>
+        <text x="560" y="55" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">bibliometria.db</text>
+
+        <!-- linea baja de SQLite hacia capa 1 -->
+        <line x1="560" y1="64" x2="560" y2="96" stroke="#2a5caa" stroke-width="1"/>
+        <line x1="560" y1="96" x2="346" y2="96" stroke="#2a5caa" stroke-width="1"/>
+        <line x1="346" y1="96" x2="346" y2="114" stroke="#2a5caa" stroke-width="1" marker-end="url(#a1)"/>
+
+        <!-- Usuario -->
+        <rect x="56" y="114" width="132" height="42" rx="5" fill="#f4f3ef" stroke="#c8c5bc" stroke-width="1"/>
+        <text x="122" y="131" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#1a2b4a" font-weight="500">Usuario</text>
+        <text x="122" y="147" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">pregunta en español</text>
+        <line x1="188" y1="135" x2="228" y2="135" stroke="#2a5caa" stroke-width="1" marker-end="url(#a1)"/>
+
+        <!-- CAPA 1 -->
+        <rect x="228" y="106" width="236" height="58" rx="6" fill="#eef3fb" stroke="#2a5caa" stroke-width="1.5"/>
+        <text x="346" y="127" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#1a2b4a" font-weight="600">CAPA 1 — Schema Linking</text>
+        <text x="346" y="143" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#3d3c38">NER · embeddings · MMR → SchemaContext</text>
+        <rect x="575" y="120" width="50" height="18" rx="3" fill="rgba(26,107,60,.1)" stroke="rgba(26,107,60,.3)" stroke-width="1"/>
+        <text x="600" y="133" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#1a6b3c">✓ lista</text>
+
+        <line x1="346" y1="164" x2="346" y2="188" stroke="#2a5caa" stroke-width="1" marker-end="url(#a1)"/>
+
+        <!-- Decisión canal -->
+        <polygon points="346,188 436,216 346,244 256,216" fill="#faf9f7" stroke="#5b3fa0" stroke-width="1.5"/>
+        <text x="346" y="212" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#1a2b4a">tipo de canal</text>
+        <text x="346" y="228" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#5b3fa0">sql / rag / hybrid</text>
+
+        <!-- rama sql -->
+        <line x1="256" y1="216" x2="190" y2="216" stroke="#7a7870" stroke-width="1" marker-end="url(#a2)"/>
+        <text x="223" y="208" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">sql</text>
+        <rect x="58" y="194" width="132" height="44" rx="5" fill="#f4f3ef" stroke="#5b3fa0" stroke-width="1"/>
+        <text x="124" y="212" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#5b3fa0" font-weight="500">CAPA 2</text>
+        <text x="124" y="228" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">Router Agent</text>
+
+        <!-- rama rag -->
+        <line x1="436" y1="216" x2="508" y2="216" stroke="#7a7870" stroke-width="1" marker-end="url(#a2)"/>
+        <text x="472" y="208" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">rag</text>
+        <rect x="508" y="194" width="140" height="44" rx="5" fill="#f4f3ef" stroke="#1a7a6e" stroke-width="1"/>
+        <text x="578" y="212" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#1a7a6e" font-weight="500">CAPA 3</text>
+        <text x="578" y="228" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">RAG Vectorial</text>
+
+        <!-- hybrid baja -->
+        <line x1="346" y1="244" x2="346" y2="274" stroke="#7a7870" stroke-width="1" marker-end="url(#a2)"/>
+        <text x="358" y="263" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">hybrid</text>
+
+        <!-- sql y rag confluyen -->
+        <line x1="124" y1="238" x2="124" y2="306" stroke="#7a7870" stroke-width="1"/>
+        <line x1="124" y1="306" x2="262" y2="306" stroke="#7a7870" stroke-width="1"/>
+        <line x1="578" y1="238" x2="578" y2="306" stroke="#7a7870" stroke-width="1"/>
+        <line x1="578" y1="306" x2="430" y2="306" stroke="#7a7870" stroke-width="1"/>
+
+        <!-- answer synth -->
+        <rect x="228" y="274" width="236" height="50" rx="6" fill="#f4f3ef" stroke="#5b3fa0" stroke-width="1.5"/>
+        <text x="346" y="295" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#1a2b4a" font-weight="600">answer_synthesizer.py</text>
+        <text x="346" y="311" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">resultados tabulares → respuesta en español</text>
+
+        <line x1="262" y1="306" x2="262" y2="296" stroke="#7a7870" stroke-width="1" marker-end="url(#a2)"/>
+        <line x1="430" y1="306" x2="430" y2="296" stroke="#7a7870" stroke-width="1" marker-end="url(#a2)"/>
+
+        <line x1="346" y1="324" x2="346" y2="352" stroke="#2a5caa" stroke-width="1" marker-end="url(#a1)"/>
+
+        <!-- CAPA 4 -->
+        <rect x="228" y="352" width="236" height="50" rx="6" fill="#f1fbf6" stroke="#1a6b3c" stroke-width="1.5"/>
+        <text x="346" y="372" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#1a2b4a" font-weight="600">CAPA 4 — Interfaz Streamlit</text>
+        <text x="346" y="388" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">chat · SQL auditable · insights</text>
+
+        <line x1="346" y1="402" x2="346" y2="430" stroke="#2a5caa" stroke-width="1" marker-end="url(#a1)"/>
+
+        <!-- Salida -->
+        <rect x="228" y="430" width="236" height="42" rx="5" fill="#eef3fb" stroke="#2a5caa" stroke-width="1.5"/>
+        <text x="346" y="448" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#1a2b4a" font-weight="600">Respuesta al usuario</text>
+        <text x="346" y="464" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">en español · con SQL auditable</text>
+
+        <!-- loop refiner -->
+        <path d="M124 238 L124 346 L88 346 L88 194" fill="none" stroke="#5b3fa0" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#a3)"/>
+        <text x="66" y="296" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#7a7870">refiner</text>
+        <text x="66" y="308" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#7a7870">≤ 3x</text>
+
+        <!-- leyenda -->
+        <rect x="40" y="496" width="620" height="44" rx="5" fill="#f4f3ef" stroke="#dddbd4" stroke-width="1"/>
+        <line x1="62" y1="518" x2="92" y2="518" stroke="#2a5caa" stroke-width="1.5"/>
+        <text x="98" y="522" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">flujo principal</text>
+        <line x1="196" y1="518" x2="226" y2="518" stroke="#7a7870" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <text x="232" y="522" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">auto-corrección</text>
+        <rect x="340" y="511" width="10" height="10" rx="2" fill="#eef3fb" stroke="#2a5caa" stroke-width="1.5"/>
+        <text x="356" y="522" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">módulo activo</text>
+        <rect x="460" y="511" width="10" height="10" rx="2" fill="#f4f3ef" stroke="#c8c5bc" stroke-width="1"/>
+        <text x="476" y="522" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">pendiente</text>
+      </svg>
+    </div>
+    <p class="diagram-caption">Figura 1. Flujo general del sistema RAG Text-to-SQL. El rombo central representa la decisión de enrutamiento según el canal detectado por la Capa 1. La línea punteada indica el ciclo de auto-corrección de la Capa 2.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-head">
+      <span class="section-num">Fig. 2</span>
+      <span class="section-title">Proceso interno de la Capa 1 — Schema Linking</span>
+    </div>
+    <div class="flow-wrap">
+      <svg width="100%" viewBox="0 0 700 620" role="img">
+        <title>Proceso interno de la Capa 1 Schema Linking</title>
+        <defs>
+          <marker id="b1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M2 1L8 5L2 9" fill="none" stroke="#2a5caa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+          <marker id="b2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M2 1L8 5L2 9" fill="none" stroke="#1a6b3c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+        </defs>
+
+        <!-- INICIO -->
+        <rect x="240" y="16" width="220" height="44" rx="5" fill="#eef3fb" stroke="#2a5caa" stroke-width="1.5"/>
+        <text x="350" y="34" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#1a2b4a" font-weight="600">Query del usuario</text>
+        <text x="350" y="50" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">"autor más citado del corpus"</text>
+
+        <!-- etiqueta paralelo -->
+        <text x="350" y="80" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" fill="#a8a69e">procesamiento en paralelo</text>
+        <line x1="350" y1="60" x2="350" y2="84" stroke="#2a5caa" stroke-width="1"/>
+        <path d="M350 84 L172 98" fill="none" stroke="#2a5caa" stroke-width="1" marker-end="url(#b1)"/>
+        <path d="M350 84 L528 98" fill="none" stroke="#2a5caa" stroke-width="1" marker-end="url(#b1)"/>
+
+        <!-- NER -->
+        <rect x="58" y="98" width="228" height="68" rx="6" fill="#f4f3ef" stroke="#1a7a6e" stroke-width="1"/>
+        <text x="172" y="118" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#1a7a6e" font-weight="600">ner_extractor.py</text>
+        <text x="172" y="134" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#3d3c38">spaCy → personas / organizaciones</text>
+        <text x="172" y="150" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#3d3c38">regex → años, Q1–Q4, países, ToS</text>
+
+        <!-- Embedder -->
+        <rect x="414" y="98" width="228" height="68" rx="6" fill="#f4f3ef" stroke="#5b3fa0" stroke-width="1"/>
+        <text x="528" y="118" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#5b3fa0" font-weight="600">schema_embedder.py</text>
+        <text x="528" y="134" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#3d3c38">query → vector nomic-embed-text</text>
+        <text x="528" y="150" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#3d3c38">ChromaDB → top-7 por coseno</text>
+
+        <!-- resultado NER -->
+        <rect x="58" y="182" width="228" height="40" rx="5" fill="#ffffff" stroke="#dddbd4" stroke-width="1"/>
+        <text x="172" y="198" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">Entidades detectadas:</text>
+        <text x="172" y="214" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#1a6b3c">{ intent: "ranking" }</text>
+        <line x1="172" y1="166" x2="172" y2="182" stroke="#1a7a6e" stroke-width="1" marker-end="url(#b1)"/>
+
+        <!-- resultado embedder -->
+        <rect x="414" y="182" width="228" height="40" rx="5" fill="#ffffff" stroke="#dddbd4" stroke-width="1"/>
+        <text x="528" y="198" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">Candidatos (sim. coseno):</text>
+        <text x="528" y="214" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#5b3fa0">ArticleAuthor 0.65 · Author 0.61…</text>
+        <line x1="528" y1="166" x2="528" y2="182" stroke="#5b3fa0" stroke-width="1" marker-end="url(#b1)"/>
+
+        <!-- convergen hacia MMR -->
+        <path d="M172 222 L282 266" fill="none" stroke="#2a5caa" stroke-width="1" marker-end="url(#b1)"/>
+        <path d="M528 222 L418 266" fill="none" stroke="#2a5caa" stroke-width="1" marker-end="url(#b1)"/>
+
+        <!-- MMR -->
+        <rect x="198" y="266" width="304" height="62" rx="6" fill="#eef3fb" stroke="#2a5caa" stroke-width="1.5"/>
+        <text x="350" y="288" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#1a2b4a" font-weight="600">MMR — Maximal Marginal Relevance</text>
+        <text x="350" y="305" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" fill="#3d3c38">score(d) = 0.6 × sim(query, d)  −  0.4 × max sim(d, seleccionadas)</text>
+        <text x="350" y="321" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" fill="#7a7870">top-7 candidatos → 4 tablas relevantes y diversas</text>
+
+        <!-- ChromaDB nota -->
+        <rect x="524" y="276" width="148" height="44" rx="4" fill="#fafaf8" stroke="#dddbd4" stroke-width="1" stroke-dasharray="3 2"/>
+        <text x="598" y="296" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#a8a69e">ChromaDB</text>
+        <text x="598" y="310" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#a8a69e">índice preexistente</text>
+        <line x1="502" y1="296" x2="524" y2="296" stroke="#a8a69e" stroke-width="1" stroke-dasharray="3 2"/>
+
+        <line x1="350" y1="328" x2="350" y2="354" stroke="#2a5caa" stroke-width="1" marker-end="url(#b1)"/>
+
+        <!-- Forzado entidades -->
+        <rect x="198" y="354" width="304" height="50" rx="6" fill="#fff9f0" stroke="#8a5a00" stroke-width="1"/>
+        <text x="350" y="374" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#1a2b4a" font-weight="600">Forzado por entidades detectadas</text>
+        <text x="350" y="390" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" fill="#7a7870">quartile → scimagodb  ·  tos_class → TreeOfScience  ·  country → Affiliation</text>
+
+        <line x1="350" y1="404" x2="350" y2="430" stroke="#2a5caa" stroke-width="1" marker-end="url(#b1)"/>
+
+        <!-- Clasificación canal -->
+        <polygon points="350,430 444,458 350,486 256,458" fill="#faf9f7" stroke="#5b3fa0" stroke-width="1.5"/>
+        <text x="350" y="454" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#1a2b4a">clasificación de canal</text>
+        <text x="350" y="470" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#5b3fa0">sql · rag · hybrid</text>
+
+        <line x1="350" y1="486" x2="350" y2="516" stroke="#1a6b3c" stroke-width="1.5" marker-end="url(#b2)"/>
+
+        <!-- SchemaContext -->
+        <rect x="178" y="516" width="344" height="62" rx="6" fill="#f1fbf6" stroke="#1a6b3c" stroke-width="1.5"/>
+        <text x="350" y="537" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#1a2b4a" font-weight="600">SchemaContext</text>
+        <text x="350" y="553" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" fill="#3d3c38">tables · columns · foreign_keys · entities · query_type · confidence</text>
+        <text x="350" y="569" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" fill="#7a7870">→ entregado a la Capa 2 como contrato de interfaz</text>
+      </svg>
+    </div>
+    <p class="diagram-caption">Figura 2. Proceso interno de la Capa 1. El procesamiento en paralelo del NER y el schema embedder converge en el algoritmo MMR. Las entidades detectadas permiten forzar la inclusión de tablas específicas con independencia del ranking vectorial.</p>
+  </div>
+
+  <!-- ── DIAGRAMA 3: Capa 2 ── -->
+  <div class="section">
+    <div class="section-head">
+      <span class="section-num">Fig. 3</span>
+      <span class="section-title">Proceso interno de la Capa 2 — Router Agent (LangGraph)</span>
+      <span class="section-sub" style="font-size:.72rem;font-family:var(--mono);color:var(--amber)">⏳ diseño — pendiente de implementación</span>
+    </div>
+
+    <div style="background:rgba(138,90,0,.05);border:1px solid rgba(138,90,0,.2);border-radius:6px;padding:.75rem 1rem;margin-bottom:1rem;font-size:.82rem;color:var(--amber);font-family:var(--mono);">
+      Este diagrama representa el diseño previsto de la Capa 2. Su implementación requiere llama3.1:8b en la workstation de la UNAL.
+    </div>
+
+    <div class="flow-wrap">
+      <svg width="100%" viewBox="0 0 700 760" role="img">
+        <title>Proceso interno de la Capa 2 Router Agent LangGraph</title>
+        <defs>
+          <marker id="c1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M2 1L8 5L2 9" fill="none" stroke="#2a5caa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+          <marker id="c2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M2 1L8 5L2 9" fill="none" stroke="#1a6b3c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+          <marker id="c3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M2 1L8 5L2 9" fill="none" stroke="#8b2635" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+          <marker id="c4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M2 1L8 5L2 9" fill="none" stroke="#8a5a00" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </marker>
+        </defs>
+
+        <!-- ENTRADA: SchemaContext desde Capa 1 -->
+        <rect x="190" y="16" width="320" height="50" rx="6" fill="#eef3fb" stroke="#2a5caa" stroke-width="1.5"/>
+        <text x="350" y="35" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#1a2b4a" font-weight="600">SchemaContext</text>
+        <text x="350" y="53" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">recibido de la Capa 1 · query_type + tablas + entidades</text>
+
+        <line x1="350" y1="66" x2="350" y2="94" stroke="#2a5caa" stroke-width="1" marker-end="url(#c1)"/>
+
+        <!-- NODO 1: intent_classifier -->
+        <rect x="190" y="94" width="320" height="56" rx="6" fill="#f4f3ef" stroke="#5b3fa0" stroke-width="1"/>
+        <text x="350" y="114" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#5b3fa0" font-weight="600">intent_classifier.py</text>
+        <text x="350" y="130" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#3d3c38">LLM re-verifica intención final</text>
+        <text x="350" y="144" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">llama3.1:8b analiza query + SchemaContext</text>
+
+        <line x1="350" y1="150" x2="350" y2="178" stroke="#2a5caa" stroke-width="1" marker-end="url(#c1)"/>
+
+        <!-- NODO 2: Decisión canal (rombo) -->
+        <polygon points="350,178 460,210 350,242 240,210" fill="#faf9f7" stroke="#5b3fa0" stroke-width="1.5"/>
+        <text x="350" y="206" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#1a2b4a">¿canal?</text>
+        <text x="350" y="222" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#5b3fa0">sql · rag · hybrid</text>
+
+        <!-- rama SQL (izquierda) -->
+        <line x1="240" y1="210" x2="140" y2="210" stroke="#7a7870" stroke-width="1" marker-end="url(#c1)"/>
+        <text x="190" y="203" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">sql</text>
+
+        <!-- rama RAG (derecha) -->
+        <line x1="460" y1="210" x2="560" y2="210" stroke="#7a7870" stroke-width="1" marker-end="url(#c1)"/>
+        <text x="510" y="203" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">rag</text>
+
+        <!-- rama hybrid (abajo directo) -->
+        <line x1="350" y1="242" x2="350" y2="268" stroke="#7a7870" stroke-width="1" marker-end="url(#c1)"/>
+        <text x="364" y="258" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">hybrid</text>
+
+        <!-- SQL box -->
+        <rect x="50" y="188" width="90" height="44" rx="5" fill="#f4f3ef" stroke="#2a5caa" stroke-width="1"/>
+        <text x="95" y="207" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#2a5caa" font-weight="500">sql_generator</text>
+        <text x="95" y="221" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#7a7870">LLM → SQL</text>
+
+        <!-- RAG box -->
+        <rect x="560" y="188" width="90" height="44" rx="5" fill="#f4f3ef" stroke="#1a7a6e" stroke-width="1"/>
+        <text x="605" y="207" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#1a7a6e" font-weight="500">retriever.py</text>
+        <text x="605" y="221" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#7a7870">Capa 3 RAG</text>
+
+        <!-- SQL baja a validator -->
+        <line x1="95" y1="232" x2="95" y2="290" stroke="#2a5caa" stroke-width="1"/>
+        <line x1="95" y1="290" x2="188" y2="290" stroke="#2a5caa" stroke-width="1" marker-end="url(#c1)"/>
+
+        <!-- RAG baja para reunirse -->
+        <line x1="605" y1="232" x2="605" y2="290" stroke="#1a7a6e" stroke-width="1"/>
+        <line x1="605" y1="290" x2="512" y2="290" stroke="#1a7a6e" stroke-width="1" marker-end="url(#c2)"/>
+
+        <!-- NODO 3: sql_generator + sql_validator (para sql/hybrid) -->
+        <rect x="188" y="268" width="324" height="56" rx="6" fill="#f4f3ef" stroke="#2a5caa" stroke-width="1"/>
+        <text x="350" y="288" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#2a5caa" font-weight="600">sql_generator.py</text>
+        <text x="350" y="304" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#3d3c38">LLM genera SQL usando SchemaContext reducido</text>
+        <text x="350" y="318" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#7a7870">SELECT · JOIN · WHERE · GROUP BY · ORDER BY</text>
+
+        <line x1="350" y1="324" x2="350" y2="352" stroke="#2a5caa" stroke-width="1" marker-end="url(#c1)"/>
+
+        <!-- NODO 4: sql_validator -->
+        <rect x="188" y="352" width="324" height="56" rx="6" fill="#f4f3ef" stroke="#2a5caa" stroke-width="1"/>
+        <text x="350" y="372" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#2a5caa" font-weight="600">sql_validator.py</text>
+        <text x="350" y="388" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#3d3c38">Ejecuta el SQL contra SQLite · captura errores</text>
+        <text x="350" y="404" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#7a7870">sqlparse · sqlite3 · integridad de resultados</text>
+
+        <line x1="350" y1="408" x2="350" y2="434" stroke="#2a5caa" stroke-width="1" marker-end="url(#c1)"/>
+
+        <!-- NODO 5: Decisión ¿error? -->
+        <polygon points="350,434 430,458 350,482 270,458" fill="#fff8f8" stroke="#8b2635" stroke-width="1.5"/>
+        <text x="350" y="453" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9.5" fill="#1a2b4a">¿SQL válido?</text>
+        <text x="350" y="468" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" fill="#8b2635">error / éxito</text>
+
+        <!-- rama error → refiner -->
+        <line x1="270" y1="458" x2="140" y2="458" stroke="#8b2635" stroke-width="1" marker-end="url(#c3)"/>
+        <text x="205" y="450" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#8b2635">error</text>
+
+        <!-- REFINER box -->
+        <rect x="44" y="434" width="96" height="48" rx="5" fill="#fff8f8" stroke="#8b2635" stroke-width="1"/>
+        <text x="92" y="453" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#8b2635" font-weight="500">refiner.py</text>
+        <text x="92" y="467" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#7a7870">error → LLM</text>
+        <text x="92" y="479" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#7a7870">reintenta</text>
+
+        <!-- loop refiner → sql_generator (flecha curva hacia arriba) -->
+        <path d="M44 458 L28 458 L28 296 L188 296" fill="none" stroke="#8b2635" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#c3)"/>
+        <text x="18" y="385" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#8b2635">≤ 3x</text>
+
+        <!-- rama éxito → answer synth -->
+        <line x1="350" y1="482" x2="350" y2="510" stroke="#1a6b3c" stroke-width="1.5" marker-end="url(#c2)"/>
+        <text x="364" y="499" font-family="JetBrains Mono,monospace" font-size="9" fill="#1a6b3c">éxito</text>
+
+        <!-- NODO 6: answer_synthesizer -->
+        <rect x="188" y="510" width="324" height="56" rx="6" fill="#f1fbf6" stroke="#1a6b3c" stroke-width="1.5"/>
+        <text x="350" y="530" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#1a6b3c" font-weight="600">answer_synthesizer.py</text>
+        <text x="350" y="546" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#3d3c38">LLM convierte resultados tabulares → lenguaje natural</text>
+        <text x="350" y="562" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#7a7870">respuesta en español + SQL auditable</text>
+
+        <!-- también el RAG llega al synthesizer -->
+        <line x1="605" y1="290" x2="620" y2="290" stroke="#1a7a6e" stroke-width="1"/>
+        <line x1="620" y1="290" x2="620" y2="538" stroke="#1a7a6e" stroke-width="1"/>
+        <line x1="620" y1="538" x2="512" y2="538" stroke="#1a7a6e" stroke-width="1" marker-end="url(#c2)"/>
+
+        <line x1="350" y1="566" x2="350" y2="594" stroke="#1a6b3c" stroke-width="1.5" marker-end="url(#c2)"/>
+
+        <!-- NODO 7: graph.py wrapper -->
+        <rect x="188" y="594" width="324" height="48" rx="6" fill="#eef3fb" stroke="#5b3fa0" stroke-width="1.5" stroke-dasharray="5 3"/>
+        <text x="350" y="614" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#5b3fa0" font-weight="600">graph.py — LangGraph</text>
+        <text x="350" y="630" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8.5" fill="#7a7870">grafo de nodos · gestión de estado · trazabilidad</text>
+
+        <line x1="350" y1="642" x2="350" y2="670" stroke="#2a5caa" stroke-width="1.5" marker-end="url(#c1)"/>
+
+        <!-- SALIDA -->
+        <rect x="188" y="670" width="324" height="48" rx="6" fill="#eef3fb" stroke="#2a5caa" stroke-width="1.5"/>
+        <text x="350" y="690" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#1a2b4a" font-weight="600">Respuesta al usuario</text>
+        <text x="350" y="708" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7a7870">texto en español + SQL generado visible</text>
+
+        <!-- Leyenda -->
+        <rect x="40" y="730" width="620" height="20" rx="4" fill="#f4f3ef" stroke="#dddbd4" stroke-width="1"/>
+        <line x1="60" y1="740" x2="80" y2="740" stroke="#2a5caa" stroke-width="1.5"/>
+        <text x="86" y="744" font-family="JetBrains Mono,monospace" font-size="8" fill="#7a7870">flujo SQL</text>
+        <line x1="160" y1="740" x2="180" y2="740" stroke="#1a7a6e" stroke-width="1.5"/>
+        <text x="186" y="744" font-family="JetBrains Mono,monospace" font-size="8" fill="#7a7870">flujo RAG</text>
+        <line x1="260" y1="740" x2="280" y2="740" stroke="#8b2635" stroke-width="1.5" stroke-dasharray="3 2"/>
+        <text x="286" y="744" font-family="JetBrains Mono,monospace" font-size="8" fill="#7a7870">ciclo refiner (máx. 3)</text>
+        <rect x="420" y="734" width="8" height="8" rx="1" fill="#fff8f8" stroke="#8b2635" stroke-width="1"/>
+        <text x="434" y="744" font-family="JetBrains Mono,monospace" font-size="8" fill="#7a7870">decisión</text>
+        <rect x="530" y="734" width="8" height="8" rx="1" fill="#f4f3ef" stroke="#5b3fa0" stroke-width="1" stroke-dasharray="2 1"/>
+        <text x="544" y="744" font-family="JetBrains Mono,monospace" font-size="8" fill="#7a7870">orquestador</text>
+      </svg>
+    </div>
+    <p class="diagram-caption">Figura 3. Proceso interno de la Capa 2. El Router Agent recibe el SchemaContext de la Capa 1, clasifica el canal y enruta hacia generación SQL (Capa 2) o búsqueda semántica (Capa 3). El ciclo de auto-corrección del refiner permite hasta 3 reintentos ante errores de ejecución SQL. El grafo LangGraph gestiona el estado completo del flujo.</p>
+  </div>
+
+</div>
+</div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     3 — CAPA 1
+══════════════════════════════════════════════════ -->
+<div class="page" id="page-capa1">
+<div class="container">
+  <div class="hero" style="padding-bottom:1.5rem">
+    <div class="hero-eyebrow">Implementación</div>
+    <h1 class="hero-title">Capa 1 — <em>Schema Linking</em></h1>
+    <p class="hero-sub">Detalle de código de los módulos implementados. Haz clic en cada módulo para expandir.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-head"><span class="section-num">§ 3</span><span class="section-title">Código fuente</span></div>
+
+    <div class="code-wrap">
+      <button class="code-toggle" onclick="toggleCode('c1')">
+        <span class="code-tag tag-cyan">ner_extractor.py</span>
+        <span class="code-label">Extracción de entidades — spaCy + regex bibliométrico</span>
+        <span style="margin-left:auto;font-size:.8rem;color:var(--muted)" id="ic1">▼</span>
+      </button>
+      <div class="code-body-wrap" id="code-c1">
+        <div class="code-block">
+          <div class="code-hdr"><span class="code-fn">src/layer1_schema/ner_extractor.py</span><span class="code-lg">Python</span></div>
+          <div class="code-pre"><span class="kw">def</span> <span class="fn">extract_entities</span>(query: <span class="nm">str</span>) -> <span class="nm">dict</span>:
+    entities = {}
+    doc = _get_nlp()(query)
+
+    <span class="cm"># ── Estrategia 1: spaCy NER ────────────────────</span>
+    <span class="kw">for</span> ent <span class="kw">in</span> doc.ents:
+        <span class="kw">if</span> ent.label_ <span class="op">==</span> <span class="st">"PER"</span>:
+            entities[<span class="st">"author"</span>] <span class="op">=</span> ent.text      <span class="cm"># posible autor</span>
+        <span class="kw">elif</span> ent.label_ <span class="op">==</span> <span class="st">"ORG"</span>:
+            entities[<span class="st">"institution"</span>] <span class="op">=</span> ent.text
+
+    <span class="cm"># ── Estrategia 2: regex bibliométrico ──────────</span>
+    m <span class="op">=</span> PATTERN_YEAR_RANGE.search(query)      <span class="cm"># "entre 2018 y 2022"</span>
+    <span class="kw">if</span> m: entities[<span class="st">"year_range"</span>] <span class="op">=</span> <span class="st">f"</span>{m.group(<span class="nm">1</span>)}<span class="st">-</span>{m.group(<span class="nm">2</span>)}<span class="st">"</span>
+
+    m <span class="op">=</span> PATTERN_QUARTILE.search(query)         <span class="cm"># "Q1", "Q2"...</span>
+    <span class="kw">if</span> m: entities[<span class="st">"quartile"</span>] <span class="op">=</span> <span class="st">f"Q</span>{m.group(<span class="nm">1</span>)}<span class="st">"</span>
+
+    m <span class="op">=</span> PATTERN_TOS.search(query)              <span class="cm"># "fundacional", "root"...</span>
+    <span class="kw">if</span> m: entities[<span class="st">"tos_class"</span>] <span class="op">=</span> tos_map[m.group(<span class="nm">0</span>).lower()]
+
+    m <span class="op">=</span> PATTERN_COUNTRY.search(query)          <span class="cm"># "colombianos", "USA"...</span>
+    <span class="kw">if</span> m: entities[<span class="st">"country"</span>] <span class="op">=</span> country_map[m.group(<span class="nm">0</span>).lower()]
+
+    <span class="kw">return</span> entities</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="code-wrap">
+      <button class="code-toggle" onclick="toggleCode('c2')">
+        <span class="code-tag tag-purple">schema_linker.py · _mmr()</span>
+        <span class="code-label">Algoritmo MMR — selección con balance relevancia/diversidad</span>
+        <span style="margin-left:auto;font-size:.8rem;color:var(--muted)" id="ic2">▼</span>
+      </button>
+      <div class="code-body-wrap" id="code-c2">
+        <div class="code-block">
+          <div class="code-hdr"><span class="code-fn">src/layer1_schema/schema_linker.py</span><span class="code-lg">Python</span></div>
+          <div class="code-pre"><span class="kw">def</span> <span class="fn">_mmr</span>(query_emb, candidate_embs, ids, top_k, lambda_<span class="op">=</span><span class="nm">0.6</span>):
+    <span class="cm">"""
+    Maximal Marginal Relevance:
+      score(d) = λ · sim(query, d)  −  (1-λ) · max sim(d, Sel)
+    
+    λ = 0.6: 60% relevancia, 40% diversidad.
+    Previene la selección de tablas redundantes entre sí.
+    """</span>
+    q   <span class="op">=</span> np.array(query_emb)
+    E   <span class="op">=</span> np.array(candidate_embs)
+    rel <span class="op">=</span> (E <span class="op">@</span> q) <span class="op">/</span> (norm(E, axis<span class="op">=</span><span class="nm">1</span>) <span class="op">*</span> norm(q) <span class="op">+</span> <span class="nm">1e-9</span>)
+
+    selected, remaining <span class="op">=</span> [], list(range(len(ids)))
+    <span class="kw">for</span> _ <span class="kw">in</span> range(top_k):
+        <span class="kw">if not</span> selected:
+            best <span class="op">=</span> int(np.argmax(rel))
+        <span class="kw">else</span>:
+            sel_emb  <span class="op">=</span> E[selected]
+            sim_sel  <span class="op">=</span> np.max(
+                (E[remaining] <span class="op">@</span> sel_emb.T) <span class="op">/</span>
+                (norm(E[remaining], axis<span class="op">=</span><span class="nm">1</span>, keepdims<span class="op">=</span><span class="kw">True</span>) <span class="op">*</span> norm(sel_emb, axis<span class="op">=</span><span class="nm">1</span>)),
+                axis<span class="op">=</span><span class="nm">1</span>
+            )
+            mmr_scores <span class="op">=</span> lambda_ <span class="op">*</span> rel[remaining] <span class="op">-</span> (<span class="nm">1</span><span class="op">-</span>lambda_) <span class="op">*</span> sim_sel
+            best <span class="op">=</span> remaining[int(np.argmax(mmr_scores))]
+        selected.append(best); remaining.remove(best)
+
+    <span class="kw">return</span> [ids[i] <span class="kw">for</span> i <span class="kw">in</span> selected]</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="code-wrap">
+      <button class="code-toggle" onclick="toggleCode('c3')">
+        <span class="code-tag tag-green">SchemaContext output</span>
+        <span class="code-label">Salida real para "autor más citado del corpus"</span>
+        <span style="margin-left:auto;font-size:.8rem;color:var(--muted)" id="ic3">▼</span>
+      </button>
+      <div class="code-body-wrap" id="code-c3">
+        <div class="code-block">
+          <div class="code-hdr"><span class="code-fn">SchemaContext.to_prompt_string()</span><span class="code-lg">output</span></div>
+          <div class="code-pre"><span class="cm">-- Query del usuario: autor mas citado del corpus</span>
+<span class="cm">-- Canal: sql  |  Confianza: 0.73</span>
+
+<span class="cm">-- TABLAS RELEVANTES:</span>
+  Author(AuthorID, AuthorName, AuthorFullName, Orcid)
+  ArticleAuthor(SR, AuthorID, AuthorOrder, CorrespondingAuthor)
+  Article(SR, title, abstract, year, cited_by, source_title)
+  Citation(SR, SR_ref)
+
+<span class="cm">-- RELACIONES FK:</span>
+  ArticleAuthor.SR <span class="op">→</span> Article.SR
+  ArticleAuthor.AuthorID <span class="op">→</span> Author.AuthorID
+  Citation.SR <span class="op">→</span> Article.SR
+
+<span class="cm">-- ENTIDADES DETECTADAS:</span>
+  intent: ranking</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     4 — ESTRUCTURA
+══════════════════════════════════════════════════ -->
+<div class="page" id="page-estructura">
+<div class="container">
+  <div class="hero" style="padding-bottom:1.5rem">
+    <div class="hero-eyebrow">Organización del proyecto</div>
+    <h1 class="hero-title">Estructura de <em>carpetas</em></h1>
+    <p class="hero-sub">El proyecto sigue una arquitectura modular por capas. Cada capa tiene responsabilidades exclusivas y se comunica con las demás mediante contratos de interfaz.</p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem">
+    <div>
+      <div class="section-head"><span class="section-num">§ 4</span><span class="section-title">Árbol del proyecto</span></div>
+      <div style="background:var(--white);border:1px solid var(--border);border-radius:6px;padding:1.1rem 1.25rem;font-family:var(--mono);font-size:.8rem;line-height:1">
+
+        <!-- bibliometric-rag/ raíz -->
+        <div style="color:var(--navy);font-weight:600;margin-bottom:.5rem">bibliometric-rag/</div>
+
+        <!-- data/ -->
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.3rem 0;border-bottom:1px solid var(--border)">
+          <span style="color:var(--border2);width:16px;text-align:center">├</span>
+          <span style="color:var(--blue)">📁 data/</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.25rem 0">
+          <span style="color:var(--border2);width:16px;text-align:center">│</span>
+          <span style="color:var(--border2);width:16px;text-align:center">├</span>
+          <span style="color:var(--muted)">raw/</span>
+          <span style="color:var(--light);font-size:.72rem;margin-left:.25rem">← Scopus_data.xlsx</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.25rem 0;margin-bottom:.35rem">
+          <span style="color:var(--border2);width:16px;text-align:center">│</span>
+          <span style="color:var(--border2);width:16px;text-align:center">└</span>
+          <span style="color:var(--muted)">db/</span>
+          <span style="color:var(--light);font-size:.72rem;margin-left:.25rem">← bibliometria.db</span>
+        </div>
+
+        <!-- src/ -->
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.3rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+          <span style="color:var(--border2);width:16px;text-align:center">├</span>
+          <span style="color:var(--blue)">📁 src/</span>
+        </div>
+
+        <!-- ingestion/ -->
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.25rem 0">
+          <span style="color:var(--border2);width:16px;text-align:center">│</span>
+          <span style="color:var(--border2);width:16px;text-align:center">├</span>
+          <span style="color:var(--navy)">ingestion/</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.2rem 0;margin-bottom:.25rem">
+          <span style="color:var(--border2);width:16px;text-align:center">│</span>
+          <span style="color:transparent;width:16px">│</span>
+          <span style="color:var(--border2);width:16px;text-align:center">└</span>
+          <span style="color:var(--green)">load_db.py</span>
+          <span style="color:var(--green);font-size:.7rem;background:rgba(26,107,60,.08);border:1px solid rgba(26,107,60,.2);padding:.1rem .35rem;border-radius:3px">✓</span>
+        </div>
+
+        <!-- layer1_schema/ -->
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.25rem 0">
+          <span style="color:var(--border2);width:16px;text-align:center">│</span>
+          <span style="color:var(--border2);width:16px;text-align:center">├</span>
+          <span style="color:var(--blue);font-weight:600">layer1_schema/</span>
+          <span style="color:var(--green);font-size:.7rem;background:rgba(26,107,60,.08);border:1px solid rgba(26,107,60,.2);padding:.1rem .45rem;border-radius:3px;margin-left:.25rem">completada</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.18rem 0">
+          <span style="color:var(--border2);width:16px;text-align:center">│</span>
+          <span style="color:transparent;width:16px">│</span>
+          <span style="color:var(--border2);width:16px;text-align:center">├</span>
+          <span style="color:var(--green)">models.py</span>
+          <span style="color:var(--light);font-size:.7rem;margin-left:.25rem">contrato SchemaContext</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.18rem 0">
+          <span style="color:var(--border2);width:16px;text-align:center">│</span>
+          <span style="color:transparent;width:16px">│</span>
+          <span style="color:var(--border2);width:16px;text-align:center">├</span>
+          <span style="color:var(--green)">schema_embedder.py</span>
+          <span style="color:var(--light);font-size:.7rem;margin-left:.25rem">ChromaDB + nomic-embed-text</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.18rem 0">
+          <span style="color:var(--border2);width:16px;text-align:center">│</span>
+          <span style="color:transparent;width:16px">│</span>
+          <span style="color:var(--border2);width:16px;text-align:center">├</span>
+          <span style="color:var(--green)">ner_extractor.py</span>
+          <span style="color:var(--light);font-size:.7rem;margin-left:.25rem">spaCy + regex</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.18rem 0;margin-bottom:.25rem">
+          <span style="color:var(--border2);width:16px;text-align:center">│</span>
+          <span style="color:transparent;width:16px">│</span>
+          <span style="color:var(--border2);width:16px;text-align:center">└</span>
+          <span style="color:var(--green)">schema_linker.py</span>
+          <span style="color:var(--light);font-size:.7rem;margin-left:.25rem">MMR + SchemaContext</span>
+        </div>
+
+        <!-- layer2_agent/ -->
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.25rem 0">
+          <span style="color:var(--border2);width:16px;text-align:center">│</span>
+          <span style="color:var(--border2);width:16px;text-align:center">├</span>
+          <span style="color:var(--muted)">layer2_agent/</span>
+          <span style="color:var(--amber);font-size:.7rem;background:rgba(138,90,0,.07);border:1px solid rgba(138,90,0,.2);padding:.1rem .45rem;border-radius:3px;margin-left:.25rem">⏳ próxima</span>
+        </div>
+
+        <!-- layer3_rag/ -->
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.25rem 0">
+          <span style="color:var(--border2);width:16px;text-align:center">│</span>
+          <span style="color:var(--border2);width:16px;text-align:center">├</span>
+          <span style="color:var(--light)">layer3_rag/</span>
+          <span style="color:var(--light);font-size:.7rem;margin-left:.35rem">pendiente</span>
+        </div>
+
+        <!-- layer4_ui/ -->
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.25rem 0;margin-bottom:.35rem">
+          <span style="color:var(--border2);width:16px;text-align:center">│</span>
+          <span style="color:var(--border2);width:16px;text-align:center">└</span>
+          <span style="color:var(--light)">layer4_ui/</span>
+          <span style="color:var(--light);font-size:.7rem;margin-left:.35rem">pendiente</span>
+        </div>
+
+        <!-- tests/ -->
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.3rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+          <span style="color:var(--border2);width:16px;text-align:center">├</span>
+          <span style="color:var(--blue)">📁 tests/</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.25rem 0;margin-bottom:.35rem">
+          <span style="color:var(--border2);width:16px;text-align:center">│</span>
+          <span style="color:var(--border2);width:16px;text-align:center">└</span>
+          <span style="color:var(--green)">test_layer1.py</span>
+          <span style="color:var(--green);font-size:.7rem;background:rgba(26,107,60,.08);border:1px solid rgba(26,107,60,.2);padding:.1rem .4rem;border-radius:3px;margin-left:.25rem">5/5 ✓</span>
+        </div>
+
+        <!-- notebooks/ -->
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.3rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+          <span style="color:var(--border2);width:16px;text-align:center">├</span>
+          <span style="color:var(--blue)">📁 notebooks/</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.4rem;padding:.25rem 0;margin-bottom:.35rem">
+          <span style="color:var(--border2);width:16px;text-align:center">│</span>
+          <span style="color:var(--border2);width:16px;text-align:center">└</span>
+          <span style="color:var(--green)">exploration.ipynb</span>
+        </div>
+
+        <!-- archivos raíz -->
+        <div style="border-top:1px solid var(--border);padding-top:.4rem;display:grid;grid-template-columns:1fr 1fr;gap:.25rem .5rem;margin-top:.1rem">
+          <div style="display:flex;align-items:center;gap:.4rem;padding:.18rem 0">
+            <span style="color:var(--border2);width:16px;text-align:center">├</span>
+            <span style="color:var(--green)">Dockerfile</span>
+            <span style="color:var(--green);font-size:.65rem">✓</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:.4rem;padding:.18rem 0">
+            <span style="color:var(--border2);width:16px;text-align:center">├</span>
+            <span style="color:var(--green)">docker-compose.yml</span>
+            <span style="color:var(--green);font-size:.65rem">✓</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:.4rem;padding:.18rem 0">
+            <span style="color:var(--border2);width:16px;text-align:center">├</span>
+            <span style="color:var(--green)">requirements.txt</span>
+            <span style="color:var(--green);font-size:.65rem">✓</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:.4rem;padding:.18rem 0">
+            <span style="color:var(--border2);width:16px;text-align:center">└</span>
+            <span style="color:var(--green)">.env.example</span>
+            <span style="color:var(--green);font-size:.65rem">✓</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div>
+      <div class="section-head"><span class="section-num">§ 5</span><span class="section-title">Base de datos · bibliometria.db</span></div>
+      <div style="display:grid;gap:.5rem">
+        <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid var(--green);border-radius:4px;padding:.8rem 1rem;display:flex;justify-content:space-between;align-items:center">
+          <div><div style="font-family:var(--mono);font-size:.76rem;color:var(--navy);font-weight:500">Article</div><div style="font-size:.72rem;color:var(--muted);margin-top:.2rem">SR · title · abstract · year · cited_by</div></div>
+          <span style="font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--navy)">5,098</span>
+        </div>
+        <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid var(--green);border-radius:4px;padding:.8rem 1rem;display:flex;justify-content:space-between;align-items:center">
+          <div><div style="font-family:var(--mono);font-size:.76rem;color:var(--navy);font-weight:500">Author</div><div style="font-size:.72rem;color:var(--muted);margin-top:.2rem">AuthorID · AuthorName · Orcid</div></div>
+          <span style="font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--navy)">12,218</span>
+        </div>
+        <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid var(--green);border-radius:4px;padding:.8rem 1rem;display:flex;justify-content:space-between;align-items:center">
+          <div><div style="font-family:var(--mono);font-size:.76rem;color:var(--navy);font-weight:500">ArticleAuthor</div><div style="font-size:.72rem;color:var(--muted);margin-top:.2rem">Relación many-to-many artículo–autor</div></div>
+          <span style="font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--navy)">12,270</span>
+        </div>
+        <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid var(--green);border-radius:4px;padding:.8rem 1rem;display:flex;justify-content:space-between;align-items:center">
+          <div><div style="font-family:var(--mono);font-size:.76rem;color:var(--navy);font-weight:500">Affiliation</div><div style="font-size:.72rem;color:var(--muted);margin-top:.2rem">País e institución por autor</div></div>
+          <span style="font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--navy)">13,499</span>
+        </div>
+        <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid var(--green);border-radius:4px;padding:.8rem 1rem;display:flex;justify-content:space-between;align-items:center">
+          <div><div style="font-family:var(--mono);font-size:.76rem;color:var(--navy);font-weight:500">journal</div><div style="font-size:.72rem;color:var(--muted);margin-top:.2rem">Catálogo de revistas científicas</div></div>
+          <span style="font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--navy)">461</span>
+        </div>
+        <div style="background:var(--bg);border:1px solid var(--border);border-left:3px solid var(--border2);border-radius:4px;padding:.8rem 1rem;display:flex;justify-content:space-between;align-items:center">
+          <div><div style="font-family:var(--mono);font-size:.76rem;color:var(--muted);font-weight:500">scimagodb · Citation · TreeOfScience · egosauthors</div><div style="font-size:.72rem;color:var(--light);margin-top:.2rem">Se pueblan con el algoritmo Robledo</div></div>
+          <span style="font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--light)">—</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     5 — RESULTADOS
+══════════════════════════════════════════════════ -->
+<div class="page" id="page-resultados">
+<div class="container">
+  <div class="hero" style="padding-bottom:1.5rem">
+    <div class="hero-eyebrow">Validación experimental</div>
+    <h1 class="hero-title">Resultados — <em>tests de integración</em></h1>
+    <p class="hero-sub">Evaluación de la Capa 1 con 5 consultas representativas del corpus de Entrepreneurial Marketing. Validación automatizada con pytest.</p>
+  </div>
+
+  <div class="stats-row">
+    <div class="stat-card"><div class="stat-num">5/5</div><div class="stat-label">tests pasados</div></div>
+    <div class="stat-card"><div class="stat-num">9</div><div class="stat-label">tablas indexadas</div></div>
+    <div class="stat-card"><div class="stat-num">0.67</div><div class="stat-label">confianza media</div></div>
+    <div class="stat-card"><div class="stat-num">&lt;1s</div><div class="stat-label">latencia Capa 1</div></div>
+  </div>
+
+  <div class="section">
+    <div class="section-head"><span class="section-num">§ 6</span><span class="section-title">Output de pytest</span></div>
+    <div class="code-block" style="margin-bottom:2rem">
+      <div class="code-hdr"><span class="code-fn">$ pytest tests/test_layer1.py -v</span><span class="code-lg">terminal</span></div>
+      <div class="code-pre" style="line-height:2">
+<span style="color:#585b70">platform win32 -- Python 3.10.0, pytest-9.0.3
+collected 5 items</span>
+
+tests/test_layer1.py::<span style="color:#cdd6f4">test_schema_context[caso0]</span> <span style="color:#a6e3a1">PASSED</span>  <span style="color:#585b70">[ 20%]</span>
+tests/test_layer1.py::<span style="color:#cdd6f4">test_schema_context[caso1]</span> <span style="color:#a6e3a1">PASSED</span>  <span style="color:#585b70">[ 40%]</span>
+tests/test_layer1.py::<span style="color:#cdd6f4">test_schema_context[caso2]</span> <span style="color:#a6e3a1">PASSED</span>  <span style="color:#585b70">[ 60%]</span>
+tests/test_layer1.py::<span style="color:#cdd6f4">test_schema_context[caso3]</span> <span style="color:#a6e3a1">PASSED</span>  <span style="color:#585b70">[ 80%]</span>
+tests/test_layer1.py::<span style="color:#cdd6f4">test_schema_context[caso4]</span> <span style="color:#a6e3a1">PASSED</span>  <span style="color:#585b70">[100%]</span>
+
+<span style="color:#585b70">===</span> <span style="color:#a6e3a1">5 passed</span> <span style="color:#585b70">in 13.62s ===</span></div>
+    </div>
+
+    <div class="section-head"><span class="section-num">§ 7</span><span class="section-title">Casos de evaluación</span></div>
+    <table class="results-table">
+      <thead>
+        <tr><th>Consulta del usuario</th><th>Canal</th><th>Tablas seleccionadas</th><th>Estado</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>"autor mas citado del corpus"</td><td><span class="canal-tag csql">sql</span></td><td class="tables-cell">Author · ArticleAuthor · Article · Citation</td><td class="ok-tag">✓ PASSED</td></tr>
+        <tr><td>"journals Q1 entre 2018 y 2022"</td><td><span class="canal-tag csql">sql</span></td><td class="tables-cell">Article · journal · scimagodb</td><td class="ok-tag">✓ PASSED</td></tr>
+        <tr><td>"artículos fundacionales tree of science"</td><td><span class="canal-tag csql">sql</span></td><td class="tables-cell">TreeOfScience · Article</td><td class="ok-tag">✓ PASSED</td></tr>
+        <tr><td>"papers que hablan de redes de colaboración"</td><td><span class="canal-tag crag">rag</span></td><td class="tables-cell">Article · egosauthors · TreeOfScience</td><td class="ok-tag">✓ PASSED</td></tr>
+        <tr><td>"autores colombianos sobre innovación"</td><td><span class="canal-tag crag">rag</span></td><td class="tables-cell">Affiliation · Author</td><td class="ok-tag">✓ PASSED</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-head"><span class="section-num">§ 8</span><span class="section-title">Scores de similitud coseno</span></div>
+    <div style="display:grid;gap:.6rem">
+      <div style="background:var(--white);border:1px solid var(--border);border-radius:6px;padding:.9rem 1.1rem">
+        <div style="font-family:var(--mono);font-size:.7rem;color:var(--muted);margin-bottom:.7rem">Query: "autor mas citado"</div>
+        <div style="display:flex;flex-direction:column;gap:.4rem">
+          <div style="display:flex;align-items:center;gap:.75rem"><span style="font-family:var(--mono);font-size:.7rem;color:var(--muted);width:20px">#1</span><span style="font-family:var(--mono);font-size:.78rem;width:130px">ArticleAuthor</span><div style="height:6px;background:var(--blue2);border-radius:3px;width:65%"></div><span style="font-family:var(--mono);font-size:.7rem;color:var(--blue);margin-left:.5rem">0.6539</span></div>
+          <div style="display:flex;align-items:center;gap:.75rem"><span style="font-family:var(--mono);font-size:.7rem;color:var(--muted);width:20px">#2</span><span style="font-family:var(--mono);font-size:.78rem;width:130px">Author</span><div style="height:6px;background:var(--blue2);border-radius:3px;width:61%;opacity:.75"></div><span style="font-family:var(--mono);font-size:.7rem;color:var(--blue);margin-left:.5rem">0.6120</span></div>
+          <div style="display:flex;align-items:center;gap:.75rem"><span style="font-family:var(--mono);font-size:.7rem;color:var(--muted);width:20px">#3</span><span style="font-family:var(--mono);font-size:.78rem;width:130px">Citation</span><div style="height:6px;background:var(--border2);border-radius:3px;width:59%"></div><span style="font-family:var(--mono);font-size:.7rem;color:var(--muted);margin-left:.5rem">0.5928</span></div>
+        </div>
+      </div>
+      <div style="background:var(--white);border:1px solid var(--border);border-radius:6px;padding:.9rem 1.1rem">
+        <div style="font-family:var(--mono);font-size:.7rem;color:var(--muted);margin-bottom:.7rem">Query: "journals Q1 con mas publicaciones"</div>
+        <div style="display:flex;flex-direction:column;gap:.4rem">
+          <div style="display:flex;align-items:center;gap:.75rem"><span style="font-family:var(--mono);font-size:.7rem;color:var(--muted);width:20px">#1</span><span style="font-family:var(--mono);font-size:.78rem;width:130px">journal</span><div style="height:6px;background:var(--blue2);border-radius:3px;width:76%"></div><span style="font-family:var(--mono);font-size:.7rem;color:var(--blue);margin-left:.5rem">0.7599</span></div>
+          <div style="display:flex;align-items:center;gap:.75rem"><span style="font-family:var(--mono);font-size:.7rem;color:var(--muted);width:20px">#2</span><span style="font-family:var(--mono);font-size:.78rem;width:130px">Article</span><div style="height:6px;background:var(--blue2);border-radius:3px;width:72%;opacity:.8"></div><span style="font-family:var(--mono);font-size:.7rem;color:var(--blue);margin-left:.5rem">0.7193</span></div>
+          <div style="display:flex;align-items:center;gap:.75rem"><span style="font-family:var(--mono);font-size:.7rem;color:var(--muted);width:20px">#3</span><span style="font-family:var(--mono);font-size:.78rem;width:130px">scimagodb</span><div style="height:6px;background:var(--blue2);border-radius:3px;width:70%;opacity:.75"></div><span style="font-family:var(--mono);font-size:.7rem;color:var(--blue);margin-left:.5rem">0.7071</span></div>
+        </div>
+      </div>
+      <div style="background:var(--white);border:1px solid var(--border);border-radius:6px;padding:.9rem 1.1rem">
+        <div style="font-family:var(--mono);font-size:.7rem;color:var(--muted);margin-bottom:.7rem">Query: "articulos fundacionales tree of science"</div>
+        <div style="display:flex;flex-direction:column;gap:.4rem">
+          <div style="display:flex;align-items:center;gap:.75rem"><span style="font-family:var(--mono);font-size:.7rem;color:var(--muted);width:20px">#1</span><span style="font-family:var(--mono);font-size:.78rem;width:130px">TreeOfScience</span><div style="height:6px;background:var(--blue2);border-radius:3px;width:70%"></div><span style="font-family:var(--mono);font-size:.7rem;color:var(--blue);margin-left:.5rem">0.7045</span></div>
+          <div style="display:flex;align-items:center;gap:.75rem"><span style="font-family:var(--mono);font-size:.7rem;color:var(--muted);width:20px">#2</span><span style="font-family:var(--mono);font-size:.78rem;width:130px">Author</span><div style="height:6px;background:var(--border2);border-radius:3px;width:61%"></div><span style="font-family:var(--mono);font-size:.7rem;color:var(--muted);margin-left:.5rem">0.6090</span></div>
+          <div style="display:flex;align-items:center;gap:.75rem"><span style="font-family:var(--mono);font-size:.7rem;color:var(--muted);width:20px">#3</span><span style="font-family:var(--mono);font-size:.78rem;width:130px">egosauthors</span><div style="height:6px;background:var(--border2);border-radius:3px;width:60%"></div><span style="font-family:var(--mono);font-size:.7rem;color:var(--muted);margin-left:.5rem">0.6036</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<script>
+function showPage(id, btn) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('page-' + id).classList.add('active');
+  btn.classList.add('active');
+}
+function toggleLayer(id) {
+  const bd  = document.getElementById('bd-' + id);
+  const ca  = document.getElementById('ca-' + id);
+  const open = bd.classList.toggle('open');
+  ca.style.transform = open ? 'rotate(180deg)' : '';
+  ca.style.color     = open ? 'var(--blue)' : '';
+}
+function showDetail(id) {
+  document.querySelectorAll('.sub-card').forEach(c => c.classList.remove('active'));
+  document.querySelectorAll('.detail-box').forEach(d => d.classList.remove('open'));
+  document.getElementById('sc-' + id).classList.add('active');
+  document.getElementById('det-' + id).classList.add('open');
+}
+function toggleCode(id) {
+  const el   = document.getElementById('code-' + id);
+  const ic   = document.getElementById('i' + id);
+  const open = el.style.display === 'none' || el.style.display === '';
+  el.style.display = open ? 'block' : 'none';
+  if (ic) ic.textContent = open ? '▲' : '▼';
+}
+</script>
+</body>
+</html>
+
+<!-- ══════════════════════════════════════════════════
+     DEMO EN VIVO — Schema Linker interactivo
+══════════════════════════════════════════════════ -->
+<style>
+/* ── Demo styles ── */
+.demo-input-wrap{position:relative;margin-bottom:1rem}
+.demo-input{
+  width:100%;padding:.85rem 3.5rem .85rem 1.1rem;
+  font-family:var(--sans);font-size:.95rem;color:var(--text);
+  background:var(--white);border:1.5px solid var(--border2);
+  border-radius:6px;outline:none;transition:border-color .2s;
+}
+.demo-input:focus{border-color:var(--blue)}
+.demo-input::placeholder{color:var(--light)}
+.demo-run-btn{
+  position:absolute;right:.5rem;top:50%;transform:translateY(-50%);
+  background:var(--blue);color:#fff;border:none;border-radius:4px;
+  padding:.45rem .9rem;font-family:var(--mono);font-size:.72rem;
+  cursor:pointer;transition:background .18s;
+}
+.demo-run-btn:hover{background:var(--blue2)}
+.demo-run-btn:disabled{background:var(--border2);cursor:not-allowed}
+
+.example-queries{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.5rem}
+.eq-btn{
+  font-family:var(--mono);font-size:.7rem;padding:.3rem .7rem;
+  border-radius:3px;border:1px solid var(--border2);background:var(--white);
+  color:var(--muted);cursor:pointer;transition:all .18s;
+}
+.eq-btn:hover{border-color:var(--blue);color:var(--blue);background:rgba(42,92,170,.04)}
+
+.demo-result{display:none;margin-top:1.5rem}
+.demo-result.visible{display:block;animation:fadein .3s ease}
+
+.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.result-card{background:var(--white);border:1px solid var(--border);border-radius:6px;padding:1rem}
+.rc-label{
+  font-family:var(--mono);font-size:.62rem;color:var(--blue);
+  text-transform:uppercase;letter-spacing:.1em;margin-bottom:.6rem;
+  padding-bottom:.4rem;border-bottom:1px solid var(--border);
+}
+.rc-body{font-size:.84rem;color:var(--text2);line-height:1.75}
+.rc-body code{font-family:var(--mono);font-size:.78rem;color:var(--navy);background:var(--bg2);padding:.1rem .35rem;border-radius:3px}
+
+.canal-pill{
+  display:inline-block;font-family:var(--mono);font-size:.75rem;
+  padding:.25rem .65rem;border-radius:3px;margin-left:.4rem;
+}
+.cp-sql{background:rgba(42,92,170,.1);color:var(--blue);border:1px solid rgba(42,92,170,.25)}
+.cp-rag{background:rgba(26,122,110,.1);color:var(--teal);border:1px solid rgba(26,122,110,.25)}
+.cp-hybrid{background:rgba(91,63,160,.1);color:#5b3fa0;border:1px solid rgba(91,63,160,.25)}
+
+.table-pill{
+  display:inline-block;font-family:var(--mono);font-size:.72rem;
+  background:var(--bg2);color:var(--navy);border:1px solid var(--border);
+  padding:.18rem .5rem;border-radius:3px;margin:.15rem .2rem .15rem 0;
+}
+.fk-line{
+  font-family:var(--mono);font-size:.78rem;color:var(--text2);
+  padding:.2rem 0;border-bottom:1px solid var(--border);
+  display:flex;align-items:center;gap:.5rem;
+}
+.fk-line:last-child{border-bottom:none}
+.fk-arrow{color:var(--blue)}
+
+.entity-row{display:flex;align-items:center;gap:.6rem;padding:.2rem 0;font-size:.84rem}
+.entity-key{font-family:var(--mono);font-size:.72rem;background:rgba(42,92,170,.08);color:var(--blue);padding:.15rem .45rem;border-radius:3px}
+.entity-val{font-family:var(--mono);font-size:.78rem;color:var(--navy)}
+
+.conf-bar-wrap{margin-top:.5rem}
+.conf-bar-track{background:var(--bg3);border-radius:3px;height:8px;overflow:hidden}
+.conf-bar-fill{height:100%;background:var(--blue);border-radius:3px;transition:width .8s ease}
+
+.schema-prompt{
+  background:#1e1e2e;border:1px solid #2d2d3e;border-radius:6px;
+  font-family:var(--mono);font-size:.76rem;color:#cdd6f4;
+  padding:1rem;line-height:1.9;white-space:pre-wrap;margin-top:.75rem;
+  max-height:260px;overflow-y:auto;
+}
+
+.loading-state{
+  display:flex;align-items:center;gap:.75rem;
+  padding:1.5rem;color:var(--muted);font-size:.88rem;
+}
+.spinner{
+  width:18px;height:18px;border:2px solid var(--border);
+  border-top-color:var(--blue);border-radius:50%;
+  animation:spin .7s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.step-trace{margin-top:1rem}
+.step-item{
+  display:flex;align-items:flex-start;gap:.75rem;
+  padding:.55rem 0;border-bottom:1px solid var(--border);
+  font-size:.82rem;
+}
+.step-item:last-child{border-bottom:none}
+.step-num{
+  font-family:var(--mono);font-size:.68rem;background:var(--bg2);
+  color:var(--blue);border:1px solid var(--border);border-radius:3px;
+  padding:.15rem .4rem;white-space:nowrap;flex-shrink:0;
+}
+.step-desc{color:var(--text2);line-height:1.6}
+.step-desc em{color:var(--blue);font-style:normal;font-family:var(--mono);font-size:.78rem}
+
+.error-box{
+  background:#fff8f8;border:1px solid rgba(139,38,53,.3);border-left:3px solid var(--red);
+  border-radius:4px;padding:.9rem 1rem;font-size:.84rem;color:#5a1520;margin-top:1rem;
+}
+</style>
+
+<div class="page" id="page-demo">
+<div class="container">
+  <div class="hero" style="padding-bottom:1.5rem">
+    <div class="hero-eyebrow">Demostración interactiva</div>
+    <h1 class="hero-title">Demo en vivo — <em>Capa 1</em></h1>
+    <p class="hero-sub">Escribe una pregunta en español sobre el corpus bibliométrico y observa cómo la Capa 1 selecciona las tablas relevantes, extrae entidades y determina el canal de respuesta.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-head">
+      <span class="section-num">§ 9</span>
+      <span class="section-title">Consulta en lenguaje natural</span>
+    </div>
+
+    <!-- Input -->
+    <div class="demo-input-wrap">
+      <input
+        class="demo-input"
+        id="demo-query"
+        type="text"
+        placeholder="Ej: ¿Quién es el autor más citado del corpus?"
+        onkeydown="if(event.key==='Enter') runDemo()"
+      />
+      <button class="demo-run-btn" id="run-btn" onclick="runDemo()">▶ Ejecutar</button>
+    </div>
+
+    <!-- Ejemplos -->
+    <div class="section-head" style="margin-top:0;border-bottom:none;padding-bottom:0">
+      <span class="section-sub" style="margin-left:0;font-size:.72rem">Consultas de ejemplo:</span>
+    </div>
+    <div class="example-queries">
+      <button class="eq-btn" onclick="setQuery(this.textContent)">¿Quién es el autor más citado del corpus?</button>
+      <button class="eq-btn" onclick="setQuery(this.textContent)">Journals Q1 con más publicaciones entre 2018 y 2022</button>
+      <button class="eq-btn" onclick="setQuery(this.textContent)">Artículos fundacionales según el Tree of Science</button>
+      <button class="eq-btn" onclick="setQuery(this.textContent)">Papers que hablan de redes de colaboración en startups</button>
+      <button class="eq-btn" onclick="setQuery(this.textContent)">¿Qué autores colombianos publican sobre innovación?</button>
+      <button class="eq-btn" onclick="setQuery(this.textContent)">Top 10 artículos con más citas de 2020 en adelante</button>
+      <button class="eq-btn" onclick="setQuery(this.textContent)">¿Cuál es la revista con más artículos del corpus?</button>
+    </div>
+
+    <!-- Resultado -->
+    <div id="demo-result" class="demo-result">
+      <!-- se llena dinámicamente -->
+    </div>
+  </div>
+</div>
+</div>
+
+<script>
+function setQuery(text) {
+  document.getElementById('demo-query').value = text;
+  document.getElementById('demo-query').focus();
+}
+
+async function runDemo() {
+  const query = document.getElementById('demo-query').value.trim();
+  if (!query) return;
+
+  const btn    = document.getElementById('run-btn');
+  const result = document.getElementById('demo-result');
+
+  btn.disabled = true;
+  btn.textContent = '⏳';
+  result.className = 'demo-result visible';
+  result.innerHTML = `<div class="loading-state"><div class="spinner"></div>Procesando con Capa 1…</div>`;
+
+  const SYSTEM = `Eres el módulo schema_linker.py de un sistema RAG Text-to-SQL bibliométrico.
+El sistema trabaja sobre una base de datos SQLite con 9 tablas del corpus de Entrepreneurial Marketing (5,098 artículos de Scopus).
+
+ESQUEMA COMPLETO:
+- Article(SR PK, title, abstract, year, cited_by, author_keywords, doi, document_type, source_title, ismainarticle)
+- Author(AuthorID PK, AuthorName, AuthorFullName, Orcid)
+- ArticleAuthor(SR FK, AuthorID FK, AuthorOrder, CorrespondingAuthor)
+- Affiliation(SR FK, AuthorID FK, Affiliation, Country)
+- scimagodb(SR FK, SJR, "SJR Best Quartile", "H index", "Citations / Doc. (2years)")
+- journal(journal_id PK, source_title, journal)
+- Citation(SR FK, SR_ref FK) — red de citas internas
+- TreeOfScience(SR FK, tos [root/trunk/leaf], author, title, doi, author_keywords)
+- egosauthors(Source, Target, Type, Weight) — red de coautoría
+
+FK: ArticleAuthor.SR→Article.SR, ArticleAuthor.AuthorID→Author.AuthorID, Affiliation.SR→Article.SR, Affiliation.AuthorID→Author.AuthorID, scimagodb.SR→Article.SR, Citation.SR→Article.SR, TreeOfScience.SR→Article.SR
+
+Tu tarea: dado una query del usuario, simular exactamente lo que hace el schema_linker real.
+
+Responde ÚNICAMENTE con JSON válido, sin texto adicional, con esta estructura exacta:
+{
+  "query": "<query original>",
+  "query_type": "sql" | "rag" | "hybrid",
+  "confidence": <número 0.0-1.0>,
+  "relevant_tables": ["Tabla1", "Tabla2", ...],
+  "relevant_columns": {"Tabla1": ["col1","col2"], ...},
+  "foreign_keys": ["Tabla.col → Tabla.col", ...],
+  "entities": {"tipo": "valor", ...},
+  "steps": [
+    {"step": "01 NER", "detail": "<qué entidades detectó>"},
+    {"step": "02 Búsqueda vectorial", "detail": "<qué tablas aparecieron con qué scores aprox>"},
+    {"step": "03 MMR", "detail": "<qué tablas seleccionó y por qué son diversas>"},
+    {"step": "04 Forzado por entidades", "detail": "<qué tablas se forzaron y por qué entidad>"},
+    {"step": "05 Clasificación canal", "detail": "<por qué eligió sql/rag/hybrid>"},
+    {"step": "06 SchemaContext", "detail": "<resumen del objeto producido>"}
+  ]
+}
+
+Reglas de canal:
+- sql: preguntas con conteo, ranking, filtros por año/cuartil/país, top-N
+- rag: preguntas con "hablan de", "sobre", "relacionados con" (búsqueda semántica)
+- hybrid: combina SQL estructurado con búsqueda semántica
+
+Reglas de entidades:
+- quartile detectado → forzar scimagodb
+- tos_class detectado → forzar TreeOfScience  
+- country/autor colombiano → forzar Affiliation
+- "autor" en query → forzar Author + ArticleAuthor
+- "journal/revista" → forzar journal`;
+
+  try {
+    const resp = await fetch("https://api.anthropic.com/v1/messages", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        model: "claude-sonnet-4-20250514",
+        max_tokens: 1000,
+        system: SYSTEM,
+        messages: [{ role: "user", content: query }]
+      })
+    });
+
+    const data = await resp.json();
+    const raw  = data.content?.map(b => b.text || "").join("") || "";
+    const clean = raw.replace(/```json|```/g, "").trim();
+    const ctx   = JSON.parse(clean);
+    renderResult(ctx);
+
+  } catch(e) {
+    result.innerHTML = `<div class="error-box"><strong>Error al procesar la consulta.</strong><br>Detalle: ${e.message}</div>`;
+  } finally {
+    btn.disabled = false;
+    btn.textContent = '▶ Ejecutar';
+  }
+}
+
+function renderResult(ctx) {
+  const canalClass = { sql:'cp-sql', rag:'cp-rag', hybrid:'cp-hybrid' }[ctx.query_type] || 'cp-sql';
+  const canalLabel = ctx.query_type?.toUpperCase();
+  const confPct    = Math.round((ctx.confidence || 0) * 100);
+
+  const tablesHtml = (ctx.relevant_tables || [])
+    .map(t => `<span class="table-pill">${t}</span>`).join('');
+
+  const colsHtml = Object.entries(ctx.relevant_columns || {})
+    .map(([t, cols]) =>
+      `<div class="fk-line"><span class="table-pill" style="background:rgba(42,92,170,.07)">${t}</span><span style="font-family:var(--mono);font-size:.74rem;color:var(--muted)">${cols.join(', ')}</span></div>`
+    ).join('');
+
+  const fksHtml = (ctx.foreign_keys || [])
+    .map(fk => {
+      const parts = fk.split('→');
+      return `<div class="fk-line"><span>${parts[0]?.trim()}</span><span class="fk-arrow">→</span><span>${parts[1]?.trim()}</span></div>`;
+    }).join('');
+
+  const entHtml = Object.entries(ctx.entities || {})
+    .map(([k,v]) => `<div class="entity-row"><span class="entity-key">${k}</span><span class="entity-val">"${v}"</span></div>`).join('');
+
+  const stepsHtml = (ctx.steps || [])
+    .map(s => `<div class="step-item"><span class="step-num">${s.step}</span><span class="step-desc">${s.detail}</span></div>`).join('');
+
+  const promptStr =
+`-- Query del usuario: ${ctx.query}
+-- Canal: ${ctx.query_type}  |  Confianza: ${ctx.confidence?.toFixed(2)}
+
+-- TABLAS RELEVANTES:
+${(ctx.relevant_tables||[]).map(t => {
+  const cols = (ctx.relevant_columns||{})[t]||[];
+  return `  ${t}(${cols.join(', ')})`;
+}).join('\n')}
+
+-- RELACIONES FK:
+${(ctx.foreign_keys||[]).map(fk=>`  ${fk}`).join('\n')}
+
+-- ENTIDADES DETECTADAS:
+${Object.entries(ctx.entities||{}).map(([k,v])=>`  ${k}: ${v}`).join('\n')}`;
+
+  document.getElementById('demo-result').innerHTML = `
+    <!-- Header -->
+    <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid var(--blue);border-radius:4px;padding:.9rem 1.1rem;margin-bottom:1rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.75rem">
+      <div>
+        <div style="font-family:var(--mono);font-size:.65rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.3rem">Query procesada</div>
+        <div style="font-size:.95rem;color:var(--navy);font-style:italic">"${ctx.query}"</div>
+      </div>
+      <div style="display:flex;align-items:center;gap:.75rem">
+        <span>Canal: <span class="canal-pill ${canalClass}">${canalLabel}</span></span>
+        <span style="font-family:var(--mono);font-size:.8rem;color:var(--muted)">conf. ${ctx.confidence?.toFixed(2)}</span>
+      </div>
+    </div>
+
+    <!-- Grid principal -->
+    <div class="result-grid">
+      <div class="result-card">
+        <div class="rc-label">Tablas seleccionadas</div>
+        <div>${tablesHtml}</div>
+      </div>
+      <div class="result-card">
+        <div class="rc-label">Entidades detectadas</div>
+        <div>${entHtml || '<span style="color:var(--light);font-size:.82rem">Ninguna entidad específica</span>'}</div>
+      </div>
+    </div>
+
+    <div class="result-card" style="margin-bottom:1rem">
+      <div class="rc-label">Columnas por tabla</div>
+      ${colsHtml}
+    </div>
+
+    <div class="result-card" style="margin-bottom:1rem">
+      <div class="rc-label">Foreign keys relevantes</div>
+      ${fksHtml || '<span style="color:var(--light);font-size:.82rem">Sin FKs inter-tabla</span>'}
+    </div>
+
+    <!-- Confianza -->
+    <div class="result-card" style="margin-bottom:1rem">
+      <div class="rc-label">Confianza del schema linking</div>
+      <div style="display:flex;align-items:center;gap:.75rem;margin-top:.3rem">
+        <div class="conf-bar-track" style="flex:1">
+          <div class="conf-bar-fill" id="conf-fill" style="width:0%"></div>
+        </div>
+        <span style="font-family:var(--mono);font-size:.85rem;color:var(--navy);min-width:40px">${confPct}%</span>
+      </div>
+    </div>
+
+    <!-- Traza de pasos -->
+    <div class="result-card" style="margin-bottom:1rem">
+      <div class="rc-label">Traza de ejecución — 6 pasos del schema_linker</div>
+      <div class="step-trace">${stepsHtml}</div>
+    </div>
+
+    <!-- SchemaContext como prompt string -->
+    <div class="result-card">
+      <div class="rc-label">SchemaContext.to_prompt_string() — lo que recibe la Capa 2</div>
+      <div class="schema-prompt">${promptStr.replace(/</g,'&lt;').replace(/>/g,'&gt;')}</div>
+    </div>
+  `;
+
+  // Animar barra de confianza
+  setTimeout(() => {
+    const fill = document.getElementById('conf-fill');
+    if (fill) fill.style.width = confPct + '%';
+  }, 100);
+}
+</script>

@@ -1,0 +1,56 @@
+# ─────────────────────────────────────────
+# Python
+# ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# ─────────────────────────────────────────
+# Datos sensibles / generados
+# ─────────────────────────────────────────
+.env                    # Variables de entorno locales — NUNCA al repo
+data/raw/*.xlsx         # El Excel de Scopus (puede tener datos privados)
+data/db/*.db            # BD SQLite generada localmente
+
+# Vector store (se regenera con el script de indexación)
+chroma_db/
+
+# ─────────────────────────────────────────
+# IDEs y SO
+# ─────────────────────────────────────────
+.idea/
+.vscode/
+*.DS_Store
+Thumbs.db
+
+# ─────────────────────────────────────────
+# Jupyter
+# ─────────────────────────────────────────
+.ipynb_checkpoints/
+notebooks/.virtual_documents/
+
+# ─────────────────────────────────────────
+# Tests y cobertura
+# ─────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ─────────────────────────────────────────
+# Docker
+# ─────────────────────────────────────────
+# Los archivos Docker SÍ van al repo; solo ignoramos artefactos de build
+*.tar

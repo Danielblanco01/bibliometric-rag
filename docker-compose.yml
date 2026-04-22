@@ -1,0 +1,70 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# docker-compose.yml
+# Levanta la aplicación bibliométrica + Ollama en contenedores separados.
+#
+# Servicios:
+#   ollama  — Servidor LLM local (modelos descargados persisten en volumen)
+#   app     — Streamlit + agente Python (se conecta a ollama)
+#
+# Uso:
+#   docker compose up --build          # Primera vez
+#   docker compose up                  # Siguientes veces
+#   docker compose down                # Apagar
+#   docker compose down -v             # Apagar y borrar volúmenes
+# ─────────────────────────────────────────────────────────────────────────────
+
+services:
+
+  # ── Ollama: servidor LLM local ─────────────────────────────────────────────
+  ollama:
+    image: ollama/ollama:latest
+    container_name: bibliometric_ollama
+    restart: unless-stopped
+    ports:
+      - "11434:11434"
+    volumes:
+      # Persiste los modelos descargados entre reinicios y rebuilds
+      - ollama_models:/root/.ollama
+    # Descarga los modelos necesarios al arrancar (solo si no existen)
+    entrypoint: >
+      sh -c "ollama serve &
+             sleep 5 &&
+             ollama pull llama3.1:8b &&
+             ollama pull nomic-embed-text &&
+             wait"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:11434/api/tags"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 120s   # los modelos pueden tardar en descargarse
+
+  # ── Aplicación principal ───────────────────────────────────────────────────
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: bibliometric_app
+    restart: unless-stopped
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    environment:
+      # Apunta a Ollama dentro de la red Docker (no localhost)
+      OLLAMA_BASE_URL: http://ollama:11434
+    volumes:
+      # Monta los datos para no incluirlos en la imagen
+      - ./data:/app/data
+      - ./chroma_db:/app/chroma_db
+      # Hot-reload del código durante desarrollo
+      - ./src:/app/src
+    depends_on:
+      ollama:
+        condition: service_healthy
+
+# ── Volúmenes persistentes ─────────────────────────────────────────────────
+volumes:
+  ollama_models:
+    # Los modelos de Ollama (~8 GB) persisten aquí entre builds
+    name: bibliometric_ollama_models
