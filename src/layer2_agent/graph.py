@@ -102,9 +102,32 @@ def node_synthesize(state: dict) -> dict:
     return state
 
 def node_rag_search(state: dict) -> dict:
-    state["rag_results"] = []
-    state["answer"] = "La búsqueda semántica (RAG) aún no está implementada."
-    state["success"] = False
+    """Nodo RAG: búsqueda semántica sobre abstracts."""
+    from src.layer3_rag.retriever import search_articles, format_rag_context
+
+    ctx = state["schema_context"]
+    rag_result = search_articles(ctx.query, top_k=5)
+
+    if rag_result.success:
+        context_text = format_rag_context(rag_result)
+        # Usar el LLM para sintetizar la respuesta con el contexto RAG
+        from langchain_ollama import ChatOllama
+        llm = ChatOllama(
+            base_url=os.getenv("OLLAMA_BASE_URL", "http://localhost:11434"),
+            model=os.getenv("OLLAMA_MODEL", "qwen2.5-coder:3b"),
+            temperature=0.3,
+        )
+        response = llm.invoke([
+            {"role": "system", "content": "Eres un experto en bibliometria. Responde en espanol, citando los articulos encontrados con titulo, ano y revista. Se conciso."},
+            {"role": "user", "content": f"PREGUNTA: {ctx.query}\n\nARTICULOS ENCONTRADOS:\n{context_text}\n\nRESPUESTA:"},
+        ])
+        state["answer"] = response.content.strip()
+        state["rag_results"] = [a.get("title", "") for a in rag_result.articles]
+        state["success"] = True
+    else:
+        state["answer"] = f"Error en busqueda semantica: {rag_result.error}"
+        state["success"] = False
+
     return state
 
 # ── Funciones de routing ──────────────────────────────────────────────────────
