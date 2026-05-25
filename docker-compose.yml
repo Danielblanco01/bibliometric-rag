@@ -1,8 +1,18 @@
+# ─────────────────────────────────────────────────────────────────
+# Docker Compose — RAG Text-to-SQL Bibliométrico
+# ─────────────────────────────────────────────────────────────────
+# Uso:
+#   docker compose up --build -d       # Construir y levantar
+#   docker compose exec app bash       # Entrar al contenedor
+#   docker compose down                # Apagar
+# ─────────────────────────────────────────────────────────────────
+
 services:
 
+  # ── Ollama: LLM local con GPU ──────────────────────────────────
   ollama:
     image: ollama/ollama:latest
-    container_name: bibliometric_ollama
+    container_name: bib_ollama
     restart: unless-stopped
     ports:
       - "11434:11434"
@@ -17,32 +27,64 @@ services:
               capabilities: [gpu]
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:11434/api/tags"]
-      interval: 30s
-      timeout: 10s
-      retries: 5
+      interval: 15s
+      timeout: 5s
+      retries: 10
       start_period: 30s
 
+  # ── App Python ─────────────────────────────────────────────────
   app:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: bibliometric_app
+    container_name: bib_app
     restart: unless-stopped
+    stdin_open: true
+    tty: true
+    ports:
+      - "8501:8501"
     environment:
       OLLAMA_BASE_URL: http://ollama:11434
-      OLLAMA_MODEL: qwen2.5-coder:14b
+      OLLAMA_MODEL: qwen2.5-coder:7b
       OLLAMA_EMBED_MODEL: nomic-embed-text
       DB_PATH: data/db/bibliometria.db
       CHROMA_DIR: chroma_db
+      CHROMA_COLLECTION: bibliometric_abstracts
+      SCHEMA_TOP_K: "4"
+      SCHEMA_SIMILARITY_THRESHOLD: "0.3"
+      RAG_TOP_K: "5"
+      SQL_MAX_RETRIES: "3"
+      LLM_TEMPERATURE: "0.0"
       PYTHONPATH: /app
     volumes:
+      # Datos persistentes (sobreviven rebuilds)
       - ./data:/app/data
       - ./chroma_db:/app/chroma_db
+      # Hot-reload del código durante desarrollo
       - ./src:/app/src
+      - ./tests:/app/tests
     depends_on:
       ollama:
         condition: service_healthy
 
+  # ── Setup: descarga modelos automáticamente ────────────────────
+  setup:
+    image: curlimages/curl:latest
+    container_name: bib_setup
+    depends_on:
+      ollama:
+        condition: service_healthy
+    entrypoint: >
+      sh -c "
+        echo '=== Descargando modelos ===' &&
+        curl -s http://ollama:11434/api/pull -d '{\"name\":\"nomic-embed-text\"}' &&
+        echo '' && echo 'nomic-embed-text OK' &&
+        curl -s http://ollama:11434/api/pull -d '{\"name\":\"qwen2.5-coder:7b\"}' &&
+        echo '' && echo 'qwen2.5-coder:7b OK' &&
+        echo '=== Modelos listos ==='
+      "
+    restart: "no"
+
 volumes:
   ollama_models:
-    name: bibliometric_ollama_models
+    name: bib_ollama_models
