@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pipeline de Evaluación — RAG Bibliométrico · UNAL</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Source+Sans+3:wght@300;400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fafaf8;--bg2:#f4f3ef;--bg3:#eceae4;--white:#fff;--border:#dddbd4;--border2:#c8c5bc;--navy:#1a2b4a;--blue:#2a5caa;--teal:#1a7a6e;--red:#8b2635;--amber:#8a5a00;--green:#1a6b3c;--purple:#5b3fa0;--text:#1c1b18;--text2:#3d3c38;--muted:#7a7870;--light:#a8a69e;--serif:'Playfair Display',Georgia,serif;--sans:'Source Sans 3',system-ui,sans-serif;--mono:'JetBrains Mono',monospace}
+*{margin:0;padding:0;box-sizing:border-box}body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.65}
+.ct{max-width:1060px;margin:0 auto;padding:2rem}
+h1{font-family:var(--serif);font-size:2.2rem;color:var(--navy);margin-bottom:.5rem}
+h1 em{color:var(--blue);font-style:italic}
+h2{font-family:var(--serif);font-size:1.3rem;color:var(--navy);margin:2rem 0 .8rem;padding-bottom:.4rem;border-bottom:2px solid var(--navy)}
+h3{font-size:1rem;color:var(--blue);margin:1.2rem 0 .5rem;font-weight:600}
+p{margin-bottom:.8rem;color:var(--text2);line-height:1.75}
+.ey{font-family:var(--mono);font-size:.65rem;color:var(--blue);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.6rem}
+.sub{font-size:.88rem;color:var(--muted);max-width:660px;margin-bottom:1.5rem}
+.sep{border:none;border-top:1px solid var(--border);margin:2rem 0}
+
+/* Pipeline visual */
+.pipeline{display:flex;flex-direction:column;gap:0;margin:1.5rem 0}
+.pipe-step{display:flex;align-items:stretch;gap:0}
+.pipe-num{width:50px;display:flex;flex-direction:column;align-items:center;flex-shrink:0}
+.pipe-dot{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:.72rem;font-weight:600;color:#fff;flex-shrink:0}
+.pipe-line{width:2px;flex:1;background:var(--border2)}
+.pipe-body{flex:1;padding:.5rem 0 1.5rem .8rem}
+.pipe-title{font-size:.95rem;font-weight:600;color:var(--navy);margin-bottom:.3rem}
+.pipe-desc{font-size:.82rem;color:var(--muted);line-height:1.65}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:.8rem;margin:1rem 0}
+.card{background:var(--white);border:1px solid var(--border);border-radius:6px;padding:1rem;border-left:3px solid var(--blue)}
+.card.teal{border-left-color:var(--teal)}.card.purple{border-left-color:var(--purple)}.card.amber{border-left-color:var(--amber)}.card.green{border-left-color:var(--green)}.card.red{border-left-color:var(--red)}
+.card-t{font-family:var(--mono);font-size:.7rem;color:var(--blue);margin-bottom:.4rem;text-transform:uppercase;letter-spacing:.06em}
+.card.teal .card-t{color:var(--teal)}.card.purple .card-t{color:var(--purple)}.card.amber .card-t{color:var(--amber)}.card.green .card-t{color:var(--green)}.card.red .card-t{color:var(--red)}
+.card-b{font-size:.82rem;color:var(--text2);line-height:1.7}
+.card-b strong{color:var(--navy)}
+
+/* Tables */
+.tb{width:100%;border-collapse:collapse;font-size:.82rem;margin:.8rem 0}
+.tb th{background:var(--navy);color:#fff;font-size:.72rem;padding:.55rem .8rem;text-align:left;font-weight:600}
+.tb th:first-child{border-radius:5px 0 0 0}.tb th:last-child{border-radius:0 5px 0 0}
+.tb td{padding:.55rem .8rem;border-bottom:1px solid var(--border)}
+.tb tr:last-child td{border-bottom:none}.tb tr:nth-child(even) td{background:var(--bg)}
+.tag{font-family:var(--mono);font-size:.62rem;padding:.15rem .45rem;border-radius:3px;display:inline-block}
+.t-sql{background:rgba(42,92,170,.08);color:var(--blue);border:1px solid rgba(42,92,170,.25)}
+.t-rag{background:rgba(26,122,110,.08);color:var(--teal);border:1px solid rgba(26,122,110,.25)}
+.t-hyb{background:rgba(91,63,160,.08);color:var(--purple);border:1px solid rgba(91,63,160,.25)}
+
+/* Code */
+.code{background:#1e1e2e;border:1px solid #2d2d3e;border-radius:5px;font-family:var(--mono);font-size:.73rem;padding:.9rem 1rem;color:#cdd6f4;line-height:1.85;white-space:pre;overflow-x:auto;margin:.8rem 0}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin:1rem 0}
+.stat{background:var(--white);border:1px solid var(--border);border-radius:6px;padding:.9rem;text-align:center}
+.stat-n{font-family:var(--serif);font-size:1.8rem;color:var(--navy);font-weight:700}
+.stat-l{font-family:var(--mono);font-size:.6rem;color:var(--muted);margin-top:.15rem;text-transform:uppercase}
+
+/* Note */
+.note{font-size:.82rem;color:var(--text2);line-height:1.8;border-left:3px solid var(--border2);padding-left:.9rem;margin:.8rem 0;font-style:italic}
+
+/* Expandible */
+.expand-btn{width:100%;display:flex;align-items:center;gap:.7rem;padding:.75rem 1rem;background:var(--white);border:1px solid var(--border);border-radius:6px;cursor:pointer;color:inherit;text-align:left;font-family:var(--sans);font-size:.88rem;transition:border-color .18s;margin:.5rem 0}
+.expand-btn:hover{border-color:var(--blue)}
+.expand-body{display:none;padding:.5rem 0;animation:fi .2s ease}
+.expand-body.open{display:block}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+.arrow{margin-left:auto;color:var(--light);font-size:.75rem;transition:transform .2s}
+
+/* Diagram SVG */
+.fw{background:var(--white);border:1px solid var(--border);border-radius:6px;padding:1.25rem;overflow-x:auto;margin:1rem 0}
+.fw svg{display:block;margin:0 auto}
+.cap{font-size:.76rem;color:var(--muted);text-align:center;margin-top:.6rem;font-style:italic}
+
+@media(max-width:640px){.stats{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="ct">
+
+  <!-- HEADER -->
+  <div class="ey">Estrategia de evaluación · RAG Text-to-SQL Bibliométrico · UNAL 2025</div>
+  <h1>Pipeline de <em>Evaluación</em></h1>
+  <p class="sub">Daniel Camilo Blanco Galán · Director: Prof. Sebastián Robledo Giraldo · PAE: Prof. Juan Pablo Hoyos</p>
+  <p>Este documento presenta la estrategia de evaluación del sistema RAG Text-to-SQL para análisis bibliométrico. Se evalúan tres dimensiones: precisión del SQL generado, calidad de la búsqueda semántica (RAG) y satisfacción del experto humano, utilizando 32 corpus de Scopus como dataset de evaluación.</p>
+
+  <hr class="sep">
+
+  <!-- DATOS DE EVALUACIÓN -->
+  <h2>1. Dataset de evaluación</h2>
+  <p>Se dispone de <strong>32 corpus bibliométricos</strong> preprocesados por el algoritmo del profesor Robledo, cada uno proveniente de una búsqueda temática diferente en Scopus. Cada archivo xlsx contiene 8 hojas normalizadas que se convierten directamente a tablas SQLite.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="stat-n">32</div><div class="stat-l">corpus Scopus</div></div>
+    <div class="stat"><div class="stat-n">8</div><div class="stat-l">tablas por corpus</div></div>
+    <div class="stat"><div class="stat-n">~320</div><div class="stat-l">evaluaciones totales</div></div>
+    <div class="stat"><div class="stat-n">4-5</div><div class="stat-l">modelos a comparar</div></div>
+  </div>
+
+  <button class="expand-btn" onclick="toggle('data-detail')">
+    <strong>Ver ejemplo de procesamiento con 2 corpus reales</strong>
+    <span class="arrow" id="a-data-detail">▼</span>
+  </button>
+  <div class="expand-body" id="data-detail">
+    <div class="code">$ python batch_processor.py --input data/raw/scopus/ --output data/db/
+
+=== Batch Processor — RAG Bibliométrico ===
+
+  Encontrados: 2 archivos xlsx
+
+  Procesando: 100%|██████████| 2/2 [00:11, 5.29s/xlsx]
+
+=================================================================
+  RESUMEN — 2 corpus procesados
+=================================================================
+
+  Corpus                     Artículos    Autores  Total filas
+  ------------------------- ---------- ---------- ------------
+  agrovoltaics                   1,766      6,253       27,447
+  ai                             4,999     14,617       66,120
+  ------------------------- ---------- ---------- ------------
+  TOTAL                          6,765                  93,567
+
+  Tiempo total: 11.4s</div>
+    <p class="note">Cada xlsx se convierte automáticamente en una BD SQLite con las 8 tablas. El script procesa los 32 archivos en un solo comando sin intervención manual.</p>
+  </div>
+
+  <hr class="sep">
+
+  <!-- PIPELINE VISUAL -->
+  <h2>2. Pipeline de evaluación</h2>
+
+  <div class="fw">
+    <svg width="100%" viewBox="0 0 800 520">
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#2a5caa" stroke-width="1.5" stroke-linecap="round"/></marker>
+      </defs>
+
+      <!-- PASO 1: Datos -->
+      <rect x="20" y="20" width="230" height="60" rx="6" fill="#eef3fb" stroke="#2a5caa" stroke-width="1.5"/>
+      <text x="135" y="43" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#1a2b4a" font-weight="600">PASO 1 — Datos</text>
+      <text x="135" y="60" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#7a7870">32 xlsx → batch_processor → 32 SQLite</text>
+      <text x="135" y="73" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#7a7870">+ embedder.py → 32 ChromaDB</text>
+
+      <line x1="250" y1="50" x2="290" y2="50" stroke="#2a5caa" marker-end="url(#ar)"/>
+
+      <!-- PASO 2: Benchmark -->
+      <rect x="290" y="20" width="230" height="60" rx="6" fill="#f4f3ef" stroke="#5b3fa0" stroke-width="1.5"/>
+      <text x="405" y="43" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#5b3fa0" font-weight="600">PASO 2 — Benchmark</text>
+      <text x="405" y="60" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#7a7870">10 preguntas estándar × 32 corpus</text>
+      <text x="405" y="73" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#7a7870">= 320 evaluaciones con ground truth</text>
+
+      <line x1="520" y1="50" x2="560" y2="50" stroke="#2a5caa" marker-end="url(#ar)"/>
+
+      <!-- PASO 3: Ejecución -->
+      <rect x="560" y="20" width="220" height="60" rx="6" fill="#f4f3ef" stroke="#1a7a6e" stroke-width="1.5"/>
+      <text x="670" y="43" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#1a7a6e" font-weight="600">PASO 3 — Ejecución</text>
+      <text x="670" y="60" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#7a7870">Sistema responde 320 queries</text>
+      <text x="670" y="73" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#7a7870">por cada modelo (×4-5 modelos)</text>
+
+      <!-- Flechas bajan -->
+      <line x1="670" y1="80" x2="670" y2="120" stroke="#2a5caa" marker-end="url(#ar)"/>
+
+      <!-- TRES DIMENSIONES -->
+      <text x="400" y="115" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#a8a69e">tres dimensiones de evaluación</text>
+
+      <!-- DIM 1: SQL -->
+      <rect x="20" y="130" width="240" height="160" rx="8" fill="#fff" stroke="#2a5caa" stroke-width="1.5"/>
+      <rect x="20" y="130" width="240" height="32" rx="8" fill="#2a5caa"/>
+      <rect x="20" y="150" width="240" height="12" fill="#2a5caa"/>
+      <text x="140" y="152" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#fff" font-weight="600">DIM 1 — SQL</text>
+      <text x="35" y="182" font-family="JetBrains Mono" font-size="8.5" fill="#1a2b4a" font-weight="500">Execution Accuracy (EX)</text>
+      <text x="35" y="196" font-family="Source Sans 3" font-size="8.5" fill="#7a7870">¿resultado == ground truth?</text>
+      <text x="35" y="216" font-family="JetBrains Mono" font-size="8.5" fill="#1a2b4a" font-weight="500">Valid SQL Rate (VSR)</text>
+      <text x="35" y="230" font-family="Source Sans 3" font-size="8.5" fill="#7a7870">% queries sin error de ejecución</text>
+      <text x="35" y="250" font-family="JetBrains Mono" font-size="8.5" fill="#1a2b4a" font-weight="500">Retry Rate (RR)</text>
+      <text x="35" y="264" font-family="Source Sans 3" font-size="8.5" fill="#7a7870">promedio intentos del refiner (0-3)</text>
+      <text x="35" y="280" font-family="JetBrains Mono" font-size="8.5" fill="#7a7870">Sin LLM evaluador — comparación directa</text>
+
+      <!-- DIM 2: RAG -->
+      <rect x="280" y="130" width="240" height="160" rx="8" fill="#fff" stroke="#1a7a6e" stroke-width="1.5"/>
+      <rect x="280" y="130" width="240" height="32" rx="8" fill="#1a7a6e"/>
+      <rect x="280" y="150" width="240" height="12" fill="#1a7a6e"/>
+      <text x="400" y="152" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#fff" font-weight="600">DIM 2 — RAG (RAGAS)</text>
+      <text x="295" y="182" font-family="JetBrains Mono" font-size="8.5" fill="#1a2b4a" font-weight="500">Context Precision</text>
+      <text x="295" y="196" font-family="Source Sans 3" font-size="8.5" fill="#7a7870">% artículos recuperados relevantes</text>
+      <text x="295" y="216" font-family="JetBrains Mono" font-size="8.5" fill="#1a2b4a" font-weight="500">Context Recall</text>
+      <text x="295" y="230" font-family="Source Sans 3" font-size="8.5" fill="#7a7870">% relevantes que sí fueron encontrados</text>
+      <text x="295" y="250" font-family="JetBrains Mono" font-size="8.5" fill="#1a2b4a" font-weight="500">Faithfulness</text>
+      <text x="295" y="264" font-family="Source Sans 3" font-size="8.5" fill="#7a7870">¿respuesta basada en los docs recuperados?</text>
+      <text x="295" y="280" font-family="JetBrains Mono" font-size="8.5" fill="#7a7870">Framework RAGAS + LLM evaluador</text>
+
+      <!-- DIM 3: Humana -->
+      <rect x="540" y="130" width="240" height="160" rx="8" fill="#fff" stroke="#8a5a00" stroke-width="1.5"/>
+      <rect x="540" y="130" width="240" height="32" rx="8" fill="#8a5a00"/>
+      <rect x="540" y="150" width="240" height="12" fill="#8a5a00"/>
+      <text x="660" y="152" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#fff" font-weight="600">DIM 3 — HUMANA</text>
+      <text x="555" y="182" font-family="JetBrains Mono" font-size="8.5" fill="#1a2b4a" font-weight="500">Correctitud (1-5)</text>
+      <text x="555" y="196" font-family="Source Sans 3" font-size="8.5" fill="#7a7870">¿dato correcto?</text>
+      <text x="555" y="216" font-family="JetBrains Mono" font-size="8.5" fill="#1a2b4a" font-weight="500">Completitud (1-5)</text>
+      <text x="555" y="230" font-family="Source Sans 3" font-size="8.5" fill="#7a7870">¿info completa y suficiente?</text>
+      <text x="555" y="250" font-family="JetBrains Mono" font-size="8.5" fill="#1a2b4a" font-weight="500">Utilidad (1-5)</text>
+      <text x="555" y="264" font-family="Source Sans 3" font-size="8.5" fill="#7a7870">¿útil para un investigador?</text>
+      <text x="555" y="280" font-family="JetBrains Mono" font-size="8.5" fill="#7a7870">Evaluador: Prof. Robledo (experto)</text>
+
+      <!-- Flechas bajan a comparativa -->
+      <line x1="140" y1="290" x2="140" y2="330" stroke="#2a5caa" marker-end="url(#ar)"/>
+      <line x1="400" y1="290" x2="400" y2="330" stroke="#2a5caa" marker-end="url(#ar)"/>
+      <line x1="660" y1="290" x2="660" y2="330" stroke="#2a5caa" marker-end="url(#ar)"/>
+
+      <!-- PASO 4: Comparativa -->
+      <rect x="100" y="330" width="600" height="50" rx="8" fill="#eef3fb" stroke="#2a5caa" stroke-width="1.5"/>
+      <text x="400" y="352" text-anchor="middle" font-family="JetBrains Mono" font-size="10.5" fill="#1a2b4a" font-weight="600">PASO 4 — Comparativa de modelos</text>
+      <text x="400" y="370" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#7a7870">qwen2.5-coder:7b · phi-4:14b · nemotron-mini:8b · qwen3:8b · glm-4:9b</text>
+
+      <line x1="400" y1="380" x2="400" y2="410" stroke="#1a6b3c" stroke-width="1.5" marker-end="url(#ar)"/>
+
+      <!-- PASO 5: Resultados -->
+      <rect x="150" y="410" width="500" height="50" rx="8" fill="#f1fbf6" stroke="#1a6b3c" stroke-width="1.5"/>
+      <text x="400" y="432" text-anchor="middle" font-family="JetBrains Mono" font-size="10.5" fill="#1a6b3c" font-weight="600">PASO 5 — Tabla de resultados para el artículo</text>
+      <text x="400" y="450" text-anchor="middle" font-family="JetBrains Mono" font-size="8.5" fill="#7a7870">métricas por modelo · análisis estadístico · gráficas comparativas</text>
+
+      <!-- Línea temporal -->
+      <line x1="670" y1="80" x2="400" y2="120" stroke="#c8c5bc" stroke-dasharray="4 3"/>
+      <line x1="140" y1="120" x2="140" y2="130" stroke="#2a5caa" marker-end="url(#ar)"/>
+      <line x1="400" y1="120" x2="400" y2="130" stroke="#1a7a6e" marker-end="url(#ar)"/>
+      <line x1="660" y1="120" x2="660" y2="130" stroke="#8a5a00" marker-end="url(#ar)"/>
+    </svg>
+  </div>
+  <p class="cap">Pipeline completo de evaluación. Tres dimensiones independientes convergen en la tabla comparativa final del artículo.</p>
+
+  <hr class="sep">
+
+  <!-- BENCHMARK -->
+  <h2>3. Preguntas benchmark (por corpus)</h2>
+  <p>Cada corpus recibe las mismas 10 preguntas estándar, generando un ground truth calculable automáticamente. Esto garantiza comparabilidad entre corpus y entre modelos.</p>
+
+  <table class="tb">
+    <thead><tr><th>#</th><th>Pregunta estándar</th><th>Canal</th><th>Ground truth</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>¿Cuántos artículos hay en el corpus?</td><td><span class="tag t-sql">sql</span></td><td>COUNT(*) FROM Article</td></tr>
+      <tr><td>2</td><td>¿Cuántos autores tiene el corpus?</td><td><span class="tag t-sql">sql</span></td><td>COUNT(*) FROM Author</td></tr>
+      <tr><td>3</td><td>¿Cuáles son los 5 autores más prolíficos?</td><td><span class="tag t-sql">sql</span></td><td>JOIN + GROUP BY + ORDER BY DESC</td></tr>
+      <tr><td>4</td><td>¿Cuáles son los 5 artículos más citados?</td><td><span class="tag t-sql">sql</span></td><td>ORDER BY cited_by DESC LIMIT 5</td></tr>
+      <tr><td>5</td><td>¿Cuántos artículos hay por año (últimos 5)?</td><td><span class="tag t-sql">sql</span></td><td>GROUP BY year</td></tr>
+      <tr><td>6</td><td>¿Cuáles son los 5 países con más afiliaciones?</td><td><span class="tag t-sql">sql</span></td><td>GROUP BY Country ORDER BY DESC</td></tr>
+      <tr><td>7</td><td>¿Cuáles son las 5 revistas con más artículos?</td><td><span class="tag t-sql">sql</span></td><td>GROUP BY source_title</td></tr>
+      <tr><td>8</td><td>¿Qué artículos son fundacionales (root) según Tree of Science?</td><td><span class="tag t-sql">sql</span></td><td>WHERE tos = 'root'</td></tr>
+      <tr><td>9</td><td>¿Qué papers hablan de [tema principal del corpus]?</td><td><span class="tag t-rag">rag</span></td><td>RAGAS metrics</td></tr>
+      <tr><td>10</td><td>¿Cuáles son los 5 papers más citados sobre [tema]?</td><td><span class="tag t-hyb">hybrid</span></td><td>SQL + RAGAS</td></tr>
+    </tbody>
+  </table>
+
+  <p class="note">Las preguntas 1-8 tienen ground truth calculable con SQL directo — no requieren juicio humano ni LLM evaluador. Las preguntas 9-10 se evalúan con RAGAS (Context Precision, Faithfulness, Answer Relevancy).</p>
+
+  <hr class="sep">
+
+  <!-- MÉTRICAS -->
+  <h2>4. Métricas de evaluación</h2>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-t">Execution Accuracy (EX)</div>
+      <div class="card-b">La métrica principal. Compara el <strong>resultado</strong> del sistema contra el ground truth. No importa si el SQL es diferente — lo que importa es que el resultado sea correcto.</div>
+    </div>
+    <div class="card teal">
+      <div class="card-t">Valid SQL Rate (VSR)</div>
+      <div class="card-b">Porcentaje de queries donde el sistema genera SQL que <strong>se ejecuta sin error</strong>. Un VSR bajo indica que el modelo no entiende bien el esquema.</div>
+    </div>
+    <div class="card purple">
+      <div class="card-t">Retry Rate (RR)</div>
+      <div class="card-b">Promedio de intentos del refiner (0-3). Un RR de 0 = SQL perfecto al primer intento. Un RR alto indica que el modelo necesita muchas correcciones.</div>
+    </div>
+    <div class="card amber">
+      <div class="card-t">Context Precision (RAGAS)</div>
+      <div class="card-b">De los artículos recuperados por RAG, <strong>¿cuántos eran realmente relevantes?</strong> Mide la calidad de la búsqueda semántica.</div>
+    </div>
+    <div class="card green">
+      <div class="card-t">Faithfulness (RAGAS)</div>
+      <div class="card-b">¿La respuesta del LLM <strong>se basa en los artículos recuperados</strong> o inventó información? Mide la fidelidad al contexto.</div>
+    </div>
+    <div class="card red">
+      <div class="card-t">Evaluación humana (1-5)</div>
+      <div class="card-b">El profesor Robledo evalúa ~30 respuestas representativas en <strong>correctitud, completitud y utilidad</strong> para un investigador.</div>
+    </div>
+  </div>
+
+  <hr class="sep">
+
+  <!-- TABLA EJEMPLO -->
+  <h2>5. Tabla de resultados esperada</h2>
+  <p>Esta es la tabla principal del artículo — compara modelos con las mismas queries sobre los mismos 32 corpus:</p>
+
+  <table class="tb">
+    <thead><tr><th>Modelo</th><th>EX ↑</th><th>VSR ↑</th><th>RR ↓</th><th>Ctx Precision ↑</th><th>Faithfulness ↑</th><th>Latencia ↓</th></tr></thead>
+    <tbody>
+      <tr><td style="font-family:var(--mono);font-size:.75rem">qwen2.5-coder:7b</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+      <tr><td style="font-family:var(--mono);font-size:.75rem">phi-4:14b</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+      <tr><td style="font-family:var(--mono);font-size:.75rem">nemotron-mini:8b</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+      <tr><td style="font-family:var(--mono);font-size:.75rem">qwen3:8b</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+      <tr><td style="font-family:var(--mono);font-size:.75rem">glm-4:9b</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Los valores se llenarán al ejecutar el benchmark. Los modelos son todos de rango 7B-14B para comparabilidad justa en hardware local (RTX A2000 12GB VRAM).</p>
+
+  <hr class="sep">
+
+  <!-- AUTOMATIZACIÓN -->
+  <h2>6. Automatización</h2>
+  <p>Todo el pipeline se ejecuta con scripts automatizados — no hay intervención manual excepto la evaluación humana del profesor Robledo:</p>
+
+  <div class="pipeline">
+    <div class="pipe-step">
+      <div class="pipe-num"><div class="pipe-dot" style="background:#2a5caa">1</div><div class="pipe-line"></div></div>
+      <div class="pipe-body">
+        <div class="pipe-title">batch_processor.py</div>
+        <div class="pipe-desc">32 xlsx → 32 bases de datos SQLite. Un solo comando. Probado con 2 corpus reales: 11 segundos.</div>
+      </div>
+    </div>
+    <div class="pipe-step">
+      <div class="pipe-num"><div class="pipe-dot" style="background:#1a7a6e">2</div><div class="pipe-line"></div></div>
+      <div class="pipe-body">
+        <div class="pipe-title">batch_embedder.py</div>
+        <div class="pipe-desc">Indexa los abstracts de los 32 corpus en ChromaDB. ~90 segundos por corpus × 32 ≈ 48 min total.</div>
+      </div>
+    </div>
+    <div class="pipe-step">
+      <div class="pipe-num"><div class="pipe-dot" style="background:#5b3fa0">3</div><div class="pipe-line"></div></div>
+      <div class="pipe-body">
+        <div class="pipe-title">benchmark_generator.py</div>
+        <div class="pipe-desc">Genera las 10 preguntas estándar por corpus y calcula el ground truth ejecutando SQL manual contra cada BD.</div>
+      </div>
+    </div>
+    <div class="pipe-step">
+      <div class="pipe-num"><div class="pipe-dot" style="background:#8a5a00">4</div><div class="pipe-line"></div></div>
+      <div class="pipe-body">
+        <div class="pipe-title">evaluation_runner.py</div>
+        <div class="pipe-desc">Ejecuta las 320 queries con cada modelo, compara contra ground truth, calcula métricas y guarda resultados en CSV.</div>
+      </div>
+    </div>
+    <div class="pipe-step">
+      <div class="pipe-num"><div class="pipe-dot" style="background:#1a6b3c">5</div><div class="pipe-line"></div></div>
+      <div class="pipe-body">
+        <div class="pipe-title">results_analyzer.py</div>
+        <div class="pipe-desc">Genera tablas comparativas, gráficas de barras por modelo, análisis estadístico y export a LaTeX para el artículo.</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="sep">
+
+  <!-- JUSTIFICACIÓN -->
+  <h2>7. Estado actual y justificación</h2>
+  <p>El sistema funcional ya procesa queries end-to-end (Capas 1, 2 y 3 operativas). La evaluación aún no se ha ejecutado porque estamos en fase de preparación:</p>
+
+  <div class="cards">
+    <div class="card green">
+      <div class="card-t">✓ Completado</div>
+      <div class="card-b"><strong>batch_processor.py</strong> — Procesamiento masivo de xlsx a SQLite. Probado con 2 corpus reales. Listo para los 32.</div>
+    </div>
+    <div class="card amber">
+      <div class="card-t">⏳ En proceso</div>
+      <div class="card-b"><strong>Ground truth</strong> — Generación automática de respuestas esperadas para las 320 evaluaciones. Requiere ejecutar SQL manual una vez por corpus.</div>
+    </div>
+    <div class="card">
+      <div class="card-t">Próximo paso</div>
+      <div class="card-b"><strong>Ejecución del benchmark</strong> — Correr los 4-5 modelos sobre los 32 corpus. Se realizará en la workstation de la U (A2000 12GB) para tener resultados reproducibles.</div>
+    </div>
+  </div>
+
+  <hr class="sep">
+  <p style="text-align:center;color:var(--muted);font-size:.82rem;font-style:italic;margin-top:1rem">Universidad Nacional de Colombia · Grupo de Investigación · 2025</p>
+
+</div>
+
+<script>
+function toggle(id) {
+  const el = document.getElementById(id);
+  const arr = document.getElementById('a-' + id);
+  const open = el.classList.toggle('open');
+  if (arr) { arr.style.transform = open ? 'rotate(180deg)' : ''; }
+}
+</script>
+</body>
+</html>
