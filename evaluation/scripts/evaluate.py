@@ -322,20 +322,222 @@ def extract_sql(raw: str) -> str:
     return raw.strip()
 
 
-def evaluate_rag_system(dataset: list[dict]) -> list[dict]:
+def _get_rag_schema_text(db_id: str, item: dict = None) -> str:
     """
-    Evalúa el sistema RAG actual.
-    NOTA: Requiere que el sistema RAG esté disponible como módulo Python.
+    Construye el esquema en formato RAG (tabla(col1, col2, ...) + FKs).
     """
+    schema_path = OUTPUT_DIR / "schemas" / f"{db_id}_schema.json"
+    if not schema_path.exists():
+        return ""
+
+    with open(schema_path, "r", encoding="utf-8") as f:
+        schema = json.load(f)
+
+    lines = []
+    for tname, tinfo in schema["tables"].items():
+        col_names = [col["name"] for col in tinfo["columns"]]
+        lines.append(f"  {tname}({', '.join(col_names)})")
+
+    if "foreign_keys" in schema and schema["foreign_keys"]:
+        lines.append("")
+        lines.append("RELACIONES (para JOINs):")
+        for fk in schema["foreign_keys"]:
+            lines.append(f"  {fk}")
+
+    return "\n".join(lines)
+
+
+def _search_relevant_articles(db_path: str, question: str, top_k: int = 3) -> str:
+    """
+    Busca artículos relevantes en la BD usando LIKE sobre title/abstract.
+    """
+    import sqlite3
+    keywords = re.findall(r'\b\w{4,}\b', question.lower())
+    keywords = [k for k in keywords if k not in ('para', 'con', 'los', 'las', 'del', 'que', 'mas', 'por', 'como')]
+    
+    if not keywords:
+        return ""
+
+    clauses = []
+    for kw in keywords:
+        kw_escaped = kw.replace("'", "''")
+        clauses.append(f"(LOWER(title) LIKE '%{kw_escaped}%' OR LOWER(abstract) LIKE '%{kw_escaped}%')")
+    
+    where = " OR ".join(clauses)
+    sql = f"SELECT sr, title, year, cited_by FROM article WHERE {where} LIMIT {top_k}"
+
+    try:
+        conn = sqlite3.connect(db_path)
+        cursor = conn.execute(sql)
+        rows = cursor.fetchall()
+        conn.close()
+
+        if not rows:
+            return ""
+
+        articles = []
+        for row in rows:
+            articles.append(f"  - {row[1]} ({row[2]}, citado {row[3]} veces)")
+        return "\n".join(articles)
+    except Exception:
+        return ""
+
+
+RAG_SYSTEM_PROMPT = """Eres un experto en SQL que genera consultas para SQLite.
+Tu trabajo es convertir preguntas en español sobre un corpus bibliométrico
+en consultas SQL correctas y eficientes.
+
+REGLAS ESTRICTAS:
+1. Genera SOLO la consulta SQL, sin explicaciones, sin markdown, sin texto extra.
+2. Usa SOLO las tablas y columnas que se te proporcionan — NO inventes columnas.
+3. Usa JOINs basándote SOLO en las foreign keys proporcionadas.
+4. cited_by y year pueden ser TEXT — usa CAST(columna AS INTEGER) si es necesario.
+5. Si la pregunta pide "top", "más", "mejores", incluye ORDER BY ... DESC y LIMIT.
+6. Si la pregunta pide un conteo, usa COUNT(*).
+7. Responde ÚNICAMENTE con el SQL, nada más."""
+
+RAG_REFINE_PROMPT = """Tu SQL anterior falló al ejecutarse. Corrígelo.
+
+PREGUNTA ORIGINAL: {question}
+
+SQL QUE FALLÓ:
+{failed_sql}
+
+ERROR:
+{error}
+
+ESQUEMA DISPONIBLE:
+{schema}
+
+CORRIGE EL SQL. Responde ÚNICAMENTE con el SQL corregido, nada más.
+
+SQL CORREGIDO:"""
+
+
+def evaluate_rag_system(
+    dataset: list[dict],
+    base_url: str = "http://localhost:11434",
+    model: str = "qwen2.5-coder:7b",
+    temperature: float = 0.0,
+    num_predict: int = 512,
+    max_retries: int = 3,
+) -> list[dict]:
+    """
+    Evalúa el sistema RAG actual contra el dataset BIRD.
+    Usa el prompt del sistema RAG real + búsqueda de artículos + retry.
+    """
+    import httpx
+
     results = []
+    http_client = httpx.Client(base_url=base_url, timeout=60)
+
     for item in dataset:
+        db_id = item["db_id"]
+        question = item.get("question_en") or item.get("question_es", "")
+        db_path = str(DB_DIR / f"{db_id}.db")
+
+        # 1. Schema en formato RAG
+        schema_text = _get_rag_schema_text(db_id, item)
+
+        # 2. Evidence como hints
+        evidence = item.get("evidence_en") or item.get("evidence_es", "")
+        hints = f"\n### Hints:\n{evidence}\n" if evidence else ""
+
+        # 3. RAG context: artículos relevantes
+        rag_context = _search_relevant_articles(db_path, question)
+        rag_section = f"\n### Artículos relevantes encontrados:\n{rag_context}\n" if rag_context else ""
+
+        # 4. Prompt estilo RAG
+        user_prompt = (
+            f"Genera la consulta SQL para responder esta pregunta:\n\n"
+            f"PREGUNTA: {question}\n\n"
+            f"ESQUEMA DISPONIBLE (usa SOLO estas tablas y columnas):\n{schema_text}\n"
+            f"{hints}"
+            f"{rag_section}"
+            f"\nSQL:"
+        )
+
+        # 5. Generar SQL con retry
+        sql = ""
+        last_error = ""
+        attempts = 0
+
+        while attempts <= max_retries:
+            try:
+                prompt_to_send = (
+                    f"{RAG_SYSTEM_PROMPT}\n\n{user_prompt}"
+                    if attempts == 0
+                    else RAG_REFINE_PROMPT.format(
+                        question=question,
+                        failed_sql=sql,
+                        error=last_error,
+                        schema=schema_text,
+                    )
+                )
+
+                start = time.perf_counter()
+                response = http_client.post(
+                    "/api/generate",
+                    json={
+                        "model": model,
+                        "prompt": prompt_to_send,
+                        "temperature": temperature,
+                        "num_predict": num_predict,
+                        "stream": False,
+                    },
+                )
+                llm_time = (time.perf_counter() - start) * 1000
+
+                resp_data = response.json()
+                raw_sql = resp_data.get("response", "").strip()
+                sql = extract_sql(raw_sql)
+
+                # Ejecutar SQL
+                gold_result = execute_sql(db_path, item["SQL"])
+                pred_result = execute_sql(db_path, sql)
+
+                if pred_result["success"]:
+                    break  # SQL válido, salir del retry
+
+                last_error = pred_result["error"]
+                attempts += 1
+
+            except Exception as e:
+                last_error = str(e)
+                attempts += 1
+
+        # 6. Evaluar
+        ex_correct, ex_detail = execution_accuracy(pred_result, gold_result)
+        ves = valid_efficiency_score(
+            gold_result["execution_time_ms"],
+            pred_result["execution_time_ms"],
+            ex_correct,
+        )
+
         results.append({
             "question_id": item["question_id"],
-            "db_id": item["db_id"],
-            "error": "RAG evaluator not yet implemented",
-            "ex": False,
-            "ves": 0.0,
+            "db_id": db_id,
+            "category": item.get("category", ""),
+            "difficulty": item.get("difficulty", ""),
+            "gold_sql": item["SQL"],
+            "predicted_sql": sql,
+            "raw_llm_output": raw_sql if 'raw_sql' in dir() else "",
+            "ex": ex_correct,
+            "ex_detail": ex_detail,
+            "ves": ves,
+            "llm_time_ms": round(llm_time, 2) if 'llm_time' in dir() else 0,
+            "rag_articles_found": bool(rag_context),
+            "retry_count": attempts,
+            "gold_execution": gold_result,
+            "pred_execution": pred_result,
         })
+
+        status = "OK" if ex_correct else "ER"
+        retry_info = f" (retries={attempts})" if attempts > 0 else ""
+        print(f"  [{status}] {item['question_id']}: EX={ex_correct}, "
+              f"VES={ves:.4f}, LLM={llm_time:.0f}ms{retry_info}")
+
+    http_client.close()
     return results
 
 
@@ -466,9 +668,13 @@ def main():
         )
         title = f"ZERO-SHOT ({args.model})"
     elif args.mode == "rag":
-        print("Modo: Sistema RAG actual\n")
-        results = evaluate_rag_system(dataset)
-        title = "SISTEMA RAG ACTUAL"
+        print(f"Modo: Sistema RAG ({args.model})\n")
+        results = evaluate_rag_system(
+            dataset,
+            base_url=args.ollama_url,
+            model=args.model,
+        )
+        title = f"SISTEMA RAG ({args.model})"
 
     # Guardar resultados individuales
     output_path = Path(args.output)

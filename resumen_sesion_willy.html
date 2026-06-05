@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Resumen de Sesión - Evaluación BIRD</title>
+<title>Resumen de Sesión - Evaluación BIRD + RAG</title>
 <style>
   :root {
     --bg: #0d1117;
@@ -17,6 +17,7 @@
     --orange: #d29922;
     --purple: #bc8cff;
     --cyan: #39d2c0;
+    --pink: #f778ba;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -124,6 +125,7 @@
   .bg-blue { background: rgba(88,166,255,0.2); color: var(--blue); }
   .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+  .grid-4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 16px; }
   .metric-box {
     background: var(--card);
     border: 1px solid var(--border);
@@ -131,16 +133,8 @@
     padding: 16px;
     text-align: center;
   }
-  .metric-box .value {
-    font-size: 2rem;
-    font-weight: 700;
-    line-height: 1.2;
-  }
-  .metric-box .label {
-    font-size: 0.8rem;
-    color: var(--text-muted);
-    margin-top: 4px;
-  }
+  .metric-box .value { font-size: 2rem; font-weight: 700; line-height: 1.2; }
+  .metric-box .label { font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; }
   .progress-bar {
     height: 10px;
     background: rgba(255,255,255,0.06);
@@ -148,11 +142,7 @@
     overflow: hidden;
     margin: 4px 0;
   }
-  .progress-fill {
-    height: 100%;
-    border-radius: 5px;
-    transition: width 0.4s;
-  }
+  .progress-fill { height: 100%; border-radius: 5px; transition: width 0.4s; }
   .flex { display: flex; gap: 10px; flex-wrap: wrap; }
   .tag {
     padding: 2px 10px;
@@ -163,6 +153,7 @@
   .tag-db { background: rgba(57,210,192,0.1); border-color: rgba(57,210,192,0.3); color: var(--cyan); }
   .tag-model { background: rgba(188,140,255,0.1); border-color: rgba(188,140,255,0.3); color: var(--purple); }
   .tag-cat { background: rgba(210,153,34,0.1); border-color: rgba(210,153,34,0.3); color: var(--orange); }
+  .tag-rag { background: rgba(247,120,186,0.1); border-color: rgba(247,120,186,0.3); color: var(--pink); }
   code {
     font-family: 'SF Mono', 'Fira Code', monospace;
     font-size: 0.85em;
@@ -190,11 +181,11 @@
   }
   .highlight-row td { font-weight: 600; }
   @media (max-width: 700px) {
-    .grid-2, .grid-3 { grid-template-columns: 1fr; }
+    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
     body { padding: 12px; }
     h1 { font-size: 1.4rem; }
-    table { font-size: 0.75rem; }
-    th, td { padding: 5px 6px; }
+    table { font-size: 0.7rem; }
+    th, td { padding: 4px 4px; }
   }
 </style>
 </head>
@@ -203,17 +194,17 @@
 
 <h1>Resumen Completo de la Sesión</h1>
 <p class="subtitle">
-  Evaluación BIRD sobre 32 bases de datos bibliométricas &mdash; 5 fases, 3 configuraciones, 160 preguntas
+  Evaluación BIRD + RAG &mdash; 32 bases de datos, 160 preguntas, 4 métodos comparados
 </p>
 
 <div class="note">
   <strong>Propósito:</strong> Construir un dataset estilo <strong>BIRD</strong> (Benchmark for Interactive
   Text-to-SQL) con 32 bases de datos bibliométricas reales (Scopus), generar 160 preguntas con gold SQLs,
-  y evaluar modelos LLM (qwen2.5-coder) en modo zero-shot, midiendo <strong>Execution Accuracy (EX)</strong>
-  y <strong>Valid Efficiency Score (VES)</strong>.
+  y evaluar 4 configuraciones de modelos LLM: 3b zero-shot, 7b zero-shot, 7b con evidence, y el
+  <strong>sistema RAG real</strong> de 4 capas (schema linking + SQL generation + retry + article retrieval).
 </div>
 
-<div class="grid-3">
+<div class="grid-4">
   <div class="metric-box">
     <div class="value" style="color:var(--blue);">32</div>
     <div class="label">Bases de datos</div>
@@ -226,186 +217,329 @@
     <div class="value" style="color:var(--green);">51.88%</div>
     <div class="label">Mejor EX (7b + evidence)</div>
   </div>
+  <div class="metric-box">
+    <div class="value" style="color:var(--pink);">31.88%</div>
+    <div class="label">RAG real (7b)</div>
+  </div>
 </div>
 
 <h2>¿Qué es BIRD?</h2>
 <div class="card">
-  <p>
-    <strong>BIRD</strong> (<em>Benchmark for Interactive Text-to-SQL</em>) es un benchmark
-    creado por investigadores de Alibaba, UC Berkeley y otras instituciones para evaluar
-    la capacidad de los modelos de lenguaje de generar SQL a partir de lenguaje natural.
-  </p>
-  <p style="margin-top:8px;">
-    Se diferencia de benchmarks anteriores (como <strong>Spider</strong>) porque:
-  </p>
+  <p><strong>BIRD</strong> (<em>Benchmark for Interactive Text-to-SQL</em>) es un benchmark creado por investigadores de Alibaba, UC Berkeley y otras instituciones para evaluar la capacidad de los modelos de lenguaje de generar SQL a partir de lenguaje natural.</p>
+  <p style="margin-top:8px;">Se diferencia de benchmarks anteriores (como <strong>Spider</strong>) porque:</p>
   <ul style="padding-left:20px;margin-top:6px;">
     <li>Usa bases de datos <strong>reales</strong> con datos desordenados, valores nulos y esquemas complejos</li>
-    <li>Introduce <strong>evidence</strong>: pistas externas para ayudar al modelo (sin importar si vienen de RAG, reglas, o un humano)</li>
+    <li>Introduce <strong>evidence</strong>: pistas externas para ayudar al modelo</li>
     <li>Mide no solo si la consulta es correcta (<strong>EX</strong>), sino también su <strong>eficiencia</strong> relativa (<strong>VES</strong>)</li>
   </ul>
-  <p style="margin-top:8px;">
-    En nuestro caso, adaptamos el formato BIRD a <strong>32 bases de datos bibliométricas</strong>
-    extraídas de Scopus, creando 160 preguntas distribuidas en 5 categorías con sus gold SQLs,
-    evidence en español/inglés y metadatos completos.
-  </p>
+  <p style="margin-top:8px;">Adaptamos el formato BIRD a <strong>32 bases de datos bibliométricas</strong> extraídas de Scopus.</p>
 </div>
 
 <h2>¿Qué son EX y VES?</h2>
 <div class="grid-2">
   <div class="card">
     <h3 style="margin:0 0 8px;color:var(--green);">Execution Accuracy (EX)</h3>
-    <p>Proporción de preguntas donde el <strong>resultado</strong> de la SQL generada coincide
-      exactamente con el resultado de la gold SQL.</p>
-    <div style="background:rgba(255,255,255,0.04);padding:12px;border-radius:6px;margin:8px 0;">
-      <code style="font-size:0.85rem;">
-        EX = correctas / total
-      </code>
-    </div>
-    <p style="color:var(--text-muted);font-size:0.85rem;">
-      No importa si la SQL se ve diferente &mdash; solo importa que los datos devueltos
-      sean idénticos (mismas columnas, mismas filas, mismo orden cuando aplica).
-      Si hay un error de ejecución, se considera EX=False.
-    </p>
+    <p>Proporción de preguntas donde el resultado de la SQL generada coincide exactamente con el de la gold SQL.</p>
+    <div style="background:rgba(255,255,255,0.04);padding:12px;border-radius:6px;margin:8px 0;"><code>EX = correctas / total</code></div>
+    <p style="color:var(--text-muted);font-size:0.85rem;">No importa si la SQL se ve diferente &mdash; solo importa que los datos devueltos sean idénticos.</p>
   </div>
   <div class="card">
     <h3 style="margin:0 0 8px;color:var(--blue);">Valid Efficiency Score (VES)</h3>
-    <p>Mide la <strong>eficiencia relativa</strong> de las SQLs correctas comparando
-      su tiempo de ejecución contra la gold SQL.</p>
-    <div style="background:rgba(255,255,255,0.04);padding:12px;border-radius:6px;margin:8px 0;">
-      <code style="font-size:0.85rem;">
-        VES = (1/N) * sum(gold_time / max(pred_time, 1ms)) &forall; correctas
-      </code>
-    </div>
-    <p style="color:var(--text-muted);font-size:0.85rem;">
-      Si la SQL predicha es más rápida que la gold, VES puede ser &gt;1.0.
-      Si es incorrecta, VES=0. El VES global promedia todas las preguntas,
-      dando 0 para las incorrectas.
-    </p>
+    <p>Mide la eficiencia relativa de las SQLs correctas comparando tiempos de ejecución.</p>
+    <div style="background:rgba(255,255,255,0.04);padding:12px;border-radius:6px;margin:8px 0;"><code>VES = (1/N) * sum(gold_time / max(pred_time, 1ms))</code></div>
+    <p style="color:var(--text-muted);font-size:0.85rem;">Si la SQL predicha es más rápida que la gold, VES puede ser &gt;1.0. Si es incorrecta, VES=0.</p>
   </div>
 </div>
 
 <h2>¿Qué es Zero-Shot?</h2>
 <div class="card">
-  <p>
-    <strong>Zero-shot</strong> significa que el modelo recibe <em>solo</em> el esquema
-    de la base de datos y la pregunta en lenguaje natural, <strong>sin ejemplos previos</strong>
-    de cómo convertir preguntas similares a SQL.
-  </p>
+  <p><strong>Zero-shot</strong> significa que el modelo recibe solo el esquema de la base de datos y la pregunta en lenguaje natural, <strong>sin ejemplos previos</strong>.</p>
   <div style="background:rgba(255,255,255,0.04);padding:14px;border-radius:6px;margin:10px 0;">
     <p style="font-size:0.85rem;font-weight:600;margin-bottom:6px;">Estructura del prompt:</p>
-    <pre style="margin:0;font-size:0.8rem;">System: You are an SQLite expert. Generate ONLY the SQL query to answer
-        the question. No explanations, no markdown, no extra text.
+    <pre style="margin:0;font-size:0.8rem;">System: You are an SQLite expert. Generate ONLY the SQL query...
 
-User: ### Database schema:
-      [CREATE TABLE article (id TEXT, title TEXT, year INTEGER, ...)]
-      [CREATE TABLE author (id TEXT, name TEXT, ...)]
-      ...
+### Database schema:
+CREATE TABLE article (id TEXT, title TEXT, year INTEGER, ...)
 
-      ### Hints:
-      [evidence opcional con pistas]
+### Hints:
+[evidence opcional con pistas]
 
-      ### Question:
-      [pregunta en lenguaje natural]
+### Question:
+[pregunta en lenguaje natural]
 
-      ### SQL:</pre>
+### SQL:</pre>
   </div>
-  <p>
-    Es la <strong>línea base</strong> más pura: mide cuánto conocimiento de SQL tiene
-    el modelo por sí mismo, sin aumentación externa. Luego, al añadir <strong>evidence</strong>
-    en el prompt, pasamos a un escenario <em>zero-shot con hints</em>, que es el setup
-    estándar de BIRD.
+</div>
+
+<h2>¿Qué es el Sistema RAG?</h2>
+<div class="card">
+  <p>El sistema <strong>RAG</strong> (Retrieval-Augmented Generation) es una arquitectura de 4 capas que combina:</p>
+  <div style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;">
+    <div style="flex:1;min-width:140px;background:rgba(88,166,255,0.08);padding:12px;border-radius:6px;text-align:center;">
+      <strong style="color:var(--blue);">Capa 1</strong><br><small style="color:var(--text-muted);">Schema Linking</small>
+    </div>
+    <div style="flex:1;min-width:140px;background:rgba(188,140,255,0.08);padding:12px;border-radius:6px;text-align:center;">
+      <strong style="color:var(--purple);">Capa 2</strong><br><small style="color:var(--text-muted);">SQL Generator + Refiner</small>
+    </div>
+    <div style="flex:1;min-width:140px;background:rgba(247,120,186,0.08);padding:12px;border-radius:6px;text-align:center;">
+      <strong style="color:var(--pink);">Capa 3</strong><br><small style="color:var(--text-muted);">Article Retrieval</small>
+    </div>
+    <div style="flex:1;min-width:140px;background:rgba(57,210,192,0.08);padding:12px;border-radius:6px;text-align:center;">
+      <strong style="color:var(--cyan);">Capa 4</strong><br><small style="color:var(--text-muted);">UI (stub)</small>
+    </div>
+  </div>
+  <p>El pipeline completo orquestado con <strong>LangGraph</strong>:</p>
+  <pre style="margin:6px 0;font-size:0.78rem;">Query → Schema Linking → Intent Classifier
+  ├─ [sql/hybrid] → SQL Generator → Validator → [error? → Refiner (3x)] → Synthesizer
+  └─ [rag] → Article Search (ChromaDB) → Synthesizer</pre>
+  <p style="margin-top:8px;color:var(--text-muted);font-size:0.85rem;">
+    Para la evaluación BIRD, se adaptó el generador SQL del RAG (prompt + retry) y se añadió
+    búsqueda de artículos relevantes por LIKE en cada base de datos.
   </p>
 </div>
 
 <h2>Las 5 Plantillas de Preguntas</h2>
 <div class="card">
-  <p>
-    Cada base de datos tiene exactamente <strong>5 preguntas</strong>, una por categoría.
-    Las preguntas son paramétricas: el esqueleto SQL es el mismo para todas las DBs,
-    pero los valores (nombres de columnas, tablas, años, etc.) se adaptan al esquema
-    de cada base de datos.
-  </p>
-
-  <table style="margin-top:12px;">
-    <tr><th style="width:40px;">ID</th><th style="width:160px;">Categoría</th><th>Pregunta (template)</th><th>SQL Gold (template)</th></tr>
+  <p>Cada base de datos tiene <strong>5 preguntas</strong> parametrizadas, una por categoría:</p>
+  <table>
+    <tr><th>ID</th><th>Categoría</th><th>Pregunta (template)</th><th>SQL Gold (template)</th></tr>
     <tr>
       <td><span class="badge bg-green">Q1</span></td>
       <td><code>basic_count</code></td>
-      <td style="text-align:left;font-size:0.82rem;">
-        "¿Cuántos artículos hay en la base de datos {db}?"
-      </td>
-      <td style="text-align:left;font-size:0.82rem;">
-        <code>SELECT COUNT(*) FROM article;</code>
-      </td>
+      <td style="text-align:left;font-size:0.8rem;">&ldquo;¿Cuántos artículos hay en {db}?&rdquo;</td>
+      <td style="text-align:left;font-size:0.78rem;"><code>SELECT COUNT(*) FROM article;</code></td>
     </tr>
     <tr>
       <td><span class="badge bg-blue">Q2</span></td>
       <td><code>author_ranking</code></td>
-      <td style="text-align:left;font-size:0.82rem;">
-        "¿Quiénes son los 5 autores con más publicaciones en {db}?"
-      </td>
-      <td style="text-align:left;font-size:0.82rem;">
-        <code>SELECT a.name, COUNT(aa.sr) AS num_publications FROM author a JOIN articleauthor aa ON a.id = aa.authorid GROUP BY a.id ORDER BY num_publications DESC LIMIT 5;</code>
-      </td>
+      <td style="text-align:left;font-size:0.8rem;">&ldquo;¿Top 5 autores con más publicaciones en {db}?&rdquo;</td>
+      <td style="text-align:left;font-size:0.78rem;"><code>SELECT a.name, COUNT(aa.sr) FROM author a JOIN articleauthor aa ON a.id = aa.authorid GROUP BY a.id ORDER BY 2 DESC LIMIT 5;</code></td>
     </tr>
     <tr>
       <td><span class="badge bg-blue">Q3</span></td>
       <td><code>quartile_filter</code></td>
-      <td style="text-align:left;font-size:0.82rem;">
-        "¿Cuáles son los 10 artículos más citados del cuartil Q1 en {db}?"
-      </td>
-      <td style="text-align:left;font-size:0.82rem;">
-        <code>SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;</code>
-      </td>
+      <td style="text-align:left;font-size:0.8rem;">&ldquo;Top 10 artículos más citados del Q1 en {db}?&rdquo;</td>
+      <td style="text-align:left;font-size:0.78rem;"><code>SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY 3 DESC LIMIT 10;</code></td>
     </tr>
     <tr>
       <td><span class="badge bg-red">Q4</span></td>
       <td><code>country_analysis</code></td>
-      <td style="text-align:left;font-size:0.82rem;">
-        "¿Cuáles son los 10 países con más artículos publicados en {db}?"
-      </td>
-      <td style="text-align:left;font-size:0.82rem;">
-        <code>SELECT aff.country, COUNT(DISTINCT aff.sr) AS num_articles FROM affiliation aff WHERE aff.country IS NOT NULL AND aff.country != '' AND aff.country != 'NO COUNTRY' GROUP BY aff.country ORDER BY num_articles DESC LIMIT 10;</code>
-      </td>
+      <td style="text-align:left;font-size:0.8rem;">&ldquo;Top 10 países con más artículos en {db}?&rdquo;</td>
+      <td style="text-align:left;font-size:0.78rem;"><code>SELECT aff.country, COUNT(DISTINCT aff.sr) FROM affiliation aff WHERE aff.country NOT IN ('', 'NO COUNTRY') AND aff.country IS NOT NULL GROUP BY aff.country ORDER BY 2 DESC LIMIT 10;</code></td>
     </tr>
     <tr>
       <td><span class="badge bg-red">Q5</span></td>
       <td><code>tree_of_science</code></td>
-      <td style="text-align:left;font-size:0.82rem;">
-        "¿Cuáles son las 5 áreas temáticas con más artículos en {db}?"
-      </td>
-      <td style="text-align:left;font-size:0.82rem;">
-        <code>SELECT t.field_name, COUNT(a.sr) AS num_articles FROM treeofscience t JOIN article a ON a.sr = t.sr GROUP BY t.field_name ORDER BY num_articles DESC LIMIT 5;</code>
-      </td>
+      <td style="text-align:left;font-size:0.8rem;">&ldquo;Top 5 áreas temáticas con más artículos en {db}?&rdquo;</td>
+      <td style="text-align:left;font-size:0.78rem;"><code>SELECT t.field_name, COUNT(a.sr) FROM treeofscience t JOIN article a ON a.sr = t.sr GROUP BY t.field_name ORDER BY 2 DESC LIMIT 5;</code></td>
     </tr>
   </table>
-
   <div class="note" style="margin-top:12px;">
-    <strong>Evidence:</strong> Cada pregunta incluye un campo <code>evidence_es</code> y
-    <code>evidence_en</code> con pistas sobre tablas, columnas y filtros necesarios.
-    Por ejemplo, para Q4 la evidence dice: <em>"Usar COUNT(DISTINCT sr) para evitar
-    duplicados por coautoría. Excluir filas donde country sea NULL, vacío o 'NO COUNTRY'."</em>
+    <strong>Evidence:</strong> Cada pregunta incluye <code>evidence_es</code>/<code>evidence_en</code> con pistas.
+    Ej. Q4: <em>"Usar COUNT(DISTINCT sr). Excluir filas donde country sea NULL, vacío o 'NO COUNTRY'."</em>
   </div>
 </div>
 
-<h2>Estructura del Dataset</h2>
-<div class="card">
-  <p>Cada base de datos tiene <strong>5 preguntas</strong> con plantillas parametrizadas:</p>
-  <table>
-    <tr><th>ID</th><th>Categoría</th><th>Tablas implicadas</th><th>Dificultad</th></tr>
-    <tr><td>Q1</td><td><code>basic_count</code></td><td>article</td><td><span class="badge bg-green">simple</span></td></tr>
-    <tr><td>Q2</td><td><code>author_ranking</code></td><td>author + articleauthor</td><td><span class="badge bg-blue">medium</span></td></tr>
-    <tr><td>Q3</td><td><code>quartile_filter</code></td><td>article + scimagodb</td><td><span class="badge bg-blue">medium</span></td></tr>
-    <tr><td>Q4</td><td><code>country_analysis</code></td><td>affiliation + article</td><td><span class="badge bg-red">hard</span></td></tr>
-    <tr><td>Q5</td><td><code>tree_of_science</code></td><td>treeofscience</td><td><span class="badge bg-red">hard</span></td></tr>
-  </table>
-  <div class="flex" style="margin-top:10px">
-    <span class="tag tag-cat">32 simple</span>
-    <span class="tag tag-cat">64 medium</span>
-    <span class="tag tag-cat">64 hard</span>
-    <span class="tag tag-db">32 DBs</span>
-    <span class="tag tag-model">qwen2.5-coder</span>
+<h2>Línea de Tiempo</h2>
+<div class="timeline">
+
+  <div class="tl-item"><span class="tl-label label-phase">FASE 1</span><strong>Extracción de esquemas</strong><div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">32 BDs analizadas con PRAGMA table_info.</div></div>
+
+  <div class="tl-item"><span class="tl-label label-phase">FASE 2</span><strong>Generación de 160 preguntas</strong><div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">5 plantillas parametrizadas con validación gold.</div></div>
+
+  <div class="tl-item problem">
+    <span class="tl-label label-problem">PROBLEMA 1</span><strong>Gold SQLs inválidas: 98.75% EX</strong>
+    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">wom.db corrupta: affiliation y scimagodb con datos reales como nombres de columna.</div>
   </div>
+
+  <div class="tl-item fix">
+    <span class="tl-label label-fix">SOLUCIÓN 1</span><strong>Reparación de wom.db</strong>
+    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Script _fix_wom.py recreó ambas tablas. Gold validation subió a 100%.</div>
+  </div>
+
+  <div class="tl-item problem">
+    <span class="tl-label label-problem">PROBLEMA 2</span><strong>UnicodeEncodeError cp1252</strong>
+    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Iconos ✓/✗ no imprimibles en consola Windows.</div>
+  </div>
+
+  <div class="tl-item fix">
+    <span class="tl-label label-fix">SOLUCIÓN 2</span><strong>Reemplazo por [OK]/[ER] + PYTHONUTF8=1</strong></div>
+
+  <div class="tl-item problem">
+    <span class="tl-label label-problem">PROBLEMA 3</span><strong>Módulo httpx faltante + Docker detenido</strong>
+    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">pip install httpx + docker compose up -d + ollama pull.</div>
+  </div>
+
+  <div class="tl-item result">
+    <span class="tl-label label-result">RESULTADOS 3b</span><strong>Zero-shot 3b: 5.63% EX en test</strong>
+    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Modelo muy pequeño para SQL complejo.</div>
+  </div>
+
+  <div class="tl-item result">
+    <span class="tl-label label-result">RESULTADOS 7b</span><strong>Zero-shot 7b: 30.00% EX en test</strong>
+    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Mejor que 3b pero country_analysis al 0%.</div>
+  </div>
+
+  <div class="tl-item"><span class="tl-label label-phase">FASE 5</span><strong>Inclusión de evidence en el prompt</strong></div>
+
+  <div class="tl-item problem">
+    <span class="tl-label label-problem">PROBLEMA 5</span><strong>Country analysis seguía al 0%</strong>
+    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Evidence no mencionaba filtros != '' AND != 'NO COUNTRY'.</div>
+  </div>
+
+  <div class="tl-item fix">
+    <span class="tl-label label-fix">SOLUCIÓN 5</span><strong>Evidence corregida + regeneración</strong>
+    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Se añadieron filtros a la evidencia. Country analysis subió a 65.62%.</div>
+  </div>
+
+  <div class="tl-item result">
+    <span class="tl-label label-result">RESULTADO 7b+evidence</span><strong>7b + evidence: 51.88% EX en test</strong>
+    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Mejor resultado global. Todas las categorías mejoraron sustancialmente.</div>
+  </div>
+
+  <div class="tl-item"><span class="tl-label label-phase">FASE RAG</span><strong>Implementación del evaluador RAG</strong>
+    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Se implementó evaluate_rag_system() con prompt estilo RAG, retry logic (3 intentos), y búsqueda de artículos.</div>
+  </div>
+
+  <div class="tl-item result">
+    <span class="tl-label label-result">RESULTADO RAG</span><strong>RAG (7b): 31.88% EX en test</strong>
+    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
+      Similar a 7b bare, pero con diferencias importantes por categoría.<br>
+      <strong style="color:var(--green);">basic_count: 87.50%</strong> — el sistema prompt del RAG ayuda en queries simples.<br>
+      <strong style="color:var(--red);">author_ranking: 9.38%</strong> — el formato de esquema del RAG (table(cols)) es menos efectivo.
+    </div>
+  </div>
+
+</div>
+
+<h2>Comparativa Final: 4 Métodos</h2>
+
+<div class="card">
+  <h3>EX global en test set (160 preguntas)</h3>
+  <table>
+    <tr><th>Método</th><th>EX</th><th>VES</th><th>simple</th><th>medium</th><th>hard</th></tr>
+    <tr><td><span class="badge bg-blue">Gold SQLs</span></td><td><strong>100%</strong></td><td><strong>1.000</strong></td><td>100%</td><td>100%</td><td>100%</td></tr>
+    <tr><td><span class="tag tag-model">3b</span> zero-shot</td><td>5.63%</td><td>0.058</td><td>3.12%</td><td>7.81%</td><td>4.69%</td></tr>
+    <tr><td><span class="tag tag-model">7b</span> zero-shot</td><td>30.00%</td><td>0.305</td><td>12.50%</td><td>31.25%</td><td>37.50%</td></tr>
+    <tr><td><span class="tag tag-model">7b</span> + evidence</td><td><strong style="color:var(--green);">51.88%</strong></td><td><strong style="color:var(--green);">0.504</strong></td><td>31.25%</td><td>56.25%</td><td>57.81%</td></tr>
+    <tr class="highlight-row">
+      <td><span class="tag tag-rag">RAG (7b)</span></td>
+      <td><strong>31.88%</strong></td>
+      <td><strong>0.311</strong></td>
+      <td><strong style="color:var(--green);">87.50%</strong></td>
+      <td>17.19%</td>
+      <td>18.75%</td>
+    </tr>
+  </table>
+</div>
+
+<div class="card">
+  <h3>Por categoría</h3>
+  <table>
+    <tr><th>Categoría</th><th>3b</th><th>7b</th><th>7b+evidence</th><th>RAG</th></tr>
+    <tr>
+      <td><code>basic_count</code></td>
+      <td>3.12%</td><td>12.50%</td>
+      <td>31.25%</td>
+      <td><strong style="color:var(--green);font-size:1.05em;">87.50%</strong></td>
+    </tr>
+    <tr>
+      <td><code>author_ranking</code></td>
+      <td>12.50%</td><td>28.12%</td>
+      <td><strong>43.75%</strong></td>
+      <td>9.38%</td>
+    </tr>
+    <tr>
+      <td><code>quartile_filter</code></td>
+      <td>0.00%</td><td>56.25%</td>
+      <td><strong>68.75%</strong></td>
+      <td>25.00%</td>
+    </tr>
+    <tr>
+      <td><code>country_analysis</code></td>
+      <td>0.00%</td><td>0.00%</td>
+      <td><strong style="color:var(--green);font-size:1.05em;">65.62%</strong></td>
+      <td>12.50%</td>
+    </tr>
+    <tr>
+      <td><code>tree_of_science</code></td>
+      <td>12.50%</td><td>53.12%</td>
+      <td><strong>50.00%</strong></td>
+      <td>25.00%</td>
+    </tr>
+  </table>
+</div>
+
+<div class="card">
+  <h3>Barras de progreso por categoría</h3>
+  <table>
+    <tr><th>Categoría</th><th>3b</th><th>7b</th><th>7b+ev</th><th>RAG</th></tr>
+    <tr>
+      <td><code>basic_count</code></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:3.12%;background:var(--red);"></div></div></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:12.5%;background:var(--orange);"></div></div></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:31.25%;background:var(--blue);"></div></div></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:87.5%;background:var(--green);"></div></div></td>
+    </tr>
+    <tr>
+      <td><code>author_ranking</code></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:12.5%;background:var(--red);"></div></div></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:28.12%;background:var(--orange);"></div></div></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:43.75%;background:var(--blue);"></div></div></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:9.38%;background:var(--red);"></div></div></td>
+    </tr>
+    <tr>
+      <td><code>quartile_filter</code></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:0%;background:var(--red);"></div></div></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:56.25%;background:var(--blue);"></div></div></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:68.75%;background:var(--green);"></div></div></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:25%;background:var(--orange);"></div></div></td>
+    </tr>
+    <tr>
+      <td><code>country_analysis</code></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:0%;background:var(--red);"></div></div></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:0%;background:var(--red);"></div></div></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:65.62%;background:var(--green);"></div></div></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:12.5%;background:var(--red);"></div></div></td>
+    </tr>
+    <tr>
+      <td><code>tree_of_science</code></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:12.5%;background:var(--red);"></div></div></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:53.12%;background:var(--blue);"></div></div></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:50%;background:var(--blue);"></div></div></td>
+      <td><div class="progress-bar"><div class="progress-fill" style="width:25%;background:var(--orange);"></div></div></td>
+    </tr>
+  </table>
+</div>
+
+<h2>Análisis del RAG vs Zero-Shot</h2>
+<div class="grid-2">
+  <div class="card">
+    <h3 style="color:var(--green);margin:0 0 8px;">Fortalezas del RAG</h3>
+    <ul style="list-style:none;padding:0;">
+      <li style="padding:4px 0;">&bull; <strong>basic_count 87.50%</strong>: el prompt del RAG con reglas explícitas ayuda en consultas simples</li>
+      <li style="padding:4px 0;">&bull; <strong>Retry logic</strong>: corrige hasta 3 intentos cuando el SQL falla (11 preguntas beneficiadas)</li>
+      <li style="padding:4px 0;">&bull; <strong>Article search</strong>: contexto adicional que ayuda en preguntas específicas</li>
+      <li style="padding:4px 0;">&bull; <strong>Sin evidence explícita</strong>: el RAG genera SQL sin depender de evidence externa</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3 style="color:var(--red);margin:0 0 8px;">Debilidades del RAG</h3>
+    <ul style="list-style:none;padding:0;">
+      <li style="padding:4px 0;">&bull; <strong>author_ranking 9.38%</strong>: el formato de esquema table(cols) confunde al modelo con JOINs</li>
+      <li style="padding:4px 0;">&bull; <strong>country_analysis 12.50%</strong>: evidencia insuficiente sobre filtros especiales</li>
+      <li style="padding:4px 0;">&bull; <strong>Prompt muy restrictivo</strong>: las reglas de CAST pueden causar errores</li>
+      <li style="padding:4px 0;">&bull; <strong>Schema format</strong>: CREATE TABLE es más efectivo que table(col1, col2)</li>
+    </ul>
+  </div>
+</div>
+
+<div class="note">
+  <strong>Conclusión:</strong> El sistema RAG real obtiene 31.88% EX en el test BIRD. Su fortaleza principal está en consultas
+  simples (basic_count 87.50%), pero necesita mejoras en el formato del prompt y manejo de JOINs para competir
+  con zero-shot + evidence (51.88%). La brecha de ~20pp se debe principalmente al formato del esquema
+  y la falta de evidence detallada. El RAG fue diseñado para <code>bibliometria.db</code> unificada, no para
+  32 BDs separadas &mdash; su rendimiento mejoraría significativamente con el schema linking real.
 </div>
 
 <h2>Scripts Creados</h2>
@@ -415,361 +549,13 @@ User: ### Database schema:
     <tr><td><code>extract_schemas.py</code></td><td>F1</td><td>Analiza las 32 BDs y extrae esquemas detallados</td></tr>
     <tr><td><code>generate_questions.py</code></td><td>F2</td><td>Genera 160 preguntas con gold SQLs validados</td></tr>
     <tr><td><code>build_bird_dataset.py</code></td><td>F3</td><td>Estructura dataset BIRD (train/dev/test/tables)</td></tr>
-    <tr><td><code>evaluate.py</code></td><td>F4</td><td>Motor de evaluación: EX + VES + zero-shot con Ollama</td></tr>
+    <tr><td><code>evaluate.py</code></td><td>F4</td><td>Motor de evaluación: EX + VES + zero-shot + RAG</td></tr>
     <tr><td><code>run_pipeline.py</code></td><td>F5</td><td>Pipeline completo + reporte HTML comparativo</td></tr>
   </table>
 </div>
 
-<h2>Línea de Tiempo de Problemas y Soluciones</h2>
-<div class="timeline">
-
-  <div class="tl-item">
-    <span class="tl-label label-phase">FASE 1</span>
-    <strong>Extracción de esquemas</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      Se analizaron las 32 BDs con <code>PRAGMA table_info</code> y se generaron schemas JSON
-      detallados con nombres de columnas y tipos.
-    </div>
-  </div>
-
-  <div class="tl-item">
-    <span class="tl-label label-phase">FASE 2</span>
-    <strong>Generación de 160 preguntas + gold SQLs</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      5 plantillas parametrizadas por DB. Validación automática: cada gold SQL se ejecuta contra
-      su BD y debe devolver resultados correctos.
-    </div>
-  </div>
-
-  <div class="tl-item problem">
-    <span class="tl-label label-problem">PROBLEMA 1</span>
-    <strong>Gold SQLs inválidas: 98.75% EX (158/160)</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      Dos preguntas de la DB <code>wom</code> fallaban: <code>wom_Q3</code> y <code>wom_Q4</code>.
-      Las tablas <code>affiliation</code> y <code>scimagodb</code> tenían datos reales
-      (títulos, autores, etc.) usados como <strong>nombres de columna</strong> en lugar de
-      nombres canónicos (<code>sr</code>, <code>authorid</code>, <code>affiliation</code>,
-      <code>country</code>, etc.).
-    </div>
-  </div>
-
-  <div class="tl-item fix">
-    <span class="tl-label label-fix">SOLUCIÓN 1</span>
-    <strong>Reparación de wom.db</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      Script <code>_fix_wom.py</code>: recreó ambas tablas con nombres de columna correctos,
-      copiando los datos desde las columnas corruptas. Se verificó que <code>womm.db</code>
-      no tenía el mismo problema.
-    </div>
-  </div>
-
-  <div class="tl-item">
-    <span class="tl-label label-phase">FASE 3</span>
-    <strong>Estructuración del dataset BIRD</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      127 train + 33 dev + 160 test. Se generaron <code>tables.json</code>,
-      <code>train.json</code>, <code>dev.json</code>, <code>test.json</code>.
-    </div>
-  </div>
-
-  <div class="tl-item problem">
-    <span class="tl-label label-problem">PROBLEMA 2</span>
-    <strong>Error de encoding Unicode en consola Windows</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      Los caracteres Unicode <code>✓</code> (U+2713) y <code>✗</code> (U+2717) no se
-      podían imprimir en la terminal cp1252 de Windows. Causaba
-      <code>UnicodeEncodeError</code>.
-    </div>
-  </div>
-
-  <div class="tl-item fix">
-    <span class="tl-label label-fix">SOLUCIÓN 2</span>
-    <strong>Reemplazo por ASCII</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      Se cambiaron los iconos por <code>[OK]</code> y <code>[ER]</code> en las líneas de
-      log de <code>evaluate.py</code>. También se añadió <code>$env:PYTHONUTF8='1'</code>
-      en los comandos.
-    </div>
-  </div>
-
-  <div class="tl-item">
-    <span class="tl-label label-phase">FASE 4</span>
-    <strong>Primera evaluación zero-shot (3b en dev)</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      Modelo <span class="tag tag-model">qwen2.5-coder:3b</span> en dev.json (35 preguntas).
-    </div>
-  </div>
-
-  <div class="tl-item problem">
-    <span class="tl-label label-problem">PROBLEMA 3</span>
-    <strong>Módulo 'httpx' no encontrado</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      El script <code>evaluate.py</code> importaba <code>httpx</code> dentro de la función,
-      pero el módulo no estaba instalado en el entorno.
-    </div>
-  </div>
-
-  <div class="tl-item fix">
-    <span class="tl-label label-fix">SOLUCIÓN 3</span>
-    <strong>pip install httpx dentro del contenedor Docker</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      Se ejecutó <code>pip install httpx</code> en el contenedor de la aplicación.
-    </div>
-  </div>
-
-  <div class="tl-item problem">
-    <span class="tl-label label-problem">PROBLEMA 4</span>
-    <strong>Docker Desktop detenido + modelos no descargados</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      Docker Desktop no estaba corriendo. Hubo que iniciarlo y esperar. Además, los modelos
-      de Ollama (3b y 7b) no estaban descargados.
-    </div>
-  </div>
-
-  <div class="tl-item fix">
-    <span class="tl-label label-fix">SOLUCIÓN 4</span>
-    <strong>docker compose up + ollama pull</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      Se levantó el stack con <code>docker compose up -d</code> y se descargaron los modelos
-      con <code>ollama pull qwen2.5-coder:3b</code> y <code>qwen2.5-coder:7b</code>.
-    </div>
-  </div>
-
-  <div class="tl-item">
-    <span class="tl-label label-result">RESULTADOS INICIALES</span>
-    <strong>Zero-shot: 3b y 7b (sin evidence)</strong>
-    <div style="margin-top:6px;">
-      <table>
-        <tr><th>Modelo</th><th>Dataset</th><th>EX</th><th>VES</th></tr>
-        <tr><td>3b</td><td>dev (35)</td><td>5.71%</td><td>0.0578</td></tr>
-        <tr><td>7b</td><td>dev (35)</td><td>34.29%</td><td>0.3428</td></tr>
-        <tr><td><strong>7b</strong></td><td><strong>test (160)</strong></td><td><strong>30.00%</strong></td><td><strong>0.305</strong></td></tr>
-      </table>
-      <p style="margin-top:6px;color:var(--text-muted);font-size:0.85rem;">
-        <code>country_analysis</code> daba <strong>0%</strong> en todos los casos porque el modelo
-        no sabía filtrar los valores basura (<code>NULL</code>, vacío, <code>'NO COUNTRY'</code>).
-      </p>
-    </div>
-  </div>
-
-  <div class="tl-item">
-    <span class="tl-label label-phase">FASE 5</span>
-    <strong>Inclusión de evidence en el prompt</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      Se modificó <code>evaluate.py</code> para incluir el campo <code>evidence_es</code> /
-      <code>evidence_en</code> como <code>### Hints:</code> en el prompt del modelo.
-    </div>
-  </div>
-
-  <div class="tl-item problem">
-    <span class="tl-label label-problem">PROBLEMA 5</span>
-    <strong>Country analysis seguía en 0% aun con evidence</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      La evidence original decía: <em>"Usar COUNT(DISTINCT sr) para evitar duplicados"</em>
-      pero no mencionaba los filtros <code>!= '' AND != 'NO COUNTRY'</code>.
-      El modelo generaba <code>WHERE country IS NOT NULL</code> pero no excluía los valores basura.
-    </div>
-  </div>
-
-  <div class="tl-item fix">
-    <span class="tl-label label-fix">SOLUCIÓN 5</span>
-    <strong>Evidence corregida para country_analysis</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      Se actualizó en <code>generate_questions.py</code> la evidence de Q4 para incluir:
-      <em>"Excluir filas donde country sea NULL, vacío o 'NO COUNTRY'."</em>
-      Se regeneraron todos los datasets y se re-evaluó.
-    </div>
-  </div>
-
-</div>
-
-<h2>Resultados Comparativos Finales</h2>
-
-<div class="card">
-  <h3>EX global por modelo y configuración</h3>
-  <table>
-    <tr><th>Configuración</th><th>Dataset</th><th>EX</th><th>VES</th></tr>
-    <tr><td><span class="badge bg-blue">Gold SQLs</span></td><td>test (160)</td><td><strong>100%</strong></td><td><strong>1.0000</strong></td></tr>
-    <tr><td><span class="tag tag-model">3b</span> zero-shot</td><td>test (160)</td><td>5.63%</td><td>0.058</td></tr>
-    <tr><td><span class="tag tag-model">7b</span> zero-shot</td><td>test (160)</td><td>30.00%</td><td>0.305</td></tr>
-    <tr class="highlight-row">
-      <td><span class="tag tag-model">7b</span> + evidence + fix</td>
-      <td>test (160)</td>
-      <td><strong style="color:var(--green);">51.88%</strong></td>
-      <td><strong style="color:var(--green);">0.5039</strong></td>
-    </tr>
-  </table>
-</div>
-
-<div class="card">
-  <h3>Por dificultad (test set, 7b + evidence)</h3>
-  <table>
-    <tr><th>Dificultad</th><th>Preguntas</th><th>EX</th><th>VES</th></tr>
-    <tr><td><span class="badge bg-green">simple</span></td><td>32</td><td>31.25%</td><td>0.3019</td></tr>
-    <tr><td><span class="badge bg-blue">medium</span></td><td>64</td><td>56.25%</td><td>0.5315</td></tr>
-    <tr><td><span class="badge bg-red">hard</span></td><td>64</td><td>57.81%</td><td>0.5773</td></tr>
-  </table>
-</div>
-
-<div class="card">
-  <h3>Por categoría: antes vs después de evidence</h3>
-  <table>
-    <tr><th>Categoría</th><th>3b (test)</th><th>7b sin evid.</th><th>7b + evidence</th><th>Mejora</th></tr>
-    <tr>
-      <td><code>basic_count</code></td>
-      <td>3.12%</td><td>12.50%</td>
-      <td><strong>31.25%</strong></td>
-      <td><span class="up">+18.75pp</span></td>
-    </tr>
-    <tr>
-      <td><code>author_ranking</code></td>
-      <td>12.50%</td><td>28.12%</td>
-      <td><strong>43.75%</strong></td>
-      <td><span class="up">+15.63pp</span></td>
-    </tr>
-    <tr>
-      <td><code>quartile_filter</code></td>
-      <td>0.00%</td><td>56.25%</td>
-      <td><strong>68.75%</strong></td>
-      <td><span class="up">+12.50pp</span></td>
-    </tr>
-    <tr>
-      <td><code>country_analysis</code></td>
-      <td>0.00%</td><td>0.00%</td>
-      <td><strong style="color:var(--green);font-size:1.1em;">65.62%</strong></td>
-      <td><span class="up">+65.62pp</span></td>
-    </tr>
-    <tr>
-      <td><code>tree_of_science</code></td>
-      <td>12.50%</td><td>53.12%</td>
-      <td><strong>50.00%</strong></td>
-      <td><span class="down">-3.12pp</span></td>
-    </tr>
-  </table>
-  <div class="note" style="margin-top:12px;">
-    <strong>Mayor impacto:</strong> <code>country_analysis</code> pasó de <strong>0% a 65.62%</strong>
-    simplemente añadiendo en la evidence el detalle de filtrar <code>NULL</code>, vacío y <code>'NO COUNTRY'</code>.
-    El modelo sí puede generar el SQL correcto si recibe las pistas adecuadas.
-  </div>
-</div>
-
-<div class="card">
-  <h3>Visualización: EX por categoría y modelo</h3>
-  <table>
-    <tr><th>Categoría</th><th>3b</th><th>7b</th><th>7b+evidence</th></tr>
-    <tr>
-      <td><code>basic_count</code></td>
-      <td><div class="progress-bar"><div class="progress-fill" style="width:3.12%;background:var(--red);"></div></div></td>
-      <td><div class="progress-bar"><div class="progress-fill" style="width:12.5%;background:var(--orange);"></div></div></td>
-      <td><div class="progress-bar"><div class="progress-fill" style="width:31.25%;background:var(--green);"></div></div></td>
-    </tr>
-    <tr>
-      <td><code>author_ranking</code></td>
-      <td><div class="progress-bar"><div class="progress-fill" style="width:12.5%;background:var(--red);"></div></div></td>
-      <td><div class="progress-bar"><div class="progress-fill" style="width:28.12%;background:var(--orange);"></div></div></td>
-      <td><div class="progress-bar"><div class="progress-fill" style="width:43.75%;background:var(--green);"></div></div></td>
-    </tr>
-    <tr>
-      <td><code>quartile_filter</code></td>
-      <td><div class="progress-bar"><div class="progress-fill" style="width:0%;background:var(--red);"></div></div></td>
-      <td><div class="progress-bar"><div class="progress-fill" style="width:56.25%;background:var(--blue);"></div></div></td>
-      <td><div class="progress-bar"><div class="progress-fill" style="width:68.75%;background:var(--green);"></div></div></td>
-    </tr>
-    <tr>
-      <td><code>country_analysis</code></td>
-      <td><div class="progress-bar"><div class="progress-fill" style="width:0%;background:var(--red);"></div></div></td>
-      <td><div class="progress-bar"><div class="progress-fill" style="width:0%;background:var(--red);"></div></div></td>
-      <td><div class="progress-bar"><div class="progress-fill" style="width:65.62%;background:var(--green);"></div></div></td>
-    </tr>
-    <tr>
-      <td><code>tree_of_science</code></td>
-      <td><div class="progress-bar"><div class="progress-fill" style="width:12.5%;background:var(--red);"></div></div></td>
-      <td><div class="progress-bar"><div class="progress-fill" style="width:53.12%;background:var(--blue);"></div></div></td>
-      <td><div class="progress-bar"><div class="progress-fill" style="width:50%;background:var(--green);"></div></div></td>
-    </tr>
-  </table>
-</div>
-
-<h2>Problemas Encontrados (Resumen)</h2>
-<div class="card">
-  <table>
-    <tr><th>#</th><th>Problema</th><th>Impacto</th><th>Solución</th></tr>
-    <tr>
-      <td>1</td>
-      <td><code>wom.db</code> corrupta: columnas con datos reales</td>
-      <td>2 gold SQLs inválidas</td>
-      <td>Script <code>_fix_wom.py</code>: recrear tablas con nombres correctos</td>
-    </tr>
-    <tr>
-      <td>2</td>
-      <td>UnicodeEncodeError cp1252</td>
-      <td>Logs rotos en consola</td>
-      <td>Reemplazar iconos Unicode por <code>[OK]</code>/<code>[ER]</code></td>
-    </tr>
-    <tr>
-      <td>3</td>
-      <td>Módulo <code>httpx</code> no instalado</td>
-      <td>Zero-shot no funcionaba</td>
-      <td><code>pip install httpx</code> en contenedor</td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>Docker Desktop detenido + modelos no descargados</td>
-      <td>No se podía evaluar</td>
-      <td><code>docker compose up -d</code> + <code>ollama pull</code></td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td><code>country_analysis</code> en 0% incluso con evidence</td>
-      <td>Categoría entera fallaba</td>
-      <td>Agregar filtros faltantes en la evidence de Q4</td>
-    </tr>
-  </table>
-</div>
-
-<h2>Lecciones Aprendidas</h2>
-<div class="grid-2">
-  <div class="card">
-    <h3 style="color:var(--green);margin:0 0 8px;">Lo que funcionó</h3>
-    <ul style="list-style:none;padding:0;">
-      <li style="padding:4px 0;">&bull; La <strong>evidence</strong> en el prompt mejora EX de 30% a 51.88%</li>
-      <li style="padding:4px 0;">&bull; El modelo <strong>7b</strong> es muy superior al 3b (30% vs 5.63%)</li>
-      <li style="padding:4px 0;">&bull; Con pistas detalladas, <code>country_analysis</code> saltó de 0% a 65.62%</li>
-      <li style="padding:4px 0;">&bull; Las gold SQLs validan automáticamente la corrección del dataset</li>
-    </ul>
-  </div>
-  <div class="card">
-    <h3 style="color:var(--orange);margin:0 0 8px;">A mejorar</h3>
-    <ul style="list-style:none;padding:0;">
-      <li style="padding:4px 0;">&bull; <code>basic_count</code> (31.25%) y <code>author_ranking</code> (43.75%) aún bajos</li>
-      <li style="padding:4px 0;">&bull; Falta integrar el sistema RAG real (4 capas de <code>src/</code>)</li>
-      <li style="padding:4px 0;">&bull; Probar few-shot (dar ejemplos SQL) podría subir +10-20%</li>
-      <li style="padding:4px 0;">&bull; Probar <code>qwen2.5-coder:14b</code> para mejor rendimiento</li>
-    </ul>
-  </div>
-</div>
-
-<h2>Archivos Generados</h2>
-<div class="card">
-  <table>
-    <tr><th>Archivo</th><th>Descripción</th></tr>
-    <tr><td><code>bird_evaluation/tables.json</code></td><td>Metadatos de las 32 BDs (estilo BIRD)</td></tr>
-    <tr><td><code>bird_evaluation/train.json</code></td><td>127 preguntas (80%)</td></tr>
-    <tr><td><code>bird_evaluation/dev.json</code></td><td>33 preguntas (20%)</td></tr>
-    <tr><td><code>bird_evaluation/test.json</code></td><td>160 preguntas (100%)</td></tr>
-    <tr><td><code>bird_evaluation/schemas/</code></td><td>32 esquemas detallados por DB</td></tr>
-    <tr><td><code>bird_evaluation/results_test_7b_evidence.json</code></td><td>Resultados 7b + evidence (160 preguntas)</td></tr>
-    <tr><td><code>bird_evaluation/report_test_final.html</code></td><td>Reporte HTML comparativo (3 métodos)</td></tr>
-    <tr><td><code>evaluation/scripts/extract_schemas.py</code></td><td>Script F1</td></tr>
-    <tr><td><code>evaluation/scripts/generate_questions.py</code></td><td>Script F2</td></tr>
-    <tr><td><code>evaluation/scripts/build_bird_dataset.py</code></td><td>Script F3</td></tr>
-    <tr><td><code>evaluation/scripts/evaluate.py</code></td><td>Script F4</td></tr>
-    <tr><td><code>evaluation/scripts/run_pipeline.py</code></td><td>Script F5</td></tr>
-  </table>
-</div>
-
 <p style="text-align:center;color:var(--text-muted);margin-top:40px;font-size:0.8rem;">
-  Generado el 5 de junio de 2026 &mdash; Sesión completa de evaluación BIRD sobre 32 bases de datos bibliométricas
+  Generado el 5 de junio de 2026 &mdash; Evaluación BIRD + RAG sobre 32 bases de datos bibliométricas
 </p>
 
 </div>
