@@ -1,0 +1,1055 @@
+{
+  "db_name": "mosquito",
+  "db_path": "db\\sqlite\\mosquito.db",
+  "db_size_bytes": 20013056,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 23122,
+      "sample_rows": [
+        {
+          "sr": "JIMÉNEZ P, 2012",
+          "authorid": "CONN_JE_JAN_E_CONN_0000-0002-5301-7020",
+          "affiliation": "NEW YORK STATE DEPARTMENT OF HEALTH, US",
+          "country": "UNITED STATES OF AMERICA"
+        },
+        {
+          "sr": "BROCHERO H, 2015",
+          "authorid": "CONN_JE_JAN_E_CONN_0000-0002-5301-7020",
+          "affiliation": "STATE UNIVERSITY OF NEW YORK, US",
+          "country": "UNITED STATES OF AMERICA"
+        },
+        {
+          "sr": "GUTIÉRREZ L, 2008, ACTA TROP",
+          "authorid": "CONN_JE_JAN_E_CONN_0000-0002-5301-7020",
+          "affiliation": "NEW YORK STATE DEPARTMENT OF HEALTH, US",
+          "country": "UNITED STATES OF AMERICA"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3733,
+      "sample_rows": [
+        {
+          "sr": "ATENCIA-PINEDA MC, 2025, PARASITE VECTOR",
+          "title": "SUSCEPTIBILITY TO ORGANOPHOSPHATE INSECTICIDES IN AEDES AEGYPTI (DIPTERA: CULICIDAE) FROM NORTHERN COLOMBIA AND ASSOCIATED RESISTANCE MECHANISMS",
+          "abstract": "BACKGROUND: AEDES AEGYPTI IS THE PRIMARY VECTOR OF DENGUE, CHIKUNGUNYA, AND ZIKA VIRUSES IN COLOMBIA. VARIOUS INSECTICIDES, INCLUDING PYRETHROID, ORGANOPHOSPHATE, AND CARBAMATE INSECTICIDES; GROWTH REGULATORS; AND BIOLOGICAL INSECTICIDES, SUCH AS BACILLUS THURINGIENSIS VAR. ISRAELENSIS, HAVE BEEN USED TO CONTROL AE. AEGYPTI POPULATIONS. HOWEVER, ORGANOPHOSPHATES SUCH AS MALATHION, PIRIMIPHOS-METHYL, AND TEMEPHOS HAVE BEEN USED OVER THE LAST DECADE OWING TO THE HIGH RESISTANCE TO PYRETHROIDS. METHODS: THIS STUDY ASSESSED THE SUSCEPTIBILITY TO ORGANOPHOSPHATES IN 14 AE. AEGYPTI POPULATIONS FROM THE CÓRDOBA DEPARTMENT IN NORTHERN COLOMBIA. MOREOVER, POSSIBLE RESISTANCE MECHANISMS WERE INVESTIGATED BY DETERMINING THE ACTIVITY LEVELS OF Α-ESTERASES, Β-ESTERASES, MIXED FUNCTION OXIDASES (MFOS), GLUTATHIONE S-TRANSFERASES (GSTS), AND INSENSITIVE ACETYLCHOLINESTERASE (IACHE). ADDITIONALLY, THE ACE-1 GENE WAS SEQUENCED TO IDENTIFY MUTATIONS AT THE TARGET SITE OF ACTION. RESULTS: THE POPULATIONS WERE SUSCEPTIBLE TO TEMEPHOS AND MALATHION BUT RESISTANT TO FENITROTHION, AND IN THREE OF THEM, TO PIRIMIPHOS-METHYL. ALTERATIONS IN THE ENZYME ACTIVITY LEVELS OF Α-ESTERASES AND Β-ESTERASES, GST, AND IACHE WERE OBSERVED AMONG THE POPULATIONS, WITH HIGH ENZYME ACTIVITY LEVELS OF Α AND Β ESTERASES ASSOCIATED WITH RESISTANCE TO FENITROTHION. NO MUTATIONS WERE IDENTIFIED IN THE ACE-1 GENE. CONCLUSIONS: THESE FINDINGS ARE HIGHLY RELEVANT FOR VECTOR CONTROL PROGRAMS IN THE REGION, AS THEY ALLOW FOR ADJUSTMENTS IN RESISTANCE MANAGEMENT STRATEGIES AND IMPROVE THE EFFECTIVENESS OF INTERVENTIONS AGAINST THESE ARBOVIRUSES. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "M.C., ATENCIA-PINEDA, MARIA CLAUDIA; J., GARCÍA-LEAL, JAVIER; D., DIAZ-ORTIZ, DIANA; P.X., PAREJA-LOAIZA, PAULA X.; L.A., PACHECO-LUGO, LISANDRO ALFONSO; R., HOYOS LÓPEZ, RICHARD; A., CALDERÓN-RANGEL, ALFONSO; P.J., FRAGOSO-CASTILLA, PEDRO J.; S.M., GUTIERREZ-RODRIGUEZ, SELENE M.; A.E., FLORES, ADRIANA E.",
+          "author_full_names": "ATENCIA-PINEDA, MARIA CLAUDIA (57204427858); GARCÍA-LEAL, JAVIER (58133077000); DIAZ-ORTIZ, DIANA (59297691500); PAREJA-LOAIZA, PAULA X. (57205469957); PACHECO-LUGO, LISANDRO ALFONSO (54994083700); HOYOS LÓPEZ, RICHARD (56104786200); CALDERÓN-RANGEL, ALFONSO (35212937500); FRAGOSO-CASTILLA, PEDRO J. (57201664957); GUTIERREZ-RODRIGUEZ, SELENE M. (57195975398); FLORES, ADRIANA E. (7201722226)",
+          "authors_id": "57204427858; 58133077000; 59297691500; 57205469957; 54994083700; 56104786200; 35212937500; 57201664957; 57195975398; 7201722226",
+          "authors_with_affiliations": "ATENCIA-PINEDA, MARIA CLAUDIA, FACULTY OF VETERINARY MEDICINE, UNIVERSIDAD DE CÓRDOBA, MONTERIA, SPAIN, UNIVERSIDAD DE CÓRDOBA, MONTERIA, SPAIN; GARCÍA-LEAL, JAVIER, FACULTAD DE CIENCIAS BÁSICAS Y BIOMÉDICAS, UNIVERSIDAD SIMÓN BOLÍVAR, CARACAS, VENEZUELA; DIAZ-ORTIZ, DIANA, FACULTAD DE CIENCIAS BÁSICAS Y BIOMÉDICAS, UNIVERSIDAD SIMÓN BOLÍVAR, CARACAS, VENEZUELA; PAREJA-LOAIZA, PAULA X., FACULTY OF HEALTH SCIENCES, UNIVERSIDAD SIMÓN BOLÍVAR, CARACAS, VENEZUELA; PACHECO-LUGO, LISANDRO ALFONSO, FACULTAD DE CIENCIAS BÁSICAS Y BIOMÉDICAS, UNIVERSIDAD SIMÓN BOLÍVAR, CARACAS, VENEZUELA; HOYOS LÓPEZ, RICHARD, UNIVERSIDAD DE CÓRDOBA, MONTERIA, SPAIN; CALDERÓN-RANGEL, ALFONSO, UNIVERSIDAD DE CÓRDOBA, MONTERIA, SPAIN; FRAGOSO-CASTILLA, PEDRO J., UNIVERSIDAD POPULAR DEL CESAR, VALLEDUPAR, COLOMBIA; GUTIERREZ-RODRIGUEZ, SELENE M., SCHOOL OF BIOLOGICAL SCIENCES, UNIVERSIDAD AUTÓNOMA DE NUEVO LEÓN, SAN NICOLAS DE LOS GARZA, MEXICO; FLORES, ADRIANA E., SCHOOL OF BIOLOGICAL SCIENCES, UNIVERSIDAD AUTÓNOMA DE NUEVO LEÓN, SAN NICOLAS DE LOS GARZA, MEXICO",
+          "affiliations": "UNIVERSIDAD DE CÓRDOBA, MONTERIA, SPAIN; UNIVERSIDAD SIMÓN BOLÍVAR, CARACAS, VENEZUELA; UNIVERSIDAD SIMÓN BOLÍVAR, CARACAS, VENEZUELA; UNIVERSIDAD DE CÓRDOBA, MONTERIA, SPAIN; UNIVERSIDAD POPULAR DEL CESAR, VALLEDUPAR, COLOMBIA; UNIVERSIDAD AUTÓNOMA DE NUEVO LEÓN, SAN NICOLAS DE LOS GARZA, MEXICO",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "PARASITES AND VECTORS",
+          "source_title": "PARASITE VECTOR",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "7",
+          "doi": "10.1186/S13071-024-06624-8",
+          "issn": "17563305",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "BIOMED CENTRAL LTD",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS; GREEN ACCEPTED OPEN ACCESS; GREEN OPEN ACCESS",
+          "cited_by": 2,
+          "references": "RUIZ-LOPEZ, J. FREDDY, PRESENCE OF AEDES (STEGOMYIA) AEGYPTI (LINNAEUS, 1762) AND ITS NATURAL INFECTION WITH DENGUE VIRUS AT UNRECORDED HEIGHTS IN COLOMBIA, BIOMEDICA, 36, 2, PP. 303-308, (2016); INSTITUTO NACIONAL DE SALUD EPIDEMIOLOGICAL BULLETINWEEK, (2024); EPIDEMIOLOGICAL BULLETINWEEK 52 OF 2021, (2024); 2022; NATIONAL NETWORK OF SURVEILLANCE OF INSECTICIDE RESISTANCE SIVIGILA, (2025); ZAIM, MORTEZA, ALTERNATIVE INSECTICIDES: AN URGENT NEED, TRENDS IN PARASITOLOGY, 18, 4, PP. 161-163, (2002); BISSET LAZCANO, JUAN ANDRÉS, CORRECT USE OF INSECTICIDES: MANAGEMENT OF RESISTANCE, REVISTA CUBANA DE MEDICINA TROPICAL, 54, 3, PP. 202-219, (2002); SANTACOLOMA, LILIANA V., SUSCEPTIBILITY OF NATURAL POPULATIONS OF DENGUE VECTOR TO INSECTICIDES IN COLOMBIA, BIOMEDICA, 32, 3, PP. 333-343, (2012); REV CIENC BIOMED, (2013); AGUIRRE-OBANDO, OSCAR ALEXANDER, INSECTICIDE RESISTANCE AND GENETIC VARIABILITY IN NATURAL POPULATIONS OF AEDES (STEGOMYIA) AEGYPTI (DIPTERA: CULICIDAE) FROM COLOMBIA, ZOOLOGIA, 32, 1, PP. 14-22, (2015)",
+          "author_keywords": "AEDES AEGYPTI; CÓRDOBA; METABOLIC RESISTANCE; ORGANOPHOSPHATES; SUSCEPTIBILITY SCREENING; ACETYLCHOLINESTERASE; CRISPR ASSOCIATED ENDONUCLEASE CAS9; ESTERASE; FENITROTHION; GLUTATHIONE; MALATHION; MIXED FUNCTION OXIDASE; GLUTATHIONE TRANSFERASE; TEMEFOS; ACETYLCHOLINESTERASE; ESTERASES; GLUTATHIONE TRANSFERASE; INSECT PROTEINS; INSECTICIDES; ORGANOPHOSPHATES; TEMEFOS; ACETYLCHOLINESTERASE; CARBAMATE INSECTICIDE; ESTERASE; FENITROTHION; GLUTATHIONE; INSECTICIDE; MALATHION; MIXED FUNCTION OXIDASE; ORGANOPHOSPHATE; PYRETHROID; GLUTATHIONE TRANSFERASE; INSECT PROTEIN; TEMEFOS; AEDES AEGYPTI; ANIMAL EXPERIMENT; ARTICLE; BACILLUS THURINGIENSIS; BIOASSAY; CHIKUNGUNYA; CONTROLLED STUDY; DENGUE; DIAGNOSTIC TEST ACCURACY STUDY; DIPTERA; DNA EXTRACTION; DNA SEQUENCE; ENZYME ACTIVITY; ENZYME LINKED IMMUNOSORBENT ASSAY; FEMALE; LARVA; MORTALITY; MOSQUITO; NONHUMAN; POLYMERASE CHAIN REACTION; ZIKA VIRUS; AEDES; ANIMAL; COLOMBIA; DRUG EFFECT; GENETICS; INSECTICIDE RESISTANCE; METABOLISM; MOSQUITO VECTOR; ACETYLCHOLINESTERASE; ANIMALS; ESTERASES; GLUTATHIONE TRANSFERASE; INSECT PROTEINS; INSECTICIDE RESISTANCE; INSECTICIDES; MOSQUITO VECTORS; ORGANOPHOSPHATES; TEMEFOS",
+          "index_keywords": "ACETYLCHOLINESTERASE; CARBAMATE INSECTICIDE; ESTERASE; FENITROTHION; GLUTATHIONE; INSECTICIDE; MALATHION; MIXED FUNCTION OXIDASE; ORGANOPHOSPHATE; PYRETHROID; GLUTATHIONE TRANSFERASE; INSECT PROTEIN; TEMEFOS; AEDES AEGYPTI; ANIMAL EXPERIMENT; ARTICLE; BACILLUS THURINGIENSIS; BIOASSAY; CHIKUNGUNYA; CONTROLLED STUDY; DENGUE; DIAGNOSTIC TEST ACCURACY STUDY; DIPTERA; DNA EXTRACTION; DNA SEQUENCE; ENZYME ACTIVITY; ENZYME LINKED IMMUNOSORBENT ASSAY; FEMALE; LARVA; MORTALITY; MOSQUITO; NONHUMAN; POLYMERASE CHAIN REACTION; ZIKA VIRUS; AEDES; ANIMAL; COLOMBIA; DRUG EFFECT; GENETICS; INSECTICIDE RESISTANCE; METABOLISM; MOSQUITO VECTOR; ACETYLCHOLINESTERASE; ANIMALS; ESTERASES; GLUTATHIONE TRANSFERASE; INSECT PROTEINS; INSECTICIDE RESISTANCE; INSECTICIDES; MOSQUITO VECTORS; ORGANOPHOSPHATES; TEMEFOS",
+          "chemicals_cas": "ACETYLCHOLINESTERASE, 9000-81-1; CRISPR ASSOCIATED ENDONUCLEASE CAS9; ESTERASE, 9013-79-0; FENITROTHION, 122-14-5; GLUTATHIONE, 70-18-8; MALATHION, 121-75-5; MIXED FUNCTION OXIDASE, 9040-60-2; GLUTATHIONE TRANSFERASE, 50812-37-8; TEMEFOS, 3383-96-8; ACETYLCHOLINESTERASE; ESTERASES; GLUTATHIONE TRANSFERASE; INSECT PROTEINS; INSECTICIDES; ORGANOPHOSPHATES; TEMEFOS",
+          "molecular_sequence_numbers": null,
+          "funding_texts": "FUNDING TEXT 1: WE THANK THE FIELD TECHNICIANS DUVAN BELLOZO AND HAROLD URANGO, THE LABORATORY SUPPORT PROFESSIONAL RAFAEL BOLA\\U00F1OS, AND THE STAFF OF THE HEALTH SECRETARIATS OF THE MUNICIPALITIES OF CERET\\U00E9, AYAPEL, LOS C\\U00F3RDOBAS, SAHAGUN, LORICA, MONTEL\\U00EDBANO, PLANETA RICA, PUEBLO NUEVO, VALENCIA, TIERRALTA, SAN BERNARDO DEL VIENTO, SAN ANDRES DE SOTAVENTO, PUERTO LIBERTADOR, AND MONTERIA FOR THEIR SUPPORT DURING THE ENTOMOLOGICAL MATERIAL COLLECTION ACTIVITIES. WE ALSO THANK LILIAM JARAMILLO, DANNA GALINDO, LORENA MOLINA, AND MARIA CAROLINA VERTEL, BIOLOGY PROGRAM STUDENTS AT THE UNIVERSIDAD DE C\\U00F3RDOBA, FOR THEIR HELP IN FIELD AND INSECTARY WORK.; FUNDING TEXT 2: THIS STUDY WAS FUNDED BY EL MINISTERIO DE CIENCIA TECNOLOG\\U00EDA E INNOVACI\\U00F3N DE COLOMBIA, PROJECT CODE 125389684750.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 39810253,
+          "eid": "2-S2.0-85215758868",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85215758868&DOI=10.1186%2FS13071-024-06624-8&PARTNERID=40&MD5=2D37032D0C1A3C06E5953D2678F77F6D",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "MUÑOZ-LAITON P, 2025, ACTA TROP",
+          "title": "METATRANSCRIPTOMIC PROFILING OF THE BACTERIAL AND FUNGAL MICROBIOTA OF FIELD-COLLECTED ANOPHELES DARLINGI FROM COLOMBIA: COMMUNITY COMPOSITION AND FUNCTIONAL INSIGHTS",
+          "abstract": "MOSQUITOES HARBOR DIVERSE MICROORGANISMS THAT CAN INFLUENCE HOST BIOLOGY. WHILE MICROBIOTA RESEARCH IN ANOPHELES HAS PRIMARILY FOCUSED ON THE METABARCODING APPROACH, KNOWLEDGE REGARDING THE TRANSCRIPTIONALLY ACTIVE MICROBIOTA AND ITS FUNCTIONAL ROLES IN THE HOST REMAINS LIMITED. THIS STUDY AIMED TO CHARACTERIZE THE TRANSCRIPTIONALLY ACTIVE BACTERIAL AND FUNGAL MICROBIOTA IN FIELD-COLLECTED ANOPHELES DARLINGI, A PRIMARY MALARIA VECTOR IN THE NEOTROPICS, AND IN ADDITION, TO EXPLORE ITS FUNCTIONAL PROFILE. MOSQUITOES WERE COLLECTED IN MALARIA-ENDEMIC REGIONS OF COLOMBIA. TOTAL RNA WAS EXTRACTED FROM POOLED SPECIMENS TO PREPARE CDNA LIBRARIES AND SEQUENCED BY ILLUMINA NOVASEQ 6000. RESULTS ON MICROBIOTA COMPOSITION SHOWED PREDOMINANCE OF BACTERIAL (65 %) OVER FUNGAL READS (35 %). THE MOST ABUNDANT BACTERIAL FAMILIES INCLUDED ENTEROBACTERIACEAE, PSEUDOMONADACEAE, ACETOBACTERACEAE AND MORAXELLACEAE; THE DOMINANT GENERA WERE HALOPSEUDOMONAS, ACINETOBACTER, KLEBSIELLA, ESCHERICHIA AND ASAIA. IN THE FUNGAL MICROBIOTA COMPOSITION PREDOMINATED ASPERGILLACEAE AND HYPOXYLACEAE, PRIMARILY REPRESENTED BY ASPERGILLUS AND HYPOXYLON. FUNCTIONAL ANALYSIS SHOWED TRANSCRIPTS ENCODING AN MFS FAMILY TRANSPORTER - AN ARABINOSE EFFLUX PERMEASE, AN ABC-TYPE BRANCHED-CHAIN AMINO ACID TRANSPORT SYSTEM, DIAMINOPIMELATE DECARBOXYLASE AND O-SUCCINYLBENZOIC ACID-COA LIGASE (MENE). THESE TRANSCRIPTS WERE ASSOCIATED WITH FUNCTIONAL CATEGORIES RELATED TO CARBOHYDRATE TRANSPORT AND METABOLISM, AS WELL AS THE TRANSPORT AND BIOSYNTHESIS OF ESSENTIAL AMINO ACIDS AND VITAMINS. THESE FINDINGS OFFER VALUABLE INSIGHTS INTO THE MICROBIOTA-MOSQUITO DYNAMIC AND ESTABLISH A FOUNDATION FOR FURTHER RESEARCH INTO THE ROLE OF MICROBIOTA IN MOSQUITO BIOLOGY. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "P., MUÑOZ-LAITON, PAOLA; J.C., HERNANDEZ-VALENCIA, JUAN C.; J.P., ISAZA-AGUDELO, JUAN PABLO; M.M., CORREA, MARGARITA MARÍA",
+          "author_full_names": "MUÑOZ-LAITON, PAOLA (58288883700); HERNANDEZ-VALENCIA, JUAN C. (57207953082); ISAZA-AGUDELO, JUAN PABLO (56618603600); CORREA, MARGARITA MARÍA (7101665803)",
+          "authors_id": "58288883700; 57207953082; 56618603600; 7101665803",
+          "authors_with_affiliations": "MUÑOZ-LAITON, PAOLA, GRUPO DE MICROBIOLOGÍA MOLECULAR, UNIVERSIDAD DE ANTIOQUIA, MEDELLIN, COLOMBIA; HERNANDEZ-VALENCIA, JUAN C., GRUPO DE MICROBIOLOGÍA MOLECULAR, UNIVERSIDAD DE ANTIOQUIA, MEDELLIN, COLOMBIA; ISAZA-AGUDELO, JUAN PABLO, GRUPO BIOLOGÍA DE SISTEMAS, UNIVERSIDAD PONTIFICIA BOLIVARIANA, MEDELLIN, COLOMBIA; CORREA, MARGARITA MARÍA, GRUPO DE MICROBIOLOGÍA MOLECULAR, UNIVERSIDAD DE ANTIOQUIA, MEDELLIN, COLOMBIA",
+          "affiliations": "UNIVERSIDAD DE ANTIOQUIA, MEDELLIN, COLOMBIA; UNIVERSIDAD PONTIFICIA BOLIVARIANA, MEDELLIN, COLOMBIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "ACTA TROPICA",
+          "source_title": "ACTA TROP",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "107795",
+          "doi": "10.1016/J.ACTATROPICA.2025.107795",
+          "issn": "0001706X; 18736254",
+          "isbn": null,
+          "coden": "ACTRA",
+          "source": "SCOPUS",
+          "publisher": "ELSEVIER B.V.",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "AGUIAR-PULIDO, VANESSA, METAGENOMICS, METATRANSCRIPTOMICS, AND METABOLOMICS APPROACHES FOR MICROBIOME ANALYSIS, EVOLUTIONARY BIOINFORMATICS, 12, PP. 5-16, (2016); AIRS, PAUL M., IMPACT OF SUGAR COMPOSITION ON MEAL DISTRIBUTION, LONGEVITY, AND INSECTICIDE TOXICITY IN AEDES AEGYPTI, ACTA TROPICA, 191, PP. 221-227, (2019); ALONSO, DIEGO PERES, GENOME REDUCTION IN THE MOSQUITO SYMBIONT ASAIA, GENOME BIOLOGY AND EVOLUTION, 11, 1, PP. 1-10, (2019); ALTSCHUL, STEPHEN F., BASIC LOCAL ALIGNMENT SEARCH TOOL, JOURNAL OF MOLECULAR BIOLOGY, 215, 3, PP. 403-410, (1990); FASTQC A QUALITY CONTROL TOOL FOR HIGH THROUGHPUT SEQUENCE DATA, (2010); BASCUÑÁN, PRISCILA, FACTORS SHAPING THE GUT BACTERIAL COMMUNITY ASSEMBLY IN TWO MAIN COLOMBIAN MALARIA VECTORS, MICROBIOME, 6, 1, (2018); BASHIARDES, STAVROS, USE OF METATRANSCRIPTOMICS IN MICROBIOME RESEARCH, BIOINFORMATICS AND BIOLOGY INSIGHTS, 10, PP. 19-25, (2016); BASSÉNE, HUBERT, ROLE OF PLANTS IN THE TRANSMISSION OF ASAIA SP., WHICH POTENTIALLY INHIBIT THE PLASMODIUM SPOROGENIC CYCLE IN ANOPHELES MOSQUITOES, SCIENTIFIC REPORTS, 10, 1, (2020); J PARASITOL VECTOR BIOL, (2025); BENNETT, ALBERT F., MICROBIAL EXPERIMENTAL EVOLUTION, AMERICAN JOURNAL OF PHYSIOLOGY - REGULATORY INTEGRATIVE AND COMPARATIVE PHYSIOLOGY, 297, 1, PP. R17-R25, (2009)",
+          "author_keywords": "ANOPHELES DARLINGI; COLOMBIA; METATRANSCRIPTOME; MICROBIOME; MOSQUITO MICROBIOTA; CARBOXYLYASE; ABC TRANSPORTER; CARBOXYLYASE; COENZYME A LIGASE; COMPLEMENTARY DNA; PROTEIN DIAMINOPIMELATE DECARBOXYLASE; PROTEIN MFS FAMILY TRANSPORTER; PROTEIN O SUCCINYLBENZOIC ACID COA LIGASE; UNCLASSIFIED DRUG; AMINO ACID; BACTERIUM; COMMUNITY COMPOSITION; DNA; FUNGUS; HOST; MALARIA; MOSQUITO; ACETOBACTERACEAE; ACINETOBACTER; AMINO ACID SYNTHESIS; ANOPHELES DARLINGI; ARTICLE; ASAIA; ASPERGILLUS; BACTERIAL FLORA; CARBOHYDRATE METABOLISM; CARBOHYDRATE TRANSPORT; COLOMBIA; ENDEMIC DISEASE; ENTEROBACTERIACEAE; ESCHERICHIA; FEMALE; FUNGAL MICROBIOTA; HALOPSEUDOMONAS; HYPOXYLON; KLEBSIELLA; MALE; METATRANSCRIPTOMICS; MICROFLORA; MORAXELLACEAE; NEOTROPICS; NONHUMAN; NUCLEOTIDE SEQUENCE; PSEUDOMONADACEAE; RNA EXTRACTION; SPECIES COMPOSITION; VITAMIN METABOLISM",
+          "index_keywords": "ABC TRANSPORTER; CARBOXYLYASE; COENZYME A LIGASE; COMPLEMENTARY DNA; PROTEIN DIAMINOPIMELATE DECARBOXYLASE; PROTEIN MFS FAMILY TRANSPORTER; PROTEIN O SUCCINYLBENZOIC ACID COA LIGASE; UNCLASSIFIED DRUG; AMINO ACID; BACTERIUM; COMMUNITY COMPOSITION; DNA; FUNGUS; HOST; MALARIA; MOSQUITO; ACETOBACTERACEAE; ACINETOBACTER; AMINO ACID SYNTHESIS; ANOPHELES DARLINGI; ARTICLE; ASAIA; ASPERGILLUS; BACTERIAL FLORA; CARBOHYDRATE METABOLISM; CARBOHYDRATE TRANSPORT; COLOMBIA; ENDEMIC DISEASE; ENTEROBACTERIACEAE; ESCHERICHIA; FEMALE; FUNGAL MICROBIOTA; HALOPSEUDOMONAS; HYPOXYLON; KLEBSIELLA; MALE; METATRANSCRIPTOMICS; MICROFLORA; MORAXELLACEAE; NEOTROPICS; NONHUMAN; NUCLEOTIDE SEQUENCE; PSEUDOMONADACEAE; RNA EXTRACTION; SPECIES COMPOSITION; VITAMIN METABOLISM",
+          "chemicals_cas": "CARBOXYLYASE, 9027-22-9",
+          "molecular_sequence_numbers": "GENBANK: PV741161, PV741162",
+          "funding_texts": "THIS WORK RECEIVED SUPPORT FROM ESCUELA DE MICROBIOLOG\\U00EDA, UNIVERSIDAD DE ANTIOQUIA , PROJECT CODE 2023\\U2013 66350 . ALSO, P.M.L WAS AWARDED A MINCIENCIAS COLOMBIA SGR SCHOLARSHIP THROUGH THE ALIANZA UNAL\\U2013UDEA CALL FOR APPLICATIONS FOR MASTER\\U2019S STUDIES (CONVOCATORIA 7, DEPARTAMENTO CHOC\\U00F3). THE FUNDERS HAD NO ROLE IN STUDY DESIGN, DATA COLLECTION, ANALYSIS AND INTERPRETATION OF DATA OR PREPARATION OF THE MANUSCRIPT.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105013759856",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105013759856&DOI=10.1016%2FJ.ACTATROPICA.2025.107795&PARTNERID=40&MD5=B068EF8141CCC071C3FA388E610E7F5D",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "NAN, 2025, EMERG INFECT DIS",
+          "title": "AEDES AEGYPTI MOSQUITO DETECTION AT BUS STATIONS, BOGOTA, COLOMBIA, 2023-2024",
+          "abstract": "WE MONITORED MOSQUITOES IN 3 BUS STATIONS IN BOGOTA, COLOMBIA, LOCATED AT 2,625 M ABOVE SEA LEVEL. DURING DECEMBER 2023-JANUARY 2024, WE COLLECTED 27 LARVAE AND 1 ADULT FEMALE AEDES AEGYPTI MOSQUITOES AT 1 STATION. DETECTION OF AE. AEGYPTI MOSQUITOES IN BOGOTA IS A CALL TO CONTINUE MONITORING MOSQUITOES AT STATIONS. THIS RECORD IS SOURCED FROM MEDLINE/PUBMED, A DATABASE OF THE U.S. NATIONAL LIBRARY OF MEDICINE",
+          "year": 2025,
+          "author": "NAN",
+          "author_full_names": "NAN",
+          "authors_id": "59926112600; 59926085000; 59926085100; 59926143200",
+          "authors_with_affiliations": "NULL, NULL, ; NULL, NULL, ; NULL, NULL, ; NULL, NULL, ",
+          "affiliations": "NAN",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "EMERGING INFECTIOUS DISEASES",
+          "source_title": "EMERG INFECT DIS",
+          "page_start": "1256",
+          "page_end": "1257",
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.3201/EID3106.241052",
+          "issn": "10806059; 10806040",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "NAN",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS; GREEN OPEN ACCESS",
+          "cited_by": 0,
+          "references": "NAN",
+          "author_keywords": "AEDES AEGYPTI; BOGOTA; COLOMBIA; SURVEILLANCE; VECTOR-BORNE INFECTIONS; AEDES; ANIMAL; COLOMBIA; EPIDEMIOLOGY; FEMALE; GROWTH, DEVELOPMENT AND AGING; LARVA; MOSQUITO VECTOR; ANIMALS; FEMALE; LARVA; MOSQUITO VECTORS",
+          "index_keywords": "AEDES; ANIMAL; COLOMBIA; EPIDEMIOLOGY; FEMALE; GROWTH, DEVELOPMENT AND AGING; LARVA; MOSQUITO VECTOR; ANIMALS; FEMALE; LARVA; MOSQUITO VECTORS",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 40439567,
+          "eid": "2-S2.0-105007123508",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105007123508&DOI=10.3201%2FEID3106.241052&PARTNERID=40&MD5=0C6CC976864BDE0644E002B392E02D86",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 23068,
+      "sample_rows": [
+        {
+          "sr": "JIMÉNEZ P, 2012",
+          "authorid": "CONN_JE_JAN_E_CONN_0000-0002-5301-7020",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "BROCHERO H, 2015",
+          "authorid": "CONN_JE_JAN_E_CONN_0000-0002-5301-7020",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "GUTIÉRREZ L, 2008, ACTA TROP",
+          "authorid": "CONN_JE_JAN_E_CONN_0000-0002-5301-7020",
+          "authororder": 6,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 14016,
+      "sample_rows": [
+        {
+          "authorid": "CONN_JE_JAN_E_CONN_0000-0002-5301-7020",
+          "authorname": "CONN J.E.",
+          "authorfullname": "JAN E. CONN",
+          "orcid": "0000-0002-5301-7020",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "CORREA_MM_MARGARITA_M_CORREA_0000-0003-2419-7269",
+          "authorname": "CORREA M.M.",
+          "authorfullname": "MARGARITA M. CORREA",
+          "orcid": "0000-0003-2419-7269",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "QUIÑONES_ML_MARTHA_L_QUIÑONES_0000-0002-3468-8048",
+          "authorname": "QUIÑONES M.L.",
+          "authorfullname": "MARTHA L. QUIÑONES",
+          "orcid": "0000-0002-3468-8048",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 6033,
+      "sample_rows": [
+        {
+          "sr": "ATENCIA-PINEDA MC, 2025, PARASITE VECTOR",
+          "sr_ref": "MAESTRE-S. R, 2009"
+        },
+        {
+          "sr": "ATENCIA-PINEDA MC, 2025, PARASITE VECTOR",
+          "sr_ref": "AGUIRRE-OBANDO O, 2015"
+        },
+        {
+          "sr": "ATENCIA-PINEDA MC, 2025, PARASITE VECTOR",
+          "sr_ref": "WEILL M, 2002"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 504,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "PUBMED"
+        },
+        {
+          "journal_id": 12091,
+          "source_title": "ATMOS CHEM PHYS",
+          "journal": "ATMOSPHERIC CHEMISTRY AND PHYSICS"
+        },
+        {
+          "journal_id": 12094,
+          "source_title": "J AM STAT ASSOC",
+          "journal": "JOURNAL OF THE AMERICAN STATISTICAL ASSOCIATION"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 5778,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "BARAJAS G J, 2013,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "LUCUMI-ARAGÓN D, 2011,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "MAESTRE-SERRANO RY, 2010,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 973,
+      "sample_rows": [
+        {
+          "sr": "HEBERT P, 2003",
+          "tos": "root",
+          "author": "HEBERT P.D.N.; RATNASINGHAM S.; WAARD J.R.D.",
+          "title": "BARCODING ANIMAL LIFE: CYTOCHROME <I>C</I> OXIDASE SUBUNIT 1 DIVERGENCES AMONG CLOSELY RELATED SPECIES",
+          "year": 2003,
+          "doi": "10.1098/RSBL.2003.0025",
+          "author_keywords": "DNA BARCODING"
+        },
+        {
+          "sr": "HEBERT P, 2003",
+          "tos": "root",
+          "author": "HEBERT P.D.N.; CYWINSKA A.; BALL S.L.; DEWAARD J.R.",
+          "title": "BIOLOGICAL IDENTIFICATIONS THROUGH DNA BARCODES",
+          "year": 2003,
+          "doi": "10.1098/RSPB.2002.2218",
+          "author_keywords": "DNA BARCODING; IDENTIFICATION; TAXONOMIC RANK"
+        },
+        {
+          "sr": "BROCHERO H, 2006",
+          "tos": "root",
+          "author": "BROCHERO H.; PAREJA P.X.; ORTIZ G.R.; OLANO V.A.",
+          "title": "SITIOS DE CRÍA Y ACTIVIDAD DE PICADURA DE ESPECIES DE ANOPHELES EN EL MUNICIPIO DE CIMITARRA, SANTANDER, COLOMBIA.",
+          "year": 2006,
+          "doi": "10.7705/BIOMEDICA.V26I2.1416",
+          "author_keywords": "SUBGENUS; BIONOMICS"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 3733
+}

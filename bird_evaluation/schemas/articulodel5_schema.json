@@ -1,0 +1,1106 @@
+{
+  "db_name": "articulodel5",
+  "db_path": "db\\sqlite\\articulodel5.db",
+  "db_size_bytes": 15175680,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 15900,
+      "sample_rows": [
+        {
+          "sr": "TURNER J, 2004, EUR MANAG J",
+          "authorid": "TURNER_JR_J_RODNEY_TURNER_0000-0002-4139-7548",
+          "affiliation": "ERASMUS UNIVERSITY ROTTERDAM, NL",
+          "country": "NETHERLANDS"
+        },
+        {
+          "sr": "MÜLLER R, 2006",
+          "authorid": "TURNER_JR_J_RODNEY_TURNER_0000-0002-4139-7548",
+          "affiliation": "ESI GROUP (FRANCE), FR",
+          "country": "FRANCE"
+        },
+        {
+          "sr": "MÜLLER R, 2009",
+          "authorid": "TURNER_JR_J_RODNEY_TURNER_0000-0002-4139-7548",
+          "affiliation": "NO AFFILIATION",
+          "country": "NO COUNTRY"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 4807,
+      "sample_rows": [
+        {
+          "sr": "1400",
+          "title": "DENSITY ESTIMATION FOR STATISTICS AND DATA ANALYSIS",
+          "abstract": null,
+          "year": 1400,
+          "author": null,
+          "author_full_names": null,
+          "authors_id": null,
+          "authors_with_affiliations": null,
+          "affiliations": null,
+          "document_type": null,
+          "publication_stage": null,
+          "journal": "SPRINGER EBOOKS",
+          "source_title": null,
+          "page_start": null,
+          "page_end": null,
+          "page_count": 1,
+          "article_number": null,
+          "doi": "10.1007/978-1-4899-3324-9",
+          "issn": null,
+          "isbn": null,
+          "coden": null,
+          "source": null,
+          "publisher": null,
+          "language": null,
+          "open_access_indicator": null,
+          "cited_by": 8388,
+          "references": null,
+          "author_keywords": null,
+          "index_keywords": null,
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": null,
+          "editors": null,
+          "sponsors": null,
+          "conference_name": null,
+          "conference_date": null,
+          "conference_location": null,
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": null,
+          "link": "HTTPS://OPENALEX.ORG/W4233014035",
+          "ismainarticle": "false"
+        },
+        {
+          "sr": "MASKELYNE N, 1761",
+          "title": "XXXVI. AN ACCOUNT OF THE OBSERVATIONS MADE ON THE TRANSIT OF VENUS, JUNE 6, 1761, IN THE ISLAND OF ST. HELENA: IN A LETTER TO THE RIGHT HONOURABLE GEORGE EARL OF MACCLESFIELD, PRESIDENT OF THE ROYAL SOCIETY, FROM THE REV. NEVIL MASKELYNE, M. A. AND F. R. S",
+          "abstract": "MY LORD, I AM SORRY I CANNOT HAVE THE HONOUR OF GRATIFYING YOUR LORDSHIP, AND THE ROYAL SOCIETY, WITH AN ACCOUNT OF A MORE COMPLETE OBSERVATION OF THE TRANSIT OF VENUS, THAN WHAT I HERE­-WITH TRANSMIT TO YOU.",
+          "year": 1761,
+          "author": "MASKELYNE N.; MASKELYNE N.",
+          "author_full_names": "NEVIL MASKELYNE; NEVIL MASKELYNE",
+          "authors_id": null,
+          "authors_with_affiliations": "MASKELYNE N., GOOGLE (UNITED STATES), US; MASKELYNE N., GOOGLE (UNITED STATES), US",
+          "affiliations": null,
+          "document_type": null,
+          "publication_stage": null,
+          "journal": "PHILOSOPHICAL TRANSACTIONS OF THE ROYAL SOCIETY OF LONDON",
+          "source_title": null,
+          "page_start": "196",
+          "page_end": "196",
+          "page_count": 1,
+          "article_number": null,
+          "doi": "10.1098/RSTL.1761.0037",
+          "issn": null,
+          "isbn": null,
+          "coden": null,
+          "source": null,
+          "publisher": null,
+          "language": null,
+          "open_access_indicator": null,
+          "cited_by": 1,
+          "references": null,
+          "author_keywords": "HONOUR; GEORGE (ROBOT)",
+          "index_keywords": null,
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": null,
+          "editors": null,
+          "sponsors": null,
+          "conference_name": null,
+          "conference_date": null,
+          "conference_location": null,
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": null,
+          "link": "HTTPS://OPENALEX.ORG/W4233717883",
+          "ismainarticle": "false"
+        },
+        {
+          "sr": "SHORT J, 1761",
+          "title": "C. THE OBSERVATIONS OF THE INTERNAL CONTACT OF VENUS WITH THE SUN'S LIMB, IN THE LATE TRANSIT, MADE IN DIFFERENT PLACES OF EUROPE, COMPARED WITH THE TIME OF THE SAME CONTACT OBSERVED AT THE CAPE OF GOOD HOPE, AND THE PARALLAX OF THE SUN FROM THENCE DETERMINED",
+          "abstract": "IN THE SUMMER OF THE YEAR 1760, THE ROYAL SOCIETY RESOLVED TO SEND SOME PROPER PERSONS TO PROPER PLACES OF THE GLOBE, IN ORDER TO OBSERVE THE TRANSIT OF VENUS, WHICH WAS TO HAP­PEN ON THE 6TH OF JUNE, 1761.",
+          "year": 1761,
+          "author": "SHORT J.F.",
+          "author_full_names": "JAMES F. SHORT",
+          "authors_id": null,
+          "authors_with_affiliations": "SHORT J., NO AFFILIATION",
+          "affiliations": null,
+          "document_type": null,
+          "publication_stage": null,
+          "journal": "PHILOSOPHICAL TRANSACTIONS OF THE ROYAL SOCIETY OF LONDON",
+          "source_title": null,
+          "page_start": "611",
+          "page_end": "611",
+          "page_count": 1,
+          "article_number": null,
+          "doi": "10.1098/RSTL.1761.0102",
+          "issn": null,
+          "isbn": null,
+          "coden": null,
+          "source": null,
+          "publisher": null,
+          "language": null,
+          "open_access_indicator": null,
+          "cited_by": 21,
+          "references": null,
+          "author_keywords": "GLOBE; TRANSIT TIME",
+          "index_keywords": null,
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": null,
+          "editors": null,
+          "sponsors": null,
+          "conference_name": null,
+          "conference_date": null,
+          "conference_location": null,
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": null,
+          "link": "HTTPS://OPENALEX.ORG/W4236175860",
+          "ismainarticle": "false"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 15868,
+      "sample_rows": [
+        {
+          "sr": "TURNER J, 2004, EUR MANAG J",
+          "authorid": "TURNER_JR_J_RODNEY_TURNER_0000-0002-4139-7548",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "MÜLLER R, 2006",
+          "authorid": "TURNER_JR_J_RODNEY_TURNER_0000-0002-4139-7548",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "MÜLLER R, 2009",
+          "authorid": "TURNER_JR_J_RODNEY_TURNER_0000-0002-4139-7548",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 12788,
+      "sample_rows": [
+        {
+          "authorid": "TURNER_JR_J_RODNEY_TURNER_0000-0002-4139-7548",
+          "authorname": "TURNER J.R.",
+          "authorfullname": "J. RODNEY TURNER",
+          "orcid": "0000-0002-4139-7548",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "KEIL_M_MARK_KEIL_0000-0001-9203-2277",
+          "authorname": "KEIL M.",
+          "authorfullname": "MARK KEIL",
+          "orcid": "0000-0001-9203-2277",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "MÜLLER_R_RALF_MÜLLER_0000-0001-5737-8117",
+          "authorname": "MÜLLER R.",
+          "authorfullname": "RALF MÜLLER",
+          "orcid": "0000-0001-5737-8117",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 5526,
+      "sample_rows": [
+        {
+          "sr": "CHATZIDAKI E, 2025, ",
+          "sr_ref": "MORENO A, 2012, J SYST SOFTW"
+        },
+        {
+          "sr": "CHATZIDAKI E, 2025, ",
+          "sr_ref": "CONRADI R, 1998, ACM COMPUT SURV"
+        },
+        {
+          "sr": "CHATZIDAKI E, 2025, ",
+          "sr_ref": "BENHART B, 2013, INT J CONSTR EDUC RES"
+        }
+      ]
+    },
+    "figure_1_data": {
+      "columns": [
+        {
+          "name": "py",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "scopus",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "wos",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 21,
+      "sample_rows": [
+        {
+          "py": 2025,
+          "scopus": 33,
+          "wos": 12,
+          "total": 37
+        },
+        {
+          "py": 2024,
+          "scopus": 28,
+          "wos": 8,
+          "total": 30
+        },
+        {
+          "py": 2023,
+          "scopus": 19,
+          "wos": 7,
+          "total": 22
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 739,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "APPLIED MECHANICS AND MATERIALS"
+        },
+        {
+          "journal_id": 2,
+          "source_title": null,
+          "journal": "BOLETIN TECNICO/TECHNICAL BULLETIN"
+        },
+        {
+          "journal_id": 3,
+          "source_title": null,
+          "journal": "COMPUTATIONAL INTELLIGENCE AND NEUROSCIENCE"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 4288,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "DAI W, 2014,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "LI Y, 2014,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "YAN L, 2014,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 623,
+      "sample_rows": [
+        {
+          "sr": "FORNELL C, 1981, J MARKETING RES",
+          "tos": "root",
+          "author": "FORNELL C.; LARCKER D.F.",
+          "title": "EVALUATING STRUCTURAL EQUATION MODELS WITH UNOBSERVABLE VARIABLES AND MEASUREMENT ERROR",
+          "year": 1981,
+          "doi": "10.1177/002224378101800104",
+          "author_keywords": "UNOBSERVABLE; EXPLANATORY POWER; ERRORS-IN-VARIABLES MODELS; LISREL; ASSERTION; SAMPLE (MATERIAL); GOODNESS OF FIT"
+        },
+        {
+          "sr": "FORNELL C, 1981, J MARKETING RES",
+          "tos": "root",
+          "author": "FORNELL C.; LARCKER D.F.",
+          "title": "EVALUATING STRUCTURAL EQUATION MODELS WITH UNOBSERVABLE VARIABLES AND MEASUREMENT ERROR",
+          "year": 1981,
+          "doi": "10.2307/3151312",
+          "author_keywords": "UNOBSERVABLE"
+        },
+        {
+          "sr": "BOTTER C, 1982",
+          "tos": "root",
+          "author": "BOTTER C.H.",
+          "title": "PROJECT MANAGEMENT: A SYSTEMS APPROACH TO PLANNING, SCHEDULING AND CONTROLLING",
+          "year": 1982,
+          "doi": "10.1016/0377-2217(82)90164-3",
+          "author_keywords": null
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [
+    "figure_1_data"
+  ],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 4807
+}

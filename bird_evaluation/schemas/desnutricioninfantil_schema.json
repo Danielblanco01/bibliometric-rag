@@ -1,0 +1,1055 @@
+{
+  "db_name": "desnutricioninfantil",
+  "db_path": "db\\sqlite\\desnutricioninfantil.db",
+  "db_size_bytes": 3694592,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3832,
+      "sample_rows": [
+        {
+          "sr": "JENSEN G, 2018, JPEN-PARENTER ENTER",
+          "authorid": "GONZÁLEZ_MC_MARÍA_CRISTINA_GONZÁLEZ_0000-0002-3901-8182",
+          "affiliation": "UNIVERSIDADE CATÓLICA DE PELOTAS, BR",
+          "country": "BRAZIL"
+        },
+        {
+          "sr": "SANTOS L, 2019, JPEN-PARENTER ENTER",
+          "authorid": "GONZÁLEZ_MC_MARÍA_CRISTINA_GONZÁLEZ_0000-0002-3901-8182",
+          "affiliation": "PENNINGTON BIOMEDICAL RESEARCH CENTER, US",
+          "country": "UNITED STATES OF AMERICA"
+        },
+        {
+          "sr": "GONZÁLEZ M, 2021, AM J CLIN NUTR",
+          "authorid": "GONZÁLEZ_MC_MARÍA_CRISTINA_GONZÁLEZ_0000-0002-3901-8182",
+          "affiliation": "UNIVERSIDADE CATÓLICA DE PELOTAS, BR",
+          "country": "BRAZIL"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 599,
+      "sample_rows": [
+        {
+          "sr": "NAN, 2025, REV ESP SALUD PUBLIC",
+          "title": "NUTRITIONAL SITUATION AND FOOD INSECURITY IN THE RURALITY OF THE EASTERN COLOMBIAN REGION; SITUACIÓN NUTRICIONAL E INSEGURIDAD ALIMENTARIA EN LA RURALIDAD DE LA REGIÓN ORIENTAL COLOMBIANA",
+          "abstract": "OBJECTIVE: IN COLOMBIA, THE HIGHEST PREVALENCE OF FOOD AND NUTRITIONAL INSECURITY OCCURS IN RURAL AREAS, PRESENTING GAPS DEPENDING ON THE REGION. THEREFORE, THE OBJECTIVE OF THIS PAPER WAS TO ANALYZE THE NUTRITIONAL SITUATION AND FOOD INSECURITY OF RURAL HOUSEHOLDS WITH CHILDREN UNDER FIVE YEARS OF AGE ON EASTERN COLOMBIAN REGION. METHODS: A CROSS-SECTIONAL DESCRIPTIVE STUDY DERIVED FROM THE NATIONAL NUTRITIONAL SITUATION SURVEY (ENSIN) 2015 WAS CARRIED OUT. THE SAMPLE INCLUDED 487 RURAL HOUSEHOLDS WITH CHILDREN UNDER FIVE YEARS OF AGE. NUTRITIONAL STATUS, SOCIOECONOMIC FACTORS AND FOOD INSECURITY WERE CHARACTERIZED. UNIVARIATE AND BIVARIATE ANALYSES WAS ALSO PERFORMED TO DETERMINE THE ASSOCIATION BETWEEN VARIABLES. RESULTS: ACUTE MALNUTRITION IN THE REGION WAS 1.4%, WHILE STUNTING WAS 11.5%. IN THE HOUSEHOLDS, 38.6% HAD A SCHOOLING LEVEL BETWEEN COMPLETE PRIMARY AND INCOMPLETE SECONDARY; THE 45.8% WERE MADE UP OF TWO TO FOUR PEOPLE; 32.2% AND 79.7% DID NOT HAVE AQUEDUCT TO OBTAIN DRINKING WATER AND SEWAGE SYSTEMS RESPECTIVELY. FOOD INSECURITY WAS 61.8% AND 74.4% OF THESE INSECURE HOUSEHOLDS HAVE UNDERTAKEN SOME COPING STRATEGY. CONCLUSIONS: A HIGH PREVALENCE OF ACUTE MALNUTRITION AND STUNTING IS FOUND IN RURAL EASTERN COLOMBIA, AND FOOD INSECURITY IN THE REGION IS ASSOCIATED WITH SOCIOECONOMIC FACTORS SUCH AS EDUCATIONAL LEVEL OF THE HEAD OF HOUSEHOLD AND HOUSEHOLD SIZE.; OBJECTIVE: EN COLOMBIA, LA PREVALENCIA MÁS ALTA EN INSEGURIDAD ALIMENTARIA Y NUTRICIONAL SE PRESENTA EN LAS ÁREAS RURALES, REFLEJANDO BRECHAS DEPENDIENDO DE LA REGIÓN. POR TANTO, EL OBJETIVO DEL TRABAJO FUE ANALIZAR LA SITUACIÓN NUTRICIONAL E INSEGURIDAD ALIMENTARIA DE LOS HOGARES RURALES CON POBLACIÓN INFANTIL MENOR DE CINCO AÑOS DE LA REGIÓN ORIENTAL COLOMBIANA. METHODS: SE REALIZÓ UN ESTUDIO DESCRIPTIVO DE CORTE TRANSVERSAL DERIVADO DE LA ENCUESTA NACIONAL DE SITUACIÓN NUTRICIONAL (ENSIN) 2015. LA MUESTRA INCLUYÓ 487 HOGARES RURALES CON POBLACIÓN MENOR DE CINCO AÑOS. SE ESTUDIARON VARIABLES RELACIONADAS CON SITUACIÓN NUTRICIONAL, FACTORES SOCIOECONÓMICOS E INSEGURIDAD ALIMENTARIA. SE REALIZÓ ANÁLISIS UNIVARIADO Y BIVARIADO PARA DETERMINAR ASOCIACIÓN ENTRE LAS VARIABLES. RESULTS: LA DESNUTRICIÓN AGUDA EN LA REGIÓN ERA DEL 1,4%, MIENTRAS QUE EL RETRASO EN TALLA ERA DEL 11,5%. EN LOS HOGARES, EL 38,6% PRESENTABA UN NIVEL DE ESCOLARIDAD ENTRE PRIMARIA COMPLETA Y SECUNDARIA INCOMPLETA; EL 45,8% ESTABAN CONFORMADOS POR ENTRE DOS Y CUATRO PERSONAS; EL 32,2% Y 79,7% NO CONTABA CON ACUEDUCTO PARA OBTENER AGUA POTABLE Y ALCANTARILLADO, RESPECTIVAMENTE. LA INSEGURIDAD ALIMENTARIA FUE DEL 61,8 % Y EL 74,4% DE ESTOS HOGARES INSEGUROS REALIZÓ ALGUNA ESTRATEGIA DE AFRONTAMIENTO. CONCLUSIONS: EN LA RURALIDAD DE LA REGIÓN ORIENTAL COLOMBIANA SE ENCUENTRA UNA ALTA PREVALENCIA DE DESNUTRICIÓN AGUDA Y RETRASO EN TALLA. LA INSEGURIDAD ALIMENTARIA EN LA REGIÓN SE ASOCIA A FACTORES SOCIOECONÓMICOS COMO EL NIVEL EDUCATIVO DE LA PERSONA ENCARGADA DE LA JEFATURA DEL HOGAR Y EL TAMAÑO DE HOGAR. THIS RECORD IS SOURCED FROM MEDLINE/PUBMED, A DATABASE OF THE U.S. NATIONAL LIBRARY OF MEDICINE",
+          "year": 2025,
+          "author": "NAN",
+          "author_full_names": "; VALOYES-BEJARANO, ELIZABETH (55636538400); FORERO-BALLESTEROS, LUIS CARLOS (57916514900)",
+          "authors_id": "60095677200; 60095580800; 55636538400; 57916514900",
+          "authors_with_affiliations": "NULL, NULL, UNIVERSIDAD NACIONAL DE COLOMBIA, BOGOTA, COLOMBIA; NULL, NULL, UNIVERSIDAD NACIONAL DE COLOMBIA, BOGOTA, COLOMBIA; VALOYES-BEJARANO, ELIZABETH, UNIVERSIDAD NACIONAL DE COLOMBIA, BOGOTA, COLOMBIA; FORERO-BALLESTEROS, LUIS CARLOS, UNIVERSIDAD NACIONAL DE COLOMBIA, BOGOTA, COLOMBIA",
+          "affiliations": "UNIVERSIDAD NACIONAL DE COLOMBIA, BOGOTA, COLOMBIA; UNIVERSIDAD NACIONAL DE COLOMBIA, BOGOTA, COLOMBIA; UNIVERSIDAD NACIONAL DE COLOMBIA, BOGOTA, COLOMBIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "REVISTA ESPANOLA DE SALUD PUBLICA",
+          "source_title": "REV ESP SALUD PUBLIC",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": null,
+          "doi": null,
+          "issn": "11355727; 16969820",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "NAN",
+          "language": "SPANISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "NAN",
+          "author_keywords": "CHILDHOOD; FOOD INSECURITY; NUTRITION SURVEYS; NUTRITIONAL STATUS; RURAL POPULATION; SPAIN; ADULT; COLOMBIA; CROSS-SECTIONAL STUDY; EPIDEMIOLOGY; FEMALE; FOOD INSECURITY; GROWTH DISORDER; HUMAN; INFANT; MALE; MALNUTRITION; MIDDLE AGED; NUTRITIONAL STATUS; PRESCHOOL CHILD; PREVALENCE; RURAL HEALTH; RURAL POPULATION; SOCIOECONOMICS; ADULT; CHILD, PRESCHOOL; CROSS-SECTIONAL STUDIES; FEMALE; FOOD INSECURITY; GROWTH DISORDERS; HUMANS; INFANT; MALE; MALNUTRITION; MIDDLE AGED; NUTRITIONAL STATUS; PREVALENCE; RURAL HEALTH; RURAL POPULATION; SOCIOECONOMIC FACTORS",
+          "index_keywords": "ADULT; COLOMBIA; CROSS-SECTIONAL STUDY; EPIDEMIOLOGY; FEMALE; FOOD INSECURITY; GROWTH DISORDER; HUMAN; INFANT; MALE; MALNUTRITION; MIDDLE AGED; NUTRITIONAL STATUS; PRESCHOOL CHILD; PREVALENCE; RURAL HEALTH; RURAL POPULATION; SOCIOECONOMICS; ADULT; CHILD, PRESCHOOL; CROSS-SECTIONAL STUDIES; FEMALE; FOOD INSECURITY; GROWTH DISORDERS; HUMANS; INFANT; MALE; MALNUTRITION; MIDDLE AGED; NUTRITIONAL STATUS; PREVALENCE; RURAL HEALTH; RURAL POPULATION; SOCIOECONOMIC FACTORS",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 40931969,
+          "eid": "2-S2.0-105015775160",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105015775160&PARTNERID=40&MD5=5CDA3EF6C09E31A0B108ADC46BB3C59E",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "MARULANDA-DÍAZ N, 2025, NUTRITION",
+          "title": "RELATIONSHIP BETWEEN MYOSTATIN, MUSCLIN, NUTRITIONAL STATUS, AND FUNCTIONALITY IN OLDER COLOMBIAN COMMUNITY-DWELLING ADULTS: A CROSS-SECTIONAL STUDY",
+          "abstract": "OBJECTIVES: AGING-ASSOCIATED BODY COMPOSITION CHANGES LEAD TO A DECREASE IN MUSCLE MASS AND STRENGTH, AFFECTING THE FUNCTIONALITY OF OLDER ADULTS. MYOSTATIN AND MUSCLIN ARE MYOKINES THAT REGULATE MUSCLE METABOLISM AND MAY MODULATE MUSCLE CHANGES DURING AGING. OUR OBJECTIVE WAS TO DETERMINE THE RELATIONSHIP BETWEEN MYOSTATIN, MUSCLIN, AND NUTRITIONAL STATUS WITH PHYSICAL FUNCTIONALITY IN OLDER ADULTS. METHODS: THIS WAS A CROSS-SECTIONAL STUDY OF A SUBSAMPLE OF A STRATIFIED RANDOM SAMPLING POPULATION SURVEY IN COMMUNITY-DWELLING 60–90-YEAR-OLD ADULTS OF BOTH SEXES. SERUM MYOSTATIN AND MUSCLIN CONCENTRATIONS WERE MEASURED USING MILLIPLEX TECHNOLOGY (MERCK MILLIPORE, USA). TRAINED PERSONNEL RECORDED BODY MASS INDEX (BMI), AND WAIST (WC), CALF (CC), AND ARM (AC) CIRCUMFERENCES AS INDICATORS OF NUTRITIONAL STATUS. FUNCTIONALITY TESTS INCLUDED HANDGRIP STRENGTH (GS), WALKING SPEED (WS), AND ADVANCED ACTIVITIES OF DAILY LIVING. RESULTS: OF 101 PARTICIPANTS, 55.4% WERE WOMEN, 56.4% WERE BETWEEN 60 AND 69 YEARS OLD, 53.5% HAD ABDOMINAL OBESITY, 23.8% HAD DYNAPENIA, AND 33.7% HAD LOW WS. NEITHER MYOSTATIN NOR MUSCLIN SHOWED SIGNIFICANT CHANGES FROM 60 TO 90 YEARS. IN A MULTIPLE LINEAL REGRESSION MODEL, MYOSTATIN SHOWED AN INVERSE CORRELATION WITH BMI, CC, AND AC IN MEN (P < 0.05) BUT DID NOT EXPLAIN GS OR WS. IN A SIMILAR ANALYSIS, MUSCLIN AND WC SHOWED AN INVERSE CORRELATION WITH GS (P < 0.05). MOREOVER, MYOSTATIN WAS LOWER IN THE MORE PHYSICALLY ACTIVE MEN (P < 0.05) BUT MUSCLIN DID NOT SHOW ANY RELATIONSHIP WITH THE ADVANCED ACTIVITIES OF DAILY LIVING SCALE. CONCLUSIONS: MYOSTATIN AND MUSCLIN DO NOT DECREASE WITH AGING AND ARE ASSOCIATED WITH NUTRITIONAL AND METABOLIC STATUS. MUSCLIN IS ASSOCIATED WITH DYNAPENIC OBESITY IN OLDER ADULTS. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "N., MARULANDA-DÍAZ, NANCY; A.R., ESTRADA R, ALEJANDRO R.; A.F., MILÁN, ANDRÉS F.; R., NARVÁEZ-SÁNCHEZ, RAÚL; J.C., CALDERÓN, JUAN C.; N.A., GIRALDO-GIRALDO, NUBIA AMPARO",
+          "author_full_names": "MARULANDA-DÍAZ, NANCY (59745865700); ESTRADA R, ALEJANDRO R. (37060948100); MILÁN, ANDRÉS F. (57200547984); NARVÁEZ-SÁNCHEZ, RAÚL (57200546088); CALDERÓN, JUAN C. (14031076300); GIRALDO-GIRALDO, NUBIA AMPARO (57202267551)",
+          "authors_id": "59745865700; 37060948100; 57200547984; 57200546088; 14031076300; 57202267551",
+          "authors_with_affiliations": "MARULANDA-DÍAZ, NANCY, FOOD AND HUMAN NUTRITION RESEARCH GROUP, UNIVERSIDAD DE ANTIOQUIA, MEDELLIN, COLOMBIA, PHYSIOLOGY AND BIOCHEMISTRY RESEARCH GROUP-PHYSIS, UNIVERSIDAD DE ANTIOQUIA, MEDELLIN, COLOMBIA; ESTRADA R, ALEJANDRO R., RESEARCH GROUP ON DEMOGRAPHY AND HEALTH, UNIVERSIDAD DE ANTIOQUIA, MEDELLIN, COLOMBIA; MILÁN, ANDRÉS F., PHYSIOLOGY AND BIOCHEMISTRY RESEARCH GROUP-PHYSIS, UNIVERSIDAD DE ANTIOQUIA, MEDELLIN, COLOMBIA; NARVÁEZ-SÁNCHEZ, RAÚL, PHYSIOLOGY AND BIOCHEMISTRY RESEARCH GROUP-PHYSIS, UNIVERSIDAD DE ANTIOQUIA, MEDELLIN, COLOMBIA; CALDERÓN, JUAN C., PHYSIOLOGY AND BIOCHEMISTRY RESEARCH GROUP-PHYSIS, UNIVERSIDAD DE ANTIOQUIA, MEDELLIN, COLOMBIA; GIRALDO-GIRALDO, NUBIA AMPARO, FOOD AND HUMAN NUTRITION RESEARCH GROUP, UNIVERSIDAD DE ANTIOQUIA, MEDELLIN, COLOMBIA",
+          "affiliations": "UNIVERSIDAD DE ANTIOQUIA, MEDELLIN, COLOMBIA; UNIVERSIDAD DE ANTIOQUIA, MEDELLIN, COLOMBIA; UNIVERSIDAD DE ANTIOQUIA, MEDELLIN, COLOMBIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "NUTRITION",
+          "source_title": "NUTRITION",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "112767",
+          "doi": "10.1016/J.NUT.2025.112767",
+          "issn": "08999007; 18731244",
+          "isbn": null,
+          "coden": "NUTRE",
+          "source": "SCOPUS",
+          "publisher": "ELSEVIER INC.",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "CRUZ-JENTOFT, ALFONSO JOSÉ, ERRATUM: SARCOPENIA: REVISED EUROPEAN CONSENSUS ON DEFINITION AND DIAGNOSIS (AGE AND AGEING DOI: 10.1093/AGEING/AFY169), AGE AND AGEING, 48, 4, (2019); DE SANTANA, FELIPE MENDONÇA, LOW MUSCLE MASS IN OLDER ADULTS AND MORTALITY: A SYSTEMATIC REVIEW AND META-ANALYSIS, EXPERIMENTAL GERONTOLOGY, 152, (2021); JAFARINASABIAN, PEGAH, AGING HUMAN BODY: CHANGES IN BONE, MUSCLE AND BODY FAT WITH CONSEQUENT CHANGES IN NUTRIENT INTAKE, JOURNAL OF ENDOCRINOLOGY, 234, 1, PP. R37-R51, (2017); KELL, ROBERT T., MUSCULOSKELETAL FITNESS, HEALTH OUTCOMES AND QUALITY OF LIFE, SPORTS MEDICINE, 31, 12, PP. 863-873, (2001); UNDEFINED; BATSIS, JOHN A., SARCOPENIC OBESITY IN OLDER ADULTS: AETIOLOGY, EPIDEMIOLOGY AND TREATMENT STRATEGIES, NATURE REVIEWS ENDOCRINOLOGY, 14, 9, PP. 513-537, (2018); NASIMI, NASRIN, NUTRITIONAL STATUS AND BODY FAT MASS: DETERMINANTS OF SARCOPENIA IN COMMUNITY-DWELLING OLDER ADULTS, EXPERIMENTAL GERONTOLOGY, 122, PP. 67-73, (2019); GALLO-VILLEGAS, JAIME ALBERTO, EPIDEMIOLOGICAL, MECHANISTIC, AND PRACTICAL BASES FOR ASSESSMENT OF CARDIORESPIRATORY FITNESS AND MUSCLE STATUS IN ADULTS IN HEALTHCARE SETTINGS, EUROPEAN JOURNAL OF APPLIED PHYSIOLOGY, 123, 5, PP. 945-964, (2023); GONZALEZ, MARIA CRISTINA, CALF CIRCUMFERENCE: CUTOFF VALUES FROM THE NHANES 1999-2006, AMERICAN JOURNAL OF CLINICAL NUTRITION, 113, 6, PP. 1679-1687, (2021); KAWAKAMI, RYOKO, DEVELOPMENT AND VALIDATION OF A SIMPLE ANTHROPOMETRIC EQUATION TO PREDICT APPENDICULAR SKELETAL MUSCLE MASS, CLINICAL NUTRITION, 40, 11, PP. 5523-5530, (2021)",
+          "author_keywords": "MUSCLIN; MYOKINES; MYOSTATIN; NUTRITIONAL STATUS; OLDER ADULTS; PHYSICAL PERFORMANCE; SKELETAL MUSCLE; MYOSTATIN; MSTN PROTEIN, HUMAN; MUSCLE PROTEINS; MYOSTATIN; LUMINEX XMAP; MILLIPLEX MAP; MUSCLIN; MYOKINE; MYOSTATIN; UNCLASSIFIED DRUG; MSTN PROTEIN, HUMAN; MUSCLE PROTEIN; ABDOMINAL OBESITY; ADULT; AGE; AGED; AGING; ARM CIRCUMFERENCE; ARTICLE; BODY MASS; CALF CIRCUMFERENCE; COLOMBIAN; COMMUNITY DWELLING PERSON; CONTROLLED STUDY; CROSS-SECTIONAL STUDY; DAILY LIFE ACTIVITY; DYNAPENIC OBESITY; FEMALE; FUNCTIONAL STATUS; GENDER; GRIP STRENGTH; HEALTH SURVEY; HUMAN; MAJOR CLINICAL STUDY; MALE; METABOLIC PARAMETERS; MULTIPLE LINEAR REGRESSION ANALYSIS; NUTRITIONAL ASSESSMENT; NUTRITIONAL STATUS; OBESITY; PHYSICAL ACTIVITY; PHYSICAL PERFORMANCE; POPULATION RESEARCH; PROCESS TECHNOLOGY; PROTEIN BLOOD LEVEL; PROTEIN FUNCTION; RANDOM SAMPLE; WAIST CIRCUMFERENCE; WALKING SPEED; BLOOD; BODY COMPOSITION; COLOMBIA; GERIATRIC ASSESSMENT; HAND STRENGTH; INDEPENDENT LIVING; MIDDLE AGED; PHYSIOLOGY; VERY ELDERLY; ACTIVITIES OF DAILY LIVING; AGED; AGED, 80 AND OVER; AGING; BODY COMPOSITION; BODY MASS INDEX; CROSS-SECTIONAL STUDIES; FEMALE; GERIATRIC ASSESSMENT; HAND STRENGTH; HUMANS; INDEPENDENT LIVING; MALE; MIDDLE AGED; MUSCLE PROTEINS; MYOSTATIN; NUTRITIONAL STATUS; WALKING SPEED",
+          "index_keywords": "MUSCLIN; MYOKINE; MYOSTATIN; UNCLASSIFIED DRUG; MSTN PROTEIN, HUMAN; MUSCLE PROTEIN; ABDOMINAL OBESITY; ADULT; AGE; AGED; AGING; ARM CIRCUMFERENCE; ARTICLE; BODY MASS; CALF CIRCUMFERENCE; COLOMBIAN; COMMUNITY DWELLING PERSON; CONTROLLED STUDY; CROSS-SECTIONAL STUDY; DAILY LIFE ACTIVITY; DYNAPENIC OBESITY; FEMALE; FUNCTIONAL STATUS; GENDER; GRIP STRENGTH; HEALTH SURVEY; HUMAN; MAJOR CLINICAL STUDY; MALE; METABOLIC PARAMETERS; MULTIPLE LINEAR REGRESSION ANALYSIS; NUTRITIONAL ASSESSMENT; NUTRITIONAL STATUS; OBESITY; PHYSICAL ACTIVITY; PHYSICAL PERFORMANCE; POPULATION RESEARCH; PROCESS TECHNOLOGY; PROTEIN BLOOD LEVEL; PROTEIN FUNCTION; RANDOM SAMPLE; WAIST CIRCUMFERENCE; WALKING SPEED; BLOOD; BODY COMPOSITION; COLOMBIA; GERIATRIC ASSESSMENT; HAND STRENGTH; INDEPENDENT LIVING; MIDDLE AGED; PHYSIOLOGY; VERY ELDERLY; ACTIVITIES OF DAILY LIVING; AGED; AGED, 80 AND OVER; AGING; BODY COMPOSITION; BODY MASS INDEX; CROSS-SECTIONAL STUDIES; FEMALE; GERIATRIC ASSESSMENT; HAND STRENGTH; HUMANS; INDEPENDENT LIVING; MALE; MIDDLE AGED; MUSCLE PROTEINS; MYOSTATIN; NUTRITIONAL STATUS; WALKING SPEED",
+          "chemicals_cas": "MYOSTATIN, 197731-05-8; MSTN PROTEIN, HUMAN; MUSCLE PROTEINS; MYOSTATIN",
+          "molecular_sequence_numbers": null,
+          "funding_texts": "FUNDING TEXT 1: THE AUTHORS THANK THE OLDER ADULTS WHO PARTICIPATED IN THE FOOD AND NUTRITIONAL PROFILE OF HOUSEHOLDS IN ANTIOQUIA, 2019 (PANA 2019) POPULATION SURVEY AND THE FOOD AND NUTRITION SECURITY MANAGEMENT (MANA) PROGRAM OF THE GOVERNMENT OF ANTIOQUIA, FOR ALLOWING ACCESS TO THE DATABASE. THEY ALSO THANK ELIZABETH CORREA AND MARIA ISABEL MONSALVE FROM THE CORPORATION FOR BIOLOGICAL RESEARCH (CIB, MEDELL\\U00EDN), AND ELIAS BARRERA FOR TECHNICAL SUPPORT.; FUNDING TEXT 2: THIS WORK WAS SUPPORTED BY GRANTS FROM THE UNIVERSITY OF ANTIOQUIA: SUSTAINABILITY STRATEGY (2020-2021 BUPP ES84190046, TO NGG AND THE FOOD AND HUMAN NUTRITION RESEARCH GROUP [GIANH]); AND CODI (2020-34909 FROM 22 FEBRUARY 2021, TO JCC). FUNDERS DID NOT PARTICIPATE IN DATA COLLECTION AND ANALYSES, WRITING OF THE RESULTS, NOR TOOK ANY PART IN THE DECISION TO SUBMIT THE MANUSCRIPT.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 40267554,
+          "eid": "2-S2.0-105003180559",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105003180559&DOI=10.1016%2FJ.NUT.2025.112767&PARTNERID=40&MD5=0978356515E14085FC52392BC5E813EF",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "PERTUZ-GUZMÁN DL, 2025, ATEN PRIM",
+          "title": "UNDERSTANDING FOOD INSECURITY IN RURAL FAMILIES: A CASE STUDY IN PUEBLO NUEVO, CORDOBA, COLOMBIA; COMPRENDIENDO LA INSEGURIDAD ALIMENTARIA EN FAMILIAS RURALES: UN ESTUDIO DE CASO EN PUEBLO NUEVO (CÓRDOBA, COLOMBIA)",
+          "abstract": "THE AIM WAS TO DETERMINE THE POSSIBLE ASSOCIATION BETWEEN FOOD INSECURITY AND THE SOCIODEMOGRAPHIC CONDITIONS OF FAMILIES IN THE RURAL AREA OF PUEBLO NUEVO, CÓRDOBA, COLOMBIA. IT WAS A CROSS-SECTIONAL STUDY USING SURVEYS TO COLLECT SOCIODEMOGRAPHIC AND FOOD INSECURITY DATA IN A RURAL AREA OF PUEBLO NUEVO, CÓRDOBA, COLOMBIA IN WHICH 391 FAMILIES WERE SURVEYED TO OBTAIN RELEVANT INFORMATION. THE LATIN AMERICAN AND CARIBBEAN FOOD SECURITY SCALE (ELCSA) SURVEY WAS APPLIED TO EVALUATE THE FOOD SECURITY OF THE FAMILIES. A DESCRIPTIVE ANALYSIS OF QUALITATIVE AND QUANTITATIVE VARIABLES, AND POLYSERIAL CORRELATIONS TO ESTABLISH RELATIONSHIPS BETWEEN FOOD INSECURITY AND SOCIODEMOGRAPHIC VARIABLES WAS HELD. ONLY 5 FAMILIES (1%) SHOWED ADEQUATE FOOD SECURITY (AFS), WHILE 235 FAMILIES WERE IN THE SEVERE FOOD INSECURITY (SFI) CATEGORY. POSITIVE CORRELATIONS WERE OBSERVED BETWEEN TYPES OF FOOD SECURITY AND EDUCATIONAL LEVEL (P < 0.023), FAMILY INCOME (P < 0.001), AND HOUSEHOLD SIZE (P = 0.002). A HIGH PREVALENCE OF FOOD INSECURITY WAS EVIDENT IN THE STUDIED FAMILIES, INFLUENCED BY HOUSEHOLD SIZE, LACK OF INCOME, AND LOW EDUCATIONAL LEVELS. © 2024 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "D.L., PERTUZ-GUZMÁN, DEIBY LUZ; L.M., CHAMS-CHAMS, LINDA MARÍA; N.N., VALENCIA-JIMÉNEZ, NYDIA NINA; J., ARRIETA-DÍAZ, JORGE; J., LUNA-CARRASCAL, JAIME",
+          "author_full_names": "PERTUZ-GUZMÁN, DEIBY LUZ (59381004900); CHAMS-CHAMS, LINDA MARÍA (57202266453); VALENCIA-JIMÉNEZ, NYDIA NINA (57199841979); ARRIETA-DÍAZ, JORGE (59380395000); LUNA-CARRASCAL, JAIME (57205272037)",
+          "authors_id": "59381004900; 57202266453; 57199841979; 59380395000; 57205272037",
+          "authors_with_affiliations": "PERTUZ-GUZMÁN, DEIBY LUZ, GRUPO DE INVESTIGACIONES MICROBIOLÓGICAS Y BIOMÉDICAS DE CÓRDOBA-GIMBIC, UNIVERSIDAD DE CÓRDOBA, MONTERIA, MONTERIA, COLOMBIA; CHAMS-CHAMS, LINDA MARÍA, GRUPO DE INVESTIGACIONES MICROBIOLÓGICAS Y BIOMÉDICAS DE CÓRDOBA-GIMBIC, UNIVERSIDAD DE CÓRDOBA, MONTERIA, MONTERIA, COLOMBIA; VALENCIA-JIMÉNEZ, NYDIA NINA, GRUPO DE INVESTIGACIONES MICROBIOLÓGICAS Y BIOMÉDICAS DE CÓRDOBA-GIMBIC, UNIVERSIDAD DE CÓRDOBA, MONTERIA, MONTERIA, COLOMBIA; ARRIETA-DÍAZ, JORGE, GRUPO DE INVESTIGACIONES MICROBIOLÓGICAS Y BIOMÉDICAS DE CÓRDOBA-GIMBIC, UNIVERSIDAD DE CÓRDOBA, MONTERIA, MONTERIA, COLOMBIA; LUNA-CARRASCAL, JAIME, FACULTAD DE CIENCIAS BÁSICAS Y BIOMÉDICAS, UNIVERSIDAD SIMÓN BOLÍVAR, BARRANQUILLA, COLOMBIA",
+          "affiliations": "UNIVERSIDAD DE CÓRDOBA, MONTERIA, MONTERIA, COLOMBIA; UNIVERSIDAD SIMÓN BOLÍVAR, BARRANQUILLA, COLOMBIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "ATENCION PRIMARIA",
+          "source_title": "ATEN PRIM",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "103109",
+          "doi": "10.1016/J.APRIM.2024.103109",
+          "issn": "02126567; 15781275",
+          "isbn": null,
+          "coden": "ATEPE",
+          "source": "SCOPUS",
+          "publisher": "ELSEVIER ESPANA S.L.U",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS; GREEN ACCEPTED OPEN ACCESS; GREEN OPEN ACCESS",
+          "cited_by": 0,
+          "references": "AYALA, ANA S., A HUMAN RIGHTS APPROACH TO THE HEALTH IMPLICATIONS OF FOOD AND NUTRITION INSECURITY, PUBLIC HEALTH REVIEWS, 38, 1, (2017); UNDEFINED; STAVI, ILAN, FOOD SECURITY AMONG DRYLAND PASTORALISTS AND AGROPASTORALISTS: THE CLIMATE, LAND-USE CHANGE, AND POPULATION DYNAMICS NEXUS, ANTHROPOCENE REVIEW, 9, 3, PP. 299-323, (2022); HUMANIDADES MED, (2021); RÍOS-MARÍN, LEIDY JULIET, FOOD SECURITY AND NUTRITIONAL STATUS IN CHILDREN LINKED TO CHILD DEVELOPMENT CENTERS IN CORDOBA, COLOMBIA, HACIA LA PROMOCION DE LA SALUD, 27, 2, PP. 161-173, (2022); REV DEL COM CIENTIFICO AESAN, (2014); MEMORIAS CONGR UTP, (2017); UNDEFINED; UNDEFINED, (2020); UNDEFINED",
+          "author_keywords": "EDUCATIONAL LEVEL; FAMILY INCOME; FOOD INSECURITY; FOOD SECURITY; RURAL AREA; SOCIODEMOGRAPHIC CONDITIONS; ARTICLE; COLOMBIA; CROSS-SECTIONAL STUDY; DESCRIPTIVE RESEARCH; EDUCATIONAL STATUS; FAMILY; FAMILY INCOME; FAMILY SIZE; FOOD INSECURITY; FOOD SECURITY; HOUSEHOLD; HUMAN; PREVALENCE; QUALITATIVE RESEARCH; QUANTITATIVE STUDY; RURAL AREA; SOCIODEMOGRAPHICS; ADULT; CATERING SERVICE; FAMILY STRUCTURE; FEMALE; MALE; RURAL POPULATION; SOCIOECONOMICS; ADULT; CROSS-SECTIONAL STUDIES; FAMILY CHARACTERISTICS; FEMALE; FOOD INSECURITY; FOOD SUPPLY; HUMANS; MALE; RURAL POPULATION; SOCIOECONOMIC FACTORS",
+          "index_keywords": "ARTICLE; COLOMBIA; CROSS-SECTIONAL STUDY; DESCRIPTIVE RESEARCH; EDUCATIONAL STATUS; FAMILY; FAMILY INCOME; FAMILY SIZE; FOOD INSECURITY; FOOD SECURITY; HOUSEHOLD; HUMAN; PREVALENCE; QUALITATIVE RESEARCH; QUANTITATIVE STUDY; RURAL AREA; SOCIODEMOGRAPHICS; ADULT; CATERING SERVICE; FAMILY STRUCTURE; FEMALE; MALE; RURAL POPULATION; SOCIOECONOMICS; ADULT; CROSS-SECTIONAL STUDIES; FAMILY CHARACTERISTICS; FEMALE; FOOD INSECURITY; FOOD SUPPLY; HUMANS; MALE; RURAL POPULATION; SOCIOECONOMIC FACTORS",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 39461119,
+          "eid": "2-S2.0-85207248258",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85207248258&DOI=10.1016%2FJ.APRIM.2024.103109&PARTNERID=40&MD5=4D4ACBF4B4EE90062F6A5F868F08E9CD",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3868,
+      "sample_rows": [
+        {
+          "sr": "JENSEN G, 2018, JPEN-PARENTER ENTER",
+          "authorid": "GONZÁLEZ_MC_MARÍA_CRISTINA_GONZÁLEZ_0000-0002-3901-8182",
+          "authororder": 4,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "SANTOS L, 2019, JPEN-PARENTER ENTER",
+          "authorid": "GONZÁLEZ_MC_MARÍA_CRISTINA_GONZÁLEZ_0000-0002-3901-8182",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "GONZÁLEZ M, 2021, AM J CLIN NUTR",
+          "authorid": "GONZÁLEZ_MC_MARÍA_CRISTINA_GONZÁLEZ_0000-0002-3901-8182",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3493,
+      "sample_rows": [
+        {
+          "authorid": "GONZÁLEZ_MC_MARÍA_CRISTINA_GONZÁLEZ_0000-0002-3901-8182",
+          "authorname": "GONZÁLEZ M.C.",
+          "authorfullname": "MARÍA CRISTINA GONZÁLEZ",
+          "orcid": "0000-0002-3901-8182",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "MELGAR‐QUIÑONEZ_H_HUGO_MELGAR‐QUIÑONEZ_0000-0001-7014-8260",
+          "authorname": "MELGAR‐QUIÑONEZ H.",
+          "authorfullname": "HUGO MELGAR‐QUIÑONEZ",
+          "orcid": "0000-0001-7014-8260",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "SCHUEREN_MDVD_MAE_DE_VAN_DER_SCHUEREN_0000-0001-5693-0811",
+          "authorname": "SCHUEREN M.D.V.D.",
+          "authorfullname": "M.A.E. DE VAN DER SCHUEREN",
+          "orcid": "0000-0001-5693-0811",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 587,
+      "sample_rows": [
+        {
+          "sr": "MARULANDA-DÍAZ N, 2025, NUTRITION",
+          "sr_ref": "VILLEGAS G, 2014"
+        },
+        {
+          "sr": "MARULANDA-DÍAZ N, 2025, NUTRITION",
+          "sr_ref": "BANZET S, 2006, BIOCHEM BIOPH RES CO"
+        },
+        {
+          "sr": "MARULANDA-DÍAZ N, 2025, NUTRITION",
+          "sr_ref": "GUIGOZ Y, 2002, CLIN GERIATR MED"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 233,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "PUBMED"
+        },
+        {
+          "journal_id": 12066,
+          "source_title": "J AM MED DIR ASSOC",
+          "journal": "JOURNAL OF THE AMERICAN MEDICAL DIRECTORS ASSOCIATION"
+        },
+        {
+          "journal_id": 12247,
+          "source_title": "J HUM BEHAV SOC ENVIRON",
+          "journal": "JOURNAL OF HUMAN BEHAVIOR IN THE SOCIAL ENVIRONMENT"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 578,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "GÓMEZ-RAMÍREZ BD, 2024,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "TREJOS-GALLEGO DM, 2024,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "OSPINA CARDONA MF, 2024,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 99,
+      "sample_rows": [
+        {
+          "sr": "ASTUDILLO M, 2010, REV SALUD PUBLICA (BOGOTA)",
+          "tos": "root",
+          "author": "ASTUDILLO M.N.M.; MARTÍNEZ J.W.; QUINTERO A.R.",
+          "title": "VALIDACIÓN DE LA ESCALA LATINOAMERICANA Y CARIBEÑA DE SEGURIDAD ALIMENTARIA EN GESTANTES ADOLESCENTES",
+          "year": 2010,
+          "doi": "10.1590/S0124-00642010000200001",
+          "author_keywords": "FACTORIAL ANALYSIS"
+        },
+        {
+          "sr": "AULESTIA-GUERRERO E, 2020",
+          "tos": "root",
+          "author": "AULESTIA-GUERRERO E.M.; CAPA-MORA E.D.",
+          "title": "UNA MIRADA HACIA LA INSEGURIDAD ALIMENTARIA SUDAMERICANA",
+          "year": 2020,
+          "doi": "10.1590/1413-81232020257.27622018",
+          "author_keywords": null
+        },
+        {
+          "sr": "BENÍTES-ZAPATA V, 2021, HELIYON",
+          "tos": "root",
+          "author": "BENÍTES-ZAPATA V.A.; URRUNAGA‐PASTOR D.; SOLORZANO-VARGAS M.L.; HERRERA‐AÑAZCO P.; UYEN‐CATERIANO A.; BENDEZU‐QUISPE G.; TORO‐HUAMANCHUMO C.J.; HERNÁNDEZ A.V.",
+          "title": "PREVALENCE AND FACTORS ASSOCIATED WITH FOOD INSECURITY IN LATIN AMERICA AND THE CARIBBEAN DURING THE FIRST WAVE OF THE COVID-19 PANDEMIC",
+          "year": 2021,
+          "doi": "10.1016/J.HELIYON.2021.E08091",
+          "author_keywords": "PANDEMIC; 2019-20 CORONAVIRUS OUTBREAK; CARIBBEAN REGION"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 599
+}

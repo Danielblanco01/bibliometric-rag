@@ -1,0 +1,1088 @@
+{
+  "db_name": "singlanguages",
+  "db_path": "db\\sqlite\\singlanguages.db",
+  "db_size_bytes": 13152256,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 14919,
+      "sample_rows": [
+        {
+          "sr": "CAMGÖZ N, 2018",
+          "authorid": "BOWDEN_R_RICHARD_BOWDEN_0000-0003-3285-8020",
+          "affiliation": "UNIVERSITY OF SURREY, GB",
+          "country": "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND"
+        },
+        {
+          "sr": "CAMGÖZ N, 2020",
+          "authorid": "BOWDEN_R_RICHARD_BOWDEN_0000-0003-3285-8020",
+          "affiliation": "UNIVERSITY OF SURREY, GB",
+          "country": "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND"
+        },
+        {
+          "sr": "CAMGÖZ N, 2017",
+          "authorid": "BOWDEN_R_RICHARD_BOWDEN_0000-0003-3285-8020",
+          "affiliation": "UNIVERSITY OF SURREY, GB",
+          "country": "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3436,
+      "sample_rows": [
+        {
+          "sr": "AMANGELDY N, 2026, COMM COM INF SC",
+          "title": "CURRENT TRENDS IN DEVELOPING PARALLEL CORPORA FOR TEXT-TO-SIGN LANGUAGE TRANSLATION",
+          "abstract": "THIS ARTICLE PRESENTS A REVIEW OF MODERN APPROACHES TO CREATING PARALLEL CORPORA FOR SIGN LANGUAGE MACHINE TRANSLATION, INCLUDING DATA COLLECTION AND ANNOTATION, SYNCHRONIZATION OF TEXTS AND VIDEO RECORDINGS, TRAINING MODELS BASED ON DEEP NEURAL NETWORKS AND TRANSFORMERS, AND EVALUATING TRANSLATION QUALITY USING STANDARD METRICS. AS PART OF THE STUDY, A PARALLEL CORPUS CONSISTING OF 998 SENTENCES AND OVER 5,000 WORDS WAS DEVELOPED, INCORPORATING BOTH MANUALLY GENERATED AND AUTHENTIC TEXTS FROM SCHOOL TEXTBOOKS. PARTICULAR ATTENTION IS PAID TO ANALYZING TECHNOLOGIES SUCH AS SYNTHETIC DATA GENERATION, THE APPLICATION OF MULTIMODAL FEATURES, AND GESTURE VISUALIZATION USING 3D AVATARS. THE PRIMARY GOAL OF THE STUDY IS TO IDENTIFY OPTIMAL STRATEGIES FOR CREATING CORPORA THAT ACCOUNT FOR THE UNIQUE CHARACTERISTICS OF SIGN LANGUAGES AND THE LIMITED AVAILABILITY OF ANNOTATED DATA, THEREBY PAVING THE WAY FOR THE DEVELOPMENT OF HIGHLY ACCURATE MACHINE TRANSLATION SYSTEMS THAT ENHANCE INFORMATION ACCESSIBILITY FOR DEAF AND HARD-OF-HEARING INDIVIDUALS. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2026,
+          "author": "N., AMANGELDY, NURZADA; M., MILOSZ, MAREK; A.S., YERIMBETOVA, AIGERIM SEMBEKOVNA; N.A., TURSYNOVA, NAZIRA A.; B., KURMETBEK, BEKBOLAT; N., GAZIZOVA, NAZERKE",
+          "author_full_names": "AMANGELDY, NURZADA (57209981737); MILOSZ, MAREK (14320553400); YERIMBETOVA, AIGERIM SEMBEKOVNA (57188823075); TURSYNOVA, NAZIRA A. (58249623600); KURMETBEK, BEKBOLAT (58983337400); GAZIZOVA, NAZERKE (59171800400)",
+          "authors_id": "57209981737; 14320553400; 57188823075; 58249623600; 58983337400; 59171800400",
+          "authors_with_affiliations": "AMANGELDY, NURZADA, L.N. GUMILYOV EURASIAN NATIONAL UNIVERSITY, ASTANA, KAZAKHSTAN, INSTITUTE OF INFORMATION AND COMPUTATIONAL TECHNOLOGIES, ALMATY, KAZAKHSTAN; MILOSZ, MAREK, INSTITUTE OF INFORMATION AND COMPUTATIONAL TECHNOLOGIES, ALMATY, KAZAKHSTAN, POLITECHNIKA LUBELSKA, LUBLIN, POLAND; YERIMBETOVA, AIGERIM SEMBEKOVNA, INSTITUTE OF INFORMATION AND COMPUTATIONAL TECHNOLOGIES, ALMATY, KAZAKHSTAN; TURSYNOVA, NAZIRA A., L.N. GUMILYOV EURASIAN NATIONAL UNIVERSITY, ASTANA, KAZAKHSTAN, INSTITUTE OF INFORMATION AND COMPUTATIONAL TECHNOLOGIES, ALMATY, KAZAKHSTAN; KURMETBEK, BEKBOLAT, INSTITUTE OF INFORMATION AND COMPUTATIONAL TECHNOLOGIES, ALMATY, KAZAKHSTAN; GAZIZOVA, NAZERKE, L.N. GUMILYOV EURASIAN NATIONAL UNIVERSITY, ASTANA, KAZAKHSTAN, INSTITUTE OF INFORMATION AND COMPUTATIONAL TECHNOLOGIES, ALMATY, KAZAKHSTAN",
+          "affiliations": "L.N. GUMILYOV EURASIAN NATIONAL UNIVERSITY, ASTANA, KAZAKHSTAN; INSTITUTE OF INFORMATION AND COMPUTATIONAL TECHNOLOGIES, ALMATY, KAZAKHSTAN; POLITECHNIKA LUBELSKA, LUBLIN, POLAND",
+          "document_type": "CONFERENCE PAPER",
+          "publication_stage": "FINAL",
+          "journal": "COMMUNICATIONS IN COMPUTER AND INFORMATION SCIENCE",
+          "source_title": "COMM COM INF SC",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "nan",
+          "doi": "10.1007/978-3-031-98164-7_11",
+          "issn": "18650937; 18650929",
+          "isbn": "9789819671748; 9789819664610; 9783032026743; 9783032008831; 9783032026712; 9789819671779; 9783031949425; 9789819666874; 9783031936968; 9783031941207",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "SPRINGER SCIENCE AND BUSINESS MEDIA DEUTSCHLAND GMBH",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "BRAGG, DANIELLE, SIGN LANGUAGE RECOGNITION, GENERATION, AND TRANSLATION: AN INTERDISCIPLINARY PERSPECTIVE, PP. 16-31, (2019); WORLD HEALTH ORGANIZATION DEAFNESS AND HEARING LOSS, (2024); 600 V POWER DEVICE TECHNOLOGIES FOR HIGHLY EFFICIENT POWER SUPPLIES º IN 2021 23RD EUROPEAN CONFERENCE ON POWER ELECTRONICS AND APPLICATIONS; MOSA, DIANA T., A REAL-TIME ARABIC AVATAR FOR DEAF–MUTE COMMUNITY USING ATTENTION MECHANISM, NEURAL COMPUTING AND APPLICATIONS, 35, 29, PP. 21709-21723, (2023); PEREA-TRIGO, MARINA, SYNTHETIC CORPUS GENERATION FOR DEEP LEARNING-BASED TRANSLATION OF SPANISH SIGN LANGUAGE, SENSORS, 24, 5, (2024); GONÇALVES, MATILDE, PE2LGP: TRANSLATING EUROPEAN PORTUGUESE INTO PORTUGUESE SIGN LANGUAGE GLOSSES, LINGUAMATICA, 13, 1, PP. 3-21, (2021); PROCEEDINGS OF THE 14TH WORKSHOP ON BUILDING AND USING COMPARABLE CORPORA BUCC 2021, (2021); JOURNAL OF COMPUTING AND COMMUNICATION, (2022); BROUR, MOURAD, ATLASLANG MTS 1: ARABIC TEXT LANGUAGE INTO ARABIC SIGN LANGUAGE MACHINE TRANSLATION SYSTEM, PROCEDIA COMPUTER SCIENCE, 148, PP. 236-245, (2019); 5TH WORKSHOP ON THE REPRESENTATION AND PROCESSING OF SIGN LANGUAGES INTERACTIONS BETWEEN CORPUS AND LEXICON LREC, (2012)",
+          "author_keywords": "KAZAKH SIGN LANGUAGE; SIGN LANGUAGE TRANSLATION; TEXT-TO-GLOSS TRANSLATION; COMPUTATIONAL LINGUISTICS; COMPUTER AIDED LANGUAGE TRANSLATION; DATA VISUALIZATION; NEURAL MACHINE TRANSLATION; THREE DIMENSIONAL COMPUTER GRAPHICS; 'CURRENT; DATA COLLECTION; KAZAKH SIGN LANGUAGE; LANGUAGE TRANSLATION; PARALLEL CORPORA; SIGN LANGUAGE; SIGN LANGUAGE MACHINE TRANSLATION; SIGN LANGUAGE TRANSLATION; TEXT-TO-GLOSS TRANSLATION; VIDEO RECORDING",
+          "index_keywords": "COMPUTATIONAL LINGUISTICS; COMPUTER AIDED LANGUAGE TRANSLATION; DATA VISUALIZATION; NEURAL MACHINE TRANSLATION; THREE DIMENSIONAL COMPUTER GRAPHICS; 'CURRENT; DATA COLLECTION; KAZAKH SIGN LANGUAGE; LANGUAGE TRANSLATION; PARALLEL CORPORA; SIGN LANGUAGE; SIGN LANGUAGE MACHINE TRANSLATION; SIGN LANGUAGE TRANSLATION; TEXT-TO-GLOSS TRANSLATION; VIDEO RECORDING",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "SINCERE GRATITUDE IS EXPRESSED TO ALL THOSE WHO PROVIDED INVALUABLE SUPPORT THROUGHOUT THIS RESEARCH. SPECIAL THANKS TO THE SUBPROJECT \\U201C62755-DEVELOPMENT OF A VIRTUAL SIGN LANGUAGE INTERPRETER IN KAZAKH SIGN LANGUAGE FOR HEARING-IMPAIRED USERS, \\U201D FUNDED UNDER THE \\U201CSTIMULATING PRODUCTIVE INNOVATION\\U201D PROJECT, SUPPORTED BY THE WORLD BANK AND THE GOVERNMENT OF THE REPUBLIC OF KAZAKHSTAN. FUNDING. THIS RESEARCH WAS FUNDED BY THE COMMITTEE OF SCIENCE OF THE MINISTRY OF SCIENCE AND HIGHER EDUCATION OF THE REPUBLIC OF KAZAKHSTAN (GRANT NO. BR24992875).",
+          "editors": "NGUYEN, N.T.; PHAM, V.H.; TRAN, T.; TIN, P.T.; HONG, T.; MANOLOPOULOS, Y.; LE KHAC, N.A.",
+          "sponsors": "NAN",
+          "conference_name": "1ST INTERNATIONAL CONFERENCE ON COMPUTATIONAL INTELLIGENCE IN ENGINEERING SCIENCE, ICCIES 2025",
+          "conference_date": "NAN",
+          "conference_location": "HO CHI MINH CITY",
+          "conference_code": 335909,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105012035881",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105012035881&DOI=10.1007%2F978-3-031-98164-7_11&PARTNERID=40&MD5=8972C22069295C476F24EE44942B1BD4",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "TAKYI K, 2025, ",
+          "title": "AFRISIGN: AFRICAN SIGN LANGUAGES MACHINE TRANSLATION",
+          "abstract": "RESEARCH ON SIGN LANGUAGE TRANSLATION IS ONGOING WITH A HIGH SOCIAL INCLUSIVE GOAL OF CROSSING THE BRIDGE BETWEEN PEOPLE WITH HEARING DISABILITY USING SIGN LANGUAGE AS THEIR BASIC WAY TO COMMUNICATE TO OTHERS WHO DO NOT UNDERSTAND SIGN LANGUAGE. HUNDREDS OF DIFFERENT SIGN LANGUAGES EXIST INSTEAD OF A SINGLE UNIVERSAL SIGN LANGUAGE. RESEARCH ON TRANSLATING SIGN LANGUAGES FROM HIGH-INCOME NATIONS HAS GROWN SIGNIFICANTLY, BUT LITTLE IS KNOWN ABOUT TRANSLATING SIGN LANGUAGES FROM AFRICA. IN THIS PAPER, WE CURATE A NOVEL VIDEO-TO-TEXT AFRICAN SIGN LANGUAGES TRANSLATION DATASET CONTAINING SIGN LANGUAGE VIDEOS OF BIBLE VERSES FROM SIX (6) DIFFERENT AFRICAN COUNTRIES. WE EXPERIMENTED WITH COMPETITIVE MACHINE TRANSLATION AND SIGN LANGUAGE TRANSLATION TECHNIQUES ON OUR DATASET, INCLUDING THE APPLICATION OF TRANSFORMERS TO SIGN LANGUAGE TRANSLATION, MULTILINGUAL TRAINING, AND CROSS-TRANSFER LEARNING. WE EVALUATED THEM IN TERMS OF ACCURACY AND PRECISION. THE RESULTS FROM OUR EXPERIMENTS PROVE THAT HAVING ONE MULTILINGUAL MODEL FOR ALL THE LANGUAGES TENDS TO BE A BETTER CHOICE WHEN DEPLOYED IN REAL SYSTEM IN TERMS OF MEMORY USAGE WITH AN ACCURACY OF 94.6% AND PRECISION OF 97.3%. THESE RESULTS GIVE HEADWAY FOR MORE MULTILINGUAL MODELS TO BE DEVELOPED TO ENHANCE INCLUSION FOR THE DEAF COMMUNITY AND BRIDGE THE GAP BETWEEN THE HEARING AND THE DEAF IN AFRICA. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "K., TAKYI, KATE; R.M.O.M., GYENING, ROSE MARY OWUSUAA MENSAH; S.M., GUEUWOU, SHESTER MSOUOBU; M.S., NYARKO, MARCO STANLEY; R., ADADE, RICHARD; R.N., BORKOR, REINDORF NARTEY; S.I., BOADU-ACHEAMPONG, SAMUELSON ISRAEL; L., TABARI, LINUS",
+          "author_full_names": "TAKYI, KATE (57209979517); GYENING, ROSE MARY OWUSUAA MENSAH (57474332600); GUEUWOU, SHESTER MSOUOBU (58741706900); NYARKO, MARCO STANLEY (57193764652); ADADE, RICHARD (57193573812); BORKOR, REINDORF NARTEY (57203037717); BOADU-ACHEAMPONG, SAMUELSON ISRAEL (59562256900); TABARI, LINUS (59562766700)",
+          "authors_id": "57209979517; 57474332600; 58741706900; 57193764652; 57193573812; 57203037717; 59562256900; 59562766700",
+          "authors_with_affiliations": "TAKYI, KATE, DEPARTMENT OF COMPUTER SCIENCE, KWAME NKRUMAH UNIVERSITY OF SCIENCE & TECHNOLOGY, KUMASI, GHANA; GYENING, ROSE MARY OWUSUAA MENSAH, DEPARTMENT OF COMPUTER SCIENCE, KWAME NKRUMAH UNIVERSITY OF SCIENCE & TECHNOLOGY, KUMASI, GHANA; GUEUWOU, SHESTER MSOUOBU, DEPARTMENT OF COMPUTER SCIENCE, KWAME NKRUMAH UNIVERSITY OF SCIENCE & TECHNOLOGY, KUMASI, GHANA; NYARKO, MARCO STANLEY, CENTRE FOR DISABILITY AND REHABILITATION STUDIES, KWAME NKRUMAH UNIVERSITY OF SCIENCE & TECHNOLOGY, KUMASI, GHANA; ADADE, RICHARD, CENTRE FOR DISABILITY AND REHABILITATION STUDIES, KWAME NKRUMAH UNIVERSITY OF SCIENCE & TECHNOLOGY, KUMASI, GHANA; BORKOR, REINDORF NARTEY, DEPARTMENT OF MATHEMATICS, KWAME NKRUMAH UNIVERSITY OF SCIENCE & TECHNOLOGY, KUMASI, GHANA; BOADU-ACHEAMPONG, SAMUELSON ISRAEL, DEPARTMENT OF COMPUTER SCIENCE, KWAME NKRUMAH UNIVERSITY OF SCIENCE & TECHNOLOGY, KUMASI, GHANA; TABARI, LINUS, DEPARTMENT OF COMPUTER SCIENCE, KWAME NKRUMAH UNIVERSITY OF SCIENCE & TECHNOLOGY, KUMASI, GHANA",
+          "affiliations": "KWAME NKRUMAH UNIVERSITY OF SCIENCE & TECHNOLOGY, KUMASI, GHANA; KWAME NKRUMAH UNIVERSITY OF SCIENCE & TECHNOLOGY, KUMASI, GHANA; KWAME NKRUMAH UNIVERSITY OF SCIENCE & TECHNOLOGY, KUMASI, GHANA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "DISCOVER ARTIFICIAL INTELLIGENCE",
+          "source_title": "nan",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "6",
+          "doi": "10.1007/S44163-025-00227-7",
+          "issn": "27310809",
+          "isbn": "nan",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "SPRINGER NATURE",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS",
+          "cited_by": 0,
+          "references": "YIN, AOXIONG, SIMULSLT: END-TO-END SIMULTANEOUS SIGN LANGUAGE TRANSLATION, PP. 4118-4127, (2021); 2021; IMPLEMENTING THE ISO 639 2 CODE FOR SIGN LANGUAGES, (2000); JW LIBRARY SIGN LANGUAGE, (2024); LINGUISTIC GENOCIDE AGAINST DEVELOPMENT OF INDIGENOUS SIGNED LANGUAGES IN AFRICA, (2020); JOURNAL OF AFRICAN STUDIES AFRICA KENKYU, (2004); A DESCRIPTIVE ANALYSIS OF ADAMOROBE SIGN LANGUAGE GHANA, (2007); EGYPTIAN SIGN LANGUAGE RECOGNITION USING CNN AND LSTM, (2021); ABEJE, BEKALU TADELE, ETHIOPIAN SIGN LANGUAGE RECOGNITION USING DEEP CONVOLUTIONAL NEURAL NETWORK, MULTIMEDIA TOOLS AND APPLICATIONS, 81, 20, PP. 29027-29043, (2022); ODARTEY, LAMPTEY KHALID, GHANAIAN SIGN LANGUAGE RECOGNITION USING DEEP LEARNING, ACM INTERNATIONAL CONFERENCE PROCEEDING SERIES, PP. 81-86, (2019)",
+          "author_keywords": "AFRICAN SIGN LANGUAGES; COMPETITIVE MACHINE TRANSLATION; CROSS TRANSFER LEARNING; HEARING DISABILITY; MULTILINGUAL TRAINING; SIGN LANGUAGE TRANSLATION; ADVERSARIAL MACHINE LEARNING; COMPUTER AIDED LANGUAGE TRANSLATION; TRANSFER LEARNING; AFRICAN SIGN LANGUAGE; COMPETITIVE MACHINE TRANSLATION; CROSS TRANSFER LEARNING; HEARING DISABILITIES; LANGUAGE TRANSLATION; MACHINE TRANSLATIONS; MULTILINGUAL TRAININGS; SIGN LANGUAGE; SIGN LANGUAGE TRANSLATION; MACHINE TRANSLATION",
+          "index_keywords": "ADVERSARIAL MACHINE LEARNING; COMPUTER AIDED LANGUAGE TRANSLATION; TRANSFER LEARNING; AFRICAN SIGN LANGUAGE; COMPETITIVE MACHINE TRANSLATION; CROSS TRANSFER LEARNING; HEARING DISABILITIES; LANGUAGE TRANSLATION; MACHINE TRANSLATIONS; MULTILINGUAL TRAININGS; SIGN LANGUAGE; SIGN LANGUAGE TRANSLATION; MACHINE TRANSLATION",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THIS RESEARCH IS FUNDED BY THE KNUST RESEARCH FUND (KREF) FROM THE KWAME NKRUMAH UNIVERSITY OF SCIENCE AND TECHNOLOGY.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85218106172",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85218106172&DOI=10.1007%2FS44163-025-00227-7&PARTNERID=40&MD5=C795036D59E7F2897793CF570DF1775F",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "LARA-ORTIZ V, 2025, SCI DATA",
+          "title": "SPANISH TO MEXICAN SIGN LANGUAGE GLOSSES CORPUS FOR NATURAL LANGUAGE PROCESSING TASKS",
+          "abstract": "THIS WORK SHARES A DATASET THAT CONTAINS SPANISH (SPA) TO MEXICAN SIGN LANGUAGE (MSL) GLOSSES -TRANSCRIPTED MSL- PAIRS OF SENTENCES FOR A DOWNSTREAM TASK. THE METHODOLOGY USED TO PREPARE THE SHARED DATASET CONSIDERED THE CONSTRUCTION OF SPA-TO-MSL CORPUS WITH A SPECIFIC REPRESENTATION OF THE SPA LANGUAGE FOR MSL INTERPRETATION. THE PROPOSED CORPUS IS A REFERENCE DATASET FOR EVALUATING DIVERSE NEURAL MACHINE TRANSLATION (NMT) SYSTEM VARIANTS. WITH THE SUPPORT OF GRAMMATICAL MSL BOOKS AND ADVICE FROM MSL INTERPRETERS, THIS STUDY DEVELOPED A 3000 SENTENCE PAIRS SPA-TO-MSL DATASET. THE DISTRIBUTION OF 3000 SENTENCES IN THE CORPUS FOLLOWS THE LINGUISTIC COMPOSITION OF THE SPA LANGUAGE. WITH THE AIM OF TESTING THE FUNCTIONALITY OF THE CORPUS AS A DATA SOURCE FOR NMT, TWO NEURAL TRANSFORMERS WERE USED TO TEST THE USABILITY OF THE PROPOSED DATASET. THE FIRST NMT MODEL USES A HELSINKI-NLP SPA-TO-SPA TRANSFORMER DEVELOPED BY THE LANGUAGE TECHNOLOGIES RESEARCH GROUP AT THE UNIVERSITY OF HELSINKI. THE SECOND NMT MODEL CONSIDERS A SPA-TO-SPA PRE-TRAINED NEURAL TRANSFORMER PRESENTED AS A BARTO APPROACH. BOTH EVALUATIONS CONSIDERED A TRANSFER LEARNING STRATEGY, WHICH HAS BEEN DEMONSTRATED TO BE EFFECTIVE FOR MODELING LOW-RESOURCE LANGUAGES. THE NMT EVALUATION PRODUCED 91.13 AND 94.23 BLEU THAT COINCIDE WITH THE STATE-OF-THE-ART RESULTS IN NMT FOR ARBITRARY LANGUAGES. MOREOVER, THE EVALUATION OF A PROFESSIONAL MSL INTERPRETER ESTABLISHED 94% OF EFFECTIVE TRANSLATION OF SPA SENTENCES IN MSL STRUCTURES. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "V., LARA-ORTIZ, VANIA; R.Q., FUENTES-AGUILAR, RITA Q.; I., CHAIREZ-ORIA, ISAAC",
+          "author_full_names": "LARA-ORTIZ, VANIA (57325548400); FUENTES-AGUILAR, RITA Q. (57791717100); CHAIREZ-ORIA, ISAAC (15623290800)",
+          "authors_id": "57325548400; 57791717100; 15623290800",
+          "authors_with_affiliations": "LARA-ORTIZ, VANIA, SCHOOL OF ENGINEERING SCIENCES, TECNOLÓGICO DE MONTERREY, MONTERREY, MEXICO; FUENTES-AGUILAR, RITA Q., INSTITUTE OF ADVANCED MATERIALS FOR SUSTAINABLE MANUFACTURING, TECNOLÓGICO DE MONTERREY, MONTERREY, MEXICO; CHAIREZ-ORIA, ISAAC, INSTITUTE OF ADVANCED MATERIALS FOR SUSTAINABLE MANUFACTURING, TECNOLÓGICO DE MONTERREY, MONTERREY, MEXICO",
+          "affiliations": "TECNOLÓGICO DE MONTERREY, MONTERREY, MEXICO; TECNOLÓGICO DE MONTERREY, MONTERREY, MEXICO",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "SCIENTIFIC DATA",
+          "source_title": "SCI DATA",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "702",
+          "doi": "10.1038/S41597-025-04871-7",
+          "issn": "20524463",
+          "isbn": "nan",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "NATURE RESEARCH",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "BESACIER, LAURENT, AUTOMATIC SPEECH RECOGNITION FOR UNDER-RESOURCED LANGUAGES: A SURVEY, SPEECH COMMUNICATION, 56, 1, PP. 85-100, (2014); JOSHI, PRATIK MADHAV, THE STATE AND FATE OF LINGUISTIC DIVERSITY AND INCLUSION IN THE NLP WORLD, PROCEEDINGS OF THE ANNUAL MEETING OF THE ASSOCIATION FOR COMPUTATIONAL LINGUISTICS, PP. 6282-6293, (2020); ALTAHA, MOHAMED AKTHAM AHMED, A REVIEW ON SYSTEMS-BASED SENSORY GLOVES FOR SIGN LANGUAGE RECOGNITION STATE OF THE ART BETWEEN 2007 AND 2017, SENSORS, 18, 7, (2018); MORYOSSEF, AMIT, DATA AUGMENTATION FOR SIGN LANGUAGE GLOSS TRANSLATION, PP. 1-11, (2021); ESTUDIOS DE LINGUISTICA APLICADA, (2025); UN SISTEMA DE NOTACION PARA LA LENGUA DE SENAS MENDOZA, (2011); TRANSCRIBING NATURAL LANGUAGES FOR THE DEAF VIA NEURAL EDITING PROGRAMS, (2021); MANUAL DE GRAMATICA DE LA LENGUA DE SENAS MEXICANA LSM, (2016); GU, JIATAO, UNIVERSAL NEURAL MACHINE TRANSLATION FOR EXTREMELY LOW RESOURCE LANGUAGES, 1, PP. 344-354, (2018); DONG, DAXIANG, MULTI-TASK LEARNING FOR MULTIPLE LANGUAGE TRANSLATION, 1, PP. 1723-1732, (2015)",
+          "author_keywords": "ARTIFICIAL NEURAL NETWORK; HUMAN; MEXICO; NATURAL LANGUAGE PROCESSING; SIGN LANGUAGE; HUMANS; NATURAL LANGUAGE PROCESSING; NEURAL NETWORKS, COMPUTER; SIGN LANGUAGE",
+          "index_keywords": "ARTIFICIAL NEURAL NETWORK; HUMAN; MEXICO; NATURAL LANGUAGE PROCESSING; SIGN LANGUAGE; HUMANS; NATURAL LANGUAGE PROCESSING; NEURAL NETWORKS, COMPUTER; SIGN LANGUAGE",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 40287407,
+          "eid": "2-S2.0-105003821944",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105003821944&DOI=10.1038%2FS41597-025-04871-7&PARTNERID=40&MD5=AD2D6940D9E0486865C1471DCDF685C2",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 14856,
+      "sample_rows": [
+        {
+          "sr": "CAMGÖZ N, 2018",
+          "authorid": "BOWDEN_R_RICHARD_BOWDEN_0000-0003-3285-8020",
+          "authororder": 5,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "CAMGÖZ N, 2020",
+          "authorid": "BOWDEN_R_RICHARD_BOWDEN_0000-0003-3285-8020",
+          "authororder": 4,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "CAMGÖZ N, 2017",
+          "authorid": "BOWDEN_R_RICHARD_BOWDEN_0000-0003-3285-8020",
+          "authororder": 4,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 10970,
+      "sample_rows": [
+        {
+          "authorid": "BOWDEN_R_RICHARD_BOWDEN_0000-0003-3285-8020",
+          "authorname": "BOWDEN R.",
+          "authorfullname": "RICHARD BOWDEN",
+          "orcid": "0000-0003-3285-8020",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "KOLLER_O_OSCAR_KOLLER_0000-0002-5555-3900",
+          "authorname": "KOLLER O.",
+          "authorfullname": "OSCAR KOLLER",
+          "orcid": "0000-0002-5555-3900",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "CAMGÖZ_NC_NECATI_CIHAN_CAMGÖZ_0000-0002-6866-4482",
+          "authorname": "CAMGÖZ N.C.",
+          "authorfullname": "NECATI CIHAN CAMGÖZ",
+          "orcid": "0000-0002-6866-4482",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 5431,
+      "sample_rows": [
+        {
+          "sr": "AMANGELDY N, 2026, COMM COM INF SC",
+          "sr_ref": "BROUR M, 2019, PROCEDIA COMPUT SCI"
+        },
+        {
+          "sr": "AMANGELDY N, 2026, COMM COM INF SC",
+          "sr_ref": "BRAGG D, 2019"
+        },
+        {
+          "sr": "AMANGELDY N, 2026, COMM COM INF SC",
+          "sr_ref": "GONÇALVES M, 2021"
+        }
+      ]
+    },
+    "figura_1_data": {
+      "columns": [
+        {
+          "name": "py",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 5,
+      "sample_rows": [
+        {
+          "py": 2024,
+          "total": 100
+        },
+        {
+          "py": 2023,
+          "total": 90
+        },
+        {
+          "py": 2022,
+          "total": 84
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 427,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": "nan",
+          "journal": "ARXIV (CORNELL UNIVERSITY)"
+        },
+        {
+          "journal_id": 2,
+          "source_title": "nan",
+          "journal": "COMPUTATIONAL INTELLIGENCE AND NEUROSCIENCE"
+        },
+        {
+          "journal_id": 3,
+          "source_title": "nan",
+          "journal": "CYPRIOT JOURNAL OF EDUCATIONAL SCIENCES"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3967,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "MÜLLER M, 2023,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 1,
+          "sr": "BERNHARD L, 2022,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 1,
+          "sr": "HUFE L, 2022,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1000,
+      "sample_rows": [
+        {
+          "sr": "LI-WEI Z, 2000",
+          "tos": "root",
+          "author": "LI-WEI Z.; KIPPER K.; SCHULER W.; VOGLER C.; BADLER N.I.; PALMER M.",
+          "title": "A MACHINE TRANSLATION SYSTEM FROM ENGLISH TO AMERICAN SIGN LANGUAGE",
+          "year": 2000,
+          "doi": "10.1007/3-540-39965-8_6",
+          "author_keywords": "AMERICAN SIGN LANGUAGE"
+        },
+        {
+          "sr": "PAPINENI K, 2001",
+          "tos": "root",
+          "author": "PAPINENI K.; ROUKOS S.; WARD T.J.; ZHU W.",
+          "title": "BLEU",
+          "year": 2001,
+          "doi": "10.3115/1073083.1073135",
+          "author_keywords": "BLEU"
+        },
+        {
+          "sr": "KOLLER O, 2015, COMPUT VIS IMAGE UND",
+          "tos": "root",
+          "author": "KOLLER O.; FÖRSTER J.; NEY H.",
+          "title": "CONTINUOUS SIGN LANGUAGE RECOGNITION: TOWARDS LARGE VOCABULARY STATISTICAL RECOGNITION SYSTEMS HANDLING MULTIPLE SIGNERS",
+          "year": 2015,
+          "doi": "10.1016/J.CVIU.2015.09.013",
+          "author_keywords": "nan"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [
+    "figura_1_data"
+  ],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 3436
+}

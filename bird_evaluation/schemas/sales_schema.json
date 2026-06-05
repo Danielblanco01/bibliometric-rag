@@ -1,0 +1,1124 @@
+{
+  "db_name": "sales",
+  "db_path": "db\\sqlite\\sales.db",
+  "db_size_bytes": 15343616,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 13612,
+      "sample_rows": [
+        {
+          "sr": "MILES M, 2006, EUR J MARK",
+          "authorid": "MILES_MP_MORGAN_P_MILES_0000-0002-1389-1856",
+          "affiliation": "GEORGIA SOUTHERN UNIVERSITY, US",
+          "country": "UNITED STATES OF AMERICA"
+        },
+        {
+          "sr": "HILLS G, 2008, J SMALL BUS MANAGE",
+          "authorid": "MILES_MP_MORGAN_P_MILES_0000-0002-1389-1856",
+          "affiliation": "GEORGIA SOUTHERN UNIVERSITY, US",
+          "country": "UNITED STATES OF AMERICA"
+        },
+        {
+          "sr": "MILES M, 2014, J STRATEG MARK",
+          "authorid": "MILES_MP_MORGAN_P_MILES_0000-0002-1389-1856",
+          "affiliation": "UNIVERSITY OF TASMANIA, AU",
+          "country": "AUSTRALIA"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 5268,
+      "sample_rows": [
+        {
+          "sr": "YADAV A, 2024, J ORGAN CHANGE MANAGE",
+          "title": "DEVELOPING AND VALIDATING A SCALE FOR ENTREPRENEURIAL MARKETING ORIENTATIONS: EMICO FRAMEWORK AND ITS IMPACT ON BUSINESS PERFORMANCE IN STARTUPS",
+          "abstract": "PURPOSE: ALTHOUGH MARKETING IS ESSENTIAL FOR A FIRM’S SURVIVAL AND GROWTH, A SET OF ENTREPRENEURIAL STRATEGIC ORIENTATIONS MAY HELP IT GAIN A COMPETITIVE ADVANTAGE. ENTREPRENEURIAL MARKETING (EM) IS CRITICAL FOR GROWING BUSINESSES TO SUCCEED IN TODAY'S FAST-PACED INDUSTRY. THE PRESENT STUDY AIMS TO MEASURE THE ROLE OF EM ON THE BUSINESS PERFORMANCE (BP) OF INDIAN STARTUPS. DESIGN/METHODOLOGY/APPROACH: FOR THIS PURPOSE, A THOROUGH LITERATURE REVIEW WAS CONDUCTED TO DEVELOP A SCALE FROM THE PROPOSED CONCEPTUAL FRAMEWORK – EMICO BY JONES AND ROWLEY (2009B). TO ASSESS THE RELIABILITY AND VALIDITY OF THE SCALE (62 ITEMS), THE DATA ARE ANALYZED BY EMPLOYING PARTIAL LEAST SQUARE-STRUCTURAL EQUATION MODELING (PLS-SEM). FINDINGS: THE SCALE IS EMPIRICALLY TESTED, AND THE RESULTS LEAD TO DISCUSSIONS. THE RESULTS SHOW THE POSITIVE IMPACT OF ENTREPRENEURIAL ORIENTATION (EO), MARKETING ORIENTATION (MO), INNOVATION ORIENTATION (IO) AND CUSTOMER ORIENTATION (CO) ON THE BP OF THE STARTUPS. THE PAPER CONCLUDES BY SUGGESTING MANAGERIAL AND PRACTICAL IMPLICATIONS, ALSO PROVIDING FUTURE RESEARCH AGENDA. ORIGINALITY/VALUE: OUR OBJECTIVE IS TO ADDRESS THE EXISTING DEARTH OF COMPREHENSIVE SCALES FOR EVALUATING EM BY UNDERTAKING A RIGOROUS STATISTICAL APPROACH. NOTABLY, OUR RESEARCH REPRESENTS THE PIONEERING EFFORT IN ADOPTING THE EMICO FRAMEWORK AND SUBSEQUENTLY FORMULATING AND EMPIRICALLY VALIDATING A ROBUST SCALE SPECIFICALLY TAILORED FOR NASCENT OR SMALL-SCALE STARTUPS WITHIN THE INDIAN CONTEXT. © 2024 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2024,
+          "author": "A., YADAV, ANSHITA; J., PAUL, JUSTIN; S., BANSAL, SANCHITA; A., TALAN, AMOGH",
+          "author_full_names": "YADAV, ANSHITA (57216036185); PAUL, JUSTIN (36997235800); BANSAL, SANCHITA (57214598151); TALAN, AMOGH (57196037574)",
+          "authors_id": "57216036185; 36997235800; 57214598151; 57196037574",
+          "authors_with_affiliations": "YADAV, ANSHITA, DEPARTMENT OF COMMERCE, GURUGRAM UNIVERSITY, GURUGRAM, INDIA; PAUL, JUSTIN, NARSEE MONJEE INSTITUTE OF MANAGEMENT STUDIES, MUMBAI, MUMBAI, INDIA, GRADUATE SCHOOL OF BUSINESS ADMINISTRATION, UNIVERSIDAD DE PUERTO RICO, SAN JUAN, PUERTO RICO; BANSAL, SANCHITA, GURU GOBIND SINGH INDRAPRASTHA UNIVERSITY, NEW DELHI, INDIA; TALAN, AMOGH, DEPARTMENT OF MANAGEMENT STUDIES, NETAJI SUBHAS UNIVERSITY OF TECHNOLOGY, NEW DELHI, INDIA",
+          "affiliations": "GURUGRAM UNIVERSITY, GURUGRAM, INDIA; NARSEE MONJEE INSTITUTE OF MANAGEMENT STUDIES, MUMBAI, MUMBAI, INDIA; UNIVERSIDAD DE PUERTO RICO, SAN JUAN, PUERTO RICO; GURU GOBIND SINGH INDRAPRASTHA UNIVERSITY, NEW DELHI, INDIA; NETAJI SUBHAS UNIVERSITY OF TECHNOLOGY, NEW DELHI, INDIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "JOURNAL OF ORGANIZATIONAL CHANGE MANAGEMENT",
+          "source_title": "J ORGAN CHANGE MANAGE",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.1108/JOCM-11-2023-0461",
+          "issn": "09534814",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "EMERALD PUBLISHING",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "ADENIYI, ADESHINA OLUSHOLA, INDIVIDUAL ENTREPRENEURIAL ORIENTATION FOR ENTREPRENEURIAL READINESS, HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS, 11, 1, (2024); ALI, MURAD, DIRECT AND CONFIGURATIONAL PATHS OF ABSORPTIVE CAPACITY AND ORGANIZATIONAL INNOVATION TO SUCCESSFUL ORGANIZATIONAL PERFORMANCE, JOURNAL OF BUSINESS RESEARCH, 69, 11, PP. 5317-5323, (2016); ALQAHTANI, NASSER, ENTREPRENEURIAL MARKETING AND FIRM PERFORMANCE: SYNTHESIS AND CONCEPTUAL DEVELOPMENT, JOURNAL OF BUSINESS RESEARCH, 113, PP. 62-71, (2020); ALQAHTANI, NASSER, COMPARING THE MODERATED IMPACT OF ENTREPRENEURIAL ORIENTATION, MARKET ORIENTATION, AND ENTREPRENEURIAL MARKETING ON FIRM PERFORMANCE, JOURNAL OF SMALL BUSINESS MANAGEMENT, 62, 6, PP. 2741-2778, (2024); ALSHAGAWI, MOHAMMED ABDULLAH, THE IMPACT OF STRATEGIC ENTREPRENEURSHIP AND ENTREPRENEURIAL MARKETING, ENTREPRENEURSHIP VALUES ON SMALL AND MEDIUM ENTERPRISES’ PERFORMANCE: EVIDENCE FROM SAUDI ARABIA, COGENT BUSINESS AND MANAGEMENT, 11, 1, (2024); ALTEREN, GRO, ENHANCING EXPORT PERFORMANCE: BETTING ON CUSTOMER ORIENTATION, BEHAVIORAL COMMITMENT, AND COMMUNICATION, INTERNATIONAL BUSINESS REVIEW, 25, 1, PP. 370-381, (2016); ASHRAFI, AMIR, HOW MARKET ORIENTATION CONTRIBUTES TO INNOVATION AND MARKET PERFORMANCE: THE ROLES OF BUSINESS ANALYTICS AND FLEXIBLE IT INFRASTRUCTURE, JOURNAL OF BUSINESS AND INDUSTRIAL MARKETING, 33, 7, PP. 970-983, (2018); ASKARZADEH, FATEMEH, ENTREPRENEURIAL ORIENTATION AND UNDERCONFORMITY TO FEMALE BOARD REPRESENTATION NORMS, JOURNAL OF MANAGEMENT STUDIES, 62, 2, PP. 539-564, (2025); ATUAHENE-GIMA, KWAKU, AN EMPIRICAL INVESTIGATION OF THE EFFECT OF MARKET ORIENTATION AND ENTREPRENEURSHIP ORIENTATION ALIGNMENT ON PRODUCT INNOVATION, ORGANIZATION SCIENCE, 12, 1, PP. 54-74, (2001); BANSAL, SANCHITA, CAN SOCIAL ENTREPRENEURSHIP HELP ATTAIN SUSTAINABLE DEVELOPMENT GOALS: A STUDY OF INDIA, WORLD REVIEW OF ENTREPRENEURSHIP, MANAGEMENT AND SUSTAINABLE DEVELOPMENT, 16, 2, PP. 172-186, (2020)",
+          "author_keywords": "BUSINESS PERFORMANCE; EMICO; ENTREPRENEURIAL MARKETING; PLS-SEM; STARTUPS; STRATEGIC ORIENTATIONS",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85204368332",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85204368332&DOI=10.1108%2FJOCM-11-2023-0461&PARTNERID=40&MD5=733B2D8C695D18ACAC5A68A06E11C59E",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "TORRES G, 2024, J RES MARK ENTREP",
+          "title": "BUILDING SALES THROUGH CONNECTIONS: HOW NETWORK CAPABILITIES AND TIE STRENGTH FOSTER ENTREPRENEURIAL MARKETING",
+          "abstract": "PURPOSE: THE PURPOSE OF THIS STUDY IS TO DELVE INTO THE INTRICATE RELATIONSHIP BETWEEN NETWORK CAPABILITIES (NCS), ENTREPRENEURIAL MARKETING (EM) AND SALES PERFORMANCE (SP), WITH A SPECIFIC FOCUS ON UNCOVERING THE NUANCED ROLE THAT TIES STRENGTH (TS) PLAYS AS A MEDIATOR. DESIGN/METHODOLOGY/APPROACH: THIS RESEARCH WAS CONDUCTED USING A SURVEY METHOD WITH A POPULATION OF SOFTWARE SMALL AND MEDIUM-SIZED ENTERPRISES (SMES) IN COLOMBIA USING A SAMPLE SIZE OF 164 QUESTIONNAIRES. THE DATA ANALYSIS METHOD USED WAS THE PARTIAL LEAST SQUARES. FINDINGS: THE RESULTS SHOW THAT EM HAS AN IMPACT ON SP. TS MEDIATES THE INFLUENCE OF NC AND EM. FINDINGS HIGHLIGHTED THE IMPORTANCE OF NETWORKING IN EM AND THE RELATIONSHIP WITH SP. PRACTICAL IMPLICATIONS: NCS EMERGE AS A VITAL DETERMINANT FOR FOSTERING EM WITHIN SMES. OWNERS SHOULD PRIORITIZE THE DEVELOPMENT AND ENHANCEMENT OF THEIR NCS; FOR EXAMPLE, BUILDING RELATIONSHIPS, FOSTERING COLLABORATIONS AND LEVERAGING CONNECTIONS WITHIN THE INDUSTRY. ALSO, THIS COULD LEAD TO MORE INNOVATIVE MARKETING STRATEGIES, DIFFERENTIATING THE FIRM IN A COMPETITIVE MARKETPLACE. THE MEDIATING ROLE OF TS UNDERSCORES THE IMPORTANCE OF NOT JUST HAVING NETWORK CONNECTIONS BUT BUILDING STRONG, MEANINGFUL RELATIONSHIPS WITH CUSTOMERS. SMES WITH HIGH NCS SHOULD DESIGN MORE TARGETED AND CUSTOMIZED MARKETING STRATEGIES. ORIGINALITY/VALUE: THE VALUE OF THIS RESEARCH LIES IN ITS INTRICATE EXPLORATION OF THE COMPLEX RELATIONSHIPS BETWEEN NCS, TS AND EM. THIS STUDY PAVES THE WAY FOR A DEEPER UNDERSTANDING OF NETWORK DYNAMICS AND THEIR IMPLICATIONS WITHIN EM. IT SETS THE STAGE FOR SUBSEQUENT STUDIES THAT MAY LEAD TO THE FORMULATION OF MORE SOPHISTICATED NETWORK MARKETING STRATEGIES TAILORED FOR EM CONTEXTS. © 2024 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2024,
+          "author": "G., TORRES, GERSSON; S.P., ROJAS-BERRIO, SANDRA PATRICIA; V., DUQUE-URIBE, VERÓNICA; S., ROBLEDO, SEBASTIAN",
+          "author_full_names": "TORRES, GERSSON (59355498600); ROJAS-BERRIO, SANDRA PATRICIA (57209716913); DUQUE-URIBE, VERÓNICA (57211683588); ROBLEDO, SEBASTIAN (57222352168)",
+          "authors_id": "59355498600; 57209716913; 57211683588; 57222352168",
+          "authors_with_affiliations": "TORRES, GERSSON, FACULTY OF ECONOMICS, UNIVERSIDAD NACIONAL DE COLOMBIA, BOGOTA, COLOMBIA; ROJAS-BERRIO, SANDRA PATRICIA, FACULTY OF ECONOMICS, UNIVERSIDAD NACIONAL DE COLOMBIA, BOGOTA, COLOMBIA; DUQUE-URIBE, VERÓNICA, DEPARTMENT OF INDUSTRIAL ENGINEERING, UNIVERSIDAD NACIONAL DE COLOMBIA MANIZALES, MANIZALES, COLOMBIA; ROBLEDO, SEBASTIAN, DIRECCIÓN ACADÉMICA, UNIVERSIDAD NACIONAL DE COLOMBIA, LA PAZ, COLOMBIA",
+          "affiliations": "UNIVERSIDAD NACIONAL DE COLOMBIA, BOGOTA, COLOMBIA; UNIVERSIDAD NACIONAL DE COLOMBIA MANIZALES, MANIZALES, COLOMBIA; UNIVERSIDAD NACIONAL DE COLOMBIA, LA PAZ, COLOMBIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "JOURNAL OF RESEARCH IN MARKETING AND ENTREPRENEURSHIP",
+          "source_title": "J RES MARK ENTREP",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.1108/JRME-08-2023-0141",
+          "issn": "14715201",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "EMERALD PUBLISHING",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 1,
+          "references": "ALQAHTANI, NASSER, ENTREPRENEURIAL MARKETING AND FIRM PERFORMANCE: SYNTHESIS AND CONCEPTUAL DEVELOPMENT, JOURNAL OF BUSINESS RESEARCH, 113, PP. 62-71, (2020); ALQAHTANI, NASSER, MARKETING/ENTREPRENEURSHIP INTERFACE RESEARCH PRIORITIES (2023–2026), JOURNAL OF RESEARCH IN MARKETING AND ENTREPRENEURSHIP, 24, 2, PP. 405-419, (2022); ALQAHTANI, NASSER, ENTREPRENEURIAL MARKETING AND FIRM PERFORMANCE: SCALE DEVELOPMENT, VALIDATION, AND EMPIRICAL TEST, JOURNAL OF STRATEGIC MARKETING, (2022); ALSHAGAWI, MOHAMMED ABDULLAH, THE IMPACT OF STRATEGIC ENTREPRENEURSHIP AND ENTREPRENEURIAL MARKETING, ENTREPRENEURSHIP VALUES ON SMALL AND MEDIUM ENTERPRISES’ PERFORMANCE: EVIDENCE FROM SAUDI ARABIA, COGENT BUSINESS AND MANAGEMENT, 11, 1, (2024); AMJAD, TAYYAB, A BIBLIOMETRIC ANALYSIS AND TEXT MINING OF THE ENTREPRENEURIAL MARKETING DOMAIN: EMERGING TRENDS AND FUTURE RESEARCH DIRECTIONS, JOURNAL OF RESEARCH IN MARKETING AND ENTREPRENEURSHIP, 25, 3, PP. 393-409, (2023); JOURNAL OF MARKETING RESEARCH, (1977); BACHMANN, JAN THOMAS, EFFECTS OF ENTREPRENEURIAL MARKETING ON NEW VENTURES' EXPLOITATIVE AND EXPLORATORY INNOVATION: THE MODERATING ROLE OF COMPETITIVE INTENSITY AND FIRM SIZE, INDUSTRIAL MARKETING MANAGEMENT, 92, PP. 87-100, (2021); BAKER, TED, CREATING SOMETHING FROM NOTHING: RESOURCE CONSTRUCTION THROUGH ENTREPRENEURIAL BRICOLAGE, ADMINISTRATIVE SCIENCE QUARTERLY, 50, 3, PP. 329-366, (2005); BECKER, JAN MICHAEL, PLS-SEM’S MOST WANTED GUIDANCE, INTERNATIONAL JOURNAL OF CONTEMPORARY HOSPITALITY MANAGEMENT, 35, 1, PP. 321-346, (2023); BREIT, LUCA A., RECENT DEVELOPMENTS IN ENTREPRENEURIAL MARKETING: SYSTEMATIC LITERATURE REVIEW, THEMATIC ANALYSIS AND RESEARCH AGENDA, JOURNAL OF RESEARCH IN MARKETING AND ENTREPRENEURSHIP, 26, 2, PP. 228-256, (2024)",
+          "author_keywords": "ENTREPRENEURIAL MARKETING; NETWORK CAPABILITIES; SALES PERFORMANCE; SOCIAL CAPITAL; TIE STRENGTH",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THIS RESEARCH STUDY WAS FINANCIALLY SUPPORTED BY THE UNIVERSIDAD NACIONAL DE COLOMBIA [PROJECT REFERENCE 63005]. ALSO, THE AUTHORS WOULD LIKE TO THANK ICONTEC FOR SUPPORTING THE RESEARCH PROCESS.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85205722681",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85205722681&DOI=10.1108%2FJRME-08-2023-0141&PARTNERID=40&MD5=D9384F10FE14F02860525AD0FF3C5883",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "WIJEKOON S, 2024, EUR J MARK",
+          "title": "THE IMPACT OF ENTREPRENEURIAL MARKETING ON NEW VENTURE BRAND IMAGE AND PERFORMANCE: A CAPABILITY PERSPECTIVE",
+          "abstract": "PURPOSE: THIS STUDY AIMS TO EXAMINE THE UNDERLYING MECHANISMS THROUGH WHICH ENTREPRENEURIAL MARKETING (EM) PROMOTES THE DEVELOPMENT OF A FAVORABLE BRAND IMAGE AND ENHANCES SALES GROWTH AND MARKET SHARE IN NEW VENTURES (NVS). DESIGN/METHODOLOGY/APPROACH: THE AUTHORS TESTED THE THEORETICAL MODEL USING A MULTI-INFORMANT DESIGN IN WHICH SURVEY DATA WERE COLLECTED FROM NV ENTREPRENEURS AND MARKETING MANAGERS. HYPOTHESES WERE TESTED USING LINEAR REGRESSION AND PROCESS ANALYSIS. FINDINGS: THE AUTHORS DEMONSTRATE THE SIGNIFICANCE OF EM AS COMPRISING TWO NV CAPABILITIES – FIRST, THE LEVEL OF COMPLEMENTARITY BETWEEN ENTREPRENEURIAL ORIENTATION (EO) AND MARKET ORIENTATION (MO) AS A DYNAMIC CAPABILITY, AND SECOND, BRAND MANAGEMENT CAPABILITIES (BMCS) AS AN OPERATIONAL CAPABILITY – IN SHAPING A FAVORABLE NV BRAND IMAGE AND PROMOTING MARKET PERFORMANCE. RESEARCH LIMITATIONS/IMPLICATIONS: THE AUTHORS OFFER A NOVEL PERSPECTIVE BY DEMONSTRATING THAT EO AND MO YIELD COMPLEMENTARITIES IN DRIVING NVS’ BMCS, WHICH, IN TURN, DRIVE BRAND IMAGE DEVELOPMENT AND MARKET PERFORMANCE FOR NVS. IN DOING SO, THE AUTHORS DEMONSTRATE NOVEL THEORETICAL IMPLICATIONS FOR THE RELEVANCE OF EM TO NV BRANDING, WHICH, TO DATE, HAS RECEIVED SCANT ATTENTION IN THE LITERATURE. PRACTICAL IMPLICATIONS: THE AUTHORS IDENTIFY A POTENTIAL AVENUE FOR ENTREPRENEURS AND NV MANAGERS TO MITIGATE THE POTENTIAL FAILURE RATES BY SIMULTANEOUSLY PURSUING A HIGHER LEVEL OF EO AND MO AND INVESTING IN BRAND-BUILDING ACTIVITIES. SUCH EFFORTS CAN HELP ENHANCE BRAND IMAGE, DRIVE SALES GROWTH AND FOSTER LONG-TERM SUCCESS. ORIGINALITY/VALUE: TO THE BEST OF THE AUTHORS’ KNOWLEDGE, THIS STUDY IS THE FIRST TO INCLUDE BRAND CAPABILITIES AS AN ELEMENT OF EM, EXAMINE EM IN NV BRAND IMAGE DEVELOPMENT AND IDENTIFY THE ROLE OF EM CAPABILITIES RELEVANT TO NV BRAND BUILDING AND MARKET PERFORMANCE SIMULTANEOUSLY. © 2024 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2024,
+          "author": "S., WIJEKOON, SAYURI; A., O’CASS, ARON; M., VESAL, MAHDI",
+          "author_full_names": "WIJEKOON, SAYURI (59149964700); O’CASS, ARON (6602755876); VESAL, MAHDI (55847808700)",
+          "authors_id": "59149964700; 6602755876; 55847808700",
+          "authors_with_affiliations": "WIJEKOON, SAYURI, DEPARTMENT OF MARKETING, MACQUARIE UNIVERSITY, SYDNEY, AUSTRALIA; O’CASS, ARON, LA TROBE BUSINESS SCHOOL, MELBOURNE, AUSTRALIA; VESAL, MAHDI, LA TROBE BUSINESS SCHOOL, MELBOURNE, AUSTRALIA, DEPARTMENT OF MARKETING, UTS BUSINESS SCHOOL, SYDNEY, AUSTRALIA",
+          "affiliations": "MACQUARIE UNIVERSITY, SYDNEY, AUSTRALIA; LA TROBE BUSINESS SCHOOL, MELBOURNE, AUSTRALIA; UTS BUSINESS SCHOOL, SYDNEY, AUSTRALIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "EUROPEAN JOURNAL OF MARKETING",
+          "source_title": "EUR J MARK",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.1108/EJM-07-2022-0568",
+          "issn": "03090566",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "EMERALD PUBLISHING",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 1,
+          "references": "ABIMBOLA, TEMI, BRANDING AS A COMPETITIVE STRATEGY FOR DEMAND MANAGEMENT IN SMES, JOURNAL OF RESEARCH IN MARKETING AND ENTREPRENEURSHIP, 3, 2, PP. 97-106, (2001); AGOSTINI, LARA, BRAND-BUILDING EFFORTS AND THEIR ASSOCIATION WITH SME SALES PERFORMANCE, JOURNAL OF SMALL BUSINESS MANAGEMENT, 53, PP. 161-173, (2015); AHMADI, HORMOZ, THE ROLE OF ENTREPRENEURIAL MARKETING IN NEW TECHNOLOGY VENTURES FIRST PRODUCT COMMERCIALISATION, JOURNAL OF STRATEGIC MARKETING, 24, 1, PP. 47-60, (2016); OPEN JOURNAL OF STATISTICS, (2015); ALGINA, JAMES J., A NOTE ON ESTIMATING THE JÖRESKOG-YANG MODEL FOR LATENT VARIABLE INTERACTION USING LISREL 8.3, STRUCTURAL EQUATION MODELING, 8, 1, PP. 40-52, (2001); ALQAHTANI, NASSER, ENTREPRENEURIAL MARKETING AND FIRM PERFORMANCE: SYNTHESIS AND CONCEPTUAL DEVELOPMENT, JOURNAL OF BUSINESS RESEARCH, 113, PP. 62-71, (2020); ATUAHENE-GIMA, KWAKU, AN EMPIRICAL INVESTIGATION OF THE EFFECT OF MARKET ORIENTATION AND ENTREPRENEURSHIP ORIENTATION ALIGNMENT ON PRODUCT INNOVATION, ORGANIZATION SCIENCE, 12, 1, PP. 54-74, (2001); BACHMANN, JAN THOMAS, EFFECTS OF ENTREPRENEURIAL MARKETING ON NEW VENTURES' EXPLOITATIVE AND EXPLORATORY INNOVATION: THE MODERATING ROLE OF COMPETITIVE INTENSITY AND FIRM SIZE, INDUSTRIAL MARKETING MANAGEMENT, 92, PP. 87-100, (2021); BAKER, WILLIAM E., THE COMPLEMENTARY EFFECTS OF MARKET ORIENTATION AND ENTREPRENEURIAL ORIENTATION ON PROFITABILITY IN SMALL BUSINESSES, JOURNAL OF SMALL BUSINESS MANAGEMENT, 47, 4, PP. 443-464, (2009); BERTHON, PIERRE R., BRAND MANAGEMENT IN SMALL TO MEDIUM-SIZED ENTERPRISES, JOURNAL OF SMALL BUSINESS MANAGEMENT, 46, 1, PP. 27-45, (2008)",
+          "author_keywords": "BRAND IMAGE; BRAND MANAGEMENT CAPABILITIES; COMPLEMENTARITY; ENTREPRENEURIAL MARKETING; ENTREPRENEURIAL ORIENTATION; MARKET ORIENTATION",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85194545520",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85194545520&DOI=10.1108%2FEJM-07-2022-0568&PARTNERID=40&MD5=014510AB8FEBB4798E1463FDF32D51AD",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 13543,
+      "sample_rows": [
+        {
+          "sr": "MILES M, 2006, EUR J MARK",
+          "authorid": "MILES_MP_MORGAN_P_MILES_0000-0002-1389-1856",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "HILLS G, 2008, J SMALL BUS MANAGE",
+          "authorid": "MILES_MP_MORGAN_P_MILES_0000-0002-1389-1856",
+          "authororder": 3,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "MILES M, 2014, J STRATEG MARK",
+          "authorid": "MILES_MP_MORGAN_P_MILES_0000-0002-1389-1856",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 9511,
+      "sample_rows": [
+        {
+          "authorid": "MILES_MP_MORGAN_P_MILES_0000-0002-1389-1856",
+          "authorname": "MILES M.P.",
+          "authorfullname": "MORGAN P. MILES",
+          "orcid": "0000-0002-1389-1856",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "HULTMAN_CM_CLAES_M_HULTMAN_0000-0002-7892-2756",
+          "authorname": "HULTMAN C.M.",
+          "authorfullname": "CLAES M. HULTMAN",
+          "orcid": "0000-0002-7892-2756",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "HILLS_GE_GERALD_E_HILLS_0000-0002-1389-1856",
+          "authorname": "HILLS G.E.",
+          "authorfullname": "GERALD E. HILLS",
+          "orcid": "0000-0002-1389-1856",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 7958,
+      "sample_rows": [
+        {
+          "sr": "YADAV A, 2024, J ORGAN CHANGE MANAGE",
+          "sr_ref": "ALTEREN G, 2015, INT BUS REV"
+        },
+        {
+          "sr": "YADAV A, 2024, J ORGAN CHANGE MANAGE",
+          "sr_ref": "RUOKOLAINEN J, 2015, IND MARK MANAGE"
+        },
+        {
+          "sr": "YADAV A, 2024, J ORGAN CHANGE MANAGE",
+          "sr_ref": "BELL J, 2003, J INT ENTREP"
+        }
+      ]
+    },
+    "egosauthors": {
+      "columns": [
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "target",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "label",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "weight",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 56,
+      "sample_rows": [
+        {
+          "source": "HAMZAH MI",
+          "target": "JAMES CRICK",
+          "type": "Undirected",
+          "id": 0,
+          "label": null,
+          "weight": 1
+        },
+        {
+          "source": "HAMZAH MI",
+          "target": "DAVID CRICK",
+          "type": "Undirected",
+          "id": 1,
+          "label": null,
+          "weight": 1
+        },
+        {
+          "source": "K. GUNDOLF KATHERINE",
+          "target": "D. BHATLI DHRUV",
+          "type": "Undirected",
+          "id": 2,
+          "label": null,
+          "weight": 1
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 502,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "ACADEMY OF ENTREPRENEURSHIP JOURNAL"
+        },
+        {
+          "journal_id": 2,
+          "source_title": null,
+          "journal": "ENTREPRENEURIAL EXECUTIVE"
+        },
+        {
+          "journal_id": 3,
+          "source_title": null,
+          "journal": "HUMANITIES AND SOCIAL SCIENCES REVIEWS"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 6655,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "YUSRITA, 2021,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 2,
+          "sr": "OSIRI JK, 2013,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 3,
+          "sr": "ZAINUALDIN A, 2019,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1012,
+      "sample_rows": [
+        {
+          "sr": "NARVER J, 1990, J MARKETING",
+          "tos": "root",
+          "author": "NARVER J.C.; SLATER S.F.",
+          "title": "THE EFFECT OF A MARKET ORIENTATION ON BUSINESS PROFITABILITY",
+          "year": 1990,
+          "doi": "10.1177/002224299005400403",
+          "author_keywords": "MARKET ORIENTATION; SAMPLE (MATERIAL)"
+        },
+        {
+          "sr": "NARVER J, 1990, J MARKETING",
+          "tos": "root",
+          "author": "NARVER J.C.; SLATER S.F.",
+          "title": "THE EFFECT OF A MARKET ORIENTATION ON BUSINESS PROFITABILITY",
+          "year": 1990,
+          "doi": "10.2307/1251757",
+          "author_keywords": "MARKET ORIENTATION; SAMPLE (MATERIAL)"
+        },
+        {
+          "sr": "KOHLI A, 1990, J MARKETING",
+          "tos": "root",
+          "author": "KOHLI A.K.; JAWORSKI B.J.",
+          "title": "MARKET ORIENTATION: THE CONSTRUCT, RESEARCH PROPOSITIONS, AND MANAGERIAL IMPLICATIONS",
+          "year": 1990,
+          "doi": "10.1177/002224299005400201",
+          "author_keywords": "MARKET ORIENTATION; FOUNDATION (EVIDENCE)"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [
+    "egosauthors"
+  ],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 5268
+}

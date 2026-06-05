@@ -1,0 +1,1055 @@
+{
+  "db_name": "bioinformatics",
+  "db_path": "db\\sqlite\\bioinformatics.db",
+  "db_size_bytes": 67223552,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 101453,
+      "sample_rows": [
+        {
+          "sr": "DING Z, 2022, COMPUT STRUCT BIOTECHNOL J",
+          "authorid": "WANG_Y_YUCHEN_WANG_0009-0003-5785-7363",
+          "affiliation": "NORTHWEST NORMAL UNIVERSITY, CN",
+          "country": "CHINA"
+        },
+        {
+          "sr": "SHI Y, 2018, NAT MED",
+          "authorid": "WANG_Y_YAOMING_WANG_0000-0001-6830-0358",
+          "affiliation": "UNIVERSITY OF SOUTHERN CALIFORNIA, US",
+          "country": "UNITED STATES OF AMERICA"
+        },
+        {
+          "sr": "BAO L, 2022, FRONT ONCOL",
+          "authorid": "WANG_Y_YU-TONG_WANG_0000-0002-1228-0551",
+          "affiliation": "BEIJING JISHUITAN HOSPITAL, CN",
+          "country": "CHINA"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 10877,
+      "sample_rows": [
+        {
+          "sr": "2025",
+          "title": "INTERNATIONAL CLASSIFICATION OF SLEEP DISORDERS",
+          "abstract": null,
+          "year": 2025,
+          "author": null,
+          "author_full_names": null,
+          "authors_id": null,
+          "authors_with_affiliations": null,
+          "affiliations": null,
+          "document_type": null,
+          "publication_stage": null,
+          "journal": "SPRINGER REFERENCE MEDIZIN",
+          "source_title": null,
+          "page_start": "535",
+          "page_end": "535",
+          "page_count": 1,
+          "article_number": null,
+          "doi": "10.1007/978-3-662-65186-5_300959",
+          "issn": null,
+          "isbn": null,
+          "coden": null,
+          "source": null,
+          "publisher": null,
+          "language": null,
+          "open_access_indicator": null,
+          "cited_by": 123,
+          "references": null,
+          "author_keywords": "SLEEP",
+          "index_keywords": null,
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": null,
+          "editors": null,
+          "sponsors": null,
+          "conference_name": null,
+          "conference_date": null,
+          "conference_location": null,
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": null,
+          "link": "HTTPS://OPENALEX.ORG/W4410437057",
+          "ismainarticle": "false"
+        },
+        {
+          "sr": "GUO T, 2025, CAH REV THE",
+          "title": "MASS-SPECTROMETRY-BASED PROTEOMICS: FROM SINGLE CELLS TO CLINICAL APPLICATIONS",
+          "abstract": null,
+          "year": 2025,
+          "author": "GUO T.; STEEN J.A.; MANN M.",
+          "author_full_names": "TIANNAN GUO; JUDITH A. STEEN; MATTHIAS MANN",
+          "authors_id": null,
+          "authors_with_affiliations": "GUO T., WESTLAKE UNIVERSITY, CN; STEEN J., BOSTON CHILDREN'S HOSPITAL, US; HARVARD UNIVERSITY, US; MANN M., MAX PLANCK INSTITUTE OF BIOCHEMISTRY, DE; UNIVERSITY OF COPENHAGEN, DK",
+          "affiliations": null,
+          "document_type": null,
+          "publication_stage": null,
+          "journal": "NATURE",
+          "source_title": "CAH REV THE",
+          "page_start": "901",
+          "page_end": "901",
+          "page_count": 1,
+          "article_number": null,
+          "doi": "10.1038/S41586-025-08584-0",
+          "issn": null,
+          "isbn": null,
+          "coden": null,
+          "source": null,
+          "publisher": null,
+          "language": null,
+          "open_access_indicator": null,
+          "cited_by": 36,
+          "references": null,
+          "author_keywords": null,
+          "index_keywords": null,
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": null,
+          "editors": null,
+          "sponsors": null,
+          "conference_name": null,
+          "conference_date": null,
+          "conference_location": null,
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": null,
+          "link": "HTTPS://OPENALEX.ORG/W4407959379",
+          "ismainarticle": "false"
+        },
+        {
+          "sr": "BUBIS J, 2025, NAT METHODS",
+          "title": "CHALLENGING THE ASTRAL MASS ANALYZER TO QUANTIFY UP TO 5,300 PROTEINS PER SINGLE CELL AT UNSEEN ACCURACY TO UNCOVER CELLULAR HETEROGENEITY",
+          "abstract": null,
+          "year": 2025,
+          "author": "BUBIS J.A.; ARREY T.N.; DAMOC E.; DELANGHE B.; SLOVÁKOVÁ J.; SOMMER T.M.; KAGAWA H.; PICHLER P.; RIVRON N.; MECHTLER K.; MATZINGER M.",
+          "author_full_names": "JULIA A. BUBIS; TABIWANG N. ARREY; EUGEN DAMOC; BERNARD DELANGHE; JANA SLOVÁKOVÁ; THERESA MARIA SOMMER; HARUNOBU KAGAWA; PETER PICHLER; NICOLAS RIVRON; KARL MECHTLER; MANUEL MATZINGER",
+          "authors_id": null,
+          "authors_with_affiliations": "BUBIS J., RESEARCH INSTITUTE OF MOLECULAR PATHOLOGY, AT; ARREY T., THERMO FISHER SCIENTIFIC (GERMANY), DE; DAMOC E., THERMO FISHER SCIENTIFIC (GERMANY), DE; DELANGHE B., THERMO FISHER SCIENTIFIC (GERMANY), DE; SLOVÁKOVÁ J., INSTITUTE OF MOLECULAR BIOTECHNOLOGY, AT; AUSTRIAN ACADEMY OF SCIENCES, AT; SOMMER T., INSTITUTE OF MOLECULAR BIOTECHNOLOGY, AT; AUSTRIAN ACADEMY OF SCIENCES, AT; KAGAWA H., INSTITUTE OF MOLECULAR BIOTECHNOLOGY, AT; AUSTRIAN ACADEMY OF SCIENCES, AT; PICHLER P., RESEARCH INSTITUTE OF MOLECULAR PATHOLOGY, AT; RIVRON N., INSTITUTE OF MOLECULAR BIOTECHNOLOGY, AT; AUSTRIAN ACADEMY OF SCIENCES, AT; MECHTLER K., AUSTRIAN ACADEMY OF SCIENCES, AT; INSTITUTE OF MOLECULAR BIOTECHNOLOGY, AT; MATZINGER M., RESEARCH INSTITUTE OF MOLECULAR PATHOLOGY, AT",
+          "affiliations": null,
+          "document_type": null,
+          "publication_stage": null,
+          "journal": "NATURE METHODS",
+          "source_title": "NAT METHODS",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 1,
+          "article_number": null,
+          "doi": "10.1038/S41592-024-02559-1",
+          "issn": null,
+          "isbn": null,
+          "coden": null,
+          "source": null,
+          "publisher": null,
+          "language": null,
+          "open_access_indicator": null,
+          "cited_by": 15,
+          "references": null,
+          "author_keywords": "SINGLE-CELL ANALYSIS",
+          "index_keywords": null,
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": null,
+          "editors": null,
+          "sponsors": null,
+          "conference_name": null,
+          "conference_date": null,
+          "conference_location": null,
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": null,
+          "link": "HTTPS://OPENALEX.ORG/W4406473270",
+          "ismainarticle": "false"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 102615,
+      "sample_rows": [
+        {
+          "sr": "DING Z, 2022, COMPUT STRUCT BIOTECHNOL J",
+          "authorid": "WANG_Y_YUCHEN_WANG_0009-0003-5785-7363",
+          "authororder": 4,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "SHI Y, 2018, NAT MED",
+          "authorid": "WANG_Y_YAOMING_WANG_0000-0001-6830-0358",
+          "authororder": 9,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "BAO L, 2022, FRONT ONCOL",
+          "authorid": "WANG_Y_YU-TONG_WANG_0000-0002-1228-0551",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 75154,
+      "sample_rows": [
+        {
+          "authorid": "WANG_Y_YUCHEN_WANG_0009-0003-5785-7363",
+          "authorname": "WANG Y.",
+          "authorfullname": "YUCHEN WANG",
+          "orcid": "0009-0003-5785-7363",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "WANG_Y_YAOMING_WANG_0000-0001-6830-0358",
+          "authorname": "WANG Y.",
+          "authorfullname": "YAOMING WANG",
+          "orcid": "0000-0001-6830-0358",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "WANG_Y_YU-TONG_WANG_0000-0002-1228-0551",
+          "authorname": "WANG Y.",
+          "authorfullname": "YU-TONG WANG",
+          "orcid": "0000-0002-1228-0551",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 12323,
+      "sample_rows": [
+        {
+          "sr": "IVARSSON ORRELID C, 2025, ",
+          "sr_ref": "AHRAM M, 2008"
+        },
+        {
+          "sr": "IVARSSON ORRELID C, 2025, ",
+          "sr_ref": "BLENNOW K, 2010, NAT REV NEUROL"
+        },
+        {
+          "sr": "IVARSSON ORRELID C, 2025, ",
+          "sr_ref": "D’ANIELLO A, 2005, NEUROSCI LETT"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1594,
+      "sample_rows": [
+        {
+          "journal_id": 12066,
+          "source_title": "J AM MED DIR ASSOC",
+          "journal": "JOURNAL OF THE AMERICAN MEDICAL DIRECTORS ASSOCIATION"
+        },
+        {
+          "journal_id": 12068,
+          "source_title": "INT STAT REV",
+          "journal": "INTERNATIONAL STATISTICAL REVIEW"
+        },
+        {
+          "journal_id": 12094,
+          "source_title": "J AM STAT ASSOC",
+          "journal": "JOURNAL OF THE AMERICAN STATISTICAL ASSOCIATION"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 9422,
+      "sample_rows": [
+        {
+          "journal_id": 12066,
+          "sr": "YOUN Y, 2010, J AM MED DIR ASSOC",
+          "year": 2010,
+          "rank": 4924,
+          "title": "JOURNAL OF THE AMERICAN MEDICAL DIRECTORS ASSOCIATION",
+          "type": "journal",
+          "issn": "15258610",
+          "eissn": "15389375",
+          "sjr": "0,785",
+          "sjr_best_quartile": "Q1",
+          "h_index": 136,
+          "total_docs_1999": null,
+          "total_docs_3years": 426,
+          "total_refs": 4391,
+          "total_citations_3years": 1222,
+          "citable_docs_3years": 304,
+          "citations_doc_2years": "3,30",
+          "ref_doc": "37,21",
+          "female": "45,75",
+          "overton": 37,
+          "sdg": 0,
+          "country": "United States",
+          "region": "Northern America",
+          "publisher": "Elsevier Inc.",
+          "coverage": "2001-2025",
+          "categories": "Health Policy (Q1); Medicine (miscellaneous) (Q1); Nursing (miscellaneous) (Q1)",
+          "areas": "Medicine; Nursing",
+          "year_1": 2010,
+          "journal_abbr": "J AM MED DIR ASSOC",
+          "title_clean": "JOURNAL OF THE AMERICAN MEDICAL DIRECTORS ASSOCIATION"
+        },
+        {
+          "journal_id": 12068,
+          "sr": "HAND D, 2012, INT STAT REV",
+          "year": 2012,
+          "rank": 8659,
+          "title": "INTERNATIONAL STATISTICAL REVIEW",
+          "type": "journal",
+          "issn": "03067734",
+          "eissn": "17515823",
+          "sjr": "0,476",
+          "sjr_best_quartile": "Q3",
+          "h_index": 65,
+          "total_docs_1999": null,
+          "total_docs_3years": 83,
+          "total_refs": 1031,
+          "total_citations_3years": 80,
+          "citable_docs_3years": 67,
+          "citations_doc_2years": "0,95",
+          "ref_doc": "35,55",
+          "female": "32,61",
+          "overton": 6,
+          "sdg": 0,
+          "country": "United States",
+          "region": "Northern America",
+          "publisher": "John Wiley &amp; Sons Inc.",
+          "coverage": "1982, 1985, 1987, 1990, 1992-1994, 1996-2025",
+          "categories": "Statistics and Probability (Q3); Statistics, Probability and Uncertainty (Q3)",
+          "areas": "Decision Sciences; Mathematics",
+          "year_1": 2012,
+          "journal_abbr": "INT STAT REV",
+          "title_clean": "INTERNATIONAL STATISTICAL REVIEW"
+        },
+        {
+          "journal_id": 12068,
+          "sr": "FIX E, 1989, INT STAT REV",
+          "year": 1989,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": 1989,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1075,
+      "sample_rows": [
+        {
+          "sr": "ENG J, 1994, J AM SOC MASS SPECTR",
+          "tos": "root",
+          "author": "ENG J.K.; MCCORMACK A.L.; YATES J.R.",
+          "title": "AN APPROACH TO CORRELATE TANDEM MASS SPECTRAL DATA OF PEPTIDES WITH AMINO ACID SEQUENCES IN A PROTEIN DATABASE",
+          "year": 1994,
+          "doi": "10.1016/1044-0305(94)80016-2",
+          "author_keywords": "TANDEM; DATABASE SEARCH ENGINE; TANDEM MASS TAG; SIMILARITY (GEOMETRY)"
+        },
+        {
+          "sr": "CORTES C, 1995, MACH LEARN",
+          "tos": "root",
+          "author": "CORTES C.; VAPNIK V.",
+          "title": "SUPPORT-VECTOR NETWORKS",
+          "year": 1995,
+          "doi": "10.1007/BF00994018",
+          "author_keywords": "FEATURE VECTOR; RELEVANCE VECTOR MACHINE; BENCHMARK (SURVEYING); FEATURE (LINGUISTICS); DECISION BOUNDARY"
+        },
+        {
+          "sr": "CORTES C, 1995, MACH LEARN",
+          "tos": "root",
+          "author": "CORTES C.; VAPNIK V.",
+          "title": null,
+          "year": 1995,
+          "doi": "10.1023/A:1022627411411",
+          "author_keywords": "FEATURE VECTOR; RELEVANCE VECTOR MACHINE; FEATURE (LINGUISTICS); BENCHMARK (SURVEYING); DECISION BOUNDARY"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 10877
+}

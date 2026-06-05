@@ -1,0 +1,1055 @@
+{
+  "db_name": "paper",
+  "db_path": "db\\sqlite\\paper.db",
+  "db_size_bytes": 21520384,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 20984,
+      "sample_rows": [
+        {
+          "sr": "DINGSØYR T, 2012, J SYST SOFTW",
+          "authorid": "DINGSØYR_T_TORGEIR_DINGSØYR_0000-0003-2669-0778",
+          "affiliation": "SINTEF, NO",
+          "country": "NORWAY"
+        },
+        {
+          "sr": "DINGSØYR T, 2018, PROJ MANAG J",
+          "authorid": "DINGSØYR_T_TORGEIR_DINGSØYR_0000-0003-2669-0778",
+          "affiliation": "SINTEF, NO",
+          "country": "NORWAY"
+        },
+        {
+          "sr": "MOE N, 2009, INF SOFTW TECHNOL",
+          "authorid": "DINGSØYR_T_TORGEIR_DINGSØYR_0000-0003-2669-0778",
+          "affiliation": "SINTEF, NO",
+          "country": "NORWAY"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 6968,
+      "sample_rows": [
+        {
+          "sr": "KOUDRIACHOV C, 2025, J SYST SOFTW",
+          "title": "SUCCESS WITH AGILE PROJECT MANAGEMENT: LOOKING BACK AND INTO THE FUTURE",
+          "abstract": "WE SHOW WHAT THE INFLUENTIAL FACTORS AND PRACTICAL STRATEGIES ARE THAT CONTRIBUTE TO AGILE PROJECT MANAGEMENT SUCCESS. THE RESEARCH MODEL COMPRISES THREE PEOPLE-RELATED FACTORS (PERSONAL CHARACTERISTICS, TEAM CAPABILITY, AND CUSTOMER INVOLVEMENT), THREE TECHNOLOGICAL FACTORS (GAMIFICATION, ARTIFICIAL INTELLIGENCE, AND MARKETING INTELLIGENCE), AND ONE DEPENDENT VARIABLE (AGILE PROJECT MANAGEMENT SUCCESS). BASED ON 143 QUESTIONNAIRE RESPONSES, OUR FINDINGS REAFFIRM THE POSITIVE IMPACT OF PERSONAL CHARACTERISTICS AND CUSTOMER INVOLVEMENT WHILE CHALLENGING THE ROLES OF GAMIFICATION AND TEAM CAPABILITY, SUGGESTING THAT THEIR EFFECTS ARE MORE CONTEXT-DEPENDENT THAN PREVIOUSLY THOUGHT. OUR FINDINGS ALSO HIGHLIGHT THAT AGILE PROJECT MANAGEMENT SUCCESS DEPENDS ON THE INTERPLAY BETWEEN REMOTE WORK AND TEAM CAPABILITY, WITH STRONG TEAM SKILLS BEING HIGHLY IMPORTANT FOR AGILE METHODOLOGIES, ESPECIALLY IN TRADITIONAL OFFICE SETTINGS. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "C., KOUDRIACHOV, CATARINA; C., TAM, CARLOS; M., APARICIO, MANUELA",
+          "author_full_names": "KOUDRIACHOV, CATARINA (59699738000); TAM, CARLOS (57188582570); APARICIO, MANUELA (7101936948)",
+          "authors_id": "59699738000; 57188582570; 7101936948",
+          "authors_with_affiliations": "KOUDRIACHOV, CATARINA, NOVA INFORMATION MANAGEMENT SCHOOL, UNIVERSIDADE NOVA DE LISBOA, LISBON, PORTUGAL; TAM, CARLOS, NOVA INFORMATION MANAGEMENT SCHOOL, UNIVERSIDADE NOVA DE LISBOA, LISBON, PORTUGAL; APARICIO, MANUELA, NOVA INFORMATION MANAGEMENT SCHOOL, UNIVERSIDADE NOVA DE LISBOA, LISBON, PORTUGAL",
+          "affiliations": "NOVA INFORMATION MANAGEMENT SCHOOL, UNIVERSIDADE NOVA DE LISBOA, LISBON, PORTUGAL",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "JOURNAL OF SYSTEMS AND SOFTWARE",
+          "source_title": "J SYST SOFTW",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "112428",
+          "doi": "10.1016/J.JSS.2025.112428",
+          "issn": "01641212",
+          "isbn": null,
+          "coden": "JSSOD",
+          "source": "SCOPUS",
+          "publisher": "ELSEVIER INC.",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; HYBRID GOLD OPEN ACCESS",
+          "cited_by": 0,
+          "references": "ABOU-SHOUK, MOHAMED A., THE IMPACT OF GAMIFICATION ADOPTION INTENTION ON BRAND AWARENESS AND LOYALTY IN TOURISM: THE MEDIATING EFFECT OF CUSTOMER ENGAGEMENT, JOURNAL OF DESTINATION MARKETING AND MANAGEMENT, 20, (2021); AGBEJULE, ADEBAYO, THE RELATIONSHIP BETWEEN TRADITIONAL PROJECT MANAGEMENT, AGILE PROJECT MANAGEMENT AND TEAMWORK QUALITY ON PROJECT SUCCESS, INTERNATIONAL JOURNAL OF ORGANIZATIONAL ANALYSIS, 30, 7, PP. 124-136, (2022); ALHAMMAD, MANAL M., CHALLENGES OF GAMIFICATION IN SOFTWARE PROCESS IMPROVEMENT, JOURNAL OF SOFTWARE: EVOLUTION AND PROCESS, 32, 6, (2020); AL-HASHEM, ADEL ODEH, MEDIATION IMPACT OF MARKETING INTELLIGENCE IN HE RELATIONSHIP BETWEEN TECHNOLOGY BASED KNOWLEDGE SHARING AND PRODUCT INNOVATION, TEM JOURNAL, 9, 2, PP. 688-693, (2020); PROCEDIA SOCIAL AND BEHAVIORAL SCIENCES, (2014); AGILE TRANSFORMATION PROCESSES IMPACT OF FACTORS IN THE SUCCESS OF FAILURE AN ONGOING WORK ON IDENTIYING AND CHARACTERING WHAT INFLUENCES TRANSFORMATIONS, (2022); ANNOSI, MARIA CARMELA, THE EVOLUTION OF LINE MANAGERS DURING AGILE TRANSFORMATION: FROM MISSIONARIES TO PRIESTS, CALIFORNIA MANAGEMENT REVIEW, 65, 4, PP. 116-136, (2023); UNDEFINED, (2019); BADEWI, AMGAD ALI, THE IMPACT OF PROJECT MANAGEMENT (PM) AND BENEFITS MANAGEMENT (BM) PRACTICES ON PROJECT SUCCESS: TOWARDS DEVELOPING A PROJECT BENEFITS GOVERNANCE FRAMEWORK, INTERNATIONAL JOURNAL OF PROJECT MANAGEMENT, 34, 4, PP. 761-778, (2016); UNDEFINED, (2023)",
+          "author_keywords": "ADAPTIVENESS; AGILE PROJECT MANAGEMENT; CRITICAL SUCCESS FACTORS; PROJECT STRATEGY; LEAN PRODUCTION; ADAPTIVENESS; AGILE PROJECT MANAGEMENT; CRITICAL SUCCESS FACTOR; GAMIFICATION; INFLUENTIAL FACTORS; PERSONAL CHARACTERISTICS; PROJECT MANAGEMENT SUCCESS; PROJECT STRATEGY; RESEARCH MODELS; SUCCESS FACTORS; PROJECT MANAGEMENT",
+          "index_keywords": "LEAN PRODUCTION; ADAPTIVENESS; AGILE PROJECT MANAGEMENT; CRITICAL SUCCESS FACTOR; GAMIFICATION; INFLUENTIAL FACTORS; PERSONAL CHARACTERISTICS; PROJECT MANAGEMENT SUCCESS; PROJECT STRATEGY; RESEARCH MODELS; SUCCESS FACTORS; PROJECT MANAGEMENT",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THIS WORK WAS SUPPORTED BY NATIONAL FUNDS THROUGH FCT (FUNDA\\U00E7\\U00E3O PARA A CI\\U00EANCIA E A TECNOLOGIA), UNDER THE PROJECT - UIDB/04152/2020 - CENTRO DE INVESTIGA\\U00E7\\U00E3O EM GEST\\U00E3O DE INFORMA\\U00E7\\U00E3O (MAGIC)/NOVA IMS) ( HTTPS://DOI.ORG/10.54499/UIDB/04152/2020.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105000271701",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105000271701&DOI=10.1016%2FJ.JSS.2025.112428&PARTNERID=40&MD5=87564A737E539B66F4221A00698D7C52",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "ZHANG Y, 2025, ",
+          "title": "OPTIMIZATION OF SCIENCE AND TECHNOLOGY PROJECT MANAGEMENT SYSTEM BASED ON HYBRID SEMANTIC SIMILARITY EVALUATION FRAMEWORK",
+          "abstract": "WITH THE INCREASING COMPLEXITY OF SCIENTIFIC AND TECHNOLOGICAL PROJECT MANAGEMENT, TRADITIONAL PROJECT MANAGEMENT SYSTEMS ARE FACED WITH THE CHALLENGES OF MASSIVE DATA PROCESSING AND SEMANTIC UNDERSTANDING. THE STUDY FIRST DISCUSSES THE COMPUTER-IMPLEMENTED TECHNOLOGY OF SEMANTIC SIMILARITY EVALUATION, ANALYZES THE APPLICATION OF WORD EMBEDDING AND DEEP LEARNING ALGORITHMS, AND EMPHASIZES THE IMPORTANCE OF THESE TECHNOLOGIES IN NATURAL LANGUAGE PROCESSING (NLP). A NOVEL HYBRID SEMANTIC SIMILARITY EVALUATION FRAMEWORK HAS BEEN DEVELOPED AND IMPLEMENTED, INCORPORATING AN OPTIMIZED ALGORITHM-BASED SEMANTIC FEATURE EXTRACTION MODULE ALONGSIDE MULTI-SOURCE DATA FUSION AND PROCESSING TECHNIQUES MODELED ON SEMANTIC RELATIONSHIPS. THE FRAMEWORK’S PRIMARY OBJECTIVE IS TO ENABLE PRECISE ANALYSIS OF MULTILINGUAL PROJECT DATA BY DEEPLY EXPLORING CONTEXTUAL INFORMATION. EXPERIMENTAL VALIDATION HIGHLIGHTS THE FRAMEWORK’S PERFORMANCE AND EFFECTIVENESS, WITH PARTICULAR EMPHASIS ON ITS ACCURACY IN SEMANTIC SIMILARITY CALCULATIONS, DATA PROCESSING EFFICIENCY, AND RESPONSIVENESS IN LARGE-SCALE ENVIRONMENTS. DURING TESTING, THE FRAMEWORK ACHIEVED A SEMANTIC SIMILARITY CALCULATION ACCURACY OF 67.37%, BASED ON A TEST SET COMPRISING 73 SAMPLES. AN ANALYSIS OF 74,723 PROJECT RECORDS REVEALED THAT THE SYSTEM’S AVERAGE RESPONSE TIME FOR MULTI-SOURCE DATA FUSION WAS 2.3 SECONDS. UNDER COMPLEX SEMANTIC ANALYSIS CONDITIONS, THE FRAMEWORK PROCESSED DATA AT A RATE OF 348.15 ITEMS PER SECOND. MULTIPLE TEST RESULTS FURTHER DEMONSTRATED THAT THE ERROR MARGIN IN SEMANTIC EVALUATION REMAINED WITHIN 2.51 PERCENTAGE POINTS. THESE FINDINGS CONFIRM THAT THE SYSTEM OPTIMIZATION SUCCESSFULLY MEETS THE ANTICIPATED GOALS IN TERMS OF BOTH ACCURACY AND EFFICIENCY. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "Y., ZHANG, YING; C., ZHANG, CHAO; F., HU, FAN",
+          "author_full_names": "ZHANG, YING (59647403300); ZHANG, CHAO (57206856425); HU, FAN (59647176400)",
+          "authors_id": "59647403300; 57206856425; 59647176400",
+          "authors_with_affiliations": "ZHANG, YING, STATE GRID CORPORATION OF CHINA, BEIJING, CHINA; ZHANG, CHAO, STATE GRID CORPORATION OF CHINA, BEIJING, CHINA; HU, FAN, STATE GRID CORPORATION OF CHINA, BEIJING, CHINA",
+          "affiliations": "STATE GRID CORPORATION OF CHINA, BEIJING, CHINA; STATE GRID CORPORATION OF CHINA, BEIJING, CHINA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "JOURNAL OF COMPUTATIONAL METHODS IN SCIENCES AND ENGINEERING",
+          "source_title": null,
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.1177/14727978251319396",
+          "issn": "14727978",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "SAGE PUBLICATIONS LTD",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "AMAN, HIROHISA, AN AUTOMATED DETECTION OF CONFUSING VARIABLE PAIRS WITH HIGHLY SIMILAR COMPOUND NAMES IN JAVA AND PYTHON PROGRAMS, EMPIRICAL SOFTWARE ENGINEERING, 28, 5, (2023); FANG, YUAN, UNSUPERVISED BAYESIAN CLASSIFICATION OF A HYPERSPECTRAL IMAGE BASED ON THE SPECTRAL MIXTURE MODEL AND MARKOV RANDOM FIELD, IEEE JOURNAL OF SELECTED TOPICS IN APPLIED EARTH OBSERVATIONS AND REMOTE SENSING, 11, 9, PP. 3325-3337, (2018); FIKRI, FIGEN BEKEN, ABSTRACTIVE SUMMARIZATION WITH DEEP REINFORCEMENT LEARNING USING SEMANTIC SIMILARITY REWARDS, NATURAL LANGUAGE ENGINEERING, 30, 3, PP. 554-576, (2024); GAŠPAR, ANGELINA, EVALUATION OF A RULE-BASED APPROACH TO AUTOMATIC FACTUAL QUESTION GENERATION USING SYNTACTIC AND SEMANTIC ANALYSIS, LANGUAGE RESOURCES AND EVALUATION, 57, 4, PP. 1431-1461, (2023); HUANG, ZONGCAI, MSEN-GRP: A GEOGRAPHIC RELATIONS PREDICTION MODEL BASED ON MULTI-LAYER SIMILARITY ENHANCED NETWORKS FOR GEOGRAPHIC RELATIONS COMPLETION, ISPRS INTERNATIONAL JOURNAL OF GEO-INFORMATION, 11, 9, (2022); LI, PANDENG, DEEP FOURIER RANKING QUANTIZATION FOR SEMI-SUPERVISED IMAGE RETRIEVAL, IEEE TRANSACTIONS ON IMAGE PROCESSING, 31, PP. 5909-5922, (2022); LI, YUANCHENG, SEMANTICALLY FIND SIMILAR BINARY CODES WITH MIXED KEY INSTRUCTION SEQUENCE, INFORMATION AND SOFTWARE TECHNOLOGY, 125, (2020); LIU, CHONG, EFFICIENT TOKEN-GUIDED IMAGE-TEXT RETRIEVAL WITH CONSISTENT MULTIMODAL CONTRASTIVE TRAINING, IEEE TRANSACTIONS ON IMAGE PROCESSING, 32, PP. 3622-3633, (2023); LIU, LING, INTELLIGENT RECOGNITION AND TEACHING OF ENGLISH FUZZY TEXTS BASED ON FUZZY COMPUTING AND BIG DATA, WIRELESS COMMUNICATIONS AND MOBILE COMPUTING, 2021, (2021); LIU, MING, AUTOMATIC CHINESE MULTIPLE CHOICE QUESTION GENERATION USING MIXED SIMILARITY STRATEGY, IEEE TRANSACTIONS ON LEARNING TECHNOLOGIES, 11, 2, PP. 193-202, (2018)",
+          "author_keywords": "HYBRID SEMANTICS; SCIENCE AND TECHNOLOGY PROJECT MANAGEMENT SYSTEM; SIMILARITY ASSESSMENT; WORD EMBEDDING; DATA ASSIMILATION; DATA FUSION; EMBEDDINGS; PROJECT MANAGEMENT; SEMANTICS; EVALUATION FRAMEWORK; HYBRID SEMANTIC; PROJECT MANAGEMENT SYSTEM; SCIENCE AND TECHNOLOGY PROJECT MANAGEMENT SYSTEM; SCIENCE AND TECHNOLOGY PROJECT MANAGEMENTS; SEMANTIC SIMILARITY; SIMILARITY ASSESSMENT; SIMILARITY EVALUATION; WORD EMBEDDING; DATA ACCURACY",
+          "index_keywords": "DATA ASSIMILATION; DATA FUSION; EMBEDDINGS; PROJECT MANAGEMENT; SEMANTICS; EVALUATION FRAMEWORK; HYBRID SEMANTIC; PROJECT MANAGEMENT SYSTEM; SCIENCE AND TECHNOLOGY PROJECT MANAGEMENT SYSTEM; SCIENCE AND TECHNOLOGY PROJECT MANAGEMENTS; SEMANTIC SIMILARITY; SIMILARITY ASSESSMENT; SIMILARITY EVALUATION; WORD EMBEDDING; DATA ACCURACY",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THIS STUDY IS SUPPORTED BY THE PROJECT \\U201CSTATE GRID SHANXI ELECTRIC POWER RESEARCH INSTITUTE-NO 52053023000L\\U201D.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85218701361",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85218701361&DOI=10.1177%2F14727978251319396&PARTNERID=40&MD5=3C63E74C585056FA709A24BFC22F2A33",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "YANG H, 2025, ",
+          "title": "APPLICATION OF LEAN–AGILE HYBRID METHODS IN COMPLEX CONSTRUCTION PROJECT MANAGEMENT",
+          "abstract": "THIS STUDY EXPLORES THE APPLICATION POTENTIAL OF A LEAN–AGILE HYBRID METHOD IN COMPLEX CONSTRUCTION PROJECT MANAGEMENT. BY INTEGRATING SCRUM ITERATIVE DEVELOPMENT, THE LAST PLANNER SYSTEM, AND A BIM COLLABORATION PLATFORM, A DUAL-ENGINE MODEL IS ESTABLISHED TO OPTIMIZE THE DYNAMIC PRIORITY MECHANISM (MOSCOW 2.0) AND INTERFACE CONFLICT ENTROPY ALGORITHM (ICE MODEL). THROUGH A COMBINATION OF THEORETICAL AND PRACTICAL APPROACHES, THE STUDY ELUCIDATES THE IMPLEMENTATION PATHWAY OF THIS HYBRID METHOD AND EVALUATES ITS BENEFITS IN ENHANCING PROJECT EFFICIENCY, REDUCING WASTE, AND ACCELERATING DIGITAL TRANSFORMATION. THE STUDY PROVIDES A REPLICABLE MANAGEMENT FRAMEWORK FOR THE CONSTRUCTION INDUSTRY AND PROPOSES A BLOCKCHAIN-BASED DECENTRALIZED KNOWLEDGE MANAGEMENT FRAMEWORK BASED ON BLOCKCHAIN TECHNOLOGY. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "H., YANG, HUIXING; D., WANG, DELING",
+          "author_full_names": "YANG, HUIXING (59986441000); WANG, DELING (36769593200)",
+          "authors_id": "59986441000; 36769593200",
+          "authors_with_affiliations": "YANG, HUIXING, SCHOOL OF URBAN CONSTRUCTION, YANGTZE UNIVERSITY, JINGZHOU, CHINA; WANG, DELING, SCHOOL OF URBAN CONSTRUCTION, YANGTZE UNIVERSITY, JINGZHOU, CHINA",
+          "affiliations": "YANGTZE UNIVERSITY, JINGZHOU, CHINA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "BUILDINGS",
+          "source_title": null,
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "2349",
+          "doi": "10.3390/BUILDINGS15132349",
+          "issn": "20755309",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "MULTIDISCIPLINARY DIGITAL PUBLISHING INSTITUTE (MDPI)",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "BAYHAN, HASAN GOKBERK, A LEAN CONSTRUCTION AND BIM INTERACTION MODEL FOR THE CONSTRUCTION INDUSTRY, PRODUCTION PLANNING AND CONTROL, 34, 15, PP. 1447-1474, (2023); MANIFESTO FOR AGILE SOFTWARE DEVELOPMENT, (2001); BALLARD, GLENN, LEAN PROJECT MANAGEMENT, BUILDING RESEARCH AND INFORMATION, 31, 2, PP. 119-133, (2003); MAYOUF, MOHAMMAD, REVOLUTIONISING THE 4D BIM PROCESS TO SUPPORT SCHEDULING REQUIREMENTS IN MODULAR CONSTRUCTION, SUSTAINABILITY (SWITZERLAND), 16, 2, (2024); REIFF, JANINE, HYBRID PROJECT MANAGEMENT – A SYSTEMATIC LITERATURE REVIEW, INTERNATIONAL JOURNAL OF INFORMATION SYSTEMS AND PROJECT MANAGEMENT, 10, 2, PP. 45-63, (2022); EDDOUG, FATIMA ZAHRA, ADAPTING P2M FRAMEWORK FOR INNOVATION PROGRAM MANAGEMENT THROUGH A LEAN-AGILE APPROACH, INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY PROJECT MANAGEMENT, 14, 1, (2023); AGILE PROJECT MANAGEMENT CONCEPTS APPLIED TO CONSTRUCTION AND OTHER NON IT FIELDS, (2015); DEMIR, SELIM TUGRA, AGILE DESIGN MANAGEMENT -THE APPLICATION OF SCRUM IN THE DESIGN PHASE OF CONSTRUCTION PROJECTS, PP. 13-22, (2016); PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON COOPERATIVE DESIGN VISUALIZATION AND ENGINEERING; PROCEEDINGS OF THE BIM 2015 CONFERENCE",
+          "author_keywords": "AGILE PROJECT MANAGEMENT; BIM COLLABORATION; BLOCKCHAIN; KNOWLEDGE MANAGEMENT; LEAN CONSTRUCTION; AGILE MANUFACTURING SYSTEMS; CONSTRUCTION INDUSTRY; ITERATIVE METHODS; KNOWLEDGE MANAGEMENT; LEAN PRODUCTION; PROJECT MANAGEMENT; AGILE PROJECT MANAGEMENT; BIM COLLABORATION; BLOCK-CHAIN; COLLABORATION PLATFORMS; COMPLEX CONSTRUCTION PROJECT; CONSTRUCTION PROJECT MANAGEMENT; HYBRID METHOD; ITERATIVE DEVELOPMENT; LAST PLANNER SYSTEM; LEAN CONSTRUCTION; BLOCKCHAIN",
+          "index_keywords": "AGILE MANUFACTURING SYSTEMS; CONSTRUCTION INDUSTRY; ITERATIVE METHODS; KNOWLEDGE MANAGEMENT; LEAN PRODUCTION; PROJECT MANAGEMENT; AGILE PROJECT MANAGEMENT; BIM COLLABORATION; BLOCK-CHAIN; COLLABORATION PLATFORMS; COMPLEX CONSTRUCTION PROJECT; CONSTRUCTION PROJECT MANAGEMENT; HYBRID METHOD; ITERATIVE DEVELOPMENT; LAST PLANNER SYSTEM; LEAN CONSTRUCTION; BLOCKCHAIN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105010314467",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105010314467&DOI=10.3390%2FBUILDINGS15132349&PARTNERID=40&MD5=FAF0C1EB41396753688FA83770A80E73",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 20957,
+      "sample_rows": [
+        {
+          "sr": "DINGSØYR T, 2012, J SYST SOFTW",
+          "authorid": "DINGSØYR_T_TORGEIR_DINGSØYR_0000-0003-2669-0778",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "DINGSØYR T, 2018, PROJ MANAG J",
+          "authorid": "DINGSØYR_T_TORGEIR_DINGSØYR_0000-0003-2669-0778",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "MOE N, 2009, INF SOFTW TECHNOL",
+          "authorid": "DINGSØYR_T_TORGEIR_DINGSØYR_0000-0003-2669-0778",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 15955,
+      "sample_rows": [
+        {
+          "authorid": "DINGSØYR_T_TORGEIR_DINGSØYR_0000-0003-2669-0778",
+          "authorname": "DINGSØYR T.",
+          "authorfullname": "TORGEIR DINGSØYR",
+          "orcid": "0000-0003-2669-0778",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "AMARAL_DC_DANIEL_CAPALDO_AMARAL_0000-0002-5970-9386",
+          "authorname": "AMARAL D.C.",
+          "authorfullname": "DANIEL CAPALDO AMARAL",
+          "orcid": "0000-0002-5970-9386",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "MOE_NB_NILS_BREDE_MOE_0000-0003-2669-0778",
+          "authorname": "MOE N.B.",
+          "authorfullname": "NILS BREDE MOE",
+          "orcid": "0000-0003-2669-0778",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 9968,
+      "sample_rows": [
+        {
+          "sr": "KOUDRIACHOV C, 2025, J SYST SOFTW",
+          "sr_ref": "GÖTZ O, 2009"
+        },
+        {
+          "sr": "KOUDRIACHOV C, 2025, J SYST SOFTW",
+          "sr_ref": "BERNERTH J, 2015, PERS PSYCHOL"
+        },
+        {
+          "sr": "KOUDRIACHOV C, 2025, J SYST SOFTW",
+          "sr_ref": "JOHNSON R, 2010, J APPL PSYCHOL"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 819,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "ADVANCES IN MATHEMATICS: SCIENTIFIC JOURNAL"
+        },
+        {
+          "journal_id": 2,
+          "source_title": null,
+          "journal": "APPLIED MECHANICS AND MATERIALS"
+        },
+        {
+          "journal_id": 3,
+          "source_title": null,
+          "journal": "ESPACIOS"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 7555,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "CHANDRE S, 2020,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 2,
+          "sr": "ZHANG Y, 2013,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 3,
+          "sr": "BALASHOVA ES, 2017,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1453,
+      "sample_rows": [
+        {
+          "sr": "1996",
+          "tos": "root",
+          "author": null,
+          "title": "96/05445 SENSITIVITY ANALYSIS OF ENERGY PERFORMANCE OF OFFICE BUILDINGS",
+          "year": 1996,
+          "doi": "10.1016/0140-6701(96)80114-7",
+          "author_keywords": null
+        },
+        {
+          "sr": "1996",
+          "tos": "root",
+          "author": null,
+          "title": "THE MYTHICAL MAN-MONTH: ESSAYS ON SOFTWARE ENGINEERING",
+          "year": 1996,
+          "doi": "10.5860/CHOICE.33-5142",
+          "author_keywords": "ARISTOCRACY (CLASS); TYPEFACE; POUND (NETWORKING)"
+        },
+        {
+          "sr": "1996",
+          "tos": "root",
+          "author": null,
+          "title": "A GUIDE TO THE PROJECT MANAGEMENT BODY OF KNOWLEDGE",
+          "year": 1996,
+          "doi": "10.5860/CHOICE.34-1636",
+          "author_keywords": null
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 6968
+}

@@ -1,0 +1,1055 @@
+{
+  "db_name": "pendulo",
+  "db_path": "db\\sqlite\\pendulo.db",
+  "db_size_bytes": 4841472,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 4711,
+      "sample_rows": [
+        {
+          "sr": "FURUTA K, 1992, PROC INST MECH ENG PART I J SYST CONTROL ENG",
+          "authorid": "FURUTA_K_KATSUHISA_FURUTA_0000-0001-9180-9822",
+          "affiliation": "TOKYO INSTITUTE OF TECHNOLOGY, JP",
+          "country": "JAPAN"
+        },
+        {
+          "sr": "ÅSTRÖM K, 2000, AUTOMATICA (OXF)",
+          "authorid": "FURUTA_K_KATSUHISA_FURUTA_0000-0001-9180-9822",
+          "affiliation": "TOKYO INSTITUTE OF TECHNOLOGY, JP",
+          "country": "JAPAN"
+        },
+        {
+          "sr": "FURUTA K, 2002",
+          "authorid": "FURUTA_K_KATSUHISA_FURUTA_0000-0001-9180-9822",
+          "affiliation": "TOKYO INSTITUTE OF TECHNOLOGY, JP",
+          "country": "JAPAN"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1467,
+      "sample_rows": [
+        {
+          "sr": "KARHAN HK, 2024, ",
+          "title": "MODELLING AND CONTROL OF A REACTION WHEEL PENDULUM USING A LINEAR QUADRATIC REGULATOR",
+          "abstract": "THIS PAPER PRESENTS A TUTORIAL-STYLE APPROACH TO SYNTHESIZING A MECHATRONIC CONTROL SYSTEM FROM SCRATCH, WITH A FOCUS ON MATHEMATICAL MODELING, REAL-WORLD VERIFICATION, MODEL-BASED CONTROL USING THE LINEAR QUADRATIC REGULATOR (LQR), AND RAPID CONTROL PROTOTYPING. THE SYSTEM’S EQUATIONS OF MOTION ARE DERIVED THROUGH LAGRANGIAN MECHANICS AND SUBSEQUENTLY LINEARIZED. UNKNOWN PARAMETERS ARE ESTIMATED USING OPTIMIZATION TECHNIQUES. AN LQR CONTROLLER IS DESIGNED AND IMPLEMENTED ON THE STM32F4 MICROCONTROLLER AND ITS PERFORMANCE IS RIGOROUSLY TESTED AGAINST DISTURBANCES USING MATLAB/SIMULINK. THE REACTION WHEEL PENDULUM SERVES AS THE CASE STUDY, DEMONSTRATING THE SUCCESSFUL IMPLEMENTATION OF THE LQR CONTROLLER, WITH THE DERIVED MODEL VERIFIED THROUGH EXPERIMENTATION. A RECOVERY ANGLE OF 20 DEGREES IS OBTAINED. © 2024 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2024,
+          "author": "H.K., KARHAN, HAYDAR KEREM; T., YAREN, TUGCE; S., KIZIR, SELÇUK",
+          "author_full_names": "KARHAN, HAYDAR KEREM (59466307900); YAREN, TUGCE (57209981867); KIZIR, SELÇUK (25927201400)",
+          "authors_id": "59466307900; 57209981867; 25927201400",
+          "authors_with_affiliations": "KARHAN, HAYDAR KEREM, DEPARTMENT OF MECHANICAL ENGINEERING, KOCAELI ÜNIVERSITESI, İZMIT, TURKEY; YAREN, TUGCE, DEPARTMENT OF ELECTRICAL AND ELECTRONIC ENGINEERING, BALIKESIR ÜNIVERSITESI, BALIKESIR, TURKEY; KIZIR, SELÇUK, DEPARTMENT OF MECHANICAL ENGINEERING, KOCAELI ÜNIVERSITESI, İZMIT, TURKEY",
+          "affiliations": "KOCAELI ÜNIVERSITESI, İZMIT, TURKEY; BALIKESIR ÜNIVERSITESI, BALIKESIR, TURKEY",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "SIGMA JOURNAL OF ENGINEERING AND NATURAL SCIENCES",
+          "source_title": "nan",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "nan",
+          "doi": "10.14744/SIGMA.2024.00157",
+          "issn": "13047205; 13047191",
+          "isbn": "nan",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "YILDIZ TECHNICAL UNIVERSITY",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS",
+          "cited_by": 0,
+          "references": "YAREN, TUGCE, POWER-BASED MODELLING AND CONTROL: EXPERIMENTAL RESULTS ON A CART-POLE DOUBLE INVERTED PENDULUM, TURKISH JOURNAL OF ELECTRICAL ENGINEERING AND COMPUTER SCIENCES, 29, 3, PP. 1736-1750, (2021); CHINELATO, CAIO IGOR GONÇALVES, SAFE CONTROL OF A REACTION WHEEL PENDULUM USING CONTROL BARRIER FUNCTION, IEEE ACCESS, 8, PP. 160315-160324, (2020); SALEEM, OMER, COMPLEX FRACTIONAL-ORDER LQIR FOR INVERTED-PENDULUM-TYPE ROBOTIC MECHANISMS: DESIGN AND EXPERIMENTAL VALIDATION, MATHEMATICS, 11, 4, (2023); ATALAN, ABDULKADIR, DESIGN OF EXPERIMENTS OPTIMIZATION APPLICATION IN PHYSICS: A CASE STUDY OF THE DAMPED DRIVEN PENDULUM EXPERIMENT, SIGMA JOURNAL OF ENGINEERING AND NATURAL SCIENCES, 39, 3, PP. 322-330, (2021); BEN HAZEM, ZIED, COMPREHENSIVE REVIEW OF DIFFERENT PENDULUM STRUCTURES IN ENGINEERING APPLICATIONS, IEEE ACCESS, 11, PP. 42862-42880, (2023); SPONG, MARK WILLIAM, NONLINEAR CONTROL OF THE REACTION WHEEL PENDULUM, AUTOMATICA, 37, 11, PP. 1845-1851, (2001); BAPIRAJU, BONAGIRI, ON BALANCING CONTROL STRATEGIES FOR A REACTION WHEEL PENDULUM, PP. 199-204, (2004); SRINIVAS, KALYAN N., SWING-UP CONTROL STRATEGIES FOR A REACTION WHEEL PENDULUM, INTERNATIONAL JOURNAL OF SYSTEMS SCIENCE, 39, 12, PP. 1165-1177, (2008); JEPSEN, FRANK, DEVELOPMENT AND CONTROL OF AN INVERTED PENDULUM DRIVEN BY A REACTION WHEEL, PP. 2829-2834, (2009); KADAM, S. N., LQR CONTROLLER OF ONE WHEEL ROBOT STABILIZED BY REACTION WHEEL PRINCIPLE, PP. 299-303, (2011)",
+          "author_keywords": "LQR; MECHATRONICS; MODEL-BASED CONTROL; REACTION WHEEL PENDULUM",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85211578504",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85211578504&DOI=10.14744%2FSIGMA.2024.00157&PARTNERID=40&MD5=44A6608DF40FF79DF321A93A7FF7D7A0",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "CHIRME-SISA D, 2024, J FINANC",
+          "title": "MODELING, SIMULATION, DESIGN AND COMPARATIVE ANALYSIS OF THE PID AND LQR CONTROLLERS FOR AN INVERTED PENDULUM",
+          "abstract": "THE INVERTED PENDULUM IS A CLASSIC NONLINEAR UNSTABLE SYSTEM USED IN CONTROL THEORY FOR TESTING CONTROL METHODS. IN THIS ARTICLE A NONLINEAR AND A LINEARIZED MODEL IS OBTAINED TO DESIGN A PID AND LQR CONTROLLER. THE MATLAB®/SIMULINK® SOFTWARE IS USED FOR LINEAR AND NONLINEAR MODEL SIMULATION AND CONTROLLER DESIGN. WEBOTS SOFTWARE IS USED FOR IMPLEMENTATION AND FOR COMPARATIVE ANALYSIS BETWEEN THE CONTROLLERS PERFORMANCE USING THE STANDARD DEVIATION OF THE TILT ANGLE AND CART POSITION, AND THE RMS VALUE OF THE FORCE APPLIED TO THE CART AS PERFORMANCE INDICES. TO VALIDATE THE ROBUSTNESS OF EACH CONTROLLER THE SYSTEM IS TESTED AGAINST DISTURBANCES AND REFERENCE CHANGES IN THE CART POSITION. THE RESULTS OF THIS STUDY SHOW THAT THE LQR CONTROLLER HAS MINIMUM STEADY-STATE ERROR AND A SMOOTH CONTROL SIGNAL. NONETHELESS, ACCORDING TO THE PERFORMANCE INDICES, THE PID CONTROLLER PERFORMS BETTER THAN THE LQR, WITH A POSITION STANDARD DEVIATION OF 0.0903M, ANGLE STANDARD DEVIATION OF 0.0120 RAD AND RMS VALUE OF THE CONTROL SIGNAL OF 1.1007N. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2024,
+          "author": "D., CHIRME-SISA, DAVID; L., WALTER UTRILLA MEGO, L.; J.C., HERRERA-LEVANO, JULIO CESAR; R.J., COAQUIRA-CASTILLO, ROGER JESUS",
+          "author_full_names": "CHIRME-SISA, DAVID (59548431100); WALTER UTRILLA MEGO, L. (59547856600); HERRERA-LEVANO, JULIO CESAR (58489971400); COAQUIRA-CASTILLO, ROGER JESUS (57219780134)",
+          "authors_id": "59548431100; 59547856600; 58489971400; 57219780134",
+          "authors_with_affiliations": "CHIRME-SISA, DAVID, ESCUELA PROFESIONAL DE INGENIERÍA FORESTAL, UNIVERSIDAD NACIONAL SAN ANTONIO ABAD DEL CUSCO, CUSCO, PERU; WALTER UTRILLA MEGO, L., ESCUELA PROFESIONAL DE INGENIERÍA FORESTAL, UNIVERSIDAD NACIONAL SAN ANTONIO ABAD DEL CUSCO, CUSCO, PERU; HERRERA-LEVANO, JULIO CESAR, ESCUELA PROFESIONAL DE INGENIERÍA FORESTAL, UNIVERSIDAD NACIONAL SAN ANTONIO ABAD DEL CUSCO, CUSCO, PERU; COAQUIRA-CASTILLO, ROGER JESUS, ESCUELA PROFESIONAL DE INGENIERÍA FORESTAL, UNIVERSIDAD NACIONAL SAN ANTONIO ABAD DEL CUSCO, CUSCO, PERU",
+          "affiliations": "UNIVERSIDAD NACIONAL SAN ANTONIO ABAD DEL CUSCO, CUSCO, PERU",
+          "document_type": "CONFERENCE PAPER",
+          "publication_stage": "FINAL",
+          "journal": "NAN",
+          "source_title": "J FINANC",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "nan",
+          "doi": "10.1109/INTERCON63140.2024.10833454",
+          "issn": "nan",
+          "isbn": "9798350378344",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "INSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS INC.",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "MERAKEB, ABDELKADER, OPTIMAL TIME CONTROL TO SWING-UP THE INVERTED PENDULUM-CART IN OPEN-LOOP FORM, (2013); VALLURU, SUDARSHAN K., EXPERIMENTAL VALIDATION OF PID AND LQR CONTROL TECHNIQUES FOR STABILIZATION OF CART INVERTED PENDULUM SYSTEM, PP. 708-712, (2018); REPORT OF THE IFAC THEORY COMMITTEE, (1990); LI, WENDE, AN INVESTIGATION ON THE DESIGN AND PERFORMANCE ASSESSMENT OF DOUBLE-PID AND LQR CONTROLLERS FOR THE INVERTED PENDULUM, PP. 190-196, (2012); PRASAD, LAL BAHADUR, MODELLING & SIMULATION FOR OPTIMAL CONTROL OF NONLINEAR INVERTED PENDULUM DYNAMICAL SYSTEM USING PID CONTROLLER & LQR, PP. 138-143, (2012); PRASAD, LAL BAHADUR, OPTIMAL CONTROL OF NONLINEAR INVERTED PENDULUM DYNAMICAL SYSTEM WITH DISTURBANCE INPUT USING PID CONTROLLER & LQR, PP. 540-545, (2011); VARGHESE, ELISA SARA, OPTIMAL CONTROL OF INVERTED PENDULUM SYSTEM USING PID CONTROLLER, LQR AND MPC, IOP CONFERENCE SERIES: MATERIALS SCIENCE AND ENGINEERING, 263, 5, (2017); LANJEWAR, ABHIJEET, COMPARATIVE ANALYSIS OF TWO LOOP INTEGER AND FRACTIONAL ORDER PID CONTROLLER FOR INVERTED PENDULUM, PP. 380-383, (2018); CHATE GARCÍA, KAREN VIVIANA, COMPARATIVE ANALYSIS BETWEEN FUZZY LOGIC CONTROL, LQR CONTROL WITH KALMAN FILTER AND PID CONTROL FOR A TWO WHEELED INVERTED PENDULUM, LECTURE NOTES IN NETWORKS AND SYSTEMS, 13, PP. 144-156, (2017); CYBERBOTICS ROBOTICS SIMULATION WITH WEBOTS",
+          "author_keywords": "COMPARATIVE ANALYSIS; INVERTED PENDULUM; LINEAR QUADRATIC REGULATOR (LQR); PID; WEBOTS SOFTWARE; NONLINEAR CONTROL SYSTEMS; PROPORTIONAL CONTROL SYSTEMS; ROBUSTNESS (CONTROL SYSTEMS); SIMULINK; THREE TERM CONTROL SYSTEMS; TWO TERM CONTROL SYSTEMS; COMPARATIVE ANALYZES; INVERTED PENDULUM; LINEAR QUADRATIC; LINEAR QUADRATIC REGULATOR; LINEAR QUADRATIC REGULATOR CONTROLLERS; MODELING SIMULATION; PID; QUADRATIC REGULATORS; STANDARD DEVIATION; WEBOTS SOFTWARE",
+          "index_keywords": "NONLINEAR CONTROL SYSTEMS; PROPORTIONAL CONTROL SYSTEMS; ROBUSTNESS (CONTROL SYSTEMS); SIMULINK; THREE TERM CONTROL SYSTEMS; TWO TERM CONTROL SYSTEMS; COMPARATIVE ANALYZES; INVERTED PENDULUM; LINEAR QUADRATIC; LINEAR QUADRATIC REGULATOR; LINEAR QUADRATIC REGULATOR CONTROLLERS; MODELING SIMULATION; PID; QUADRATIC REGULATORS; STANDARD DEVIATION; WEBOTS SOFTWARE",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THE RESEARCH WAS SUPPORTED BY THE INSTITUTIONAL LABORATORY FOR RESEARCH, ENTREPRENEURSHIP AND INNOVATION IN AUTOMATIC CONTROL SYSTEMS, AUTOMATION AND ROBOTICS (LIECAR) OF THE UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO UNSAAC, PERU.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "31ST IEEE INTERNATIONAL CONFERENCE ON ELECTRONICS, ELECTRICAL ENGINEERING AND COMPUTING, INTERCON 2024",
+          "conference_date": "NAN",
+          "conference_location": "LIMA",
+          "conference_code": 206093,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85217237300",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85217237300&DOI=10.1109%2FINTERCON63140.2024.10833454&PARTNERID=40&MD5=453F126EC027802F2BFF09C80950A5FD",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "PARK J, 2024, ",
+          "title": "EFFICIENT LQR PARAMETER TUNING FOR A FLYING INVERTED PENDULUM VIA BAYESIAN OPTIMIZATION",
+          "abstract": "THIS PAPER INTRODUCES A METHOD FOR DETERMINING AND VERIFYING THE GAIN VALUES OF LINEAR QUADRATIC REGULATOR(LQR) CONTROLLER IN THE COMPLEX TASK OF BALANCING AN INVERTED PENDULUM USING A QUADROTOR. IN THE LQR CONTROLLER, USER MUST SPECIFY THE WEIGHT MATRICES FOR STATES AND CONTROL INPUTS, WHICH BECOMES CHALLENGING AS THESE MATRICES INCREASE IN SIZE. THE METHOD PRESENTED IN THIS PAPER UTILIZES BAYESIAN OPTIMIZATION WITH EXPECTED IMPROVEMENT (EI) TO ADDRESS THE DIFFICULTY OF SELECTING THE WEIGHT MATRICES IN THE LQR CONTROLLER. THROUGH EXPECTED IMPROVEMENT, THE GLOBAL OPTIMIZATION POINT CAN BE FOUND AT A LOW COST AND IN A SHORT TIME. BY PARAMETERIZING THE WEIGHT MATRICES, THE OPTIMIZATION METHOD WAS EASILY APPLIED. IT WAS CONFIRMED THAT THE CONTROLLER GAIN VALUES, COMPOSED OF 9-DIMENSIONAL PARAMETERS FOR THE GIVEN TASK, COULD BE DETERMINED QUICKLY AND EFFICIENTLY. CONSEQUENTLY, THE PROPOSED METHOD FOR SELECTING THE WEIGHT MATRICES DEMONSTRATED A REDUCTION IN THE POSITION ERROR OF THE INVERTED PENDULUM COMPARED TO USING ARBITRARILY CHOSEN INITIAL WEIGHT MATRICES. ADDITIONALLY, THE SIMULATION TESTS CONFIRMED A REDUCTION IN SETTLING TIME. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2024,
+          "author": "J., PARK, JINWOO; C., LEE, CHANGHYEON; D., KIM, DONGHYEONG; S., HAN, SOOHEE",
+          "author_full_names": "PARK, JINWOO (59504179300); LEE, CHANGHYEON (57444455100); KIM, DONGHYEONG (59504387300); HAN, SOOHEE (8261947400)",
+          "authors_id": "59504179300; 57444455100; 59504387300; 8261947400",
+          "authors_with_affiliations": "PARK, JINWOO, SCHOOL OF CONVERGENCE SCIENCE AND TECHNOLOGY, POHANG UNIVERSITY OF SCIENCE AND TECHNOLOGY, POHANG, SOUTH KOREA; LEE, CHANGHYEON, DEPARTMENT OF ELECTRICAL ENGINEERING, POHANG UNIVERSITY OF SCIENCE AND TECHNOLOGY, POHANG, SOUTH KOREA; KIM, DONGHYEONG, DEPARTMENT OF ELECTRICAL ENGINEERING, POHANG UNIVERSITY OF SCIENCE AND TECHNOLOGY, POHANG, SOUTH KOREA; HAN, SOOHEE, DEPARTMENT OF CREATIVE IT ENGINEERING AND ELECTRICAL ENGINEERING, POHANG UNIVERSITY OF SCIENCE AND TECHNOLOGY, POHANG, SOUTH KOREA",
+          "affiliations": "POHANG UNIVERSITY OF SCIENCE AND TECHNOLOGY, POHANG, SOUTH KOREA; POHANG UNIVERSITY OF SCIENCE AND TECHNOLOGY, POHANG, SOUTH KOREA; POHANG UNIVERSITY OF SCIENCE AND TECHNOLOGY, POHANG, SOUTH KOREA",
+          "document_type": "CONFERENCE PAPER",
+          "publication_stage": "FINAL",
+          "journal": "INTERNATIONAL CONFERENCE ON CONTROL, AUTOMATION AND SYSTEMS",
+          "source_title": "nan",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "nan",
+          "doi": "10.23919/ICCAS63016.2024.10773197",
+          "issn": "15987833",
+          "isbn": "9788993215182; 9788993215243; 9788993215274; 9788993215052; 9788993215151; 9788993215069; 9788993215205; 9788993215137; 9788993215212; 9788993215120",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "IEEE COMPUTER SOCIETY",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 1,
+          "references": "IDRISSI, MOAD, A REVIEW OF QUADROTOR UNMANNED AERIAL VEHICLES: APPLICATIONS, ARCHITECTURAL DESIGN AND CONTROL ALGORITHMS, JOURNAL OF INTELLIGENT AND ROBOTIC SYSTEMS: THEORY AND APPLICATIONS, 104, 2, (2022); KANG, JUNGILL, A HIGHLY MANEUVERABLE FLYING SQUIRREL DRONE WITH CONTROLLABLE FOLDABLE WINGS, IEEE INTERNATIONAL CONFERENCE ON INTELLIGENT ROBOTS AND SYSTEMS, PP. 6652-6659, (2023); LEE, HAKJUN, ROBUST ATTITUDE CONTROL SCHEME FOR CONSTANTLY SPINNING SMALL-SIZED QUADROTOR IN THE PRESENCE OF IMBALANCE CHARACTERISTICS, IEEE TRANSACTIONS ON AEROSPACE AND ELECTRONIC SYSTEMS, 58, 2, PP. 1405-1415, (2022); IEEE TRANSACTIONS ON AEROSPACE AND ELECTRONIC SYSTEMS, (2024); HEHN, MARKUS, A FLYING INVERTED PENDULUM, PROCEEDINGS - IEEE INTERNATIONAL CONFERENCE ON ROBOTICS AND AUTOMATION, PP. 763-770, (2011); ELUMALAI, VINODH KUMAR, ROBUST LQR CONTROLLER DESIGN FOR STABILIZING AND TRAJECTORY TRACKING OF INVERTED PENDULUM, PROCEDIA ENGINEERING, 64, PP. 169-178, (2013); WANG, HONGLIANG, DESIGN AND SIMULATION OF LQR CONTROLLER WITH THE LINEAR INVERTED PENDULUM, PP. 699-702, (2010); TRIMPE, SEBASTIAN, A SELF-TUNING LQR APPROACH DEMONSTRATED ON AN INVERTED PENDULUM, IFAC-PAPERSONLINE, 19, PP. 11281-11287, (2014); JACKNOON, AMAN, ANT COLONY BASED LQR AND PID TUNED PARAMETERS FOR CONTROLLING INVERTED PENDULUM, (2017); BILGIC, HASAN HUSEYIN, TUNING OF LQR CONTROLLER FOR AN EXPERIMENTAL INVERTED PENDULUM SYSTEM BASED ON THE BEES ALGORITHM, JOURNAL OF VIBROENGINEERING, 18, 6, PP. 3684-3694, (2016)",
+          "author_keywords": "BAYESIAN OPTIMIZATION; EXPECTED IMPROVEMENT; INVERTED PENDULUM; LINEAR QUADRATIC REGULATOR(LQR); QUADROTOR; MATRIX ALGEBRA; BAYESIAN OPTIMIZATION; EXPECTED IMPROVEMENTS; GAIN VALUES; INVERTED PENDULUM; LINEAR QUADRATIC; LINEAR QUADRATIC REGULATOR; LINEAR QUADRATIC REGULATOR CONTROLLERS; QUAD ROTORS; QUADRATIC REGULATORS; WEIGHT MATRICES",
+          "index_keywords": "MATRIX ALGEBRA; BAYESIAN OPTIMIZATION; EXPECTED IMPROVEMENTS; GAIN VALUES; INVERTED PENDULUM; LINEAR QUADRATIC; LINEAR QUADRATIC REGULATOR; LINEAR QUADRATIC REGULATOR CONTROLLERS; QUAD ROTORS; QUADRATIC REGULATORS; WEIGHT MATRICES",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "24TH INTERNATIONAL CONFERENCE ON CONTROL, AUTOMATION AND SYSTEMS, ICCAS 2024",
+          "conference_date": "NAN",
+          "conference_location": "JEJU",
+          "conference_code": 204917,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85214431702",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85214431702&DOI=10.23919%2FICCAS63016.2024.10773197&PARTNERID=40&MD5=858C771001C9882D827AC65D3F9F7C33",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 4704,
+      "sample_rows": [
+        {
+          "sr": "FURUTA K, 1992, PROC INST MECH ENG PART I J SYST CONTROL ENG",
+          "authorid": "FURUTA_K_KATSUHISA_FURUTA_0000-0001-9180-9822",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "ÅSTRÖM K, 2000, AUTOMATICA (OXF)",
+          "authorid": "FURUTA_K_KATSUHISA_FURUTA_0000-0001-9180-9822",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "FURUTA K, 2002",
+          "authorid": "FURUTA_K_KATSUHISA_FURUTA_0000-0001-9180-9822",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3675,
+      "sample_rows": [
+        {
+          "authorid": "FURUTA_K_KATSUHISA_FURUTA_0000-0001-9180-9822",
+          "authorname": "FURUTA K.",
+          "authorfullname": "KATSUHISA FURUTA",
+          "orcid": "0000-0001-9180-9822",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "ÅSTRÖM_KJ_KARL_JOHAN_ÅSTRÖM_0000-0001-9180-9822",
+          "authorname": "ÅSTRÖM K.J.",
+          "authorfullname": "KARL JOHAN ÅSTRÖM",
+          "orcid": "0000-0001-9180-9822",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "YI_J_JIANQIANG_YI_0000-0003-3268-9482",
+          "authorname": "YI J.",
+          "authorfullname": "JIANQIANG YI",
+          "orcid": "0000-0003-3268-9482",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 2048,
+      "sample_rows": [
+        {
+          "sr": "PARK J, 2024, ",
+          "sr_ref": "JONES D, 1998, J GLOBAL OPTIM"
+        },
+        {
+          "sr": "PARK J, 2024, ",
+          "sr_ref": "TRIMPE S, 2014"
+        },
+        {
+          "sr": "PARK J, 2024, ",
+          "sr_ref": "KUMAR E, 2013, PROCEDIA ENG"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 234,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": "nan",
+          "journal": "APPLIED MECHANICS AND MATERIALS"
+        },
+        {
+          "journal_id": 2,
+          "source_title": "nan",
+          "journal": "COMPUTER SYSTEMS SCIENCE AND ENGINEERING"
+        },
+        {
+          "journal_id": 3,
+          "source_title": "nan",
+          "journal": "IFAC PROCEEDINGS VOLUMES"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1667,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "SHEN P, 2014,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 1,
+          "sr": "FAJAR M, 2013,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 2,
+          "sr": "ARULMOZHI N, 2022,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 391,
+      "sample_rows": [
+        {
+          "sr": "1955",
+          "tos": "root",
+          "author": "nan",
+          "title": "DELETED WORK",
+          "year": 1955,
+          "doi": "NONE",
+          "author_keywords": "nan"
+        },
+        {
+          "sr": "OGATA K, 1971, J DYN SYST MEAS CONTROL",
+          "tos": "root",
+          "author": "OGATA K.; BREWER J.W.",
+          "title": "MODERN CONTROL ENGINEERING",
+          "year": 1971,
+          "doi": "10.1115/1.3426465",
+          "author_keywords": "nan"
+        },
+        {
+          "sr": "FURUTA K, 1992, PROC INST MECH ENG PART I J SYST CONTROL ENG",
+          "tos": "root",
+          "author": "FURUTA K.; YAMAKITA M.; KOBAYASHI S.",
+          "title": "SWING-UP CONTROL OF INVERTED PENDULUM USING PSEUDO-STATE FEEDBACK",
+          "year": 1992,
+          "doi": "10.1243/PIME_PROC_1992_206_341_02",
+          "author_keywords": "FEED FORWARD; ROBUSTNESS; PENDULUM; FURUTA PENDULUM; BANG–BANG CONTROL"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 1467
+}

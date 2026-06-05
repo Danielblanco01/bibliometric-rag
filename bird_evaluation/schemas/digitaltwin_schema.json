@@ -1,0 +1,1055 @@
+{
+  "db_name": "digitaltwin",
+  "db_path": "db\\sqlite\\digitaltwin.db",
+  "db_size_bytes": 25280512,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 33952,
+      "sample_rows": [
+        {
+          "sr": "LAUBENBACHER R, 2024",
+          "authorid": "TRAYANOVA_NA_NATALIA_A_TRAYANOVA_0000-0001-7772-5331",
+          "affiliation": "JOHNS HOPKINS UNIVERSITY, US",
+          "country": "UNITED STATES OF AMERICA"
+        },
+        {
+          "sr": "MCDOWELL K, 2013, BIOPHYS J",
+          "authorid": "TRAYANOVA_NA_NATALIA_A_TRAYANOVA_0000-0001-7772-5331",
+          "affiliation": "JOHNS HOPKINS UNIVERSITY, US",
+          "country": "UNITED STATES OF AMERICA"
+        },
+        {
+          "sr": "PASHAKHANLOO F, 2016",
+          "authorid": "TRAYANOVA_NA_NATALIA_A_TRAYANOVA_0000-0001-7772-5331",
+          "affiliation": "JOHNS HOPKINS UNIVERSITY, US",
+          "country": "UNITED STATES OF AMERICA"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 5012,
+      "sample_rows": [
+        {
+          "sr": "TOTARO NG, 2026, LECT NOTES ENG COMP",
+          "title": "DESIGNING A DIGITAL TWIN OF THE GUT MICROBIOME: A DATA-DRIVEN APPROACH FOR PERSONALIZED MEDICINE",
+          "abstract": "THE ADOPTION OF DIGITAL TWINS IN THE HEALTHCARE SECTOR IS EXPANDING, WITH APPLICATIONS RANGING FROM TREATMENT PERSONALIZATION TO ADVANCED DIAGNOSTICS, THERAPEUTIC SCENARIO SIMULATION, AND PRECISION MEDICINE. IN THIS STUDY, WE PROPOSE THE DESIGN OF A DIGITAL TWIN FOR THE GUT MICROBIOME, LAYING THE FOUNDATION FOR FUTURE CLINICAL APPLICATIONS AND EXPERIMENTAL VALIDATIONS. THE GUT MICROBIOME IS A COMPLEX ECOSYSTEM, INFLUENCED BY A VARIETY OF ENDOGENOUS AND EXOGENOUS FACTORS. ITS DISRUPTION IS LINKED TO NUMEROUS PATHOLOGICAL CONDITIONS. MODELLING THE GUT MICROBIOME THROUGH A DIGITAL TWIN REQUIRES THE INTEGRATION OF HETEROGENEOUS DATA TO ENABLE CONTINUOUS MONITORING OF CRITICAL PARAMETERS, SUCH AS THERAPY, CRISIS EPISODES, AND DIET. IN THIS ECOSYSTEM, A MOBILE APPLICATION COULD PLAY A KEY ROLE, ACTING BOTH AS A SENSOR AND AN ACTUATOR FOR THE DIGITAL TWIN. ON THE ONE HAND, IT COLLECTS REAL-TIME DATA ON FACTORS THAT INFLUENCE MICROBIOTA BALANCE; ON THE OTHER HAND, IT PROVIDES PERSONALIZED RECOMMENDATIONS AND FACILITATES DYNAMIC ADJUSTMENT OF NUTRITIONAL AND THERAPEUTIC STRATEGIES. IN OUR PROPOSED DESIGN, WE FOCUS ON THE DATA LAYER, WHERE DATA FLOWS ARE MANAGED AND PRE-PROCESSED BEFORE BEING SENT TO THE DIGITAL ENTITY. DATA ANALYTICS IS FUNDAMENTAL IN TRANSFORMING RAW DATA FROM THE PHYSICAL ENTITY INTO ACTIONABLE INSIGHTS, THEREBY ENABLING THE DIGITAL TWIN FUNCTIONS. THROUGH THE ANALYSIS OF THIS DATA, SIGNIFICANT PATTERNS CAN BE IDENTIFIED, ALLOWING FOR THE PREDICTION AND TIMELY INTERVENTION IN DYSBIOSIS CONDITIONS IN THE GUT MICROBIOME. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2026,
+          "author": "N.G., TOTARO, NICOLÒ G.; G., PELLEGRINO, GIULIA; A., CORALLO, ANGELO; M., MINELLI, MATTEO; M., MINELLI, MAURO; M., GERVASI, MASSIMILIANO",
+          "author_full_names": "TOTARO, NICOLÒ G. (58648557200); PELLEGRINO, GIULIA (58618205300); CORALLO, ANGELO (14020996400); MINELLI, MATTEO (60053985800); MINELLI, MAURO (60054617100); GERVASI, MASSIMILIANO (57326600900)",
+          "authors_id": "58648557200; 58618205300; 14020996400; 60053985800; 60054617100; 57326600900",
+          "authors_with_affiliations": "TOTARO, NICOLÒ G., DEPARTMENT OF ENGINEERING FOR INNOVATION, UNIVERSITÀ DEL SALENTO, LECCE, ITALY, UNIVERSITÀ DEL SALENTO, LECCE, ITALY; PELLEGRINO, GIULIA, DEPARTMENT OF ENGINEERING FOR INNOVATION, UNIVERSITÀ DEL SALENTO, LECCE, ITALY, UNIVERSITÀ DEL SALENTO, LECCE, ITALY; CORALLO, ANGELO, DEPARTMENT OF EXPERIMENTAL MEDICINE, UNIVERSITÀ DEL SALENTO, LECCE, ITALY; MINELLI, MATTEO, POLISMAIL, LECCE, ITALY; MINELLI, MAURO, POLISMAIL, LECCE, ITALY; GERVASI, MASSIMILIANO, DEPARTMENT OF ENGINEERING FOR INNOVATION, UNIVERSITÀ DEL SALENTO, LECCE, ITALY, UNIVERSITÀ DEL SALENTO, LECCE, ITALY",
+          "affiliations": "UNIVERSITÀ DEL SALENTO, LECCE, ITALY; UNIVERSITÀ DEL SALENTO, LECCE, ITALY; UNIVERSITÀ DEL SALENTO, LECCE, ITALY; UNIVERSITÀ DEL SALENTO, LECCE, ITALY; POLISMAIL, LECCE, ITALY",
+          "document_type": "CONFERENCE PAPER",
+          "publication_stage": "FINAL",
+          "journal": "LECTURE NOTES IN COMPUTER SCIENCE",
+          "source_title": "LECT NOTES ENG COMP",
+          "page_start": "210",
+          "page_end": "220",
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.1007/978-3-031-97772-5_14",
+          "issn": "16113349; 03029743",
+          "isbn": "9789819698936; 9789819698042; 9789819698110; 9789819698905; 9789819512324; 9783032026019; 9783032008909; 9783031915802; 9789819698141; 9783031984136",
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "SPRINGER SCIENCE AND BUSINESS MEDIA DEUTSCHLAND GMBH",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "GRIEVES, MICHAEL W., DIGITAL TWIN: MITIGATING UNPREDICTABLE, UNDESIRABLE EMERGENT BEHAVIOR IN COMPLEX SYSTEMS, PP. 85-113, (2016); DIGITAL TWIN, (2022); VOIGT, ISABEL, DIGITAL TWINS FOR MULTIPLE SCLEROSIS, FRONTIERS IN IMMUNOLOGY, 12, (2021); GAZERANI, PARISA, INTELLIGENT DIGITAL TWINS FOR PERSONALIZED MIGRAINE CARE, JOURNAL OF PERSONALIZED MEDICINE, 13, 8, (2023); SUN, TIANZE, DIGITAL TWIN IN HEALTHCARE: RECENT UPDATES AND CHALLENGES, DIGITAL HEALTH, 9, (2023); MANOS, JIM, THE HUMAN MICROBIOME IN DISEASE AND PATHOLOGY, APMIS, 130, 12, PP. 690-705, (2022); SENCHUKOVA, MARINA, MICROBIOTA OF THE GASTROINTESTINAL TRACT: FRIEND OR FOE?, WORLD JOURNAL OF GASTROENTEROLOGY, 29, 1, PP. 19-42, (2023); SIRISINHA, STITAYA, THE POTENTIAL IMPACT OF GUT MICROBIOTA ON YOUR HEALTH: CURRENT STATUS AND FUTURE CHALLENGES, ASIAN PACIFIC JOURNAL OF ALLERGY AND IMMUNOLOGY, 34, 4, PP. 249-264, (2016); DIGITAL TRANSFORMATION FOR A SUSTAINABLE SOCIETY IN THE 21ST CENTURY LNCS 11701 SPRINGER, (2019); TAO, FEI, DIGITAL TWIN MODELING, JOURNAL OF MANUFACTURING SYSTEMS, 64, PP. 372-389, (2022)",
+          "author_keywords": "DIGITAL TWIN; GUT MICROBIOME; PERSONALIZED MEDICINE; DATA FLOW ANALYSIS; DIAGNOSIS; DIGITAL TWIN; ECOLOGY; ADVANCED DIAGNOSTICS; CLINICAL APPLICATION; DATA-DRIVEN APPROACH; EXPERIMENTAL VALIDATIONS; GUT MICROBIOME; HEALTHCARE SECTORS; MICROBIOME; PERSONALIZATIONS; PERSONALIZED MEDICINES; SCENARIO SIMULATIONS; PERSONALIZED MEDICINE",
+          "index_keywords": "DATA FLOW ANALYSIS; DIAGNOSIS; DIGITAL TWIN; ECOLOGY; ADVANCED DIAGNOSTICS; CLINICAL APPLICATION; DATA-DRIVEN APPROACH; EXPERIMENTAL VALIDATIONS; GUT MICROBIOME; HEALTHCARE SECTORS; MICROBIOME; PERSONALIZATIONS; PERSONALIZED MEDICINES; SCENARIO SIMULATIONS; PERSONALIZED MEDICINE",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "DE PAOLIS, L.T.; ARPAIA, P.; SACCO, M.",
+          "sponsors": "NAN",
+          "conference_name": "INTERNATIONAL CONFERENCE ON EXTENDED REALITY, XR SALENTO 2025",
+          "conference_date": "NAN",
+          "conference_location": "OTRANTO",
+          "conference_code": 336769,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105013622181",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105013622181&DOI=10.1007%2F978-3-031-97772-5_14&PARTNERID=40&MD5=9BB5CD9FF6DF2878D354F98D05976D6D",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "PARISO P, 2026, LECT NOTES ENG COMP",
+          "title": "DIGITAL TWINS IN INDUSTRY AND HEALTHCARE: POLICY REGULATION AND FUTURE PROSPECTS IN EUROPE",
+          "abstract": "DIGITAL TWINS (DTS) HAVE EMERGED AS A TRANSFORMATIVE TECHNOLOGY ACROSS VARIOUS FIELDS, PARTICULARLY IN INDUSTRY AND HEALTHCARE. BY CREATING VIRTUAL REPLICAS OF PHYSICAL SYSTEMS, DTS ENABLE REAL-TIME MONITORING, PREDICTIVE ANALYTICS, AND IMPROVED DECISION-MAKING. HOWEVER, THE WIDESPREAD ADOPTION OF DTS ENCOUNTERS SEVERAL CHALLENGES, INCLUDING DATA SECURITY, INTEROPERABILITY, COMPUTATIONAL COMPLEXITY, AND ETHICAL CONCERNS. THIS PAPER EXPLORES THE KEY CHALLENGES IN IMPLEMENTING DIGITAL TWINS. IT EXAMINES PROSPECTS IN EUROPE AND OTHER REGIONS, FOCUSING ON ADVANCEMENTS IN REGULATORY FRAMEWORKS THAT WILL SHAPE THEIR EVOLUTION. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2026,
+          "author": "P., PARISO, PAOLO; M., PICARIELLO, MICHELE; A., MARINO, ALFONSO",
+          "author_full_names": "PARISO, PAOLO (57209691459); PICARIELLO, MICHELE (57223905050); MARINO, ALFONSO (36729146300)",
+          "authors_id": "57209691459; 57223905050; 36729146300",
+          "authors_with_affiliations": "PARISO, PAOLO, DEPARTMENT OF ENGINEERING, UNIVERSITÀ DEGLI STUDI DELLA CAMPANIA LUIGI VANVITELLI, NAPLES, ITALY; PICARIELLO, MICHELE, DEPARTMENT OF ENGINEERING, UNIVERSITÀ DEGLI STUDI DELLA CAMPANIA LUIGI VANVITELLI, NAPLES, ITALY; MARINO, ALFONSO, DEPARTMENT OF ENGINEERING, UNIVERSITÀ DEGLI STUDI DELLA CAMPANIA LUIGI VANVITELLI, NAPLES, ITALY",
+          "affiliations": "UNIVERSITÀ DEGLI STUDI DELLA CAMPANIA LUIGI VANVITELLI, NAPLES, ITALY",
+          "document_type": "CONFERENCE PAPER",
+          "publication_stage": "FINAL",
+          "journal": "LECTURE NOTES IN COMPUTER SCIENCE",
+          "source_title": "LECT NOTES ENG COMP",
+          "page_start": "3",
+          "page_end": "13",
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.1007/978-3-031-97772-5_1",
+          "issn": "16113349; 03029743",
+          "isbn": "9789819698936; 9789819698042; 9789819698110; 9789819698905; 9789819512324; 9783032026019; 9783032008909; 9783031915802; 9789819698141; 9783031984136",
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "SPRINGER SCIENCE AND BUSINESS MEDIA DEUTSCHLAND GMBH",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "BARRICELLI, BARBARA RITA, A SURVEY ON DIGITAL TWIN: DEFINITIONS, CHARACTERISTICS, APPLICATIONS, AND DESIGN IMPLICATIONS, IEEE ACCESS, 7, (2019); BOJE, CALIN, TOWARDS A SEMANTIC CONSTRUCTION DIGITAL TWIN: DIRECTIONS FOR FUTURE RESEARCH, AUTOMATION IN CONSTRUCTION, 114, (2020); BRUYNSEELS, KOEN, DIGITAL TWINS IN HEALTH CARE: ETHICAL IMPLICATIONS OF AN EMERGING ENGINEERING PARADIGM, FRONTIERS IN GENETICS, 9, FEB, (2018); DEL VECCHIO, VITO, DIGITAL TWIN AND EXTENDED REALITY IN INDUSTRIAL CONTEXTS: A BIBLIOMETRIC REVIEW, LECTURE NOTES IN COMPUTER SCIENCE, 14218 LNCS, PP. 269-283, (2023); UNDEFINED, (2024); GENERAL DATA PROTECTION REGULATION, (2018); UNDEFINED, (2024); CYBERSECURITY CHALLENGES IN EMERGING TECHNOLOGIES, (2024); FULLER, AIDAN, DIGITAL TWIN: ENABLING TECHNOLOGIES, CHALLENGES AND OPEN RESEARCH, IEEE ACCESS, 8, PP. 108952-108971, (2020); REGIONAL STUDIES, (2024)",
+          "author_keywords": "DIGITAL TWINS; EUROPE; HEALTHCARE; INDUSTRY; POLICY; REGULATION; DECISION MAKING; DIGITAL TWIN; INTEROPERABILITY; PREDICTIVE ANALYTICS; REAL TIME SYSTEMS; SECURITY OF DATA; DECISIONS MAKINGS; ETHICAL CONCERNS; EUROPE; FUTURE PROSPECTS; HEALTHCARE; PHYSICAL SYSTEMS; POLICY REGULATIONS; REAL TIME MONITORING; REGULATION; REGULATORY FRAMEWORKS; PUBLIC POLICY",
+          "index_keywords": "DECISION MAKING; DIGITAL TWIN; INTEROPERABILITY; PREDICTIVE ANALYTICS; REAL TIME SYSTEMS; SECURITY OF DATA; DECISIONS MAKINGS; ETHICAL CONCERNS; EUROPE; FUTURE PROSPECTS; HEALTHCARE; PHYSICAL SYSTEMS; POLICY REGULATIONS; REAL TIME MONITORING; REGULATION; REGULATORY FRAMEWORKS; PUBLIC POLICY",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "DE PAOLIS, L.T.; ARPAIA, P.; SACCO, M.",
+          "sponsors": "NAN",
+          "conference_name": "INTERNATIONAL CONFERENCE ON EXTENDED REALITY, XR SALENTO 2025",
+          "conference_date": "NAN",
+          "conference_location": "OTRANTO",
+          "conference_code": 336769,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105013620461",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105013620461&DOI=10.1007%2F978-3-031-97772-5_1&PARTNERID=40&MD5=E027448BEFC9692418AD3CE05C4B7815",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "SEL K, 2025, ",
+          "title": "SURVEY AND PERSPECTIVE ON VERIFICATION, VALIDATION, AND UNCERTAINTY QUANTIFICATION OF DIGITAL TWINS FOR PRECISION MEDICINE",
+          "abstract": "DIGITAL TWINS IN PRECISION MEDICINE PROVIDE TAILORED HEALTH RECOMMENDATIONS BY SIMULATING PATIENT-SPECIFIC TRAJECTORIES AND INTERVENTIONS. WE EXAMINE THE CRITICAL ROLE OF VERIFICATION, VALIDATION, AND UNCERTAINTY QUANTIFICATION (VVUQ) FOR DIGITAL TWINS IN ENSURING SAFETY AND EFFICACY, WITH EXAMPLES IN CARDIOLOGY AND ONCOLOGY. WE HIGHLIGHT CHALLENGES AND OPPORTUNITIES FOR DEVELOPING PERSONALIZED TRIAL METHODOLOGIES, VALIDATION METRICS, AND STANDARDIZING VVUQ PROCESSES. VVUQ FRAMEWORKS ARE ESSENTIAL FOR INTEGRATING DIGITAL TWINS INTO CLINICAL PRACTICE. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "K., SEL, KAAN; A.J., HAWKINS-DAARUD, ANDREA J.; A., CHAUDHURI, ANIRBAN; D., OSMAN, DEEN; A., BAHAI, AHMAD; D., PAYDARFAR, DAVID; K.E., WILLCOX, KAREN E.; C.C., CHUNG, CAROLINE C.; R., JAFARI, ROOZBEH",
+          "author_full_names": "SEL, KAAN (57195629536); HAWKINS-DAARUD, ANDREA J. (36662277300); CHAUDHURI, ANIRBAN (59840795700); OSMAN, DEEN (57371222000); BAHAI, AHMAD (59659778000); PAYDARFAR, DAVID (6701618628); WILLCOX, KAREN E. (6602070082); CHUNG, CAROLINE C. (36781793600); JAFARI, ROOZBEH (56231451200)",
+          "authors_id": "57195629536; 36662277300; 59840795700; 57371222000; 59659778000; 6701618628; 6602070082; 36781793600; 56231451200",
+          "authors_with_affiliations": "SEL, KAAN, MASSACHUSETTS INSTITUTE OF TECHNOLOGY, CAMBRIDGE, UNITED STATES; HAWKINS-DAARUD, ANDREA J., INSTITUTE FOR DATA SCIENCE IN ONCOLOGY, THE UNIVERSITY OF TEXAS MD ANDERSON CANCER CENTER, HOUSTON, UNITED STATES; CHAUDHURI, ANIRBAN, ODEN INSTITUTE FOR COMPUTATIONAL ENGINEERING AND SCIENCES, AUSTIN, UNITED STATES; OSMAN, DEEN, COLLEGE OF ENGINEERING, COLLEGE STATION, UNITED STATES; BAHAI, AHMAD, MIT SCHOOL OF ENGINEERING, CAMBRIDGE, UNITED STATES; PAYDARFAR, DAVID, ODEN INSTITUTE FOR COMPUTATIONAL ENGINEERING AND SCIENCES, AUSTIN, UNITED STATES, DEPARTMENT OF NEUROLOGY, DELL MEDICAL SCHOOL, AUSTIN, UNITED STATES; WILLCOX, KAREN E., ODEN INSTITUTE FOR COMPUTATIONAL ENGINEERING AND SCIENCES, AUSTIN, UNITED STATES; CHUNG, CAROLINE C., INSTITUTE FOR DATA SCIENCE IN ONCOLOGY, THE UNIVERSITY OF TEXAS MD ANDERSON CANCER CENTER, HOUSTON, UNITED STATES, DEPARTMENT OF RADIATION ONCOLOGY, THE UNIVERSITY OF TEXAS MD ANDERSON CANCER CENTER, HOUSTON, UNITED STATES; JAFARI, ROOZBEH, MASSACHUSETTS INSTITUTE OF TECHNOLOGY, CAMBRIDGE, UNITED STATES, COLLEGE OF ENGINEERING, COLLEGE STATION, UNITED STATES, LINCOLN LABORATORY, LEXINGTON, UNITED STATES",
+          "affiliations": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY, CAMBRIDGE, UNITED STATES; THE UNIVERSITY OF TEXAS MD ANDERSON CANCER CENTER, HOUSTON, UNITED STATES; ODEN INSTITUTE FOR COMPUTATIONAL ENGINEERING AND SCIENCES, AUSTIN, UNITED STATES; COLLEGE OF ENGINEERING, COLLEGE STATION, UNITED STATES; MIT SCHOOL OF ENGINEERING, CAMBRIDGE, UNITED STATES; DELL MEDICAL SCHOOL, AUSTIN, UNITED STATES; THE UNIVERSITY OF TEXAS MD ANDERSON CANCER CENTER, HOUSTON, UNITED STATES; LINCOLN LABORATORY, LEXINGTON, UNITED STATES",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "NPJ DIGITAL MEDICINE",
+          "source_title": null,
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "40",
+          "doi": "10.1038/S41746-025-01447-Y",
+          "issn": "23986352",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "NATURE RESEARCH",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS",
+          "cited_by": 12,
+          "references": "EDITH EUROPEAN VIRTUAL HUMAN TWIN, (2022); FOUNDATIONAL RESEARCH GAPS AND FUTURE DIRECTIONS FOR DIGITAL TWINS, (2023); J AM HEART ASSOC, (2024); NIEDERER, STEVEN ALEXANDER, A SHORT HISTORY OF THE DEVELOPMENT OF MATHEMATICAL MODELS OF CARDIAC MECHANICS, JOURNAL OF MOLECULAR AND CELLULAR CARDIOLOGY, 127, PP. 11-19, (2019); LIU, XIAOYU, ASSESSMENT OF THE EFFECTIVENESS OF BOPPPS-BASED HYBRID TEACHING MODEL IN PHYSIOLOGY EDUCATION, BMC MEDICAL EDUCATION, 22, 1, (2022); DITTERICH, JOCHEN, STOCHASTIC MODELS OF DECISIONS ABOUT MOTION DIRECTION: BEHAVIOR AND PHYSIOLOGY, NEURAL NETWORKS, 19, 8, PP. 981-1012, (2006); THORNE, BRYAN C., TOWARD A MULTI-SCALE COMPUTATIONAL MODEL OF ARTERIAL ADAPTATION IN HYPERTENSION: VERIFICATION OF A MULTI-CELL AGENT-BASED MODEL, FRONTIERS IN PHYSIOLOGY, MAY, (2011); RICKEN, TIM, MODELING FUNCTION–PERFUSION BEHAVIOR IN LIVER LOBULES INCLUDING TISSUE, BLOOD, GLUCOSE, LACTATE AND GLYCOGEN BY USE OF A COUPLED TWO-SCALE PDE–ODE APPROACH, BIOMECHANICS AND MODELING IN MECHANOBIOLOGY, 14, 3, PP. 515-536, (2015); SKOV, MORTEN WAGNER, RISK PREDICTION OF ATRIAL FIBRILLATION BASED ON ELECTROCARDIOGRAPHIC INTERATRIAL BLOCK, JOURNAL OF THE AMERICAN HEART ASSOCIATION, 7, 11, (2018); ALMUTAIRI, HAIFA M., MYOCARDIAL DEFORMATION ASSESSMENT USING CARDIOVASCULAR MAGNETIC RESONANCE-FEATURE TRACKING TECHNIQUE, BRITISH JOURNAL OF RADIOLOGY, 90, 1080, (2017)",
+          "author_keywords": "ELECTRONIC HEALTH RECORD; CLINICAL PRACTICES; PATIENT SPECIFIC; UNCERTAINTY QUANTIFICATIONS; VALIDATION METRIC; MEDICINAL CHEMISTRY; ADULT; ARTICLE; BENCHMARKING; CARDIOLOGY; CLINICAL PRACTICE; DIAGNOSIS; DIGITAL TWIN; HUMAN; PERSONALIZED MEDICINE; SIMULATION; UNCERTAINTY",
+          "index_keywords": "ELECTRONIC HEALTH RECORD; CLINICAL PRACTICES; PATIENT SPECIFIC; UNCERTAINTY QUANTIFICATIONS; VALIDATION METRIC; MEDICINAL CHEMISTRY; ADULT; ARTICLE; BENCHMARKING; CARDIOLOGY; CLINICAL PRACTICE; DIAGNOSIS; DIGITAL TWIN; HUMAN; PERSONALIZED MEDICINE; SIMULATION; UNCERTAINTY",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "K.S., D.O., AND R.J. ACKNOWLEDGE SUPPORT FROM THE NATIONAL INSTITUTES OF HEALTH (NIH) GRANTS 7R01EB034821 AND 7R01HL151240. A.C. AND K.W. ACKNOWLEDGE SUPPORT FROM THE NATIONAL SCIENCE FOUNDATION (NSF) FDT-BIOTECH AWARD 2436499 AND THE DEFENSE ADVANCED RESEARCH PROJECTS AGENCY (DARPA) AUTOMATING SCIENTIFIC KNOWLEDGE EXTRACTION AND MODELING (ASKEM) PROGRAM UNDER AWARD NUMBER DE-AC05-76RL01830. ANY OPINIONS, FINDINGS, CONCLUSIONS, OR RECOMMENDATIONS EXPRESSED IN THIS MATERIAL ARE THOSE OF THE AUTHORS AND DO NOT NECESSARILY REFLECT THE VIEWS OF THE FUNDING ORGANIZATIONS.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85219143604",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85219143604&DOI=10.1038%2FS41746-025-01447-Y&PARTNERID=40&MD5=BD936F3EEB595111E9E0738C2E031904",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 34172,
+      "sample_rows": [
+        {
+          "sr": "LAUBENBACHER R, 2024",
+          "authorid": "TRAYANOVA_NA_NATALIA_A_TRAYANOVA_0000-0001-7772-5331",
+          "authororder": 4,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "MCDOWELL K, 2013, BIOPHYS J",
+          "authorid": "TRAYANOVA_NA_NATALIA_A_TRAYANOVA_0000-0001-7772-5331",
+          "authororder": 7,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "PASHAKHANLOO F, 2016",
+          "authorid": "TRAYANOVA_NA_NATALIA_A_TRAYANOVA_0000-0001-7772-5331",
+          "authororder": 7,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 25892,
+      "sample_rows": [
+        {
+          "authorid": "TRAYANOVA_NA_NATALIA_A_TRAYANOVA_0000-0001-7772-5331",
+          "authorname": "TRAYANOVA N.A.",
+          "authorfullname": "NATALIA A. TRAYANOVA",
+          "orcid": "0000-0001-7772-5331",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "ZHANG_H_HE_ZHANG_0000-0002-7630-2211",
+          "authorname": "ZHANG H.",
+          "authorfullname": "HE ZHANG",
+          "orcid": "0000-0002-7630-2211",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "ZHANG_H_HUAN_ZHANG_0000-0002-7630-2211",
+          "authorname": "ZHANG H.",
+          "authorfullname": "HUAN ZHANG",
+          "orcid": "0000-0002-7630-2211",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 5873,
+      "sample_rows": [
+        {
+          "sr": "TOTARO NG, 2026, LECT NOTES ENG COMP",
+          "sr_ref": "NEUMAN H, 2015, FEMS MICROBIOL REV"
+        },
+        {
+          "sr": "TOTARO NG, 2026, LECT NOTES ENG COMP",
+          "sr_ref": "KOROPATKIN N, 2012, NAT REV MICROBIOL"
+        },
+        {
+          "sr": "TOTARO NG, 2026, LECT NOTES ENG COMP",
+          "sr_ref": "O’HARA A, 2006, EMBO REP"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1022,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "IEEE INTERNATIONAL CONFERENCE ON PERVASIVE COMPUTING AND COMMUNICATIONS WORKSHOPS, PERCOM WORKSHOPS"
+        },
+        {
+          "journal_id": 12024,
+          "source_title": "APPL COGNITIVE PSYCH",
+          "journal": "APPLIED COGNITIVE PSYCHOLOGY"
+        },
+        {
+          "journal_id": 12080,
+          "source_title": "AUST HEALTH REV",
+          "journal": "AUSTRALIAN HEALTH REVIEW"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 4964,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "MARFOGLIA A, 2025,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 12024,
+          "sr": "MAY C, 2020, APPL COGNITIVE PSYCH",
+          "year": 2020,
+          "rank": 6896,
+          "title": "APPLIED COGNITIVE PSYCHOLOGY",
+          "type": "journal",
+          "issn": "10990720",
+          "eissn": "08884080",
+          "sjr": "0,719",
+          "sjr_best_quartile": "Q1",
+          "h_index": 125,
+          "total_docs_1999": null,
+          "total_docs_3years": 277,
+          "total_refs": 6492,
+          "total_citations_3years": 540,
+          "citable_docs_3years": 259,
+          "citations_doc_2years": "1,78",
+          "ref_doc": "49,56",
+          "female": "52,53",
+          "overton": 7,
+          "sdg": 14,
+          "country": "United Kingdom",
+          "region": "Western Europe",
+          "publisher": "John Wiley and Sons Ltd",
+          "coverage": "1987-2025",
+          "categories": "Arts and Humanities (miscellaneous) (Q1); Developmental and Educational Psychology (Q2); Experimental and Cognitive Psychology (Q2)",
+          "areas": "Arts and Humanities; Psychology",
+          "year_1": 2020,
+          "journal_abbr": "APPL COGNITIVE PSYCH",
+          "title_clean": "APPLIED COGNITIVE PSYCHOLOGY"
+        },
+        {
+          "journal_id": 12080,
+          "sr": "MOFFATT J, 2010, AUST HEALTH REV",
+          "year": 2010,
+          "rank": 8528,
+          "title": "AUSTRALIAN HEALTH REVIEW",
+          "type": "journal",
+          "issn": "14498944",
+          "eissn": "01565788",
+          "sjr": "0,420",
+          "sjr_best_quartile": "Q2",
+          "h_index": 61,
+          "total_docs_1999": null,
+          "total_docs_3years": 356,
+          "total_refs": 2754,
+          "total_citations_3years": 444,
+          "citable_docs_3years": 315,
+          "citations_doc_2years": "1,15",
+          "ref_doc": "29,61",
+          "female": "55,89",
+          "overton": 1,
+          "sdg": 0,
+          "country": "Australia",
+          "region": "Pacific Region",
+          "publisher": "CSIRO Publishing",
+          "coverage": "1980-2025",
+          "categories": "Health Policy (Q2)",
+          "areas": "Medicine",
+          "year_1": 2010,
+          "journal_abbr": "AUST HEALTH REV",
+          "title_clean": "AUSTRALIAN HEALTH REVIEW"
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 588,
+      "sample_rows": [
+        {
+          "sr": "GRIEVES M, 2016",
+          "tos": "root",
+          "author": "GRIEVES M.; VICKERS J.",
+          "title": "DIGITAL TWIN: MITIGATING UNPREDICTABLE, UNDESIRABLE EMERGENT BEHAVIOR IN COMPLEX SYSTEMS",
+          "year": 2016,
+          "doi": "10.1007/978-3-319-38756-7_4",
+          "author_keywords": null
+        },
+        {
+          "sr": "TAO F, 2019, IEEE T IND INFORM",
+          "tos": "root",
+          "author": "TAO F.; ZHANG H.; LIU A.; NEE A.",
+          "title": "DIGITAL TWIN IN INDUSTRY: STATE-OF-THE-ART",
+          "year": 2019,
+          "doi": "10.1109/TII.2018.2873186",
+          "author_keywords": "INDUSTRY 4.0; PROGNOSTICS; CYBER-PHYSICAL SYSTEM; MANUFACTURING"
+        },
+        {
+          "sr": "BARRICELLI B, 2019, IEEE ACCESS",
+          "tos": "root",
+          "author": "BARRICELLI B.R.; CASIRAGHI E.; FOGLI D.",
+          "title": "A SURVEY ON DIGITAL TWIN: DEFINITIONS, CHARACTERISTICS, APPLICATIONS, AND DESIGN IMPLICATIONS",
+          "year": 2019,
+          "doi": "10.1109/ACCESS.2019.2953499",
+          "author_keywords": null
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 5012
+}

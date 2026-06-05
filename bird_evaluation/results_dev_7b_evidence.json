@@ -1,0 +1,6055 @@
+{
+  "mode": "zero-shot",
+  "dataset": "bird_evaluation/dev.json",
+  "results": [
+    {
+      "question_id": "articulodel5_Q2",
+      "db_id": "articulodel5",
+      "category": "author_ranking",
+      "difficulty": "medium",
+      "gold_sql": "SELECT a.authorname, COUNT(1) AS num_articles FROM articleauthor aa JOIN author a ON aa.authorid = a.authorid GROUP BY a.authorname ORDER BY num_articles DESC LIMIT 5;",
+      "predicted_sql": "SELECT a.authorfullname, COUNT(aa.sr) AS article_count\nFROM author a\nJOIN articleauthor aa ON a.authorid = aa.authorid\nGROUP BY a.authorid\nORDER BY article_count DESC\nLIMIT 5;",
+      "raw_llm_output": "```sql\nSELECT a.authorfullname, COUNT(aa.sr) AS article_count\nFROM author a\nJOIN articleauthor aa ON a.authorid = aa.authorid\nGROUP BY a.authorid\nORDER BY article_count DESC\nLIMIT 5;\n```",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['num_articles', 'authorname'], pred=['article_count', 'authorfullname']",
+      "ves": 0.0,
+      "llm_time_ms": 8264.25,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "authorname",
+          "num_articles"
+        ],
+        "rows": [
+          [
+            "TURNER J.R.",
+            19
+          ],
+          [
+            "WANG X.",
+            16
+          ],
+          [
+            "PINTO J.K.",
+            16
+          ],
+          [
+            "KHAN M.A.",
+            16
+          ],
+          [
+            "ZWIKAEL O.",
+            14
+          ]
+        ],
+        "row_count": 5,
+        "execution_time_ms": 33.67,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "authorfullname",
+          "article_count"
+        ],
+        "rows": [
+          [
+            "J. RODNEY TURNER",
+            19
+          ],
+          [
+            "JEFFREY K. PINTO",
+            16
+          ],
+          [
+            "OFER ZWIKAEL",
+            14
+          ],
+          [
+            "JO�ÃO VARAJ�ÃO",
+            14
+          ],
+          [
+            "MUHAMMAD ADNAN KHAN",
+            14
+          ]
+        ],
+        "row_count": 5,
+        "execution_time_ms": 39.24,
+        "error": null
+      }
+    },
+    {
+      "question_id": "conflictoarmado_Q4",
+      "db_id": "conflictoarmado",
+      "category": "country_analysis",
+      "difficulty": "hard",
+      "gold_sql": "SELECT aff.country, COUNT(DISTINCT aff.sr) AS num_articles FROM affiliation aff WHERE aff.country IS NOT NULL AND aff.country != '' AND aff.country != 'NO COUNTRY' GROUP BY aff.country ORDER BY num_articles DESC LIMIT 10;",
+      "predicted_sql": "SELECT T1.country, COUNT(DISTINCT T2.sr) AS article_count FROM affiliation AS T1 JOIN article AS T2 ON T1.authorid = T2.authors_id GROUP BY T1.country ORDER BY article_count DESC LIMIT 10",
+      "raw_llm_output": "SELECT T1.country, COUNT(DISTINCT T2.sr) AS article_count FROM affiliation AS T1 JOIN article AS T2 ON T1.authorid = T2.authors_id GROUP BY T1.country ORDER BY article_count DESC LIMIT 10",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['num_articles'], pred=['article_count']",
+      "ves": 0.0,
+      "llm_time_ms": 1889.02,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "country",
+          "num_articles"
+        ],
+        "rows": [
+          [
+            "UNITED STATES OF AMERICA",
+            1614
+          ],
+          [
+            "COLOMBIA",
+            772
+          ],
+          [
+            "GERMANY",
+            588
+          ],
+          [
+            "UNITED KINGDOM",
+            563
+          ],
+          [
+            "SPAIN",
+            271
+          ],
+          [
+            "CANADA",
+            179
+          ],
+          [
+            "AUSTRALIA",
+            157
+          ],
+          [
+            "NETHERLANDS",
+            120
+          ],
+          [
+            "MEXICO",
+            105
+          ],
+          [
+            "SWEDEN",
+            93
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 11.66,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "country",
+          "article_count"
+        ],
+        "rows": [],
+        "row_count": 0,
+        "execution_time_ms": 21.87,
+        "error": null
+      }
+    },
+    {
+      "question_id": "sostenibilidad_Q4",
+      "db_id": "sostenibilidad",
+      "category": "country_analysis",
+      "difficulty": "hard",
+      "gold_sql": "SELECT aff.country, COUNT(DISTINCT aff.sr) AS num_articles FROM affiliation aff WHERE aff.country IS NOT NULL AND aff.country != '' AND aff.country != 'NO COUNTRY' GROUP BY aff.country ORDER BY num_articles DESC LIMIT 10;",
+      "predicted_sql": "SELECT T1.country, COUNT(DISTINCT T2.sr) AS article_count \nFROM affiliation AS T1 \nJOIN article AS T2 ON T1.sr = T2.sr \nGROUP BY T1.country \nORDER BY article_count DESC \nLIMIT 10;",
+      "raw_llm_output": "```sql\nSELECT T1.country, COUNT(DISTINCT T2.sr) AS article_count \nFROM affiliation AS T1 \nJOIN article AS T2 ON T1.sr = T2.sr \nGROUP BY T1.country \nORDER BY article_count DESC \nLIMIT 10;\n```",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['num_articles'], pred=['article_count']",
+      "ves": 0.0,
+      "llm_time_ms": 2088.89,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "country",
+          "num_articles"
+        ],
+        "rows": [
+          [
+            "UNITED STATES OF AMERICA",
+            835
+          ],
+          [
+            "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
+            512
+          ],
+          [
+            "CHINA",
+            359
+          ],
+          [
+            "AUSTRALIA",
+            344
+          ],
+          [
+            "GERMANY",
+            286
+          ],
+          [
+            "CANADA",
+            188
+          ],
+          [
+            "NETHERLANDS",
+            179
+          ],
+          [
+            "MALAYSIA",
+            162
+          ],
+          [
+            "SPAIN",
+            158
+          ],
+          [
+            "HONG KONG",
+            155
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 10.39,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "country",
+          "article_count"
+        ],
+        "rows": [
+          [
+            "NO COUNTRY",
+            916
+          ],
+          [
+            "UNITED STATES OF AMERICA",
+            821
+          ],
+          [
+            "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
+            506
+          ],
+          [
+            "CHINA",
+            351
+          ],
+          [
+            "AUSTRALIA",
+            333
+          ],
+          [
+            "GERMANY",
+            277
+          ],
+          [
+            "CANADA",
+            185
+          ],
+          [
+            "NETHERLANDS",
+            177
+          ],
+          [
+            "MALAYSIA",
+            158
+          ],
+          [
+            "HONG KONG",
+            154
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 27.44,
+        "error": null
+      }
+    },
+    {
+      "question_id": "womm_Q5",
+      "db_id": "womm",
+      "category": "tree_of_science",
+      "difficulty": "hard",
+      "gold_sql": "SELECT tos, COUNT(1) AS total FROM treeofscience WHERE tos IS NOT NULL GROUP BY tos ORDER BY total DESC;",
+      "predicted_sql": "SELECT tos AS Category, COUNT(*) AS Count FROM TreeOfScience GROUP BY tos;",
+      "raw_llm_output": "```sql\nSELECT tos AS Category, COUNT(*) AS Count FROM TreeOfScience GROUP BY tos;\n```",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 1.172,
+      "llm_time_ms": 1097.17,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "tos",
+          "total"
+        ],
+        "rows": [
+          [
+            "branch_6",
+            29
+          ],
+          [
+            "branch_2",
+            29
+          ],
+          [
+            "branch_1",
+            28
+          ],
+          [
+            "branch_5",
+            26
+          ],
+          [
+            "branch_3",
+            26
+          ],
+          [
+            "root",
+            24
+          ],
+          [
+            "branch_10",
+            22
+          ],
+          [
+            "branch_8",
+            21
+          ],
+          [
+            "branch_7",
+            21
+          ],
+          [
+            "trunk",
+            20
+          ],
+          [
+            "branch_9",
+            17
+          ],
+          [
+            "branch_11",
+            16
+          ],
+          [
+            "branch_4",
+            12
+          ]
+        ],
+        "row_count": 13,
+        "execution_time_ms": 1.14,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "Category",
+          "Count"
+        ],
+        "rows": [
+          [
+            "branch_1",
+            28
+          ],
+          [
+            "branch_10",
+            22
+          ],
+          [
+            "branch_11",
+            16
+          ],
+          [
+            "branch_2",
+            29
+          ],
+          [
+            "branch_3",
+            26
+          ],
+          [
+            "branch_4",
+            12
+          ],
+          [
+            "branch_5",
+            26
+          ],
+          [
+            "branch_6",
+            29
+          ],
+          [
+            "branch_7",
+            21
+          ],
+          [
+            "branch_8",
+            21
+          ],
+          [
+            "branch_9",
+            17
+          ],
+          [
+            "root",
+            24
+          ],
+          [
+            "trunk",
+            20
+          ]
+        ],
+        "row_count": 13,
+        "execution_time_ms": 0.83,
+        "error": null
+      }
+    },
+    {
+      "question_id": "desnutricioninfantil_Q2",
+      "db_id": "desnutricioninfantil",
+      "category": "author_ranking",
+      "difficulty": "medium",
+      "gold_sql": "SELECT a.authorname, COUNT(1) AS num_articles FROM articleauthor aa JOIN author a ON aa.authorid = a.authorid GROUP BY a.authorname ORDER BY num_articles DESC LIMIT 5;",
+      "predicted_sql": "SELECT a.authorname, COUNT(aa.sr) AS article_count\nFROM author a\nJOIN articleauthor aa ON a.authorid = aa.authorid\nGROUP BY a.authorid\nORDER BY article_count DESC\nLIMIT 5;",
+      "raw_llm_output": "```sql\nSELECT a.authorname, COUNT(aa.sr) AS article_count\nFROM author a\nJOIN articleauthor aa ON a.authorid = aa.authorid\nGROUP BY a.authorid\nORDER BY article_count DESC\nLIMIT 5;\n```",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 0.9622,
+      "llm_time_ms": 1724.78,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "authorname",
+          "num_articles"
+        ],
+        "rows": [
+          [
+            "SCHUEREN M.D.V.D.",
+            7
+          ],
+          [
+            "MELGAR‐QUIÑONEZ H.",
+            7
+          ],
+          [
+            "WIRTZ A.L.",
+            6
+          ],
+          [
+            "GONZÁLEZ M.C.",
+            6
+          ],
+          [
+            "SPIEGEL P.",
+            5
+          ]
+        ],
+        "row_count": 5,
+        "execution_time_ms": 8.61,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "authorname",
+          "article_count"
+        ],
+        "rows": [
+          [
+            "SCHUEREN M.D.V.D.",
+            7
+          ],
+          [
+            "MELGAR‐QUIÑONEZ H.",
+            7
+          ],
+          [
+            "WIRTZ A.L.",
+            6
+          ],
+          [
+            "GONZÁLEZ M.C.",
+            6
+          ],
+          [
+            "SPIEGEL P.",
+            5
+          ]
+        ],
+        "row_count": 5,
+        "execution_time_ms": 9.3,
+        "error": null
+      }
+    },
+    {
+      "question_id": "exoskeleton_Q3",
+      "db_id": "exoskeleton",
+      "category": "quartile_filter",
+      "difficulty": "medium",
+      "gold_sql": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
+      "predicted_sql": "SELECT a.title, a.year, a.cited_by\nFROM article AS a\nJOIN scimagodb AS s ON a.sr = s.sr\nWHERE s.sjr_best_quartile = 'Q1'\nORDER BY a.cited_by DESC\nLIMIT 10;",
+      "raw_llm_output": "```sql\nSELECT a.title, a.year, a.cited_by\nFROM article AS a\nJOIN scimagodb AS s ON a.sr = s.sr\nWHERE s.sjr_best_quartile = 'Q1'\nORDER BY a.cited_by DESC\nLIMIT 10;\n```",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 1.0149,
+      "llm_time_ms": 2187.08,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "title",
+          "year",
+          "citations"
+        ],
+        "rows": [
+          [
+            "THE PRISMA 2020 STATEMENT: AN UPDATED GUIDELINE FOR REPORTING SYSTEMATIC REVIEWS",
+            2021,
+            56829
+          ],
+          [
+            "G*POWER 3: A FLEXIBLE STATISTICAL POWER ANALYSIS PROGRAM FOR THE SOCIAL, BEHAVIORAL, AND BIOMEDICAL SCIENCES",
+            2007,
+            55575
+          ],
+          [
+            "G*POWER 3: A FLEXIBLE STATISTICAL POWER ANALYSIS PROGRAM FOR THE SOCIAL, BEHAVIORAL, AND BIOMEDICAL SCIENCES",
+            2007,
+            55575
+          ],
+          [
+            "THE PHQ-9",
+            2001,
+            37899
+          ],
+          [
+            "THE PHQ-9",
+            2001,
+            37899
+          ],
+          [
+            "THE MONTREAL COGNITIVE ASSESSMENT, MOCA: A BRIEF SCREENING TOOL FOR MILD COGNITIVE IMPAIRMENT",
+            2005,
+            21881
+          ],
+          [
+            "THE MONTREAL COGNITIVE ASSESSMENT, MOCA: A BRIEF SCREENING TOOL FOR MILD COGNITIVE IMPAIRMENT",
+            2005,
+            21881
+          ],
+          [
+            "THE QUALITATIVE CONTENT ANALYSIS PROCESS",
+            2008,
+            19428
+          ],
+          [
+            "QUALITATIVE CONTENT ANALYSIS IN NURSING RESEARCH: CONCEPTS, PROCEDURES AND MEASURES TO ACHIEVE TRUSTWORTHINESS",
+            2003,
+            19066
+          ],
+          [
+            "GREY WOLF OPTIMIZER",
+            2014,
+            15540
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 16.46,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "title",
+          "year",
+          "cited_by"
+        ],
+        "rows": [
+          [
+            "THE PRISMA 2020 STATEMENT: AN UPDATED GUIDELINE FOR REPORTING SYSTEMATIC REVIEWS",
+            2021,
+            56829
+          ],
+          [
+            "G*POWER 3: A FLEXIBLE STATISTICAL POWER ANALYSIS PROGRAM FOR THE SOCIAL, BEHAVIORAL, AND BIOMEDICAL SCIENCES",
+            2007,
+            55575
+          ],
+          [
+            "G*POWER 3: A FLEXIBLE STATISTICAL POWER ANALYSIS PROGRAM FOR THE SOCIAL, BEHAVIORAL, AND BIOMEDICAL SCIENCES",
+            2007,
+            55575
+          ],
+          [
+            "THE PHQ-9",
+            2001,
+            37899
+          ],
+          [
+            "THE PHQ-9",
+            2001,
+            37899
+          ],
+          [
+            "THE MONTREAL COGNITIVE ASSESSMENT, MOCA: A BRIEF SCREENING TOOL FOR MILD COGNITIVE IMPAIRMENT",
+            2005,
+            21881
+          ],
+          [
+            "THE MONTREAL COGNITIVE ASSESSMENT, MOCA: A BRIEF SCREENING TOOL FOR MILD COGNITIVE IMPAIRMENT",
+            2005,
+            21881
+          ],
+          [
+            "THE QUALITATIVE CONTENT ANALYSIS PROCESS",
+            2008,
+            19428
+          ],
+          [
+            "QUALITATIVE CONTENT ANALYSIS IN NURSING RESEARCH: CONCEPTS, PROCEDURES AND MEASURES TO ACHIEVE TRUSTWORTHINESS",
+            2003,
+            19066
+          ],
+          [
+            "GREY WOLF OPTIMIZER",
+            2014,
+            15540
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 15.98,
+        "error": null
+      }
+    },
+    {
+      "question_id": "time_Q5",
+      "db_id": "time",
+      "category": "tree_of_science",
+      "difficulty": "hard",
+      "gold_sql": "SELECT tos, COUNT(1) AS total FROM treeofscience WHERE tos IS NOT NULL GROUP BY tos ORDER BY total DESC;",
+      "predicted_sql": "SELECT tos, COUNT(*) AS article_count FROM treeofscience GROUP BY tos;",
+      "raw_llm_output": "```sql\nSELECT tos, COUNT(*) AS article_count FROM treeofscience GROUP BY tos;\n```",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 1.1579,
+      "llm_time_ms": 977.9,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "tos",
+          "total"
+        ],
+        "rows": [
+          [
+            "branch_2",
+            44
+          ],
+          [
+            "branch_1",
+            42
+          ],
+          [
+            "branch_6",
+            29
+          ],
+          [
+            "branch_4",
+            27
+          ],
+          [
+            "branch_9",
+            26
+          ],
+          [
+            "branch_8",
+            25
+          ],
+          [
+            "root",
+            24
+          ],
+          [
+            "branch_5",
+            22
+          ],
+          [
+            "branch_3",
+            21
+          ],
+          [
+            "branch_10",
+            21
+          ],
+          [
+            "trunk",
+            20
+          ],
+          [
+            "branch_7",
+            19
+          ],
+          [
+            "branch_11",
+            18
+          ],
+          [
+            "branch_12",
+            12
+          ],
+          [
+            "branch_13",
+            7
+          ]
+        ],
+        "row_count": 15,
+        "execution_time_ms": 1.22,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "tos",
+          "article_count"
+        ],
+        "rows": [
+          [
+            "branch_1",
+            42
+          ],
+          [
+            "branch_10",
+            21
+          ],
+          [
+            "branch_11",
+            18
+          ],
+          [
+            "branch_12",
+            12
+          ],
+          [
+            "branch_13",
+            7
+          ],
+          [
+            "branch_2",
+            44
+          ],
+          [
+            "branch_3",
+            21
+          ],
+          [
+            "branch_4",
+            27
+          ],
+          [
+            "branch_5",
+            22
+          ],
+          [
+            "branch_6",
+            29
+          ],
+          [
+            "branch_7",
+            19
+          ],
+          [
+            "branch_8",
+            25
+          ],
+          [
+            "branch_9",
+            26
+          ],
+          [
+            "root",
+            24
+          ],
+          [
+            "trunk",
+            20
+          ]
+        ],
+        "row_count": 15,
+        "execution_time_ms": 0.91,
+        "error": null
+      }
+    },
+    {
+      "question_id": "articienti_Q3",
+      "db_id": "articienti",
+      "category": "quartile_filter",
+      "difficulty": "medium",
+      "gold_sql": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
+      "predicted_sql": "SELECT a.title, a.year, a.cited_by \nFROM article a \nJOIN scimagodb s ON a.sr = s.sr \nWHERE s.sjr_best_quartile = 'Q1' \nORDER BY a.cited_by DESC \nLIMIT 10;",
+      "raw_llm_output": "```sql\nSELECT a.title, a.year, a.cited_by \nFROM article a \nJOIN scimagodb s ON a.sr = s.sr \nWHERE s.sjr_best_quartile = 'Q1' \nORDER BY a.cited_by DESC \nLIMIT 10;\n```",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 1.0074,
+      "llm_time_ms": 1786.67,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "title",
+          "year",
+          "citations"
+        ],
+        "rows": [
+          [
+            "COMMON METHOD BIASES IN BEHAVIORAL RESEARCH: A CRITICAL REVIEW OF THE LITERATURE AND RECOMMENDED REMEDIES.",
+            2003,
+            66946
+          ],
+          [
+            "COMMON METHOD BIASES IN BEHAVIORAL RESEARCH: A CRITICAL REVIEW OF THE LITERATURE AND RECOMMENDED REMEDIES.",
+            2003,
+            66946
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            57208
+          ],
+          [
+            "RESEARCH ELECTRONIC DATA CAPTURE (REDCAP)—A METADATA-DRIVEN METHODOLOGY AND WORKFLOW PROCESS FOR PROVIDING TRANSLATIONAL RESEARCH INFORMATICS SUPPORT",
+            2008,
+            43040
+          ],
+          [
+            "CONSOLIDATED CRITERIA FOR REPORTING QUALITATIVE RESEARCH (COREQ): A 32-ITEM CHECKLIST FOR INTERVIEWS AND FOCUS GROUPS",
+            2007,
+            31184
+          ],
+          [
+            "STATISTICAL POWER ANALYSES USING G*POWER 3.1: TESTS FOR CORRELATION AND REGRESSION ANALYSES",
+            2009,
+            30234
+          ],
+          [
+            "STATISTICAL POWER ANALYSES USING G*POWER 3.1: TESTS FOR CORRELATION AND REGRESSION ANALYSES",
+            2009,
+            30234
+          ],
+          [
+            "ASYMPTOTIC AND RESAMPLING STRATEGIES FOR ASSESSING AND COMPARING INDIRECT EFFECTS IN MULTIPLE MEDIATOR MODELS",
+            2008,
+            30040
+          ],
+          [
+            "ASYMPTOTIC AND RESAMPLING STRATEGIES FOR ASSESSING AND COMPARING INDIRECT EFFECTS IN MULTIPLE MEDIATOR MODELS",
+            2008,
+            30040
+          ],
+          [
+            "THE \"WHAT\" AND \"WHY\" OF GOAL PURSUITS: HUMAN NEEDS AND THE SELF-DETERMINATION OF BEHAVIOR",
+            2000,
+            27820
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 29.95,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "title",
+          "year",
+          "cited_by"
+        ],
+        "rows": [
+          [
+            "COMMON METHOD BIASES IN BEHAVIORAL RESEARCH: A CRITICAL REVIEW OF THE LITERATURE AND RECOMMENDED REMEDIES.",
+            2003,
+            66946
+          ],
+          [
+            "COMMON METHOD BIASES IN BEHAVIORAL RESEARCH: A CRITICAL REVIEW OF THE LITERATURE AND RECOMMENDED REMEDIES.",
+            2003,
+            66946
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            57208
+          ],
+          [
+            "RESEARCH ELECTRONIC DATA CAPTURE (REDCAP)—A METADATA-DRIVEN METHODOLOGY AND WORKFLOW PROCESS FOR PROVIDING TRANSLATIONAL RESEARCH INFORMATICS SUPPORT",
+            2008,
+            43040
+          ],
+          [
+            "CONSOLIDATED CRITERIA FOR REPORTING QUALITATIVE RESEARCH (COREQ): A 32-ITEM CHECKLIST FOR INTERVIEWS AND FOCUS GROUPS",
+            2007,
+            31184
+          ],
+          [
+            "STATISTICAL POWER ANALYSES USING G*POWER 3.1: TESTS FOR CORRELATION AND REGRESSION ANALYSES",
+            2009,
+            30234
+          ],
+          [
+            "STATISTICAL POWER ANALYSES USING G*POWER 3.1: TESTS FOR CORRELATION AND REGRESSION ANALYSES",
+            2009,
+            30234
+          ],
+          [
+            "ASYMPTOTIC AND RESAMPLING STRATEGIES FOR ASSESSING AND COMPARING INDIRECT EFFECTS IN MULTIPLE MEDIATOR MODELS",
+            2008,
+            30040
+          ],
+          [
+            "ASYMPTOTIC AND RESAMPLING STRATEGIES FOR ASSESSING AND COMPARING INDIRECT EFFECTS IN MULTIPLE MEDIATOR MODELS",
+            2008,
+            30040
+          ],
+          [
+            "THE \"WHAT\" AND \"WHY\" OF GOAL PURSUITS: HUMAN NEEDS AND THE SELF-DETERMINATION OF BEHAVIOR",
+            2000,
+            27820
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 29.51,
+        "error": null
+      }
+    },
+    {
+      "question_id": "pendulo_Q2",
+      "db_id": "pendulo",
+      "category": "author_ranking",
+      "difficulty": "medium",
+      "gold_sql": "SELECT a.authorname, COUNT(1) AS num_articles FROM articleauthor aa JOIN author a ON aa.authorid = a.authorid GROUP BY a.authorname ORDER BY num_articles DESC LIMIT 5;",
+      "predicted_sql": "SELECT A.authorname, COUNT(*) AS article_count\nFROM articleauthor AA\nJOIN author A ON AA.authorid = A.authorid\nGROUP BY A.authorname\nORDER BY article_count DESC\nLIMIT 5;",
+      "raw_llm_output": "```sql\nSELECT A.authorname, COUNT(*) AS article_count\nFROM articleauthor AA\nJOIN author A ON AA.authorid = A.authorid\nGROUP BY A.authorname\nORDER BY article_count DESC\nLIMIT 5;\n```",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 1.0208,
+      "llm_time_ms": 1750.09,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "authorname",
+          "num_articles"
+        ],
+        "rows": [
+          [
+            "LIU Y.",
+            16
+          ],
+          [
+            "LEWIS F.L.",
+            14
+          ],
+          [
+            "FURUTA K.",
+            13
+          ],
+          [
+            "WANG J.",
+            11
+          ],
+          [
+            "LI Z.",
+            11
+          ]
+        ],
+        "row_count": 5,
+        "execution_time_ms": 9.67,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "authorname",
+          "article_count"
+        ],
+        "rows": [
+          [
+            "LIU Y.",
+            16
+          ],
+          [
+            "LEWIS F.L.",
+            14
+          ],
+          [
+            "FURUTA K.",
+            13
+          ],
+          [
+            "WANG J.",
+            11
+          ],
+          [
+            "LI Z.",
+            11
+          ]
+        ],
+        "row_count": 5,
+        "execution_time_ms": 9.28,
+        "error": null
+      }
+    },
+    {
+      "question_id": "conflictoarmado_Q3",
+      "db_id": "conflictoarmado",
+      "category": "quartile_filter",
+      "difficulty": "medium",
+      "gold_sql": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
+      "predicted_sql": "SELECT T2.title, T2.year, T2.cited_by FROM scimagodb AS T1 INNER JOIN article AS T2 ON T1.sr = T2.doi WHERE T1.journal_abbr IN ( SELECT journal_abbr FROM scimagodb WHERE sjr_best_quartile = 'Q1' ) ORDER BY T2.cited_by DESC LIMIT 10",
+      "raw_llm_output": "SELECT T2.title, T2.year, T2.cited_by FROM scimagodb AS T1 INNER JOIN article AS T2 ON T1.sr = T2.doi WHERE T1.journal_abbr IN ( SELECT journal_abbr FROM scimagodb WHERE sjr_best_quartile = 'Q1' ) ORDER BY T2.cited_by DESC LIMIT 10",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['citations'], pred=['cited_by']",
+      "ves": 0.0,
+      "llm_time_ms": 2623.0,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "title",
+          "year",
+          "citations"
+        ],
+        "rows": [
+          [
+            "RANDOM FORESTS",
+            2001,
+            114163
+          ],
+          [
+            "FITTING LINEAR MIXED-EFFECTS MODELS USING<B>LME4</B>",
+            2015,
+            77883
+          ],
+          [
+            "FITTING LINEAR MIXED-EFFECTS MODELS USING<B>LME4</B>",
+            2015,
+            77883
+          ],
+          [
+            "THE PRISMA 2020 STATEMENT: AN UPDATED GUIDELINE FOR REPORTING SYSTEMATIC REVIEWS",
+            2021,
+            75073
+          ],
+          [
+            "G*POWER 3: A FLEXIBLE STATISTICAL POWER ANALYSIS PROGRAM FOR THE SOCIAL, BEHAVIORAL, AND BIOMEDICAL SCIENCES",
+            2007,
+            58660
+          ],
+          [
+            "THE PHQ-9",
+            2001,
+            40328
+          ],
+          [
+            "THE PHQ-9",
+            2001,
+            40328
+          ],
+          [
+            "CONSOLIDATED CRITERIA FOR REPORTING QUALITATIVE RESEARCH (COREQ): A 32-ITEM CHECKLIST FOR INTERVIEWS AND FOCUS GROUPS",
+            2007,
+            35628
+          ],
+          [
+            "QUALITATIVE INQUIRY AND RESEARCH DESIGN: CHOOSING AMONG FIVE APPROACHES",
+            2015,
+            22207
+          ],
+          [
+            "CULTURE'S CONSEQUENCES: COMPARING VALUES, BEHAVIORS, INSTITUTIONS, AND ORGANIZATIONS ACROSS NATIONS",
+            2002,
+            21938
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 23.68,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "title",
+          "year",
+          "cited_by"
+        ],
+        "rows": [],
+        "row_count": 0,
+        "execution_time_ms": 23.82,
+        "error": null
+      }
+    },
+    {
+      "question_id": "iaa_Q5",
+      "db_id": "iaa",
+      "category": "tree_of_science",
+      "difficulty": "hard",
+      "gold_sql": "SELECT tos, COUNT(1) AS total FROM treeofscience WHERE tos IS NOT NULL GROUP BY tos ORDER BY total DESC;",
+      "predicted_sql": "SELECT tos, COUNT(*) FROM treeofscience GROUP BY tos;",
+      "raw_llm_output": "```sql\nSELECT tos, COUNT(*) FROM treeofscience GROUP BY tos;\n```",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 0.9087,
+      "llm_time_ms": 1001.16,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "tos",
+          "total"
+        ],
+        "rows": [
+          [
+            "branch_1",
+            63
+          ],
+          [
+            "branch_2",
+            30
+          ],
+          [
+            "root",
+            26
+          ],
+          [
+            "branch_4",
+            24
+          ],
+          [
+            "trunk",
+            20
+          ],
+          [
+            "branch_3",
+            18
+          ],
+          [
+            "branch_6",
+            12
+          ],
+          [
+            "branch_5",
+            12
+          ],
+          [
+            "branch_7",
+            10
+          ]
+        ],
+        "row_count": 9,
+        "execution_time_ms": 1.09,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "tos",
+          "COUNT(*)"
+        ],
+        "rows": [
+          [
+            "branch_1",
+            63
+          ],
+          [
+            "branch_2",
+            30
+          ],
+          [
+            "branch_3",
+            18
+          ],
+          [
+            "branch_4",
+            24
+          ],
+          [
+            "branch_5",
+            12
+          ],
+          [
+            "branch_6",
+            12
+          ],
+          [
+            "branch_7",
+            10
+          ],
+          [
+            "root",
+            26
+          ],
+          [
+            "trunk",
+            20
+          ]
+        ],
+        "row_count": 9,
+        "execution_time_ms": 1.32,
+        "error": null
+      }
+    },
+    {
+      "question_id": "clousure_Q3",
+      "db_id": "clousure",
+      "category": "quartile_filter",
+      "difficulty": "medium",
+      "gold_sql": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
+      "predicted_sql": "SELECT a.title, a.year, a.cited_by \nFROM article AS a \nJOIN scimagodb AS s ON a.sr = s.sr \nWHERE s.sjr_best_quartile = 'Q1' \nORDER BY a.cited_by DESC \nLIMIT 10;",
+      "raw_llm_output": "```sql\nSELECT a.title, a.year, a.cited_by \nFROM article AS a \nJOIN scimagodb AS s ON a.sr = s.sr \nWHERE s.sjr_best_quartile = 'Q1' \nORDER BY a.cited_by DESC \nLIMIT 10;\n```",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 0.9871,
+      "llm_time_ms": 2246.89,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "title",
+          "year",
+          "citations"
+        ],
+        "rows": [
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "COMMON METHOD BIASES IN BEHAVIORAL RESEARCH: A CRITICAL REVIEW OF THE LITERATURE AND RECOMMENDED REMEDIES.",
+            2003,
+            66946
+          ],
+          [
+            "COMMON METHOD BIASES IN BEHAVIORAL RESEARCH: A CRITICAL REVIEW OF THE LITERATURE AND RECOMMENDED REMEDIES.",
+            2003,
+            66946
+          ],
+          [
+            "CASE STUDY RESEARCH: DESIGN AND METHODS",
+            2011,
+            22105
+          ],
+          [
+            "CASE STUDY RESEARCH: DESIGN AND METHODS",
+            2011,
+            22105
+          ],
+          [
+            "RESEARCH DESIGN: QUALITATIVE, QUANTITATIVE, AND MIXED METHODS APPROACHES",
+            2003,
+            19037
+          ],
+          [
+            "RESEARCH DESIGN: QUALITATIVE, QUANTITATIVE, AND MIXED METHODS APPROACHES",
+            2009,
+            14540
+          ],
+          [
+            "RESEARCH DESIGN: QUALITATIVE, QUANTITATIVE, AND MIXED METHODS APPROACHES",
+            2009,
+            14540
+          ],
+          [
+            "RESEARCH DESIGN: QUALITATIVE, QUANTITATIVE, AND MIXED METHODS APPROACHES",
+            2009,
+            14540
+          ],
+          [
+            "DYNAMIC CAPABILITIES: WHAT ARE THEY?",
+            2000,
+            13982
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 14.01,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "title",
+          "year",
+          "cited_by"
+        ],
+        "rows": [
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "COMMON METHOD BIASES IN BEHAVIORAL RESEARCH: A CRITICAL REVIEW OF THE LITERATURE AND RECOMMENDED REMEDIES.",
+            2003,
+            66946
+          ],
+          [
+            "COMMON METHOD BIASES IN BEHAVIORAL RESEARCH: A CRITICAL REVIEW OF THE LITERATURE AND RECOMMENDED REMEDIES.",
+            2003,
+            66946
+          ],
+          [
+            "CASE STUDY RESEARCH: DESIGN AND METHODS",
+            2011,
+            22105
+          ],
+          [
+            "CASE STUDY RESEARCH: DESIGN AND METHODS",
+            2011,
+            22105
+          ],
+          [
+            "RESEARCH DESIGN: QUALITATIVE, QUANTITATIVE, AND MIXED METHODS APPROACHES",
+            2003,
+            19037
+          ],
+          [
+            "RESEARCH DESIGN: QUALITATIVE, QUANTITATIVE, AND MIXED METHODS APPROACHES",
+            2009,
+            14540
+          ],
+          [
+            "RESEARCH DESIGN: QUALITATIVE, QUANTITATIVE, AND MIXED METHODS APPROACHES",
+            2009,
+            14540
+          ],
+          [
+            "RESEARCH DESIGN: QUALITATIVE, QUANTITATIVE, AND MIXED METHODS APPROACHES",
+            2009,
+            14540
+          ],
+          [
+            "DYNAMIC CAPABILITIES: WHAT ARE THEY?",
+            2000,
+            13982
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 14.38,
+        "error": null
+      }
+    },
+    {
+      "question_id": "plantas_Q1",
+      "db_id": "plantas",
+      "category": "basic_count",
+      "difficulty": "simple",
+      "gold_sql": "SELECT year, COUNT(1) AS total FROM article WHERE year IS NOT NULL GROUP BY year ORDER BY year;",
+      "predicted_sql": "SELECT year, COUNT(sr) FROM article WHERE source = 'plantas corpus' GROUP BY year ORDER BY year;",
+      "raw_llm_output": "SELECT year, COUNT(sr) FROM article WHERE source = 'plantas corpus' GROUP BY year ORDER BY year;",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['total'], pred=['COUNT(sr)']",
+      "ves": 0.0,
+      "llm_time_ms": 1011.52,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "year",
+          "total"
+        ],
+        "rows": [
+          [
+            1883,
+            1
+          ],
+          [
+            1895,
+            1
+          ],
+          [
+            1903,
+            1
+          ],
+          [
+            1912,
+            1
+          ],
+          [
+            1925,
+            1
+          ],
+          [
+            1927,
+            1
+          ],
+          [
+            1929,
+            2
+          ],
+          [
+            1934,
+            2
+          ],
+          [
+            1935,
+            1
+          ],
+          [
+            1937,
+            1
+          ],
+          [
+            1943,
+            1
+          ],
+          [
+            1945,
+            2
+          ],
+          [
+            1946,
+            1
+          ],
+          [
+            1947,
+            1
+          ],
+          [
+            1948,
+            1
+          ],
+          [
+            1949,
+            2
+          ],
+          [
+            1951,
+            5
+          ],
+          [
+            1952,
+            3
+          ],
+          [
+            1954,
+            2
+          ],
+          [
+            1955,
+            2
+          ],
+          [
+            1958,
+            2
+          ],
+          [
+            1960,
+            3
+          ],
+          [
+            1961,
+            2
+          ],
+          [
+            1962,
+            1
+          ],
+          [
+            1963,
+            1
+          ],
+          [
+            1965,
+            2
+          ],
+          [
+            1966,
+            4
+          ],
+          [
+            1968,
+            2
+          ],
+          [
+            1969,
+            2
+          ],
+          [
+            1970,
+            6
+          ],
+          [
+            1972,
+            5
+          ],
+          [
+            1973,
+            5
+          ],
+          [
+            1974,
+            4
+          ],
+          [
+            1975,
+            6
+          ],
+          [
+            1976,
+            8
+          ],
+          [
+            1977,
+            9
+          ],
+          [
+            1978,
+            9
+          ],
+          [
+            1979,
+            13
+          ],
+          [
+            1980,
+            18
+          ],
+          [
+            1981,
+            13
+          ],
+          [
+            1982,
+            14
+          ],
+          [
+            1983,
+            15
+          ],
+          [
+            1984,
+            17
+          ],
+          [
+            1985,
+            13
+          ],
+          [
+            1986,
+            11
+          ],
+          [
+            1987,
+            12
+          ],
+          [
+            1988,
+            10
+          ],
+          [
+            1989,
+            22
+          ],
+          [
+            1990,
+            19
+          ],
+          [
+            1991,
+            33
+          ],
+          [
+            1992,
+            25
+          ],
+          [
+            1993,
+            36
+          ],
+          [
+            1994,
+            33
+          ],
+          [
+            1995,
+            61
+          ],
+          [
+            1996,
+            33
+          ],
+          [
+            1997,
+            69
+          ],
+          [
+            1998,
+            69
+          ],
+          [
+            1999,
+            89
+          ],
+          [
+            2000,
+            109
+          ],
+          [
+            2001,
+            123
+          ],
+          [
+            2002,
+            126
+          ],
+          [
+            2003,
+            197
+          ],
+          [
+            2004,
+            182
+          ],
+          [
+            2005,
+            210
+          ],
+          [
+            2006,
+            171
+          ],
+          [
+            2007,
+            229
+          ],
+          [
+            2008,
+            201
+          ],
+          [
+            2009,
+            198
+          ],
+          [
+            2010,
+            200
+          ],
+          [
+            2011,
+            216
+          ],
+          [
+            2012,
+            217
+          ],
+          [
+            2013,
+            272
+          ],
+          [
+            2014,
+            240
+          ],
+          [
+            2015,
+            287
+          ],
+          [
+            2016,
+            338
+          ],
+          [
+            2017,
+            342
+          ],
+          [
+            2018,
+            377
+          ],
+          [
+            2019,
+            405
+          ],
+          [
+            2020,
+            418
+          ],
+          [
+            2021,
+            316
+          ],
+          [
+            2022,
+            211
+          ],
+          [
+            2023,
+            131
+          ],
+          [
+            2024,
+            57
+          ],
+          [
+            2025,
+            10
+          ]
+        ],
+        "row_count": 84,
+        "execution_time_ms": 11.52,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "year",
+          "COUNT(sr)"
+        ],
+        "rows": [],
+        "row_count": 0,
+        "execution_time_ms": 10.39,
+        "error": null
+      }
+    },
+    {
+      "question_id": "wom_Q4",
+      "db_id": "wom",
+      "category": "country_analysis",
+      "difficulty": "hard",
+      "gold_sql": "SELECT aff.country, COUNT(DISTINCT aff.sr) AS num_articles FROM affiliation aff WHERE aff.country IS NOT NULL AND aff.country != '' AND aff.country != 'NO COUNTRY' GROUP BY aff.country ORDER BY num_articles DESC LIMIT 10;",
+      "predicted_sql": "SELECT country, COUNT(DISTINCT sr) AS article_count\nFROM affiliation\nGROUP BY country\nORDER BY article_count DESC\nLIMIT 10;",
+      "raw_llm_output": "```sql\nSELECT country, COUNT(DISTINCT sr) AS article_count\nFROM affiliation\nGROUP BY country\nORDER BY article_count DESC\nLIMIT 10;\n```",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['num_articles'], pred=['article_count']",
+      "ves": 0.0,
+      "llm_time_ms": 1327.03,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "country",
+          "num_articles"
+        ],
+        "rows": [
+          [
+            "UNITED STATES OF AMERICA",
+            2024
+          ],
+          [
+            "CHINA",
+            901
+          ],
+          [
+            "UNITED KINGDOM",
+            744
+          ],
+          [
+            "ITALY",
+            432
+          ],
+          [
+            "GERMANY",
+            404
+          ],
+          [
+            "FRANCE",
+            351
+          ],
+          [
+            "NETHERLANDS",
+            338
+          ],
+          [
+            "SPAIN",
+            336
+          ],
+          [
+            "JAPAN",
+            321
+          ],
+          [
+            "CANADA",
+            317
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 40.98,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "country",
+          "article_count"
+        ],
+        "rows": [
+          [
+            "UNITED STATES OF AMERICA",
+            2024
+          ],
+          [
+            "NO COUNTRY",
+            1139
+          ],
+          [
+            "CHINA",
+            901
+          ],
+          [
+            "UNITED KINGDOM",
+            744
+          ],
+          [
+            "ITALY",
+            432
+          ],
+          [
+            "GERMANY",
+            404
+          ],
+          [
+            "FRANCE",
+            351
+          ],
+          [
+            "NETHERLANDS",
+            338
+          ],
+          [
+            "SPAIN",
+            336
+          ],
+          [
+            "JAPAN",
+            321
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 43.09,
+        "error": null
+      }
+    },
+    {
+      "question_id": "womm_Q1",
+      "db_id": "womm",
+      "category": "basic_count",
+      "difficulty": "simple",
+      "gold_sql": "SELECT year, COUNT(1) AS total FROM article WHERE year IS NOT NULL GROUP BY year ORDER BY year;",
+      "predicted_sql": "SELECT year, COUNT(sr) AS article_count FROM article WHERE source = 'womm' GROUP BY year ORDER BY year;",
+      "raw_llm_output": "```sql\nSELECT year, COUNT(sr) AS article_count FROM article WHERE source = 'womm' GROUP BY year ORDER BY year;\n```",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['total'], pred=['article_count']",
+      "ves": 0.0,
+      "llm_time_ms": 1270.69,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "year",
+          "total"
+        ],
+        "rows": [
+          [
+            1925,
+            2
+          ],
+          [
+            1948,
+            1
+          ],
+          [
+            1951,
+            1
+          ],
+          [
+            1957,
+            3
+          ],
+          [
+            1958,
+            1
+          ],
+          [
+            1960,
+            1
+          ],
+          [
+            1962,
+            1
+          ],
+          [
+            1965,
+            1
+          ],
+          [
+            1966,
+            2
+          ],
+          [
+            1967,
+            3
+          ],
+          [
+            1968,
+            4
+          ],
+          [
+            1969,
+            3
+          ],
+          [
+            1970,
+            1
+          ],
+          [
+            1971,
+            7
+          ],
+          [
+            1972,
+            3
+          ],
+          [
+            1973,
+            4
+          ],
+          [
+            1974,
+            2
+          ],
+          [
+            1975,
+            1
+          ],
+          [
+            1976,
+            2
+          ],
+          [
+            1977,
+            11
+          ],
+          [
+            1978,
+            2
+          ],
+          [
+            1979,
+            6
+          ],
+          [
+            1980,
+            4
+          ],
+          [
+            1981,
+            8
+          ],
+          [
+            1982,
+            6
+          ],
+          [
+            1983,
+            13
+          ],
+          [
+            1984,
+            4
+          ],
+          [
+            1985,
+            10
+          ],
+          [
+            1986,
+            10
+          ],
+          [
+            1987,
+            4
+          ],
+          [
+            1988,
+            18
+          ],
+          [
+            1989,
+            11
+          ],
+          [
+            1990,
+            23
+          ],
+          [
+            1991,
+            18
+          ],
+          [
+            1992,
+            19
+          ],
+          [
+            1993,
+            16
+          ],
+          [
+            1994,
+            19
+          ],
+          [
+            1995,
+            18
+          ],
+          [
+            1996,
+            27
+          ],
+          [
+            1997,
+            35
+          ],
+          [
+            1998,
+            34
+          ],
+          [
+            1999,
+            29
+          ],
+          [
+            2000,
+            50
+          ],
+          [
+            2001,
+            56
+          ],
+          [
+            2002,
+            64
+          ],
+          [
+            2003,
+            81
+          ],
+          [
+            2004,
+            79
+          ],
+          [
+            2005,
+            71
+          ],
+          [
+            2006,
+            78
+          ],
+          [
+            2007,
+            108
+          ],
+          [
+            2008,
+            106
+          ],
+          [
+            2009,
+            116
+          ],
+          [
+            2010,
+            120
+          ],
+          [
+            2011,
+            137
+          ],
+          [
+            2012,
+            130
+          ],
+          [
+            2013,
+            140
+          ],
+          [
+            2014,
+            159
+          ],
+          [
+            2015,
+            176
+          ],
+          [
+            2016,
+            177
+          ],
+          [
+            2017,
+            189
+          ],
+          [
+            2018,
+            151
+          ],
+          [
+            2019,
+            164
+          ],
+          [
+            2020,
+            171
+          ],
+          [
+            2021,
+            134
+          ],
+          [
+            2022,
+            108
+          ],
+          [
+            2023,
+            60
+          ],
+          [
+            2024,
+            24
+          ],
+          [
+            2025,
+            13
+          ]
+        ],
+        "row_count": 68,
+        "execution_time_ms": 6.5,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "year",
+          "article_count"
+        ],
+        "rows": [],
+        "row_count": 0,
+        "execution_time_ms": 5.32,
+        "error": null
+      }
+    },
+    {
+      "question_id": "microcontent_Q4",
+      "db_id": "microcontent",
+      "category": "country_analysis",
+      "difficulty": "hard",
+      "gold_sql": "SELECT aff.country, COUNT(DISTINCT aff.sr) AS num_articles FROM affiliation aff WHERE aff.country IS NOT NULL AND aff.country != '' AND aff.country != 'NO COUNTRY' GROUP BY aff.country ORDER BY num_articles DESC LIMIT 10;",
+      "predicted_sql": "SELECT T2.country, COUNT(DISTINCT T1.sr) AS article_count FROM articleauthor AS T1 INNER JOIN affiliation AS T2 ON T1.authorid = T2.authorid GROUP BY T2.country ORDER BY article_count DESC LIMIT 10",
+      "raw_llm_output": "SELECT T2.country, COUNT(DISTINCT T1.sr) AS article_count FROM articleauthor AS T1 INNER JOIN affiliation AS T2 ON T1.authorid = T2.authorid GROUP BY T2.country ORDER BY article_count DESC LIMIT 10",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['num_articles'], pred=['article_count']",
+      "ves": 0.0,
+      "llm_time_ms": 1901.75,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "country",
+          "num_articles"
+        ],
+        "rows": [
+          [
+            "UNITED STATES OF AMERICA",
+            833
+          ],
+          [
+            "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
+            382
+          ],
+          [
+            "AUSTRALIA",
+            218
+          ],
+          [
+            "CANADA",
+            140
+          ],
+          [
+            "GERMANY",
+            138
+          ],
+          [
+            "CHINA",
+            112
+          ],
+          [
+            "INDIA",
+            92
+          ],
+          [
+            "SPAIN",
+            87
+          ],
+          [
+            "ITALY",
+            70
+          ],
+          [
+            "NETHERLANDS",
+            66
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 6.04,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "country",
+          "article_count"
+        ],
+        "rows": [
+          [
+            "NO COUNTRY",
+            1559
+          ],
+          [
+            "UNITED STATES OF AMERICA",
+            955
+          ],
+          [
+            "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
+            442
+          ],
+          [
+            "AUSTRALIA",
+            295
+          ],
+          [
+            "CANADA",
+            171
+          ],
+          [
+            "GERMANY",
+            155
+          ],
+          [
+            "CHINA",
+            141
+          ],
+          [
+            "SPAIN",
+            97
+          ],
+          [
+            "INDIA",
+            95
+          ],
+          [
+            "NETHERLANDS",
+            77
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 21.96,
+        "error": null
+      }
+    },
+    {
+      "question_id": "cambioclimatico_Q5",
+      "db_id": "cambioclimatico",
+      "category": "tree_of_science",
+      "difficulty": "hard",
+      "gold_sql": "SELECT tos, COUNT(1) AS total FROM treeofscience WHERE tos IS NOT NULL GROUP BY tos ORDER BY total DESC;",
+      "predicted_sql": "SELECT tos AS category, COUNT(*) AS count\nFROM treeofscience\nWHERE tos IN ('root', 'trunk', 'leaf')\nGROUP BY tos;",
+      "raw_llm_output": "```sql\nSELECT tos AS category, COUNT(*) AS count\nFROM treeofscience\nWHERE tos IN ('root', 'trunk', 'leaf')\nGROUP BY tos;\n```",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['total', 'tos'], pred=['category', 'count']",
+      "ves": 0.0,
+      "llm_time_ms": 1526.89,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "tos",
+          "total"
+        ],
+        "rows": [
+          [
+            "branch_1",
+            320
+          ],
+          [
+            "branch_2",
+            274
+          ],
+          [
+            "branch_3",
+            208
+          ],
+          [
+            "branch_4",
+            177
+          ],
+          [
+            "branch_5",
+            176
+          ],
+          [
+            "branch_8",
+            146
+          ],
+          [
+            "branch_6",
+            138
+          ],
+          [
+            "branch_7",
+            137
+          ],
+          [
+            "branch_14",
+            108
+          ],
+          [
+            "branch_9",
+            98
+          ],
+          [
+            "branch_10",
+            84
+          ],
+          [
+            "branch_11",
+            82
+          ],
+          [
+            "branch_12",
+            60
+          ],
+          [
+            "branch_13",
+            59
+          ],
+          [
+            "branch_15",
+            45
+          ],
+          [
+            "branch_16",
+            43
+          ],
+          [
+            "branch_17",
+            37
+          ],
+          [
+            "branch_18",
+            34
+          ],
+          [
+            "root",
+            21
+          ],
+          [
+            "trunk",
+            20
+          ]
+        ],
+        "row_count": 20,
+        "execution_time_ms": 2.53,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "category",
+          "count"
+        ],
+        "rows": [
+          [
+            "root",
+            21
+          ],
+          [
+            "trunk",
+            20
+          ]
+        ],
+        "row_count": 2,
+        "execution_time_ms": 1.83,
+        "error": null
+      }
+    },
+    {
+      "question_id": "digitaltwin_Q2",
+      "db_id": "digitaltwin",
+      "category": "author_ranking",
+      "difficulty": "medium",
+      "gold_sql": "SELECT a.authorname, COUNT(1) AS num_articles FROM articleauthor aa JOIN author a ON aa.authorid = a.authorid GROUP BY a.authorname ORDER BY num_articles DESC LIMIT 5;",
+      "predicted_sql": "SELECT a.authorname, COUNT(aa.sr) AS article_count\nFROM author a\nJOIN articleauthor aa ON a.authorid = aa.authorid\nGROUP BY a.authorname\nORDER BY article_count DESC\nLIMIT 5;",
+      "raw_llm_output": "```sql\nSELECT a.authorname, COUNT(aa.sr) AS article_count\nFROM author a\nJOIN articleauthor aa ON a.authorid = aa.authorid\nGROUP BY a.authorname\nORDER BY article_count DESC\nLIMIT 5;\n```",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 0.7523,
+      "llm_time_ms": 1844.56,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "authorname",
+          "num_articles"
+        ],
+        "rows": [
+          [
+            "TRAYANOVA N.A.",
+            67
+          ],
+          [
+            "WANG H.",
+            51
+          ],
+          [
+            "ZHANG Y.",
+            49
+          ],
+          [
+            "ZHANG H.",
+            48
+          ],
+          [
+            "LI J.",
+            47
+          ]
+        ],
+        "row_count": 5,
+        "execution_time_ms": 70.27,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "authorname",
+          "article_count"
+        ],
+        "rows": [
+          [
+            "TRAYANOVA N.A.",
+            67
+          ],
+          [
+            "WANG H.",
+            51
+          ],
+          [
+            "ZHANG Y.",
+            49
+          ],
+          [
+            "ZHANG H.",
+            48
+          ],
+          [
+            "LI J.",
+            47
+          ]
+        ],
+        "row_count": 5,
+        "execution_time_ms": 124.15,
+        "error": null
+      }
+    },
+    {
+      "question_id": "cambioclimatico_Q3",
+      "db_id": "cambioclimatico",
+      "category": "quartile_filter",
+      "difficulty": "medium",
+      "gold_sql": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
+      "predicted_sql": "SELECT T1.title, T1.year, T1.cited_by\nFROM article AS T1\nJOIN scimagodb AS T2 ON T1.doi = T2.doi\nWHERE T2.sjr_best_quartile = 'Q1'\nORDER BY T1.cited_by DESC\nLIMIT 10;",
+      "raw_llm_output": "```sql\nSELECT T1.title, T1.year, T1.cited_by\nFROM article AS T1\nJOIN scimagodb AS T2 ON T1.doi = T2.doi\nWHERE T2.sjr_best_quartile = 'Q1'\nORDER BY T1.cited_by DESC\nLIMIT 10;\n```",
+      "ex": false,
+      "ex_detail": "Predicted SQL error: no such column: T2.doi",
+      "ves": 0.0,
+      "llm_time_ms": 9183.05,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "title",
+          "year",
+          "citations"
+        ],
+        "rows": [
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "FITTING LINEAR MIXED-EFFECTS MODELS USING<B>LME4</B>",
+            2015,
+            73123
+          ],
+          [
+            "FITTING LINEAR MIXED-EFFECTS MODELS USING<B>LME4</B>",
+            2015,
+            73123
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 87.0,
+        "error": null
+      },
+      "pred_execution": {
+        "success": false,
+        "columns": [],
+        "rows": [],
+        "row_count": 0,
+        "execution_time_ms": 0,
+        "error": "no such column: T2.doi"
+      }
+    },
+    {
+      "question_id": "smm_Q2",
+      "db_id": "smm",
+      "category": "author_ranking",
+      "difficulty": "medium",
+      "gold_sql": "SELECT a.authorname, COUNT(1) AS num_articles FROM articleauthor aa JOIN author a ON aa.authorid = a.authorid GROUP BY a.authorname ORDER BY num_articles DESC LIMIT 5;",
+      "predicted_sql": "SELECT A.authorname, COUNT(DISTINCT AA.sr) AS article_count\nFROM author A\nJOIN articleauthor AA ON A.authorid = AA.authorid\nGROUP BY A.authorid\nORDER BY article_count DESC\nLIMIT 5;",
+      "raw_llm_output": "```sql\nSELECT A.authorname, COUNT(DISTINCT AA.sr) AS article_count\nFROM author A\nJOIN articleauthor AA ON A.authorid = AA.authorid\nGROUP BY A.authorid\nORDER BY article_count DESC\nLIMIT 5;\n```",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 0.9819,
+      "llm_time_ms": 1925.43,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "authorname",
+          "num_articles"
+        ],
+        "rows": [
+          [
+            "KUCKERTZ A.",
+            8
+          ],
+          [
+            "FISCH C.",
+            7
+          ],
+          [
+            "BLOCK J.",
+            6
+          ],
+          [
+            "N.C., NAWI, NOORSHELLA CHE",
+            5
+          ],
+          [
+            "N.A., MD NASIR, NOORUL AZWIN",
+            5
+          ]
+        ],
+        "row_count": 5,
+        "execution_time_ms": 4.56,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "authorname",
+          "article_count"
+        ],
+        "rows": [
+          [
+            "KUCKERTZ A.",
+            8
+          ],
+          [
+            "FISCH C.",
+            7
+          ],
+          [
+            "BLOCK J.",
+            6
+          ],
+          [
+            "N.C., NAWI, NOORSHELLA CHE",
+            5
+          ],
+          [
+            "N.A., MD NASIR, NOORUL AZWIN",
+            5
+          ]
+        ],
+        "row_count": 5,
+        "execution_time_ms": 4.73,
+        "error": null
+      }
+    },
+    {
+      "question_id": "networking_Q5",
+      "db_id": "networking",
+      "category": "tree_of_science",
+      "difficulty": "hard",
+      "gold_sql": "SELECT tos, COUNT(1) AS total FROM treeofscience WHERE tos IS NOT NULL GROUP BY tos ORDER BY total DESC;",
+      "predicted_sql": "SELECT tos, COUNT(*) AS article_count\nFROM treeofscience\nGROUP BY tos;",
+      "raw_llm_output": "```sql\nSELECT tos, COUNT(*) AS article_count\nFROM treeofscience\nGROUP BY tos;\n```",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 1.2867,
+      "llm_time_ms": 1142.86,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "tos",
+          "total"
+        ],
+        "rows": [
+          [
+            "branch_2",
+            55
+          ],
+          [
+            "branch_9",
+            52
+          ],
+          [
+            "branch_1",
+            51
+          ],
+          [
+            "branch_3",
+            50
+          ],
+          [
+            "branch_4",
+            47
+          ],
+          [
+            "branch_5",
+            43
+          ],
+          [
+            "branch_10",
+            36
+          ],
+          [
+            "branch_7",
+            34
+          ],
+          [
+            "branch_6",
+            34
+          ],
+          [
+            "branch_8",
+            29
+          ],
+          [
+            "root",
+            24
+          ],
+          [
+            "trunk",
+            20
+          ],
+          [
+            "branch_11",
+            18
+          ],
+          [
+            "branch_12",
+            5
+          ]
+        ],
+        "row_count": 14,
+        "execution_time_ms": 1.49,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "tos",
+          "article_count"
+        ],
+        "rows": [
+          [
+            "branch_1",
+            51
+          ],
+          [
+            "branch_10",
+            36
+          ],
+          [
+            "branch_11",
+            18
+          ],
+          [
+            "branch_12",
+            5
+          ],
+          [
+            "branch_2",
+            55
+          ],
+          [
+            "branch_3",
+            50
+          ],
+          [
+            "branch_4",
+            47
+          ],
+          [
+            "branch_5",
+            43
+          ],
+          [
+            "branch_6",
+            34
+          ],
+          [
+            "branch_7",
+            34
+          ],
+          [
+            "branch_8",
+            29
+          ],
+          [
+            "branch_9",
+            52
+          ],
+          [
+            "root",
+            24
+          ],
+          [
+            "trunk",
+            20
+          ]
+        ],
+        "row_count": 14,
+        "execution_time_ms": 0.9,
+        "error": null
+      }
+    },
+    {
+      "question_id": "wom_Q3",
+      "db_id": "wom",
+      "category": "quartile_filter",
+      "difficulty": "medium",
+      "gold_sql": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
+      "predicted_sql": "SELECT a.title, a.year, a.cited_by\nFROM article a\nJOIN citation c ON a.sr = c.sr_ref\nJOIN scimagodb s ON a.sr = s.sr\nWHERE s.sjr_best_quartile = 'Q1'\nORDER BY a.cited_by DESC\nLIMIT 10;",
+      "raw_llm_output": "```sql\nSELECT a.title, a.year, a.cited_by\nFROM article a\nJOIN citation c ON a.sr = c.sr_ref\nJOIN scimagodb s ON a.sr = s.sr\nWHERE s.sjr_best_quartile = 'Q1'\nORDER BY a.cited_by DESC\nLIMIT 10;\n```",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['citations'], pred=['cited_by']",
+      "ves": 0.0,
+      "llm_time_ms": 2457.31,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "title",
+          "year",
+          "citations"
+        ],
+        "rows": [
+          [
+            "ANALYSIS OF RELATIVE GENE EXPRESSION DATA USING REAL-TIME QUANTITATIVE PCR AND THE 2−ΔΔCT METHOD",
+            2001,
+            164905
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "HALLMARKS OF CANCER: THE NEXT GENERATION",
+            2011,
+            61246
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            57208
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            57208
+          ],
+          [
+            "THE PRISMA 2020 STATEMENT: AN UPDATED GUIDELINE FOR REPORTING SYSTEMATIC REVIEWS",
+            2021,
+            56829
+          ],
+          [
+            "MEASURING INCONSISTENCY IN META-ANALYSES",
+            2003,
+            56518
+          ],
+          [
+            "MEASURING INCONSISTENCY IN META-ANALYSES",
+            2003,
+            56518
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 31.18,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "title",
+          "year",
+          "cited_by"
+        ],
+        "rows": [
+          [
+            "ANALYSIS OF RELATIVE GENE EXPRESSION DATA USING REAL-TIME QUANTITATIVE PCR AND THE 2−ΔΔCT METHOD",
+            2001,
+            164905
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 39.5,
+        "error": null
+      }
+    },
+    {
+      "question_id": "pendulo_Q5",
+      "db_id": "pendulo",
+      "category": "tree_of_science",
+      "difficulty": "hard",
+      "gold_sql": "SELECT tos, COUNT(1) AS total FROM treeofscience WHERE tos IS NOT NULL GROUP BY tos ORDER BY total DESC;",
+      "predicted_sql": "SELECT tos, COUNT(*) AS count FROM treeofscience WHERE tos IN ('root', 'trunk', 'leaf') GROUP BY tos;",
+      "raw_llm_output": "```sql\nSELECT tos, COUNT(*) AS count FROM treeofscience WHERE tos IN ('root', 'trunk', 'leaf') GROUP BY tos;\n```",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['total'], pred=['count']",
+      "ves": 0.0,
+      "llm_time_ms": 1417.74,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "tos",
+          "total"
+        ],
+        "rows": [
+          [
+            "branch_1",
+            52
+          ],
+          [
+            "branch_2",
+            38
+          ],
+          [
+            "branch_4",
+            36
+          ],
+          [
+            "branch_5",
+            35
+          ],
+          [
+            "branch_8",
+            27
+          ],
+          [
+            "branch_9",
+            26
+          ],
+          [
+            "branch_3",
+            26
+          ],
+          [
+            "branch_10",
+            25
+          ],
+          [
+            "trunk",
+            21
+          ],
+          [
+            "branch_6",
+            21
+          ],
+          [
+            "branch_11",
+            21
+          ],
+          [
+            "branch_7",
+            18
+          ],
+          [
+            "root",
+            17
+          ],
+          [
+            "branch_12",
+            16
+          ],
+          [
+            "branch_13",
+            12
+          ]
+        ],
+        "row_count": 15,
+        "execution_time_ms": 1.35,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "tos",
+          "count"
+        ],
+        "rows": [
+          [
+            "root",
+            17
+          ],
+          [
+            "trunk",
+            21
+          ]
+        ],
+        "row_count": 2,
+        "execution_time_ms": 1.02,
+        "error": null
+      }
+    },
+    {
+      "question_id": "articienti_Q4",
+      "db_id": "articienti",
+      "category": "country_analysis",
+      "difficulty": "hard",
+      "gold_sql": "SELECT aff.country, COUNT(DISTINCT aff.sr) AS num_articles FROM affiliation aff WHERE aff.country IS NOT NULL AND aff.country != '' AND aff.country != 'NO COUNTRY' GROUP BY aff.country ORDER BY num_articles DESC LIMIT 10;",
+      "predicted_sql": "SELECT T1.country, COUNT(DISTINCT T2.sr) AS article_count\nFROM affiliation AS T1\nJOIN articleauthor AS T2 ON T1.authorid = T2.authorid\nGROUP BY T1.country\nORDER BY article_count DESC\nLIMIT 10;",
+      "raw_llm_output": "```sql\nSELECT T1.country, COUNT(DISTINCT T2.sr) AS article_count\nFROM affiliation AS T1\nJOIN articleauthor AS T2 ON T1.authorid = T2.authorid\nGROUP BY T1.country\nORDER BY article_count DESC\nLIMIT 10;\n```",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['num_articles'], pred=['article_count']",
+      "ves": 0.0,
+      "llm_time_ms": 2129.27,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "country",
+          "num_articles"
+        ],
+        "rows": [
+          [
+            "UNITED STATES OF AMERICA",
+            1980
+          ],
+          [
+            "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
+            915
+          ],
+          [
+            "AUSTRALIA",
+            590
+          ],
+          [
+            "GERMANY",
+            432
+          ],
+          [
+            "CANADA",
+            359
+          ],
+          [
+            "CHINA",
+            348
+          ],
+          [
+            "NETHERLANDS",
+            207
+          ],
+          [
+            "MALAYSIA",
+            178
+          ],
+          [
+            "SPAIN",
+            167
+          ],
+          [
+            "HONG KONG",
+            160
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 17.13,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "country",
+          "article_count"
+        ],
+        "rows": [
+          [
+            "NO COUNTRY",
+            3937
+          ],
+          [
+            "UNITED STATES OF AMERICA",
+            2434
+          ],
+          [
+            "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
+            1326
+          ],
+          [
+            "AUSTRALIA",
+            832
+          ],
+          [
+            "GERMANY",
+            542
+          ],
+          [
+            "CHINA",
+            492
+          ],
+          [
+            "CANADA",
+            464
+          ],
+          [
+            "NETHERLANDS",
+            290
+          ],
+          [
+            "ITALY",
+            212
+          ],
+          [
+            "MALAYSIA",
+            211
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 85.36,
+        "error": null
+      }
+    },
+    {
+      "question_id": "smm_Q1",
+      "db_id": "smm",
+      "category": "basic_count",
+      "difficulty": "simple",
+      "gold_sql": "SELECT year, COUNT(1) AS total FROM article WHERE year IS NOT NULL GROUP BY year ORDER BY year;",
+      "predicted_sql": "SELECT YEAR, COUNT(*) FROM article WHERE document_type = 'article' AND publication_stage = 'Published' GROUP BY YEAR ORDER BY YEAR;",
+      "raw_llm_output": "```sql\nSELECT YEAR, COUNT(*) FROM article WHERE document_type = 'article' AND publication_stage = 'Published' GROUP BY YEAR ORDER BY YEAR;\n```",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['total'], pred=['COUNT(*)']",
+      "ves": 0.0,
+      "llm_time_ms": 1152.4,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "year",
+          "total"
+        ],
+        "rows": [
+          [
+            1980,
+            1
+          ],
+          [
+            1981,
+            1
+          ],
+          [
+            1988,
+            2
+          ],
+          [
+            1991,
+            1
+          ],
+          [
+            1992,
+            2
+          ],
+          [
+            1996,
+            4
+          ],
+          [
+            1997,
+            1
+          ],
+          [
+            2000,
+            5
+          ],
+          [
+            2001,
+            2
+          ],
+          [
+            2002,
+            1
+          ],
+          [
+            2003,
+            3
+          ],
+          [
+            2004,
+            4
+          ],
+          [
+            2006,
+            3
+          ],
+          [
+            2007,
+            6
+          ],
+          [
+            2008,
+            2
+          ],
+          [
+            2009,
+            10
+          ],
+          [
+            2010,
+            3
+          ],
+          [
+            2011,
+            7
+          ],
+          [
+            2012,
+            6
+          ],
+          [
+            2013,
+            12
+          ],
+          [
+            2014,
+            16
+          ],
+          [
+            2015,
+            13
+          ],
+          [
+            2016,
+            21
+          ],
+          [
+            2017,
+            34
+          ],
+          [
+            2018,
+            33
+          ],
+          [
+            2019,
+            34
+          ],
+          [
+            2020,
+            47
+          ],
+          [
+            2021,
+            52
+          ],
+          [
+            2022,
+            56
+          ],
+          [
+            2023,
+            74
+          ],
+          [
+            2024,
+            82
+          ],
+          [
+            2025,
+            46
+          ]
+        ],
+        "row_count": 32,
+        "execution_time_ms": 3.59,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "year",
+          "COUNT(*)"
+        ],
+        "rows": [],
+        "row_count": 0,
+        "execution_time_ms": 3.09,
+        "error": null
+      }
+    },
+    {
+      "question_id": "wom_Q2",
+      "db_id": "wom",
+      "category": "author_ranking",
+      "difficulty": "medium",
+      "gold_sql": "SELECT a.authorname, COUNT(1) AS num_articles FROM articleauthor aa JOIN author a ON aa.authorid = a.authorid GROUP BY a.authorname ORDER BY num_articles DESC LIMIT 5;",
+      "predicted_sql": "SELECT a.authorname, COUNT(aa.sr) AS article_count\nFROM author a\nJOIN articleauthor aa ON a.authorid = aa.authorid\nGROUP BY a.authorid\nORDER BY article_count DESC\nLIMIT 5;",
+      "raw_llm_output": "```sql\nSELECT a.authorname, COUNT(aa.sr) AS article_count\nFROM author a\nJOIN articleauthor aa ON a.authorid = aa.authorid\nGROUP BY a.authorid\nORDER BY article_count DESC\nLIMIT 5;\n```",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['num_articles'], pred=['article_count']",
+      "ves": 0.0,
+      "llm_time_ms": 1797.38,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "authorname",
+          "num_articles"
+        ],
+        "rows": [
+          [
+            "GIOVANNUCCI E.L.",
+            135
+          ],
+          [
+            "WILLETT W.C.",
+            99
+          ],
+          [
+            "WANG Y.",
+            93
+          ],
+          [
+            "ZHANG X.",
+            89
+          ],
+          [
+            "KIM J.",
+            85
+          ]
+        ],
+        "row_count": 5,
+        "execution_time_ms": 113.34,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "authorname",
+          "article_count"
+        ],
+        "rows": [
+          [
+            "GIOVANNUCCI E.L.",
+            135
+          ],
+          [
+            "WILLETT W.C.",
+            99
+          ],
+          [
+            "CHAN A.T.",
+            82
+          ],
+          [
+            "FUCHS C.S.",
+            81
+          ],
+          [
+            "VECCHIA C.L.",
+            73
+          ]
+        ],
+        "row_count": 5,
+        "execution_time_ms": 282.94,
+        "error": null
+      }
+    },
+    {
+      "question_id": "citricola_Q1",
+      "db_id": "citricola",
+      "category": "basic_count",
+      "difficulty": "simple",
+      "gold_sql": "SELECT year, COUNT(1) AS total FROM article WHERE year IS NOT NULL GROUP BY year ORDER BY year;",
+      "predicted_sql": "SELECT year, COUNT(sr) FROM article GROUP BY year ORDER BY year;",
+      "raw_llm_output": "SELECT year, COUNT(sr) FROM article GROUP BY year ORDER BY year;",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 1.0185,
+      "llm_time_ms": 907.21,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "year",
+          "total"
+        ],
+        "rows": [
+          [
+            1920,
+            1
+          ],
+          [
+            1923,
+            1
+          ],
+          [
+            1924,
+            1
+          ],
+          [
+            1926,
+            1
+          ],
+          [
+            1928,
+            1
+          ],
+          [
+            1934,
+            2
+          ],
+          [
+            1935,
+            1
+          ],
+          [
+            1936,
+            1
+          ],
+          [
+            1939,
+            1
+          ],
+          [
+            1941,
+            1
+          ],
+          [
+            1943,
+            1
+          ],
+          [
+            1945,
+            2
+          ],
+          [
+            1946,
+            2
+          ],
+          [
+            1947,
+            1
+          ],
+          [
+            1948,
+            2
+          ],
+          [
+            1949,
+            1
+          ],
+          [
+            1951,
+            2
+          ],
+          [
+            1952,
+            4
+          ],
+          [
+            1953,
+            4
+          ],
+          [
+            1954,
+            4
+          ],
+          [
+            1955,
+            3
+          ],
+          [
+            1956,
+            4
+          ],
+          [
+            1957,
+            6
+          ],
+          [
+            1958,
+            6
+          ],
+          [
+            1960,
+            2
+          ],
+          [
+            1961,
+            1
+          ],
+          [
+            1962,
+            2
+          ],
+          [
+            1963,
+            4
+          ],
+          [
+            1964,
+            2
+          ],
+          [
+            1965,
+            6
+          ],
+          [
+            1966,
+            2
+          ],
+          [
+            1967,
+            1
+          ],
+          [
+            1968,
+            3
+          ],
+          [
+            1969,
+            4
+          ],
+          [
+            1970,
+            9
+          ],
+          [
+            1971,
+            8
+          ],
+          [
+            1972,
+            4
+          ],
+          [
+            1973,
+            9
+          ],
+          [
+            1974,
+            7
+          ],
+          [
+            1975,
+            4
+          ],
+          [
+            1976,
+            8
+          ],
+          [
+            1977,
+            13
+          ],
+          [
+            1978,
+            9
+          ],
+          [
+            1979,
+            14
+          ],
+          [
+            1980,
+            19
+          ],
+          [
+            1981,
+            12
+          ],
+          [
+            1982,
+            17
+          ],
+          [
+            1983,
+            23
+          ],
+          [
+            1984,
+            17
+          ],
+          [
+            1985,
+            17
+          ],
+          [
+            1986,
+            22
+          ],
+          [
+            1987,
+            16
+          ],
+          [
+            1988,
+            16
+          ],
+          [
+            1989,
+            30
+          ],
+          [
+            1990,
+            41
+          ],
+          [
+            1991,
+            32
+          ],
+          [
+            1992,
+            47
+          ],
+          [
+            1993,
+            34
+          ],
+          [
+            1994,
+            43
+          ],
+          [
+            1995,
+            66
+          ],
+          [
+            1996,
+            64
+          ],
+          [
+            1997,
+            81
+          ],
+          [
+            1998,
+            96
+          ],
+          [
+            1999,
+            83
+          ],
+          [
+            2000,
+            147
+          ],
+          [
+            2001,
+            150
+          ],
+          [
+            2002,
+            157
+          ],
+          [
+            2003,
+            181
+          ],
+          [
+            2004,
+            196
+          ],
+          [
+            2005,
+            219
+          ],
+          [
+            2006,
+            232
+          ],
+          [
+            2007,
+            266
+          ],
+          [
+            2008,
+            271
+          ],
+          [
+            2009,
+            335
+          ],
+          [
+            2010,
+            322
+          ],
+          [
+            2011,
+            345
+          ],
+          [
+            2012,
+            368
+          ],
+          [
+            2013,
+            391
+          ],
+          [
+            2014,
+            413
+          ],
+          [
+            2015,
+            412
+          ],
+          [
+            2016,
+            492
+          ],
+          [
+            2017,
+            444
+          ],
+          [
+            2018,
+            493
+          ],
+          [
+            2019,
+            469
+          ],
+          [
+            2020,
+            516
+          ],
+          [
+            2021,
+            364
+          ],
+          [
+            2022,
+            285
+          ],
+          [
+            2023,
+            158
+          ],
+          [
+            2024,
+            93
+          ],
+          [
+            2025,
+            19
+          ]
+        ],
+        "row_count": 90,
+        "execution_time_ms": 15.81,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "year",
+          "COUNT(sr)"
+        ],
+        "rows": [
+          [
+            1920,
+            1
+          ],
+          [
+            1923,
+            1
+          ],
+          [
+            1924,
+            1
+          ],
+          [
+            1926,
+            1
+          ],
+          [
+            1928,
+            1
+          ],
+          [
+            1934,
+            2
+          ],
+          [
+            1935,
+            1
+          ],
+          [
+            1936,
+            1
+          ],
+          [
+            1939,
+            1
+          ],
+          [
+            1941,
+            1
+          ],
+          [
+            1943,
+            1
+          ],
+          [
+            1945,
+            2
+          ],
+          [
+            1946,
+            2
+          ],
+          [
+            1947,
+            1
+          ],
+          [
+            1948,
+            2
+          ],
+          [
+            1949,
+            1
+          ],
+          [
+            1951,
+            2
+          ],
+          [
+            1952,
+            4
+          ],
+          [
+            1953,
+            4
+          ],
+          [
+            1954,
+            4
+          ],
+          [
+            1955,
+            3
+          ],
+          [
+            1956,
+            4
+          ],
+          [
+            1957,
+            6
+          ],
+          [
+            1958,
+            6
+          ],
+          [
+            1960,
+            2
+          ],
+          [
+            1961,
+            1
+          ],
+          [
+            1962,
+            2
+          ],
+          [
+            1963,
+            4
+          ],
+          [
+            1964,
+            2
+          ],
+          [
+            1965,
+            6
+          ],
+          [
+            1966,
+            2
+          ],
+          [
+            1967,
+            1
+          ],
+          [
+            1968,
+            3
+          ],
+          [
+            1969,
+            4
+          ],
+          [
+            1970,
+            9
+          ],
+          [
+            1971,
+            8
+          ],
+          [
+            1972,
+            4
+          ],
+          [
+            1973,
+            9
+          ],
+          [
+            1974,
+            7
+          ],
+          [
+            1975,
+            4
+          ],
+          [
+            1976,
+            8
+          ],
+          [
+            1977,
+            13
+          ],
+          [
+            1978,
+            9
+          ],
+          [
+            1979,
+            14
+          ],
+          [
+            1980,
+            19
+          ],
+          [
+            1981,
+            12
+          ],
+          [
+            1982,
+            17
+          ],
+          [
+            1983,
+            23
+          ],
+          [
+            1984,
+            17
+          ],
+          [
+            1985,
+            17
+          ],
+          [
+            1986,
+            22
+          ],
+          [
+            1987,
+            16
+          ],
+          [
+            1988,
+            16
+          ],
+          [
+            1989,
+            30
+          ],
+          [
+            1990,
+            41
+          ],
+          [
+            1991,
+            32
+          ],
+          [
+            1992,
+            47
+          ],
+          [
+            1993,
+            34
+          ],
+          [
+            1994,
+            43
+          ],
+          [
+            1995,
+            66
+          ],
+          [
+            1996,
+            64
+          ],
+          [
+            1997,
+            81
+          ],
+          [
+            1998,
+            96
+          ],
+          [
+            1999,
+            83
+          ],
+          [
+            2000,
+            147
+          ],
+          [
+            2001,
+            150
+          ],
+          [
+            2002,
+            157
+          ],
+          [
+            2003,
+            181
+          ],
+          [
+            2004,
+            196
+          ],
+          [
+            2005,
+            219
+          ],
+          [
+            2006,
+            232
+          ],
+          [
+            2007,
+            266
+          ],
+          [
+            2008,
+            271
+          ],
+          [
+            2009,
+            335
+          ],
+          [
+            2010,
+            322
+          ],
+          [
+            2011,
+            345
+          ],
+          [
+            2012,
+            368
+          ],
+          [
+            2013,
+            391
+          ],
+          [
+            2014,
+            413
+          ],
+          [
+            2015,
+            412
+          ],
+          [
+            2016,
+            492
+          ],
+          [
+            2017,
+            444
+          ],
+          [
+            2018,
+            493
+          ],
+          [
+            2019,
+            469
+          ],
+          [
+            2020,
+            516
+          ],
+          [
+            2021,
+            364
+          ],
+          [
+            2022,
+            285
+          ],
+          [
+            2023,
+            158
+          ],
+          [
+            2024,
+            93
+          ],
+          [
+            2025,
+            19
+          ]
+        ],
+        "row_count": 90,
+        "execution_time_ms": 15.24,
+        "error": null
+      }
+    },
+    {
+      "question_id": "time_Q4",
+      "db_id": "time",
+      "category": "country_analysis",
+      "difficulty": "hard",
+      "gold_sql": "SELECT aff.country, COUNT(DISTINCT aff.sr) AS num_articles FROM affiliation aff WHERE aff.country IS NOT NULL AND aff.country != '' AND aff.country != 'NO COUNTRY' GROUP BY aff.country ORDER BY num_articles DESC LIMIT 10;",
+      "predicted_sql": "SELECT T2.country, COUNT(DISTINCT T1.sr) as article_count FROM article AS T1 INNER JOIN affiliation AS T2 ON T1.sr = T2.sr GROUP BY T2.country ORDER BY article_count DESC LIMIT 10",
+      "raw_llm_output": "SELECT T2.country, COUNT(DISTINCT T1.sr) as article_count FROM article AS T1 INNER JOIN affiliation AS T2 ON T1.sr = T2.sr GROUP BY T2.country ORDER BY article_count DESC LIMIT 10",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['num_articles'], pred=['article_count']",
+      "ves": 0.0,
+      "llm_time_ms": 1878.82,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "country",
+          "num_articles"
+        ],
+        "rows": [
+          [
+            "UNITED STATES OF AMERICA",
+            697
+          ],
+          [
+            "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
+            269
+          ],
+          [
+            "CHINA",
+            246
+          ],
+          [
+            "GERMANY",
+            193
+          ],
+          [
+            "AUSTRALIA",
+            171
+          ],
+          [
+            "CANADA",
+            118
+          ],
+          [
+            "INDIA",
+            87
+          ],
+          [
+            "TAIWAN (PROVINCE OF CHINA)",
+            83
+          ],
+          [
+            "IRAN (ISLAMIC REPUBLIC OF)",
+            76
+          ],
+          [
+            "SPAIN",
+            66
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 7.04,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "country",
+          "article_count"
+        ],
+        "rows": [
+          [
+            "UNITED STATES OF AMERICA",
+            679
+          ],
+          [
+            "NO COUNTRY",
+            656
+          ],
+          [
+            "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
+            260
+          ],
+          [
+            "CHINA",
+            226
+          ],
+          [
+            "GERMANY",
+            187
+          ],
+          [
+            "AUSTRALIA",
+            167
+          ],
+          [
+            "CANADA",
+            116
+          ],
+          [
+            "TAIWAN (PROVINCE OF CHINA)",
+            82
+          ],
+          [
+            "INDIA",
+            82
+          ],
+          [
+            "IRAN (ISLAMIC REPUBLIC OF)",
+            75
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 22.69,
+        "error": null
+      }
+    },
+    {
+      "question_id": "clousure_Q5",
+      "db_id": "clousure",
+      "category": "tree_of_science",
+      "difficulty": "hard",
+      "gold_sql": "SELECT tos, COUNT(1) AS total FROM treeofscience WHERE tos IS NOT NULL GROUP BY tos ORDER BY total DESC;",
+      "predicted_sql": "SELECT tos AS category, COUNT(*) AS count FROM treeofscience GROUP BY tos;",
+      "raw_llm_output": "```sql\nSELECT tos AS category, COUNT(*) AS count FROM treeofscience GROUP BY tos;\n```",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 1.1764,
+      "llm_time_ms": 787.71,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "tos",
+          "total"
+        ],
+        "rows": [
+          [
+            "branch_1",
+            69
+          ],
+          [
+            "branch_3",
+            38
+          ],
+          [
+            "branch_2",
+            35
+          ],
+          [
+            "branch_7",
+            32
+          ],
+          [
+            "branch_6",
+            29
+          ],
+          [
+            "branch_4",
+            29
+          ],
+          [
+            "branch_5",
+            28
+          ],
+          [
+            "root",
+            25
+          ],
+          [
+            "branch_8",
+            25
+          ],
+          [
+            "branch_9",
+            23
+          ],
+          [
+            "trunk",
+            20
+          ],
+          [
+            "branch_10",
+            20
+          ],
+          [
+            "branch_11",
+            11
+          ],
+          [
+            "branch_12",
+            6
+          ],
+          [
+            "branch_13",
+            4
+          ]
+        ],
+        "row_count": 15,
+        "execution_time_ms": 1.37,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "category",
+          "count"
+        ],
+        "rows": [
+          [
+            "branch_1",
+            69
+          ],
+          [
+            "branch_10",
+            20
+          ],
+          [
+            "branch_11",
+            11
+          ],
+          [
+            "branch_12",
+            6
+          ],
+          [
+            "branch_13",
+            4
+          ],
+          [
+            "branch_2",
+            35
+          ],
+          [
+            "branch_3",
+            38
+          ],
+          [
+            "branch_4",
+            29
+          ],
+          [
+            "branch_5",
+            28
+          ],
+          [
+            "branch_6",
+            29
+          ],
+          [
+            "branch_7",
+            32
+          ],
+          [
+            "branch_8",
+            25
+          ],
+          [
+            "branch_9",
+            23
+          ],
+          [
+            "root",
+            25
+          ],
+          [
+            "trunk",
+            20
+          ]
+        ],
+        "row_count": 15,
+        "execution_time_ms": 0.99,
+        "error": null
+      }
+    },
+    {
+      "question_id": "renacuajos_Q2",
+      "db_id": "renacuajos",
+      "category": "author_ranking",
+      "difficulty": "medium",
+      "gold_sql": "SELECT a.authorname, COUNT(1) AS num_articles FROM articleauthor aa JOIN author a ON aa.authorid = a.authorid GROUP BY a.authorname ORDER BY num_articles DESC LIMIT 5;",
+      "predicted_sql": "SELECT T2.authorname, COUNT(T1.sr) as article_count FROM articleauthor AS T1 JOIN author AS T2 ON T1.authorid = T2.authorid GROUP BY T1.authorid ORDER BY article_count DESC LIMIT 5",
+      "raw_llm_output": "SELECT T2.authorname, COUNT(T1.sr) as article_count FROM articleauthor AS T1 JOIN author AS T2 ON T1.authorid = T2.authorid GROUP BY T1.authorid ORDER BY article_count DESC LIMIT 5",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 0.9705,
+      "llm_time_ms": 1927.58,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "authorname",
+          "num_articles"
+        ],
+        "rows": [
+          [
+            "DUELLMAN W.E.",
+            44
+          ],
+          [
+            "LYNCH J.D.",
+            35
+          ],
+          [
+            "GUAYASAMIN J.M.",
+            25
+          ],
+          [
+            "LIPS K.R.",
+            23
+          ],
+          [
+            "COLOMA L.A.",
+            20
+          ]
+        ],
+        "row_count": 5,
+        "execution_time_ms": 10.38,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "authorname",
+          "article_count"
+        ],
+        "rows": [
+          [
+            "DUELLMAN W.E.",
+            44
+          ],
+          [
+            "LYNCH J.D.",
+            35
+          ],
+          [
+            "GUAYASAMIN J.M.",
+            25
+          ],
+          [
+            "LIPS K.R.",
+            23
+          ],
+          [
+            "COLOMA L.A.",
+            20
+          ]
+        ],
+        "row_count": 5,
+        "execution_time_ms": 11.02,
+        "error": null
+      }
+    },
+    {
+      "question_id": "digitaltwin_Q5",
+      "db_id": "digitaltwin",
+      "category": "tree_of_science",
+      "difficulty": "hard",
+      "gold_sql": "SELECT tos, COUNT(1) AS total FROM treeofscience WHERE tos IS NOT NULL GROUP BY tos ORDER BY total DESC;",
+      "predicted_sql": "SELECT tos, COUNT(*) FROM treeofscience GROUP BY tos",
+      "raw_llm_output": "SELECT tos, COUNT(*) FROM treeofscience GROUP BY tos",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 1.0795,
+      "llm_time_ms": 973.1,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "tos",
+          "total"
+        ],
+        "rows": [
+          [
+            "branch_3",
+            80
+          ],
+          [
+            "branch_1",
+            72
+          ],
+          [
+            "branch_2",
+            71
+          ],
+          [
+            "branch_5",
+            55
+          ],
+          [
+            "branch_4",
+            55
+          ],
+          [
+            "branch_6",
+            47
+          ],
+          [
+            "branch_7",
+            40
+          ],
+          [
+            "branch_8",
+            34
+          ],
+          [
+            "branch_9",
+            32
+          ],
+          [
+            "root",
+            26
+          ],
+          [
+            "branch_10",
+            22
+          ],
+          [
+            "trunk",
+            21
+          ],
+          [
+            "branch_11",
+            18
+          ],
+          [
+            "branch_12",
+            15
+          ]
+        ],
+        "row_count": 14,
+        "execution_time_ms": 1.41,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "tos",
+          "COUNT(*)"
+        ],
+        "rows": [
+          [
+            "branch_1",
+            72
+          ],
+          [
+            "branch_10",
+            22
+          ],
+          [
+            "branch_11",
+            18
+          ],
+          [
+            "branch_12",
+            15
+          ],
+          [
+            "branch_2",
+            71
+          ],
+          [
+            "branch_3",
+            80
+          ],
+          [
+            "branch_4",
+            55
+          ],
+          [
+            "branch_5",
+            55
+          ],
+          [
+            "branch_6",
+            47
+          ],
+          [
+            "branch_7",
+            40
+          ],
+          [
+            "branch_8",
+            34
+          ],
+          [
+            "branch_9",
+            32
+          ],
+          [
+            "root",
+            26
+          ],
+          [
+            "trunk",
+            21
+          ]
+        ],
+        "row_count": 14,
+        "execution_time_ms": 1.21,
+        "error": null
+      }
+    },
+    {
+      "question_id": "bioinformatics_Q3",
+      "db_id": "bioinformatics",
+      "category": "quartile_filter",
+      "difficulty": "medium",
+      "gold_sql": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
+      "predicted_sql": "SELECT a.title, a.year, a.cited_by \nFROM article a \nJOIN scimagodb s ON a.sr = s.sr \nWHERE s.sjr_best_quartile = 'Q1' \nORDER BY a.cited_by DESC \nLIMIT 10;",
+      "raw_llm_output": "```sql\nSELECT a.title, a.year, a.cited_by \nFROM article a \nJOIN scimagodb s ON a.sr = s.sr \nWHERE s.sjr_best_quartile = 'Q1' \nORDER BY a.cited_by DESC \nLIMIT 10;\n```",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 1.0114,
+      "llm_time_ms": 1811.8,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "title",
+          "year",
+          "citations"
+        ],
+        "rows": [
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 53.18,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "title",
+          "year",
+          "cited_by"
+        ],
+        "rows": [
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ],
+          [
+            null,
+            2001,
+            108482
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 51.99,
+        "error": null
+      }
+    },
+    {
+      "question_id": "agrovoltaics_Q1",
+      "db_id": "agrovoltaics",
+      "category": "basic_count",
+      "difficulty": "simple",
+      "gold_sql": "SELECT year, COUNT(1) AS total FROM article WHERE year IS NOT NULL GROUP BY year ORDER BY year;",
+      "predicted_sql": "SELECT year, COUNT(*) AS article_count FROM article WHERE document_type = 'agrovoltaics' GROUP BY year ORDER BY year;",
+      "raw_llm_output": "```sql\nSELECT year, COUNT(*) AS article_count FROM article WHERE document_type = 'agrovoltaics' GROUP BY year ORDER BY year;\n```",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['total'], pred=['article_count']",
+      "ves": 0.0,
+      "llm_time_ms": 1256.0,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "year",
+          "total"
+        ],
+        "rows": [
+          [
+            1921,
+            1
+          ],
+          [
+            1929,
+            2
+          ],
+          [
+            1937,
+            1
+          ],
+          [
+            1953,
+            1
+          ],
+          [
+            1956,
+            1
+          ],
+          [
+            1957,
+            2
+          ],
+          [
+            1958,
+            1
+          ],
+          [
+            1965,
+            1
+          ],
+          [
+            1968,
+            1
+          ],
+          [
+            1969,
+            1
+          ],
+          [
+            1970,
+            2
+          ],
+          [
+            1973,
+            2
+          ],
+          [
+            1974,
+            1
+          ],
+          [
+            1975,
+            1
+          ],
+          [
+            1977,
+            3
+          ],
+          [
+            1978,
+            1
+          ],
+          [
+            1979,
+            1
+          ],
+          [
+            1980,
+            7
+          ],
+          [
+            1981,
+            3
+          ],
+          [
+            1982,
+            4
+          ],
+          [
+            1983,
+            3
+          ],
+          [
+            1984,
+            3
+          ],
+          [
+            1985,
+            4
+          ],
+          [
+            1986,
+            2
+          ],
+          [
+            1987,
+            2
+          ],
+          [
+            1988,
+            4
+          ],
+          [
+            1989,
+            3
+          ],
+          [
+            1990,
+            3
+          ],
+          [
+            1991,
+            6
+          ],
+          [
+            1992,
+            4
+          ],
+          [
+            1993,
+            5
+          ],
+          [
+            1994,
+            4
+          ],
+          [
+            1995,
+            5
+          ],
+          [
+            1996,
+            17
+          ],
+          [
+            1997,
+            8
+          ],
+          [
+            1998,
+            11
+          ],
+          [
+            1999,
+            16
+          ],
+          [
+            2000,
+            14
+          ],
+          [
+            2001,
+            19
+          ],
+          [
+            2002,
+            30
+          ],
+          [
+            2003,
+            22
+          ],
+          [
+            2004,
+            30
+          ],
+          [
+            2005,
+            36
+          ],
+          [
+            2006,
+            34
+          ],
+          [
+            2007,
+            48
+          ],
+          [
+            2008,
+            37
+          ],
+          [
+            2009,
+            54
+          ],
+          [
+            2010,
+            48
+          ],
+          [
+            2011,
+            51
+          ],
+          [
+            2012,
+            63
+          ],
+          [
+            2013,
+            71
+          ],
+          [
+            2014,
+            75
+          ],
+          [
+            2015,
+            65
+          ],
+          [
+            2016,
+            92
+          ],
+          [
+            2017,
+            91
+          ],
+          [
+            2018,
+            107
+          ],
+          [
+            2019,
+            124
+          ],
+          [
+            2020,
+            139
+          ],
+          [
+            2021,
+            155
+          ],
+          [
+            2022,
+            146
+          ],
+          [
+            2023,
+            62
+          ],
+          [
+            2024,
+            16
+          ]
+        ],
+        "row_count": 62,
+        "execution_time_ms": 4.44,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "year",
+          "article_count"
+        ],
+        "rows": [],
+        "row_count": 0,
+        "execution_time_ms": 3.77,
+        "error": null
+      }
+    },
+    {
+      "question_id": "bioinformatics_Q1",
+      "db_id": "bioinformatics",
+      "category": "basic_count",
+      "difficulty": "simple",
+      "gold_sql": "SELECT year, COUNT(1) AS total FROM article WHERE year IS NOT NULL GROUP BY year ORDER BY year;",
+      "predicted_sql": "SELECT year, COUNT(sr) AS article_count FROM article WHERE document_type = 'bioinformatics' GROUP BY year ORDER BY year;",
+      "raw_llm_output": "```sql\nSELECT year, COUNT(sr) AS article_count FROM article WHERE document_type = 'bioinformatics' GROUP BY year ORDER BY year;\n```",
+      "ex": false,
+      "ex_detail": "Column mismatch: gold=['total'], pred=['article_count']",
+      "ves": 0.0,
+      "llm_time_ms": 1199.65,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "year",
+          "total"
+        ],
+        "rows": [
+          [
+            1756,
+            1
+          ],
+          [
+            1763,
+            1
+          ],
+          [
+            1888,
+            1
+          ],
+          [
+            1895,
+            1
+          ],
+          [
+            1901,
+            1
+          ],
+          [
+            1908,
+            1
+          ],
+          [
+            1922,
+            1
+          ],
+          [
+            1933,
+            1
+          ],
+          [
+            1936,
+            1
+          ],
+          [
+            1939,
+            1
+          ],
+          [
+            1944,
+            2
+          ],
+          [
+            1945,
+            1
+          ],
+          [
+            1946,
+            1
+          ],
+          [
+            1947,
+            1
+          ],
+          [
+            1948,
+            3
+          ],
+          [
+            1949,
+            1
+          ],
+          [
+            1951,
+            6
+          ],
+          [
+            1952,
+            1
+          ],
+          [
+            1953,
+            1
+          ],
+          [
+            1954,
+            2
+          ],
+          [
+            1956,
+            3
+          ],
+          [
+            1959,
+            1
+          ],
+          [
+            1960,
+            4
+          ],
+          [
+            1961,
+            1
+          ],
+          [
+            1962,
+            3
+          ],
+          [
+            1963,
+            4
+          ],
+          [
+            1964,
+            2
+          ],
+          [
+            1965,
+            3
+          ],
+          [
+            1966,
+            1
+          ],
+          [
+            1967,
+            1
+          ],
+          [
+            1968,
+            3
+          ],
+          [
+            1969,
+            3
+          ],
+          [
+            1970,
+            6
+          ],
+          [
+            1971,
+            2
+          ],
+          [
+            1972,
+            5
+          ],
+          [
+            1974,
+            3
+          ],
+          [
+            1975,
+            6
+          ],
+          [
+            1976,
+            13
+          ],
+          [
+            1977,
+            2
+          ],
+          [
+            1978,
+            9
+          ],
+          [
+            1979,
+            4
+          ],
+          [
+            1980,
+            8
+          ],
+          [
+            1981,
+            4
+          ],
+          [
+            1982,
+            6
+          ],
+          [
+            1983,
+            13
+          ],
+          [
+            1984,
+            16
+          ],
+          [
+            1985,
+            11
+          ],
+          [
+            1986,
+            17
+          ],
+          [
+            1987,
+            17
+          ],
+          [
+            1988,
+            29
+          ],
+          [
+            1989,
+            21
+          ],
+          [
+            1990,
+            24
+          ],
+          [
+            1991,
+            19
+          ],
+          [
+            1992,
+            25
+          ],
+          [
+            1993,
+            32
+          ],
+          [
+            1994,
+            31
+          ],
+          [
+            1995,
+            39
+          ],
+          [
+            1996,
+            54
+          ],
+          [
+            1997,
+            41
+          ],
+          [
+            1998,
+            69
+          ],
+          [
+            1999,
+            68
+          ],
+          [
+            2000,
+            87
+          ],
+          [
+            2001,
+            109
+          ],
+          [
+            2002,
+            136
+          ],
+          [
+            2003,
+            185
+          ],
+          [
+            2004,
+            201
+          ],
+          [
+            2005,
+            215
+          ],
+          [
+            2006,
+            204
+          ],
+          [
+            2007,
+            220
+          ],
+          [
+            2008,
+            217
+          ],
+          [
+            2009,
+            273
+          ],
+          [
+            2010,
+            296
+          ],
+          [
+            2011,
+            299
+          ],
+          [
+            2012,
+            316
+          ],
+          [
+            2013,
+            338
+          ],
+          [
+            2014,
+            401
+          ],
+          [
+            2015,
+            463
+          ],
+          [
+            2016,
+            548
+          ],
+          [
+            2017,
+            591
+          ],
+          [
+            2018,
+            703
+          ],
+          [
+            2019,
+            812
+          ],
+          [
+            2020,
+            1001
+          ],
+          [
+            2021,
+            952
+          ],
+          [
+            2022,
+            724
+          ],
+          [
+            2023,
+            536
+          ],
+          [
+            2024,
+            304
+          ],
+          [
+            2025,
+            94
+          ]
+        ],
+        "row_count": 87,
+        "execution_time_ms": 25.95,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "year",
+          "article_count"
+        ],
+        "rows": [],
+        "row_count": 0,
+        "execution_time_ms": 22.26,
+        "error": null
+      }
+    },
+    {
+      "question_id": "clousure_Q1",
+      "db_id": "clousure",
+      "category": "basic_count",
+      "difficulty": "simple",
+      "gold_sql": "SELECT year, COUNT(1) AS total FROM article WHERE year IS NOT NULL GROUP BY year ORDER BY year;",
+      "predicted_sql": "SELECT year, COUNT(*) AS count FROM article GROUP BY year ORDER BY year;",
+      "raw_llm_output": "```sql\nSELECT year, COUNT(*) AS count FROM article GROUP BY year ORDER BY year;\n```",
+      "ex": true,
+      "ex_detail": "EXACT MATCH",
+      "ves": 1.054,
+      "llm_time_ms": 694.59,
+      "gold_execution": {
+        "success": true,
+        "columns": [
+          "year",
+          "total"
+        ],
+        "rows": [
+          [
+            1929,
+            1
+          ],
+          [
+            1936,
+            1
+          ],
+          [
+            1948,
+            1
+          ],
+          [
+            1952,
+            1
+          ],
+          [
+            1955,
+            1
+          ],
+          [
+            1957,
+            1
+          ],
+          [
+            1958,
+            1
+          ],
+          [
+            1959,
+            2
+          ],
+          [
+            1960,
+            1
+          ],
+          [
+            1961,
+            2
+          ],
+          [
+            1963,
+            2
+          ],
+          [
+            1964,
+            1
+          ],
+          [
+            1965,
+            2
+          ],
+          [
+            1966,
+            2
+          ],
+          [
+            1967,
+            2
+          ],
+          [
+            1968,
+            2
+          ],
+          [
+            1969,
+            2
+          ],
+          [
+            1970,
+            4
+          ],
+          [
+            1971,
+            3
+          ],
+          [
+            1972,
+            3
+          ],
+          [
+            1973,
+            4
+          ],
+          [
+            1974,
+            2
+          ],
+          [
+            1975,
+            7
+          ],
+          [
+            1976,
+            3
+          ],
+          [
+            1977,
+            2
+          ],
+          [
+            1978,
+            7
+          ],
+          [
+            1979,
+            6
+          ],
+          [
+            1980,
+            9
+          ],
+          [
+            1981,
+            11
+          ],
+          [
+            1982,
+            11
+          ],
+          [
+            1983,
+            8
+          ],
+          [
+            1984,
+            4
+          ],
+          [
+            1985,
+            10
+          ],
+          [
+            1986,
+            14
+          ],
+          [
+            1987,
+            13
+          ],
+          [
+            1988,
+            21
+          ],
+          [
+            1989,
+            21
+          ],
+          [
+            1990,
+            23
+          ],
+          [
+            1991,
+            31
+          ],
+          [
+            1992,
+            19
+          ],
+          [
+            1993,
+            28
+          ],
+          [
+            1994,
+            37
+          ],
+          [
+            1995,
+            27
+          ],
+          [
+            1996,
+            52
+          ],
+          [
+            1997,
+            43
+          ],
+          [
+            1998,
+            61
+          ],
+          [
+            1999,
+            60
+          ],
+          [
+            2000,
+            64
+          ],
+          [
+            2001,
+            107
+          ],
+          [
+            2002,
+            90
+          ],
+          [
+            2003,
+            131
+          ],
+          [
+            2004,
+            124
+          ],
+          [
+            2005,
+            103
+          ],
+          [
+            2006,
+            145
+          ],
+          [
+            2007,
+            144
+          ],
+          [
+            2008,
+            139
+          ],
+          [
+            2009,
+            128
+          ],
+          [
+            2010,
+            146
+          ],
+          [
+            2011,
+            114
+          ],
+          [
+            2012,
+            128
+          ],
+          [
+            2013,
+            133
+          ],
+          [
+            2014,
+            135
+          ],
+          [
+            2015,
+            153
+          ],
+          [
+            2016,
+            127
+          ],
+          [
+            2017,
+            117
+          ],
+          [
+            2018,
+            120
+          ],
+          [
+            2019,
+            105
+          ],
+          [
+            2020,
+            118
+          ],
+          [
+            2021,
+            107
+          ],
+          [
+            2022,
+            59
+          ],
+          [
+            2023,
+            61
+          ],
+          [
+            2024,
+            35
+          ],
+          [
+            2025,
+            10
+          ]
+        ],
+        "row_count": 73,
+        "execution_time_ms": 7.11,
+        "error": null
+      },
+      "pred_execution": {
+        "success": true,
+        "columns": [
+          "year",
+          "count"
+        ],
+        "rows": [
+          [
+            1929,
+            1
+          ],
+          [
+            1936,
+            1
+          ],
+          [
+            1948,
+            1
+          ],
+          [
+            1952,
+            1
+          ],
+          [
+            1955,
+            1
+          ],
+          [
+            1957,
+            1
+          ],
+          [
+            1958,
+            1
+          ],
+          [
+            1959,
+            2
+          ],
+          [
+            1960,
+            1
+          ],
+          [
+            1961,
+            2
+          ],
+          [
+            1963,
+            2
+          ],
+          [
+            1964,
+            1
+          ],
+          [
+            1965,
+            2
+          ],
+          [
+            1966,
+            2
+          ],
+          [
+            1967,
+            2
+          ],
+          [
+            1968,
+            2
+          ],
+          [
+            1969,
+            2
+          ],
+          [
+            1970,
+            4
+          ],
+          [
+            1971,
+            3
+          ],
+          [
+            1972,
+            3
+          ],
+          [
+            1973,
+            4
+          ],
+          [
+            1974,
+            2
+          ],
+          [
+            1975,
+            7
+          ],
+          [
+            1976,
+            3
+          ],
+          [
+            1977,
+            2
+          ],
+          [
+            1978,
+            7
+          ],
+          [
+            1979,
+            6
+          ],
+          [
+            1980,
+            9
+          ],
+          [
+            1981,
+            11
+          ],
+          [
+            1982,
+            11
+          ],
+          [
+            1983,
+            8
+          ],
+          [
+            1984,
+            4
+          ],
+          [
+            1985,
+            10
+          ],
+          [
+            1986,
+            14
+          ],
+          [
+            1987,
+            13
+          ],
+          [
+            1988,
+            21
+          ],
+          [
+            1989,
+            21
+          ],
+          [
+            1990,
+            23
+          ],
+          [
+            1991,
+            31
+          ],
+          [
+            1992,
+            19
+          ],
+          [
+            1993,
+            28
+          ],
+          [
+            1994,
+            37
+          ],
+          [
+            1995,
+            27
+          ],
+          [
+            1996,
+            52
+          ],
+          [
+            1997,
+            43
+          ],
+          [
+            1998,
+            61
+          ],
+          [
+            1999,
+            60
+          ],
+          [
+            2000,
+            64
+          ],
+          [
+            2001,
+            107
+          ],
+          [
+            2002,
+            90
+          ],
+          [
+            2003,
+            131
+          ],
+          [
+            2004,
+            124
+          ],
+          [
+            2005,
+            103
+          ],
+          [
+            2006,
+            145
+          ],
+          [
+            2007,
+            144
+          ],
+          [
+            2008,
+            139
+          ],
+          [
+            2009,
+            128
+          ],
+          [
+            2010,
+            146
+          ],
+          [
+            2011,
+            114
+          ],
+          [
+            2012,
+            128
+          ],
+          [
+            2013,
+            133
+          ],
+          [
+            2014,
+            135
+          ],
+          [
+            2015,
+            153
+          ],
+          [
+            2016,
+            127
+          ],
+          [
+            2017,
+            117
+          ],
+          [
+            2018,
+            120
+          ],
+          [
+            2019,
+            105
+          ],
+          [
+            2020,
+            118
+          ],
+          [
+            2021,
+            107
+          ],
+          [
+            2022,
+            59
+          ],
+          [
+            2023,
+            61
+          ],
+          [
+            2024,
+            35
+          ],
+          [
+            2025,
+            10
+          ]
+        ],
+        "row_count": 73,
+        "execution_time_ms": 6.4,
+        "error": null
+      }
+    }
+  ]
+}

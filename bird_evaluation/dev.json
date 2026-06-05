@@ -1,0 +1,489 @@
+[
+  {
+    "question_id": "sales_Q5",
+    "db_id": "sales",
+    "category": "tree_of_science",
+    "difficulty": "hard",
+    "tables_used": [
+      "treeofscience"
+    ],
+    "question_es": "¿Cómo se distribuyen los artículos del corpus de sales en las categorías del Tree of Science (root, trunk, leaf)? Muestra cada categoría y su conteo.",
+    "question_en": "How are the articles in the sales corpus distributed across Tree of Science categories (root, trunk, leaf)? Show each category and its count.",
+    "SQL": "SELECT tos, COUNT(1) AS total FROM treeofscience WHERE tos IS NOT NULL GROUP BY tos ORDER BY total DESC;",
+    "evidence_es": "TreeOfScience.tos contiene la clasificación (root, trunk, leaf, branch_N).",
+    "evidence_en": "TreeOfScience.tos contains the classification (root, trunk, leaf, branch_N)."
+  },
+  {
+    "question_id": "digitaltwin_Q2",
+    "db_id": "digitaltwin",
+    "category": "author_ranking",
+    "difficulty": "medium",
+    "tables_used": [
+      "author",
+      "articleauthor"
+    ],
+    "question_es": "¿Cuáles son los 5 autores más prolíficos en el corpus de digitaltwin? Muestra el nombre del autor y el número de artículos, ordenados de mayor a menor.",
+    "question_en": "Who are the top 5 most prolific authors in the digitaltwin corpus? Show the author name and article count, ordered from highest to lowest.",
+    "SQL": "SELECT a.authorname, COUNT(1) AS num_articles FROM articleauthor aa JOIN author a ON aa.authorid = a.authorid GROUP BY a.authorname ORDER BY num_articles DESC LIMIT 5;",
+    "evidence_es": "La relación autor-artículo está en articleauthor. AuthorName tiene el nombre del autor.",
+    "evidence_en": "The author-article relationship is in articleauthor. AuthorName has the author's name."
+  },
+  {
+    "question_id": "bioinformatics_Q3",
+    "db_id": "bioinformatics",
+    "category": "quartile_filter",
+    "difficulty": "medium",
+    "tables_used": [
+      "article",
+      "scimagodb"
+    ],
+    "question_es": "Lista los 10 artículos del corpus de bioinformatics publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
+    "question_en": "List the top 10 articles in the bioinformatics corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+  },
+  {
+    "question_id": "conflictoarmado_Q3",
+    "db_id": "conflictoarmado",
+    "category": "quartile_filter",
+    "difficulty": "medium",
+    "tables_used": [
+      "article",
+      "scimagodb"
+    ],
+    "question_es": "Lista los 10 artículos del corpus de conflictoarmado publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
+    "question_en": "List the top 10 articles in the conflictoarmado corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+  },
+  {
+    "question_id": "articienti_Q4",
+    "db_id": "articienti",
+    "category": "country_analysis",
+    "difficulty": "hard",
+    "tables_used": [
+      "affiliation",
+      "articleauthor",
+      "article"
+    ],
+    "question_es": "¿Cuáles son los 10 países con más publicaciones en el corpus de articienti? Muestra el país y el número de artículos, ordenados de mayor a menor.",
+    "question_en": "What are the top 10 countries with the most publications in the articienti corpus? Show the country and article count, ordered from highest to lowest.",
+    "SQL": "SELECT aff.country, COUNT(DISTINCT aff.sr) AS num_articles FROM affiliation aff WHERE aff.country IS NOT NULL AND aff.country != '' AND aff.country != 'NO COUNTRY' GROUP BY aff.country ORDER BY num_articles DESC LIMIT 10;",
+    "evidence_es": "La tabla affiliation relaciona artículos con países. Usar COUNT(DISTINCT sr) para evitar duplicados por coautoría. Excluir filas donde country sea NULL, vacío o 'NO COUNTRY'.",
+    "evidence_en": "The affiliation table links articles to countries. Use COUNT(DISTINCT sr) to avoid duplicates from co-authorship. Exclude rows where country is NULL, empty, or 'NO COUNTRY'."
+  },
+  {
+    "question_id": "sostenibilidad_Q2",
+    "db_id": "sostenibilidad",
+    "category": "author_ranking",
+    "difficulty": "medium",
+    "tables_used": [
+      "author",
+      "articleauthor"
+    ],
+    "question_es": "¿Cuáles son los 5 autores más prolíficos en el corpus de sostenibilidad? Muestra el nombre del autor y el número de artículos, ordenados de mayor a menor.",
+    "question_en": "Who are the top 5 most prolific authors in the sostenibilidad corpus? Show the author name and article count, ordered from highest to lowest.",
+    "SQL": "SELECT a.authorname, COUNT(1) AS num_articles FROM articleauthor aa JOIN author a ON aa.authorid = a.authorid GROUP BY a.authorname ORDER BY num_articles DESC LIMIT 5;",
+    "evidence_es": "La relación autor-artículo está en articleauthor. AuthorName tiene el nombre del autor.",
+    "evidence_en": "The author-article relationship is in articleauthor. AuthorName has the author's name."
+  },
+  {
+    "question_id": "smm_Q2",
+    "db_id": "smm",
+    "category": "author_ranking",
+    "difficulty": "medium",
+    "tables_used": [
+      "author",
+      "articleauthor"
+    ],
+    "question_es": "¿Cuáles son los 5 autores más prolíficos en el corpus de smm? Muestra el nombre del autor y el número de artículos, ordenados de mayor a menor.",
+    "question_en": "Who are the top 5 most prolific authors in the smm corpus? Show the author name and article count, ordered from highest to lowest.",
+    "SQL": "SELECT a.authorname, COUNT(1) AS num_articles FROM articleauthor aa JOIN author a ON aa.authorid = a.authorid GROUP BY a.authorname ORDER BY num_articles DESC LIMIT 5;",
+    "evidence_es": "La relación autor-artículo está en articleauthor. AuthorName tiene el nombre del autor.",
+    "evidence_en": "The author-article relationship is in articleauthor. AuthorName has the author's name."
+  },
+  {
+    "question_id": "articienti_Q3",
+    "db_id": "articienti",
+    "category": "quartile_filter",
+    "difficulty": "medium",
+    "tables_used": [
+      "article",
+      "scimagodb"
+    ],
+    "question_es": "Lista los 10 artículos del corpus de articienti publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
+    "question_en": "List the top 10 articles in the articienti corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+  },
+  {
+    "question_id": "desnutricioninfantil_Q2",
+    "db_id": "desnutricioninfantil",
+    "category": "author_ranking",
+    "difficulty": "medium",
+    "tables_used": [
+      "author",
+      "articleauthor"
+    ],
+    "question_es": "¿Cuáles son los 5 autores más prolíficos en el corpus de desnutricioninfantil? Muestra el nombre del autor y el número de artículos, ordenados de mayor a menor.",
+    "question_en": "Who are the top 5 most prolific authors in the desnutricioninfantil corpus? Show the author name and article count, ordered from highest to lowest.",
+    "SQL": "SELECT a.authorname, COUNT(1) AS num_articles FROM articleauthor aa JOIN author a ON aa.authorid = a.authorid GROUP BY a.authorname ORDER BY num_articles DESC LIMIT 5;",
+    "evidence_es": "La relación autor-artículo está en articleauthor. AuthorName tiene el nombre del autor.",
+    "evidence_en": "The author-article relationship is in articleauthor. AuthorName has the author's name."
+  },
+  {
+    "question_id": "iaa_Q5",
+    "db_id": "iaa",
+    "category": "tree_of_science",
+    "difficulty": "hard",
+    "tables_used": [
+      "treeofscience"
+    ],
+    "question_es": "¿Cómo se distribuyen los artículos del corpus de iaa en las categorías del Tree of Science (root, trunk, leaf)? Muestra cada categoría y su conteo.",
+    "question_en": "How are the articles in the iaa corpus distributed across Tree of Science categories (root, trunk, leaf)? Show each category and its count.",
+    "SQL": "SELECT tos, COUNT(1) AS total FROM treeofscience WHERE tos IS NOT NULL GROUP BY tos ORDER BY total DESC;",
+    "evidence_es": "TreeOfScience.tos contiene la clasificación (root, trunk, leaf, branch_N).",
+    "evidence_en": "TreeOfScience.tos contains the classification (root, trunk, leaf, branch_N)."
+  },
+  {
+    "question_id": "renacuajos_Q2",
+    "db_id": "renacuajos",
+    "category": "author_ranking",
+    "difficulty": "medium",
+    "tables_used": [
+      "author",
+      "articleauthor"
+    ],
+    "question_es": "¿Cuáles son los 5 autores más prolíficos en el corpus de renacuajos? Muestra el nombre del autor y el número de artículos, ordenados de mayor a menor.",
+    "question_en": "Who are the top 5 most prolific authors in the renacuajos corpus? Show the author name and article count, ordered from highest to lowest.",
+    "SQL": "SELECT a.authorname, COUNT(1) AS num_articles FROM articleauthor aa JOIN author a ON aa.authorid = a.authorid GROUP BY a.authorname ORDER BY num_articles DESC LIMIT 5;",
+    "evidence_es": "La relación autor-artículo está en articleauthor. AuthorName tiene el nombre del autor.",
+    "evidence_en": "The author-article relationship is in articleauthor. AuthorName has the author's name."
+  },
+  {
+    "question_id": "sostenibilidad_Q4",
+    "db_id": "sostenibilidad",
+    "category": "country_analysis",
+    "difficulty": "hard",
+    "tables_used": [
+      "affiliation",
+      "articleauthor",
+      "article"
+    ],
+    "question_es": "¿Cuáles son los 10 países con más publicaciones en el corpus de sostenibilidad? Muestra el país y el número de artículos, ordenados de mayor a menor.",
+    "question_en": "What are the top 10 countries with the most publications in the sostenibilidad corpus? Show the country and article count, ordered from highest to lowest.",
+    "SQL": "SELECT aff.country, COUNT(DISTINCT aff.sr) AS num_articles FROM affiliation aff WHERE aff.country IS NOT NULL AND aff.country != '' AND aff.country != 'NO COUNTRY' GROUP BY aff.country ORDER BY num_articles DESC LIMIT 10;",
+    "evidence_es": "La tabla affiliation relaciona artículos con países. Usar COUNT(DISTINCT sr) para evitar duplicados por coautoría. Excluir filas donde country sea NULL, vacío o 'NO COUNTRY'.",
+    "evidence_en": "The affiliation table links articles to countries. Use COUNT(DISTINCT sr) to avoid duplicates from co-authorship. Exclude rows where country is NULL, empty, or 'NO COUNTRY'."
+  },
+  {
+    "question_id": "time_Q4",
+    "db_id": "time",
+    "category": "country_analysis",
+    "difficulty": "hard",
+    "tables_used": [
+      "affiliation",
+      "articleauthor",
+      "article"
+    ],
+    "question_es": "¿Cuáles son los 10 países con más publicaciones en el corpus de time? Muestra el país y el número de artículos, ordenados de mayor a menor.",
+    "question_en": "What are the top 10 countries with the most publications in the time corpus? Show the country and article count, ordered from highest to lowest.",
+    "SQL": "SELECT aff.country, COUNT(DISTINCT aff.sr) AS num_articles FROM affiliation aff WHERE aff.country IS NOT NULL AND aff.country != '' AND aff.country != 'NO COUNTRY' GROUP BY aff.country ORDER BY num_articles DESC LIMIT 10;",
+    "evidence_es": "La tabla affiliation relaciona artículos con países. Usar COUNT(DISTINCT sr) para evitar duplicados por coautoría. Excluir filas donde country sea NULL, vacío o 'NO COUNTRY'.",
+    "evidence_en": "The affiliation table links articles to countries. Use COUNT(DISTINCT sr) to avoid duplicates from co-authorship. Exclude rows where country is NULL, empty, or 'NO COUNTRY'."
+  },
+  {
+    "question_id": "networking_Q5",
+    "db_id": "networking",
+    "category": "tree_of_science",
+    "difficulty": "hard",
+    "tables_used": [
+      "treeofscience"
+    ],
+    "question_es": "¿Cómo se distribuyen los artículos del corpus de networking en las categorías del Tree of Science (root, trunk, leaf)? Muestra cada categoría y su conteo.",
+    "question_en": "How are the articles in the networking corpus distributed across Tree of Science categories (root, trunk, leaf)? Show each category and its count.",
+    "SQL": "SELECT tos, COUNT(1) AS total FROM treeofscience WHERE tos IS NOT NULL GROUP BY tos ORDER BY total DESC;",
+    "evidence_es": "TreeOfScience.tos contiene la clasificación (root, trunk, leaf, branch_N).",
+    "evidence_en": "TreeOfScience.tos contains the classification (root, trunk, leaf, branch_N)."
+  },
+  {
+    "question_id": "plantas_Q1",
+    "db_id": "plantas",
+    "category": "basic_count",
+    "difficulty": "simple",
+    "tables_used": [
+      "article"
+    ],
+    "question_es": "¿Cuántos artículos se publicaron por año en el corpus de plantas? Muestra el año y el conteo ordenado cronológicamente.",
+    "question_en": "How many articles were published per year in the plantas corpus? Show the year and count ordered chronologically.",
+    "SQL": "SELECT year, COUNT(1) AS total FROM article WHERE year IS NOT NULL GROUP BY year ORDER BY year;",
+    "evidence_es": "La columna year es INTEGER en la tabla article",
+    "evidence_en": "The year column is INTEGER in the article table"
+  },
+  {
+    "question_id": "clousure_Q3",
+    "db_id": "clousure",
+    "category": "quartile_filter",
+    "difficulty": "medium",
+    "tables_used": [
+      "article",
+      "scimagodb"
+    ],
+    "question_es": "Lista los 10 artículos del corpus de clousure publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
+    "question_en": "List the top 10 articles in the clousure corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+  },
+  {
+    "question_id": "clousure_Q5",
+    "db_id": "clousure",
+    "category": "tree_of_science",
+    "difficulty": "hard",
+    "tables_used": [
+      "treeofscience"
+    ],
+    "question_es": "¿Cómo se distribuyen los artículos del corpus de clousure en las categorías del Tree of Science (root, trunk, leaf)? Muestra cada categoría y su conteo.",
+    "question_en": "How are the articles in the clousure corpus distributed across Tree of Science categories (root, trunk, leaf)? Show each category and its count.",
+    "SQL": "SELECT tos, COUNT(1) AS total FROM treeofscience WHERE tos IS NOT NULL GROUP BY tos ORDER BY total DESC;",
+    "evidence_es": "TreeOfScience.tos contiene la clasificación (root, trunk, leaf, branch_N).",
+    "evidence_en": "TreeOfScience.tos contains the classification (root, trunk, leaf, branch_N)."
+  },
+  {
+    "question_id": "digitaltwin_Q5",
+    "db_id": "digitaltwin",
+    "category": "tree_of_science",
+    "difficulty": "hard",
+    "tables_used": [
+      "treeofscience"
+    ],
+    "question_es": "¿Cómo se distribuyen los artículos del corpus de digitaltwin en las categorías del Tree of Science (root, trunk, leaf)? Muestra cada categoría y su conteo.",
+    "question_en": "How are the articles in the digitaltwin corpus distributed across Tree of Science categories (root, trunk, leaf)? Show each category and its count.",
+    "SQL": "SELECT tos, COUNT(1) AS total FROM treeofscience WHERE tos IS NOT NULL GROUP BY tos ORDER BY total DESC;",
+    "evidence_es": "TreeOfScience.tos contiene la clasificación (root, trunk, leaf, branch_N).",
+    "evidence_en": "TreeOfScience.tos contains the classification (root, trunk, leaf, branch_N)."
+  },
+  {
+    "question_id": "pendulo_Q5",
+    "db_id": "pendulo",
+    "category": "tree_of_science",
+    "difficulty": "hard",
+    "tables_used": [
+      "treeofscience"
+    ],
+    "question_es": "¿Cómo se distribuyen los artículos del corpus de pendulo en las categorías del Tree of Science (root, trunk, leaf)? Muestra cada categoría y su conteo.",
+    "question_en": "How are the articles in the pendulo corpus distributed across Tree of Science categories (root, trunk, leaf)? Show each category and its count.",
+    "SQL": "SELECT tos, COUNT(1) AS total FROM treeofscience WHERE tos IS NOT NULL GROUP BY tos ORDER BY total DESC;",
+    "evidence_es": "TreeOfScience.tos contiene la clasificación (root, trunk, leaf, branch_N).",
+    "evidence_en": "TreeOfScience.tos contains the classification (root, trunk, leaf, branch_N)."
+  },
+  {
+    "question_id": "smm_Q1",
+    "db_id": "smm",
+    "category": "basic_count",
+    "difficulty": "simple",
+    "tables_used": [
+      "article"
+    ],
+    "question_es": "¿Cuántos artículos se publicaron por año en el corpus de smm? Muestra el año y el conteo ordenado cronológicamente.",
+    "question_en": "How many articles were published per year in the smm corpus? Show the year and count ordered chronologically.",
+    "SQL": "SELECT year, COUNT(1) AS total FROM article WHERE year IS NOT NULL GROUP BY year ORDER BY year;",
+    "evidence_es": "La columna year es INTEGER en la tabla article",
+    "evidence_en": "The year column is INTEGER in the article table"
+  },
+  {
+    "question_id": "articulodel5_Q2",
+    "db_id": "articulodel5",
+    "category": "author_ranking",
+    "difficulty": "medium",
+    "tables_used": [
+      "author",
+      "articleauthor"
+    ],
+    "question_es": "¿Cuáles son los 5 autores más prolíficos en el corpus de articulodel5? Muestra el nombre del autor y el número de artículos, ordenados de mayor a menor.",
+    "question_en": "Who are the top 5 most prolific authors in the articulodel5 corpus? Show the author name and article count, ordered from highest to lowest.",
+    "SQL": "SELECT a.authorname, COUNT(1) AS num_articles FROM articleauthor aa JOIN author a ON aa.authorid = a.authorid GROUP BY a.authorname ORDER BY num_articles DESC LIMIT 5;",
+    "evidence_es": "La relación autor-artículo está en articleauthor. AuthorName tiene el nombre del autor.",
+    "evidence_en": "The author-article relationship is in articleauthor. AuthorName has the author's name."
+  },
+  {
+    "question_id": "citricola_Q1",
+    "db_id": "citricola",
+    "category": "basic_count",
+    "difficulty": "simple",
+    "tables_used": [
+      "article"
+    ],
+    "question_es": "¿Cuántos artículos se publicaron por año en el corpus de citricola? Muestra el año y el conteo ordenado cronológicamente.",
+    "question_en": "How many articles were published per year in the citricola corpus? Show the year and count ordered chronologically.",
+    "SQL": "SELECT year, COUNT(1) AS total FROM article WHERE year IS NOT NULL GROUP BY year ORDER BY year;",
+    "evidence_es": "La columna year es INTEGER en la tabla article",
+    "evidence_en": "The year column is INTEGER in the article table"
+  },
+  {
+    "question_id": "wom_Q4",
+    "db_id": "wom",
+    "category": "country_analysis",
+    "difficulty": "hard",
+    "tables_used": [
+      "affiliation",
+      "articleauthor",
+      "article"
+    ],
+    "question_es": "¿Cuáles son los 10 países con más publicaciones en el corpus de wom? Muestra el país y el número de artículos, ordenados de mayor a menor.",
+    "question_en": "What are the top 10 countries with the most publications in the wom corpus? Show the country and article count, ordered from highest to lowest.",
+    "SQL": "SELECT aff.country, COUNT(DISTINCT aff.sr) AS num_articles FROM affiliation aff WHERE aff.country IS NOT NULL AND aff.country != '' AND aff.country != 'NO COUNTRY' GROUP BY aff.country ORDER BY num_articles DESC LIMIT 10;",
+    "evidence_es": "La tabla affiliation relaciona artículos con países. Usar COUNT(DISTINCT sr) para evitar duplicados por coautoría. Excluir filas donde country sea NULL, vacío o 'NO COUNTRY'.",
+    "evidence_en": "The affiliation table links articles to countries. Use COUNT(DISTINCT sr) to avoid duplicates from co-authorship. Exclude rows where country is NULL, empty, or 'NO COUNTRY'."
+  },
+  {
+    "question_id": "cambioclimatico_Q3",
+    "db_id": "cambioclimatico",
+    "category": "quartile_filter",
+    "difficulty": "medium",
+    "tables_used": [
+      "article",
+      "scimagodb"
+    ],
+    "question_es": "Lista los 10 artículos del corpus de cambioclimatico publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
+    "question_en": "List the top 10 articles in the cambioclimatico corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+  },
+  {
+    "question_id": "womm_Q2",
+    "db_id": "womm",
+    "category": "author_ranking",
+    "difficulty": "medium",
+    "tables_used": [
+      "author",
+      "articleauthor"
+    ],
+    "question_es": "¿Cuáles son los 5 autores más prolíficos en el corpus de womm? Muestra el nombre del autor y el número de artículos, ordenados de mayor a menor.",
+    "question_en": "Who are the top 5 most prolific authors in the womm corpus? Show the author name and article count, ordered from highest to lowest.",
+    "SQL": "SELECT a.authorname, COUNT(1) AS num_articles FROM articleauthor aa JOIN author a ON aa.authorid = a.authorid GROUP BY a.authorname ORDER BY num_articles DESC LIMIT 5;",
+    "evidence_es": "La relación autor-artículo está en articleauthor. AuthorName tiene el nombre del autor.",
+    "evidence_en": "The author-article relationship is in articleauthor. AuthorName has the author's name."
+  },
+  {
+    "question_id": "agrovoltaics_Q1",
+    "db_id": "agrovoltaics",
+    "category": "basic_count",
+    "difficulty": "simple",
+    "tables_used": [
+      "article"
+    ],
+    "question_es": "¿Cuántos artículos se publicaron por año en el corpus de agrovoltaics? Muestra el año y el conteo ordenado cronológicamente.",
+    "question_en": "How many articles were published per year in the agrovoltaics corpus? Show the year and count ordered chronologically.",
+    "SQL": "SELECT year, COUNT(1) AS total FROM article WHERE year IS NOT NULL GROUP BY year ORDER BY year;",
+    "evidence_es": "La columna year es INTEGER en la tabla article",
+    "evidence_en": "The year column is INTEGER in the article table"
+  },
+  {
+    "question_id": "singlanguages_Q2",
+    "db_id": "singlanguages",
+    "category": "author_ranking",
+    "difficulty": "medium",
+    "tables_used": [
+      "author",
+      "articleauthor"
+    ],
+    "question_es": "¿Cuáles son los 5 autores más prolíficos en el corpus de singlanguages? Muestra el nombre del autor y el número de artículos, ordenados de mayor a menor.",
+    "question_en": "Who are the top 5 most prolific authors in the singlanguages corpus? Show the author name and article count, ordered from highest to lowest.",
+    "SQL": "SELECT a.authorname, COUNT(1) AS num_articles FROM articleauthor aa JOIN author a ON aa.authorid = a.authorid GROUP BY a.authorname ORDER BY num_articles DESC LIMIT 5;",
+    "evidence_es": "La relación autor-artículo está en articleauthor. AuthorName tiene el nombre del autor.",
+    "evidence_en": "The author-article relationship is in articleauthor. AuthorName has the author's name."
+  },
+  {
+    "question_id": "microcontent_Q4",
+    "db_id": "microcontent",
+    "category": "country_analysis",
+    "difficulty": "hard",
+    "tables_used": [
+      "affiliation",
+      "articleauthor",
+      "article"
+    ],
+    "question_es": "¿Cuáles son los 10 países con más publicaciones en el corpus de microcontent? Muestra el país y el número de artículos, ordenados de mayor a menor.",
+    "question_en": "What are the top 10 countries with the most publications in the microcontent corpus? Show the country and article count, ordered from highest to lowest.",
+    "SQL": "SELECT aff.country, COUNT(DISTINCT aff.sr) AS num_articles FROM affiliation aff WHERE aff.country IS NOT NULL AND aff.country != '' AND aff.country != 'NO COUNTRY' GROUP BY aff.country ORDER BY num_articles DESC LIMIT 10;",
+    "evidence_es": "La tabla affiliation relaciona artículos con países. Usar COUNT(DISTINCT sr) para evitar duplicados por coautoría. Excluir filas donde country sea NULL, vacío o 'NO COUNTRY'.",
+    "evidence_en": "The affiliation table links articles to countries. Use COUNT(DISTINCT sr) to avoid duplicates from co-authorship. Exclude rows where country is NULL, empty, or 'NO COUNTRY'."
+  },
+  {
+    "question_id": "conflictoarmado_Q4",
+    "db_id": "conflictoarmado",
+    "category": "country_analysis",
+    "difficulty": "hard",
+    "tables_used": [
+      "affiliation",
+      "articleauthor",
+      "article"
+    ],
+    "question_es": "¿Cuáles son los 10 países con más publicaciones en el corpus de conflictoarmado? Muestra el país y el número de artículos, ordenados de mayor a menor.",
+    "question_en": "What are the top 10 countries with the most publications in the conflictoarmado corpus? Show the country and article count, ordered from highest to lowest.",
+    "SQL": "SELECT aff.country, COUNT(DISTINCT aff.sr) AS num_articles FROM affiliation aff WHERE aff.country IS NOT NULL AND aff.country != '' AND aff.country != 'NO COUNTRY' GROUP BY aff.country ORDER BY num_articles DESC LIMIT 10;",
+    "evidence_es": "La tabla affiliation relaciona artículos con países. Usar COUNT(DISTINCT sr) para evitar duplicados por coautoría. Excluir filas donde country sea NULL, vacío o 'NO COUNTRY'.",
+    "evidence_en": "The affiliation table links articles to countries. Use COUNT(DISTINCT sr) to avoid duplicates from co-authorship. Exclude rows where country is NULL, empty, or 'NO COUNTRY'."
+  },
+  {
+    "question_id": "cambioclimatico_Q5",
+    "db_id": "cambioclimatico",
+    "category": "tree_of_science",
+    "difficulty": "hard",
+    "tables_used": [
+      "treeofscience"
+    ],
+    "question_es": "¿Cómo se distribuyen los artículos del corpus de cambioclimatico en las categorías del Tree of Science (root, trunk, leaf)? Muestra cada categoría y su conteo.",
+    "question_en": "How are the articles in the cambioclimatico corpus distributed across Tree of Science categories (root, trunk, leaf)? Show each category and its count.",
+    "SQL": "SELECT tos, COUNT(1) AS total FROM treeofscience WHERE tos IS NOT NULL GROUP BY tos ORDER BY total DESC;",
+    "evidence_es": "TreeOfScience.tos contiene la clasificación (root, trunk, leaf, branch_N).",
+    "evidence_en": "TreeOfScience.tos contains the classification (root, trunk, leaf, branch_N)."
+  },
+  {
+    "question_id": "womm_Q1",
+    "db_id": "womm",
+    "category": "basic_count",
+    "difficulty": "simple",
+    "tables_used": [
+      "article"
+    ],
+    "question_es": "¿Cuántos artículos se publicaron por año en el corpus de womm? Muestra el año y el conteo ordenado cronológicamente.",
+    "question_en": "How many articles were published per year in the womm corpus? Show the year and count ordered chronologically.",
+    "SQL": "SELECT year, COUNT(1) AS total FROM article WHERE year IS NOT NULL GROUP BY year ORDER BY year;",
+    "evidence_es": "La columna year es INTEGER en la tabla article",
+    "evidence_en": "The year column is INTEGER in the article table"
+  },
+  {
+    "question_id": "bioinformatics_Q1",
+    "db_id": "bioinformatics",
+    "category": "basic_count",
+    "difficulty": "simple",
+    "tables_used": [
+      "article"
+    ],
+    "question_es": "¿Cuántos artículos se publicaron por año en el corpus de bioinformatics? Muestra el año y el conteo ordenado cronológicamente.",
+    "question_en": "How many articles were published per year in the bioinformatics corpus? Show the year and count ordered chronologically.",
+    "SQL": "SELECT year, COUNT(1) AS total FROM article WHERE year IS NOT NULL GROUP BY year ORDER BY year;",
+    "evidence_es": "La columna year es INTEGER en la tabla article",
+    "evidence_en": "The year column is INTEGER in the article table"
+  },
+  {
+    "question_id": "clousure_Q1",
+    "db_id": "clousure",
+    "category": "basic_count",
+    "difficulty": "simple",
+    "tables_used": [
+      "article"
+    ],
+    "question_es": "¿Cuántos artículos se publicaron por año en el corpus de clousure? Muestra el año y el conteo ordenado cronológicamente.",
+    "question_en": "How many articles were published per year in the clousure corpus? Show the year and count ordered chronologically.",
+    "SQL": "SELECT year, COUNT(1) AS total FROM article WHERE year IS NOT NULL GROUP BY year ORDER BY year;",
+    "evidence_es": "La columna year es INTEGER en la tabla article",
+    "evidence_en": "The year column is INTEGER in the article table"
+  }
+]

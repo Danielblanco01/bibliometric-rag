@@ -1,0 +1,1088 @@
+{
+  "db_name": "plantas",
+  "db_path": "db\\sqlite\\plantas.db",
+  "db_size_bytes": 23080960,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 30862,
+      "sample_rows": [
+        {
+          "sr": "YANG X, 2005, J INTEGR PLANT BIOL",
+          "authorid": "YANG_X_XIAOE_YANG_0000-0003-2714-6483",
+          "affiliation": "ZHEJIANG UNIVERSITY, CN",
+          "country": "CHINA"
+        },
+        {
+          "sr": "YANG W, 2019, CHEMOSPHERE",
+          "authorid": "YANG_X_XIAOE_YANG_0000-0003-2714-6483",
+          "affiliation": "ZHEJIANG UNIVERSITY, CN",
+          "country": "CHINA"
+        },
+        {
+          "sr": "CHENG B, 2023",
+          "authorid": "YANG_X_XIUJUAN_YANG_0000-0003-2714-6483",
+          "affiliation": "SHANXI MEDICAL UNIVERSITY, CN",
+          "country": "CHINA"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 6511,
+      "sample_rows": [
+        {
+          "sr": "CHUN S, 2025, PLANT PHYSIOL BIOCH",
+          "title": "EXPLORING THE METABOLOME NETWORK AND PHYTOREMEDIATION POTENTIAL OF WILD PLANT SPECIES THRIVING IN A HEAVY METAL-CONTAMINATED ABANDONED MINE IN KOREA",
+          "abstract": "HEAVY METAL CONTAMINATION POSES CONSIDERABLE ECOLOGICAL AND HEALTH RISKS, PARTICULARLY IN REGIONS AFFECTED BY ABANDONED MINING OPERATIONS. THIS STUDY ADDRESSES THE LIMITED UNDERSTANDING OF THE METABOLIC RESPONSES OF DIFFERENT WILD PLANT SPECIES TO HEAVY METAL STRESS IN NATURAL ECOSYSTEMS AND ABANDONED MINE SITES. IN THIS STUDY, WE AIMED TO INVESTIGATE THE RESILIENCE AND METABOLIC ADAPTATIONS OF PLANT SPECIES THRIVING IN HEAVY METAL-CONTAMINATED SOILS AT ABANDONED MINE SITES IN SOUTH KOREA. SEVENTEEN PLANT SPECIES WERE IDENTIFIED, WITH PLANTAGO ASIATICA AND AMBROSIA ARTEMISIIFOLIA DISPLAYING HIGH TRANSLOCATION FACTORS (TFS) FOR ARSENIC AND ZINC, RESPECTIVELY, HIGHLIGHTING THEIR PHYTOREMEDIATION POTENTIAL. CONVERSELY, AILANTHUS ALTISSIMA EXHIBITED A LOW TF AND CONFINED HEAVY METALS TO ITS ROOTS, SUPPORTING ITS SUITABILITY FOR PHYTOSTABILIZATION. METABOLOME ANALYSIS REVEALED DISTINCT METABOLIC PROFILES BETWEEN PLANTS FROM CONTAMINATED AND CONTROL SITES, WITH KEY METABOLITES, SUCH AS MALIC ACID, TARTARIC ACID, AND SUCROSE, PLAYING CRITICAL ROLES IN DETOXIFICATION. SPECIES-SPECIFIC METABOLIC RESPONSES WERE OBSERVED, HIGHLIGHTING DISTINCT BIOCHEMICAL STRATEGIES TO MANAGE HEAVY METAL STRESS. ASSOCIATION NETWORK ANALYSIS REVEALED THAT MALIC ACID, A KEY METABOLITE IN THE TRICARBOXYLIC ACID CYCLE, WAS LINKED TO STRESS-RELATED PATHWAYS INVOLVING Γ-AMINOBUTYRIC ACID, ALANINE, AND MALTOSE, SUPPORTING HEAVY METAL CHELATION AND ENHANCED STRESS RESILIENCE. THESE FINDINGS HIGHLIGHT THE ROLE OF WILD PLANT SPECIES IN MITIGATING CONTAMINATION AND REVEAL KEY METABOLIC MECHANISMS. OUR STUDY PROVIDES NOVEL FIELD-BASED INSIGHTS INTO SPECIES-SPECIFIC AND SHARED BIOCHEMICAL RESPONSES, OFFERING A FOUNDATION FOR MORE EFFECTIVE AND SUSTAINABLE PHYTOREMEDIATION STRATEGIES. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "S., CHUN, SEONG-JUN; J., KIM, JIHOON; Y., CUI, YINGSHUN; J., LEE, JUN-WOO; C., KIM, CHANG-GI; K., NAM, KYONGHEE",
+          "author_full_names": "CHUN, SEONG-JUN (57194332312); KIM, JIHOON (58505813200); CUI, YINGSHUN (16302914100); LEE, JUN-WOO (57195602775); KIM, CHANG-GI (57188553789); NAM, KYONGHEE (8869525700)",
+          "authors_id": "57194332312; 58505813200; 16302914100; 57195602775; 57188553789; 8869525700",
+          "authors_with_affiliations": "CHUN, SEONG-JUN, DIVISION OF ECOLOGICAL APPLICATION RESEARCH, NATIONAL INSTITUTE OF ECOLOGY, SEOCHEON, SOUTH KOREA; KIM, JIHOON, DIVISION OF ECOLOGICAL APPLICATION RESEARCH, NATIONAL INSTITUTE OF ECOLOGY, SEOCHEON, SOUTH KOREA, DEPARTMENT OF BIOLOGICAL SCIENCES, WONKWANG UNIVERSITY, IKSAN, SOUTH KOREA; CUI, YINGSHUN, JEONBUK INSTITUTE FOR FOOD-BIOINDUSTRY, JEONJU, SOUTH KOREA; LEE, JUN-WOO, DIVISION OF ECOLOGICAL APPLICATION RESEARCH, NATIONAL INSTITUTE OF ECOLOGY, SEOCHEON, SOUTH KOREA; KIM, CHANG-GI, BIO-EVALUATION CENTER, KOREA RESEARCH INSTITUTE OF BIOSCIENCE AND BIOTECHNOLOGY, DAEJEON, SOUTH KOREA; NAM, KYONGHEE, DIVISION OF ECOLOGICAL APPLICATION RESEARCH, NATIONAL INSTITUTE OF ECOLOGY, SEOCHEON, SOUTH KOREA",
+          "affiliations": "NATIONAL INSTITUTE OF ECOLOGY, SEOCHEON, SOUTH KOREA; WONKWANG UNIVERSITY, IKSAN, SOUTH KOREA; JEONBUK INSTITUTE FOR FOOD-BIOINDUSTRY, JEONJU, SOUTH KOREA; KOREA RESEARCH INSTITUTE OF BIOSCIENCE AND BIOTECHNOLOGY, DAEJEON, SOUTH KOREA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "PLANT PHYSIOLOGY AND BIOCHEMISTRY",
+          "source_title": "PLANT PHYSIOL BIOCH",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "110072",
+          "doi": "10.1016/J.PLAPHY.2025.110072",
+          "issn": "09819428; 18732690",
+          "isbn": null,
+          "coden": "PPBIE",
+          "source": "SCOPUS",
+          "publisher": "ELSEVIER MASSON S.R.L.",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "ALKORTA, ITZIAR, PHYTOSTABILIZATION OF METAL CONTAMINATED SOILS, REVIEWS ON ENVIRONMENTAL HEALTH, 25, 2, PP. 135-146, (2010); ELASTO PLASTIC AND DAMAGE MODELING OF REINFORCED CONCRETE, (2008); ARCHER, M. J.G., RESPONSE OF SIX AUSTRALIAN PLANT SPECIES TO HEAVY METAL CONTAMINATION AT AN ABANDONED MINE SITE, WATER, AIR, AND SOIL POLLUTION, 157, 1-4, PP. 257-267, (2004); ASSENOV, YASSEN, COMPUTING TOPOLOGICAL PARAMETERS OF BIOLOGICAL NETWORKS, BIOINFORMATICS, 24, 2, PP. 282-284, (2008); J R STAT SOC SERIES B STAT METHODOL, (1995); CHAPLYGIN, VICTOR A., THE EFFECT OF TECHNOGENIC EMISSIONS ON THE HEAVY METALS ACCUMULATION BY HERBACEOUS PLANTS, ENVIRONMENTAL MONITORING AND ASSESSMENT, 190, 3, (2018); CHEN, CHIEN TEH, REGULATION OF PROLINE ACCUMULATION IN DETACHED RICE LEAVES EXPOSED TO EXCESS COPPER, PLANT SCIENCE, 160, 2, PP. 283-290, (2001); CHUN, SEONG-JUN, ECOLOGICAL NETWORK ANALYSIS REVEALS DISTINCTIVE MICROBIAL MODULES ASSOCIATED WITH HEAVY METAL CONTAMINATION OF ABANDONED MINE SOILS IN KOREA, ENVIRONMENTAL POLLUTION, 289, (2021); INTERJOURNAL COMPLEX SYSTEMS, (2006); DIXON, RICHARD ARTHUR, STRESS-INDUCED PHENYLPROPANOID METABOLISM, PLANT CELL, 7, 7, PP. 1085-1097, (1995)",
+          "author_keywords": "ABANDONED MINE SITE; HEAVY METAL CONTAMINATION; METABOLIC ADAPTATION; PHYTOREMEDIATION; SOIL REMEDIATION; TRANSLOCATION FACTOR; WILD PLANT SPECIES; METALS, HEAVY; SOIL POLLUTANTS; HEAVY METAL; BIOREMEDIATION; METABOLISM; METABOLOME; MINING; PLANT; SOIL POLLUTANT; SOUTH KOREA; BIODEGRADATION, ENVIRONMENTAL; METABOLOME; METALS, HEAVY; MINING; PLANTS; REPUBLIC OF KOREA; SOIL POLLUTANTS",
+          "index_keywords": "HEAVY METAL; BIOREMEDIATION; METABOLISM; METABOLOME; MINING; PLANT; SOIL POLLUTANT; SOUTH KOREA; BIODEGRADATION, ENVIRONMENTAL; METABOLOME; METALS, HEAVY; MINING; PLANTS; REPUBLIC OF KOREA; SOIL POLLUTANTS",
+          "chemicals_cas": "METALS, HEAVY; SOIL POLLUTANTS",
+          "molecular_sequence_numbers": null,
+          "funding_texts": "WE THANK THE RESEARCHERS AT THE NATIONAL INSTITUTE OF ECOLOGY FOR THEIR SUPPORT IN SAMPLE COLLECTION AND VEGETATION SURVEYS. THIS RESEARCH WAS SUPPORTED BY THE NATIONAL INSTITUTE OF ECOLOGY (NIE) AND FUNDED BY THE MINISTRY OF ENVIRONMENT (MOE) OF THE REPUBLIC OF KOREA (NIE-A-2025-04; NIE-A-2025-10; NIE-A-2025-11).",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 40441104,
+          "eid": "2-S2.0-105006733680",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105006733680&DOI=10.1016%2FJ.PLAPHY.2025.110072&PARTNERID=40&MD5=4BE1C9C82BA0A3249EBDEA9C0122617A",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "ALMEAIWEED N, 2025, SUSTAINABILITY",
+          "title": "SUSTAINABLE MANAGEMENT APPROACHES TO HEAVY METAL POLLUTION IN ARID SOILS USING SOIL AMENDMENTS AND PLANT-BASED REMEDIATION",
+          "abstract": "THIS STUDY EXAMINED THE EFFECT OF SULFUR, ETHYLENEDIAMINETETRAACETIC ACID (EDTA), OLIVE MILL WASTEWATER (OMW), AND THEIR MIXTURES IN REMEDIATING METAL-POLLUTED SOILS BY IMPLEMENTING BOTH LEACHING TRIALS AND A GREENHOUSE EXPERIMENT WITH SUNFLOWER (HELIANTHUS ANNUUS). IN THE LEACHING STUDY, SOILS WERE SUBJECTED TO FIVE DISCHARGE VOLUMES (V1–V5). EDTA SIGNIFICANTLY IMPROVED METAL MOBILITY OF CD (221.4) MG·KG−1 IN V2, PB (340.8) MG·KG−1 IN V3, AND ZN (1.01) MG·KG−1 IN V3, WHILE OMW MODERATELY MOBILIZED CD AND MN. HOWEVER, SULFUR MITIGATED LEACHING BY BUFFERING SOIL PH AND METAL IMMOBILIZATION. MIXED TREATMENTS REVEALED MODERATE LEACHING BEHAVIOR. EDTA LOWERED SOIL PH (5.3) AND RAISED EC (1763) ΜS/CM, WHILE SULFUR MAINTAINED STABLE CHEMICAL ENVIRONMENTS. IN THE GREENHOUSE EXPERIMENT, AMENDMENTS SIGNIFICANTLY INFLUENCED BIOMASS AND METAL UPTAKE. SUNFLOWER ROOTS ACCUMULATED THE HIGHEST CD UNDER SULFUR (733.5) MG·KG−1 AND MN UNDER EDTA (743.3) MG·KG−1. EDTA RESTRICTED CD TRANSLOCATION (TF = 0), WHILE OMW ENHANCED CR MOVEMENT TO SHOOTS (TF = 17.6). EDTA ALSO REDUCED CD BIOAVAILABILITY, WHEREAS OMW RAISED PB AND MN AVAILABILITY. OVERALL, EDTA IMPROVED METAL SOLUBILITY FOR POTENTIAL REMOVAL AND SULFUR IN STABILIZED METALS, WHILE OMW ACTED AS A MODERATE MOBILIZER. SUNFLOWER DEMONSTRATED SELECTIVE METAL UPTAKE, INDICATING ITS POTENTIAL IN PHYTOREMEDIATION STRATEGIES TAILORED TO SPECIFIC CONTAMINANTS. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "N., ALMEAIWEED, NASSER; S.S., AL-OUD, SAUD S.; K.D., ALOTAIBI, KHALED D.; M.A., AL WATBAN, MOHANNAD A.; W.S., ALROBAISH, WAEEL SALIH; M.S., ALORF, MAJED S.",
+          "author_full_names": "ALMEAIWEED, NASSER (57220596689); AL-OUD, SAUD S. (52163187500); ALOTAIBI, KHALED D. (37076695500); AL WATBAN, MOHANNAD A. (60075844000); ALROBAISH, WAEEL SALIH (57221302264); ALORF, MAJED S. (57222663220)",
+          "authors_id": "57220596689; 52163187500; 37076695500; 60075844000; 57221302264; 57222663220",
+          "authors_with_affiliations": "ALMEAIWEED, NASSER, SUSTAINABILITY AND ENVIRONMENT SECTOR, KING ABDULAZIZ CITY FOR SCIENCE AND TECHNOLOGY, RIYADH, SAUDI ARABIA; AL-OUD, SAUD S., DEPARTMENT OF SOIL SCIENCES, KING SAUD UNIVERSITY, RIYADH, SAUDI ARABIA; ALOTAIBI, KHALED D., DEPARTMENT OF SOIL SCIENCES, KING SAUD UNIVERSITY, RIYADH, SAUDI ARABIA; AL WATBAN, MOHANNAD A., SUSTAINABILITY AND ENVIRONMENT SECTOR, KING ABDULAZIZ CITY FOR SCIENCE AND TECHNOLOGY, RIYADH, SAUDI ARABIA; ALROBAISH, WAEEL SALIH, SUSTAINABILITY AND ENVIRONMENT SECTOR, KING ABDULAZIZ CITY FOR SCIENCE AND TECHNOLOGY, RIYADH, SAUDI ARABIA; ALORF, MAJED S., SUSTAINABILITY AND ENVIRONMENT SECTOR, KING ABDULAZIZ CITY FOR SCIENCE AND TECHNOLOGY, RIYADH, SAUDI ARABIA",
+          "affiliations": "KING ABDULAZIZ CITY FOR SCIENCE AND TECHNOLOGY, RIYADH, SAUDI ARABIA; KING SAUD UNIVERSITY, RIYADH, SAUDI ARABIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "SUSTAINABILITY (SWITZERLAND)",
+          "source_title": "SUSTAINABILITY",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "7558",
+          "doi": "10.3390/SU17167558",
+          "issn": "20711050",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "MULTIDISCIPLINARY DIGITAL PUBLISHING INSTITUTE (MDPI)",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "ABDELKRIM, SOUHIR, HEAVY METAL ACCUMULATION IN LATHYRUS SATIVUS GROWING IN CONTAMINATED SOILS AND IDENTIFICATION OF SYMBIOTIC RESISTANT BACTERIA, ARCHIVES OF MICROBIOLOGY, 201, 1, PP. 107-121, (2019); SONKER, SWATI, RECENT TRENDS ON BIOREMEDIATION OF HEAVY METALS; AN INSIGHT WITH REFERENCE TO THE POTENTIAL OF MARINE MICROBES, INTERNATIONAL JOURNAL OF ENVIRONMENTAL SCIENCE AND TECHNOLOGY, 21, 15, PP. 9763-9774, (2024); RAHMAN, ZEESHANUR, BIOREMEDIATION OF TOXIC HEAVY METALS (THMS) CONTAMINATED SITES: CONCEPTS, APPLICATIONS AND CHALLENGES, ENVIRONMENTAL SCIENCE AND POLLUTION RESEARCH, 27, 22, PP. 27563-27581, (2020); AHMED, SHAMS FORRUQUE, HEAVY METAL TOXICITY, SOURCES, AND REMEDIATION TECHNIQUES FOR CONTAMINATED WATER AND SOIL, ENVIRONMENTAL TECHNOLOGY AND INNOVATION, 25, (2022); YANG, WEICHUN, EDITORIAL: REMEDIATION AND HEALTH RISKS OF HEAVY METAL CONTAMINATED SOILS, FRONTIERS IN ENVIRONMENTAL SCIENCE, 12, (2024); WANG, ZHAOLONG, EDITORIAL: PHYTOREMEDIATION OF HEAVY METAL CONTAMINATED SOIL: TECHNOLOGY, MECHANISM, AND IMPLEMENTATION, FRONTIERS IN PLANT SCIENCE, 14, (2023); MISHRA, SUMIT, VARIOUS SOURCES OF HEAVY METALS CONTAMINATION, INCLUDING INDUSTRIAL ACTIVITIES, MINING, AGRICULTURE, AND URBANIZATION, PP. 71-94, (2024); BIOMANAGEMENT OF METAL CONTAMINATED SOILS, (2011); HEAVY METALS IN SOILS, (2013); WAN, YANAN, HEAVY METALS IN AGRICULTURAL SOILS: SOURCES, INFLUENCING FACTORS, AND REMEDIATION STRATEGIES, TOXICS, 12, 1, (2024)",
+          "author_keywords": "EDTA; HEAVY METALS; LEACHING; OLIVE MILL WASTEWATER; PHYTOREMEDIATION; SOIL AMENDMENTS; SULFUR; SUNFLOWER; EDTA; EXPERIMENTAL STUDY; HEAVY METAL; LEACHING; PHYTOREMEDIATION; SOIL AMENDMENT; SOIL POLLUTION; SULFUR; WASTEWATER TREATMENT",
+          "index_keywords": "EDTA; EXPERIMENTAL STUDY; HEAVY METAL; LEACHING; PHYTOREMEDIATION; SOIL AMENDMENT; SOIL POLLUTION; SULFUR; WASTEWATER TREATMENT",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105014465494",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105014465494&DOI=10.3390%2FSU17167558&PARTNERID=40&MD5=FAFC53BABAE459CC9BFB69249B430DEE",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "MONISHA S, 2025, ",
+          "title": "ANALYSIS OF PLANTS, HELIANTHUS ANNUUS (SUNFLOWER) AND GOSSYPIUM HERBACEUM (COTTON), FOR THE CONTROL OF HEAVY METALS CHROMIUM AND ARSENIC USING PHYTOREMEDIATION TECHNIQUES",
+          "abstract": "HEAVY METAL POLLUTION RELEASED INTO THE SURFACE ENVIRONMENT POSES A SIGNIFICANT THREAT, BEING HAZARDOUS TO BOTH THE ENVIRONMENT AND LIVING ORGANISMS. PHYTOREMEDIATION THUS APPEARS AS A VIABLE TECHNIQUE TO ADDRESS HEAVY METAL POLLUTION IN SOILS IMPACTED BY INDUSTRIAL EFFLUENTS. TO IDENTIFY THE GROWTH PERFORMANCE OF SUNFLOWER AND COTTON SEEDS UNDER VARIOUS CONCENTRATIONS OF ARSENIC AND CHROMIUM PRESENT IN THE TANNERY INDUSTRIAL WASTEWATER IN THE CHENGALPATTU REGION, AND TO IDENTIFY THE ACCUMULATION OF ARSENIC(AS)AS AND CHROMIUM (CR) IN THE ROOTS, SHOOTS, AND SOIL OF THESE PLANTS. THIS PAPER EXAMINED THE USEFULNESS OF SUNFLOWER (HELIANTHUS ANNUUS) AND COTTON (GOSSYPIUM HERBACEUM) IN ERADICATING CR AND AS-POLLUTED SOILS ORIGINATING FROM TANNERY WASTEWATER. IN THIS EXPERIMENT, COMPLETELY RANDOMIZED BLOCK DESIGN (CBRD) TESTING WAS PERFORMED, AND THE SAMPLES WERE ANALYZED USING INDUCTIVELY COUPLED PLASMA MASS SPECTROMETRY (ICP-MS). THE ACCUMULATION OF CR IN SUNFLOWERS WAS 120 MG.KG-1 IN THE ROOTS AND 25 MG.KG-1 IN THE ABOVE-GROUND PARTS. AS ACCUMULATED TO 85 MG.KG-1 IN THE ROOTS AND 15 MG.KG-1 IN THE ABOVE-GROUND PARTS. SIMILARLY, COTTON PLANTS ACCUMULATED 90 MG.KG-1 OF CR IN THE ROOTS AND 20 MG.KG-1 IN THE ABOVE-GROUND PARTS. AS ACCUMULATION IN COTTON PLANTS WAS 100 MG.KG-1 IN THE ROOTS AND 30 MG.KG-1 IN THE ABOVEGROUND PARTS. THE STUDY INFERRED THAT, IN COMPARISON TO THE OTHER PLANTS, THE CONCENTRATIONS OF CR IN SUNFLOWER ROOTS WERE SIGNIFICANTLY HIGHER, BUT COTTON WAS FOUND TO HAVE A BETTER ABILITY TO TAKE UP AS IN THE ROOTS AS WELL AS IN THE AERIAL PARTS OF THE PLANT. IT HENCE DEMONSTRATES THE APPLICABILITY OF SUNFLOWER AND COTTON TO SUPPORT PHYTOREMEDIATION EFFORTS SUSTAINABLY WITHIN INDUSTRIAL ENVIRONMENTS TO MITIGATE POLLUTION AND IMPROVE THE QUALITY OF THE SOIL. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "S., MONISHA, S.; S.P., SANGEETHA, SREEKUMAR PRABHA",
+          "author_full_names": "MONISHA, S. (58687446100); SANGEETHA, SREEKUMAR PRABHA (57204260163)",
+          "authors_id": "58687446100; 57204260163",
+          "authors_with_affiliations": "MONISHA, S., DEPARTMENT OF CIVIL ENGINEERING, AARUPADAI VEEDU INSTITUTE OF TECHNOLOGY, CHENNAI, INDIA; SANGEETHA, SREEKUMAR PRABHA, DEPARTMENT OF CIVIL ENGINEERING, AARUPADAI VEEDU INSTITUTE OF TECHNOLOGY, CHENNAI, INDIA",
+          "affiliations": "AARUPADAI VEEDU INSTITUTE OF TECHNOLOGY, CHENNAI, INDIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "NATURE ENVIRONMENT AND POLLUTION TECHNOLOGY",
+          "source_title": null,
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "B4237",
+          "doi": "10.46488/NEPT.2025.V24I02.B4237",
+          "issn": "23953454; 09726268",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "TECHNOSCIENCE PUBLICATIONS",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS",
+          "cited_by": 0,
+          "references": "ABDEL-SHAFY, HUSSEIN I., PHYTOREMEDIATION FOR THE ELIMINATION OF METALS, PESTICIDES, PAHS, AND OTHER POLLUTANTS FROM WASTEWATER AND SOIL, PP. 101-136, (2018); WORLD J ADV RES REVIEWS, (2024); AGHELAN, NASTARAN, EVALUATION OF SOME CHELATING AGENTS ON PHYTOREMEDIATION EFFICIENCY OF AMARANTHUS CAUDATUS L. AND TAGETES PATULA L. IN SOILS CONTAMINATED WITH LEAD, JOURNAL OF ENVIRONMENTAL HEALTH SCIENCE AND ENGINEERING, 19, 1, PP. 503-514, (2021); ALABOUDI, KHALID ABDULLAH N., PHYTOREMEDIATION OF PB AND CD CONTAMINATED SOILS BY USING SUNFLOWER (HELIANTHUS ANNUUS) PLANT, ANNALS OF AGRICULTURAL SCIENCES, 63, 1, PP. 123-127, (2018); ALENGEBAWY, AHMED, HEAVY METALS AND PESTICIDES TOXICITY IN AGRICULTURAL SOIL AND PLANTS: ECOLOGICAL RISKS AND HUMAN HEALTH IMPLICATIONS, TOXICS, 9, 3, PP. 1-34, (2021); JOURNAL OF PHARMACEUTICAL SCIENCES AND RESEARCH, (2019); ARULMATHI, PRAKASAM, TREATMENT OF TEXTILE WASTEWATER BY COAGULATION–FLOCCULATION PROCESS USING GOSSYPIUM HERBACEUM AND POLYANILINE COAGULANTS, CLEAN - SOIL, AIR, WATER, 47, 7, (2019); PURE APPL BIOL, (2015); IJCS, (2020); MICROBIAL BIOTECHNOLOGY IN ENVIRONMENTAL MONITORING AND CLEANUP, (2018)",
+          "author_keywords": "GOSSYPIUM HERBACEUM; HEAVY METAL POLLUTION; HELIANTHUS ANNUUS; ICP-MS; PHYTOREMEDIATION; ARSENIC; BIOACCUMULATION; CHROMIUM; COTTON; DICOTYLEDON; HEAVY METAL; PHYTOREMEDIATION; SOIL POLLUTION; SOIL QUALITY; WASTEWATER TREATMENT; CHINGLEPUT",
+          "index_keywords": "ARSENIC; BIOACCUMULATION; CHROMIUM; COTTON; DICOTYLEDON; HEAVY METAL; PHYTOREMEDIATION; SOIL POLLUTION; SOIL QUALITY; WASTEWATER TREATMENT; CHINGLEPUT",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THE AUTHORS WISH TO EXPRESS THEIR GRATITUDE TO AARUPADAI VEEDU INSTITUTE OF TECHNOLOGY, VINAYAKA MISSIONS RESEARCH FOUNDATION FOR PROVIDING THE INFRASTRUCTURE AND LAB FACILITIES TO CARRY OUT THE RESEARCH WORK.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105008341354",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105008341354&DOI=10.46488%2FNEPT.2025.V24I02.B4237&PARTNERID=40&MD5=82896B3DE8416557F6E5833E1A9D86D9",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 30888,
+      "sample_rows": [
+        {
+          "sr": "YANG X, 2005, J INTEGR PLANT BIOL",
+          "authorid": "YANG_X_XIAOE_YANG_0000-0003-2714-6483",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "YANG W, 2019, CHEMOSPHERE",
+          "authorid": "YANG_X_XIAOE_YANG_0000-0003-2714-6483",
+          "authororder": 5,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "CHENG B, 2023",
+          "authorid": "YANG_X_XIUJUAN_YANG_0000-0003-2714-6483",
+          "authororder": 8,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 22353,
+      "sample_rows": [
+        {
+          "authorid": "YANG_X_XIAOE_YANG_0000-0003-2714-6483",
+          "authorname": "YANG X.",
+          "authorfullname": "XIAOE YANG",
+          "orcid": "0000-0003-2714-6483",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "YANG_X_XIUJUAN_YANG_0000-0003-2714-6483",
+          "authorname": "YANG X.",
+          "authorfullname": "XIUJUAN YANG",
+          "orcid": "0000-0003-2714-6483",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "YANG_X_XINGKE_YANG_0000-0003-2714-6483",
+          "authorname": "YANG X.",
+          "authorfullname": "XINGKE YANG",
+          "orcid": "0000-0003-2714-6483",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 8274,
+      "sample_rows": [
+        {
+          "sr": "CHUN S, 2025, PLANT PHYSIOL BIOCH",
+          "sr_ref": "HEBERLE H, 2015, BMC BIOINF"
+        },
+        {
+          "sr": "CHUN S, 2025, PLANT PHYSIOL BIOCH",
+          "sr_ref": "ALKORTA I, 2010, REV ENVIRON HEALTH"
+        },
+        {
+          "sr": "CHUN S, 2025, PLANT PHYSIOL BIOCH",
+          "sr_ref": "IHAKA R, 1996, J COMPUT GRAPH STAT"
+        }
+      ]
+    },
+    "figure_1_data": {
+      "columns": [
+        {
+          "name": "py",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 21,
+      "sample_rows": [
+        {
+          "py": 2025,
+          "total": 9
+        },
+        {
+          "py": 2024,
+          "total": 15
+        },
+        {
+          "py": 2023,
+          "total": 19
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 763,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "BIOSCIENCES BIOTECHNOLOGY RESEARCH ASIA"
+        },
+        {
+          "journal_id": 2,
+          "source_title": null,
+          "journal": "INTERNATIONAL JOURNAL OF APPLIED ENGINEERING RESEARCH"
+        },
+        {
+          "journal_id": 3,
+          "source_title": null,
+          "journal": "INTERNATIONAL JOURNAL OF ENGINEERING AND ADVANCED TECHNOLOGY"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 7596,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "ZIARATI P, 2015,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "SAHARTY AAE, 2014,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 2,
+          "sr": "SUBHA M, 2017,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1071,
+      "sample_rows": [
+        {
+          "sr": "BAKER A, 1981, J PLANT NUTR",
+          "tos": "root",
+          "author": "BAKER A.J.M.",
+          "title": "ACCUMULATORS AND EXCLUDERS ‐STRATEGIES IN THE RESPONSE OF PLANTS TO HEAVY METALS",
+          "year": 1981,
+          "doi": "10.1080/01904168109362867",
+          "author_keywords": "HYDRAULIC ACCUMULATOR"
+        },
+        {
+          "sr": "KUMAR P, 1995",
+          "tos": "root",
+          "author": "KUMAR P.; DUSHENKOV S.; MOTTO H.L.; RASKIN I.",
+          "title": "PHYTOEXTRACTION: THE USE OF PLANTS TO REMOVE HEAVY METALS FROM SOILS",
+          "year": 1995,
+          "doi": "10.1021/ES00005A014",
+          "author_keywords": "ICON; ALTMETRICS; MICROBLOGGING"
+        },
+        {
+          "sr": "SALT D, 1995, NAT BIOTECHNOL",
+          "tos": "root",
+          "author": "SALT D.E.; BLAYLOCK M.J.; KUMAR N.P.; DUSHENKOV S.; ENSLEY B.D.; CHET I.; RASKIN I.",
+          "title": "PHYTOREMEDIATION: A NOVEL STRATEGY FOR THE REMOVAL OF TOXIC METALS FROM THE ENVIRONMENT USING PLANTS",
+          "year": 1995,
+          "doi": "10.1038/NBT0595-468",
+          "author_keywords": "PHYTOEXTRACTION PROCESS"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [
+    "figure_1_data"
+  ],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 6511
+}

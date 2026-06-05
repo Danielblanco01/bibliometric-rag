@@ -1,0 +1,1055 @@
+{
+  "db_name": "cambioclimatico",
+  "db_path": "db\\sqlite\\cambioclimatico.db",
+  "db_size_bytes": 74899456,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 99161,
+      "sample_rows": [
+        {
+          "sr": "THUILLER W, 2004, J BIOGEOGR",
+          "authorid": "THUILLER_W_WILFRIED_THUILLER_0000-0002-5388-5274",
+          "affiliation": "CENTRE D'ÉCOLOGIE FONCTIONNELLE ET ÉVOLUTIVE, FR",
+          "country": "FRANCE"
+        },
+        {
+          "sr": "ALSOS I, 2012",
+          "authorid": "THUILLER_W_WILFRIED_THUILLER_0000-0002-5388-5274",
+          "affiliation": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE, FR",
+          "country": "FRANCE"
+        },
+        {
+          "sr": "PEREIRA H, 2024, SCIENCE",
+          "authorid": "THUILLER_W_WILFRIED_THUILLER_0000-0002-5388-5274",
+          "affiliation": "UNIVERSITÉ SAVOIE MONT BLANC, FR",
+          "country": "FRANCE"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 15979,
+      "sample_rows": [
+        {
+          "sr": "SANGAT SS, 2025, ",
+          "title": "AFRO-DESCENDANT LANDS IN SOUTH AMERICA CONTRIBUTE TO BIODIVERSITY CONSERVATION AND CLIMATE CHANGE MITIGATION",
+          "abstract": "OVER 130 MILLION PEOPLE IN LATIN AMERICA IDENTIFY AS AFRO-DESCENDANTS, MANY OF WHOM INHABIT LANDS WITH POTENTIAL TO MITIGATE BIODIVERSITY LOSS AND CLIMATE CHANGE. YET, THE ROLE OF AFRO-DESCENDANTS IS NOT ADEQUATELY CONSIDERED IN CONSERVATION AND CLIMATE DECISION-MAKING. HERE, WE MAPPED THE BIOLOGICAL VALUE OF AFRO-DESCENDANT LANDS IN BRAZIL, COLOMBIA, ECUADOR, AND SURINAME, AND CONDUCTED A MATCHING ANALYSIS TO ESTIMATE THE EFFECT OF THESE LANDS ON DEFORESTATION. AFRO-DESCENDANT LANDS COINCIDE WITH AREAS THAT HAVE HIGH BIODIVERSITY AND IRRECOVERABLE CARBON AND WERE ASSOCIATED WITH A 29%–55% REDUCTION IN FOREST LOSS COMPARED TO CONTROL SITES. TO CONTEXTUALIZE THESE FINDINGS, WE PRESENT A SOCIAL-HISTORICAL ASSESSMENT OF AFRO-DESCENDANT CONSERVATION PRACTICES. THIS ASSESSMENT HIGHLIGHTS THE ADAPTATION OF AFRICAN KNOWLEDGE TO THE AMERICAN TROPICS AND THE DEVELOPMENT OF SUSTAINABLE ENVIRONMENTAL PRACTICES. GLOBAL ENVIRONMENTAL INSTITUTIONS, MULTILATERAL AGENCIES, AND GOVERNMENTS SHOULD INCLUDE AFRO-DESCENDANTS IN ENVIRONMENTAL DECISION-MAKING AND SUPPORT RESEARCH AND POLICIES THAT ENABLE AFRO-DESCENDANT MANAGEMENT PRACTICES. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "S.S., SANGAT, SUSHMA SHRESTHA; M., ROSERO, MARTHA; E., OLSSON, ERIK; A.J., NOWAKOWSKI, A. JUSTIN; J., DRESCHER-LEHMAN, JONATHAN; P.R., ROEHRDANZ, PATRICK R.; M.L., NOON, MONICA L.; N., MCMANUS, NICKOLAS; S.G.L., PERZ, STEPHEN GEORGE L.; M., ANGEL, MARCELA",
+          "author_full_names": "SANGAT, SUSHMA SHRESTHA (59921928900); ROSERO, MARTHA (57028235900); OLSSON, ERIK (58126427400); NOWAKOWSKI, A. JUSTIN (41361560600); DRESCHER-LEHMAN, JONATHAN (57205653623); ROEHRDANZ, PATRICK R. (54400316700); NOON, MONICA L. (57203538769); MCMANUS, NICKOLAS (60008031000); PERZ, STEPHEN GEORGE L. (7004599551); ANGEL, MARCELA (57218294712)",
+          "authors_id": "59921928900; 57028235900; 58126427400; 41361560600; 57205653623; 54400316700; 57203538769; 60008031000; 7004599551; 57218294712",
+          "authors_with_affiliations": "SANGAT, SUSHMA SHRESTHA, GLOBAL INDIGENOUS PEOPLES AND LOCAL COMMUNITIES CENTER, CONSERVATION INTERNATIONAL, ARLINGTON, UNITED STATES; ROSERO, MARTHA, GLOBAL INDIGENOUS PEOPLES AND LOCAL COMMUNITIES CENTER, CONSERVATION INTERNATIONAL, BOGOTA, COLOMBIA; OLSSON, ERIK, CONSERVATION INTERNATIONAL, ARLINGTON, UNITED STATES; NOWAKOWSKI, A. JUSTIN, SMITHSONIAN ENVIRONMENTAL RESEARCH CENTER, EDGEWATER, UNITED STATES; DRESCHER-LEHMAN, JONATHAN, SMITHSONIAN ENVIRONMENTAL RESEARCH CENTER, EDGEWATER, UNITED STATES; ROEHRDANZ, PATRICK R., CONSERVATION INTERNATIONAL, ARLINGTON, UNITED STATES; NOON, MONICA L., CONSERVATION INTERNATIONAL, ARLINGTON, UNITED STATES; MCMANUS, NICKOLAS, CONSERVATION INTERNATIONAL, ARLINGTON, UNITED STATES; PERZ, STEPHEN GEORGE L., 3219 TURLINGTON HALL, UNIVERSITY OF FLORIDA, GAINESVILLE, UNITED STATES; ANGEL, MARCELA, MASSACHUSETTS INSTITUTE OF TECHNOLOGY, CAMBRIDGE, UNITED STATES",
+          "affiliations": "CONSERVATION INTERNATIONAL, ARLINGTON, UNITED STATES; CONSERVATION INTERNATIONAL, BOGOTA, COLOMBIA; CONSERVATION INTERNATIONAL, ARLINGTON, UNITED STATES; SMITHSONIAN ENVIRONMENTAL RESEARCH CENTER, EDGEWATER, UNITED STATES; UNIVERSITY OF FLORIDA, GAINESVILLE, UNITED STATES; MASSACHUSETTS INSTITUTE OF TECHNOLOGY, CAMBRIDGE, UNITED STATES; CONSERVAÇÃO INTERNACIONAL BRASIL, RIO DE JANEIRO, BRAZIL; CONSERVACIÓN INTERNACIONAL ECUADOR, POORTUGAAL, ECUADOR; NEW YORK UNIVERSITY, NEW YORK, UNITED STATES; CONSERVATION INTERNATIONAL - GUYANA, QUEENSTOWN, GUYANA; FOUNDATION FOR DEVELOPMENT OF RURAL COMMUNITIES (SORG), PARAMARIBO, SURINAME; CONSERVATION INTERNATIONAL, ARLINGTON, UNITED STATES; CONSERVATION INTERNATIONAL, SAN JOSÉ, COSTA RICA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "COMMUNICATIONS EARTH AND ENVIRONMENT",
+          "source_title": null,
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "458",
+          "doi": "10.1038/S43247-025-02339-5",
+          "issn": "26624435",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "NATURE PUBLISHING GROUP",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "POLICY PLATFORM ON BIODIVERSITY AND ECOSYSTEM SERVICES IPBES GLOBAL ASSESSMENT REPORT ON BIODIVERSITY AND ECOSYSTEM SERVICES OF THE INTERGOVERNMENTAL SCIENCE POLICY PLATFORM ON BIODIVERSITY AND ECOSYSTEM SERVICES, (2019); INTERNATIONAL PANEL ON CLIMATE CHANGE IPCC, (2019); MCELWEE, PAMELA D., WORKING WITH INDIGENOUS AND LOCAL KNOWLEDGE (ILK) IN LARGE-SCALE ECOLOGICAL ASSESSMENTS: REVIEWING THE EXPERIENCE OF THE IPBES GLOBAL ASSESSMENT, JOURNAL OF APPLIED ECOLOGY, 57, 9, PP. 1666-1676, (2020); COTTRELL, CLIFTON, AVOIDING A NEW ERA IN BIOPIRACY: INCLUDING INDIGENOUS AND LOCAL KNOWLEDGE IN NATURE-BASED SOLUTIONS TO CLIMATE CHANGE, ENVIRONMENTAL SCIENCE AND POLICY, 135, PP. 162-168, (2022); KRUG, CORNELIA B., STAKEHOLDER PARTICIPATION IN IPBES: CONNECTING LOCAL ENVIRONMENTAL WORK WITH GLOBAL DECISION MAKING, ECOSYSTEMS AND PEOPLE, 16, 1, PP. 197-211, (2020); JOURNAL OF ETHNOBIOLOGY, (2021); AFRICAN BRAIN CIRCULATION, (2007); MURILLO, LUIS GILBERTO, ENVIRONMENTAL EQUITY AND RACIAL JUSTICE, SUR, 18, 31, PP. 143-148, (2021); AFRODESCENDIENTES EN LATINOAMERICA HACIA UN MARCO DE INCLUSION, (2018); UNDEFINED, (2023)",
+          "author_keywords": "BIODIVERSITY; CLIMATE CHANGE; CONSERVATION MANAGEMENT; DECISION MAKING; POLICY APPROACH; SUSTAINABILITY; BRAZIL; COLOMBIA; ECUADOR; LATIN AMERICA; SURINAME",
+          "index_keywords": "BIODIVERSITY; CLIMATE CHANGE; CONSERVATION MANAGEMENT; DECISION MAKING; POLICY APPROACH; SUSTAINABILITY; BRAZIL; COLOMBIA; ECUADOR; LATIN AMERICA; SURINAME",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "WE THANK THE FOLLOWING ENTITIES FOR MAKING THE RECOGNIZED AFRO-DESCENDANT LANDS DATASETS PUBLICLY AVAILABLE FOR USE: THE GOVERNMENTS OF BRAZIL AND COLOMBIA, AND ECOCIENCIA FOR ECUADOR DATA. WE ARE GRATEFUL TO THE MATAWAI COMMUNITY OF SURINAME AND ACKNOWLEDGE THAT THE DATA WE USE IS THEIR INTELLECTUAL PROPERTY, AND TO OUR LATE COLLEAGUE EUNIKE ALEXANDER MISIEKABA WHO PROVIDED THE DATA. WE ARE ALSO GRATEFUL TO THE FOLLOWING INDIVIDUALS: RICHARD ANDERSON FOR PROVIDING COLOMBIA SPATIAL DATA; KELLEE KOENIG FOR INPUT AND GUIDANCE WITH MAP VISUALIZATION; ALLIE GOLDSTEIN, KELLEE KOENIG, JONAH BUSCH, AND GINA GRIFFITH FOR INPUT TO EARLIER VERSIONS OF THE MANUSCRIPTS; MLK FELLOW AT THE MIT ENVIRONMENTAL SOLUTIONS INITIATIVE, ANGELICA MAYOLO, AND CHAIRPERSON OF THE UN PERMANENT FORUM ON PEOPLE OF AFRICAN DESCENT, EPSY CAMPBELL, FOR SUPPORTING THIS RESEARCH THROUGH THE AFRO-INTER-AMERICAN FORUM FOR CLIMATE CHANGE. THE FUNDING FOR THIS RESEARCH WAS PROVIDED BY CONSERVATION INTERNATIONAL.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105011260872",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105011260872&DOI=10.1038%2FS43247-025-02339-5&PARTNERID=40&MD5=BC2EBE377A2D0FF14F43DC7421D1F42F",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "DE SILVA S, 2025, ",
+          "title": "NAVIGATING SYNERGIES VS. TRADE-OFFS BETWEEN CLIMATE CHANGE MITIGATION AND BIODIVERSITY CONSERVATION",
+          "abstract": "SYNERGIES BETWEEN MITIGATING CLIMATE CHANGE AND CONSERVING BIODIVERSITY ARE OFTEN EMPHASIZED IN PUBLIC DISCOURSE AND POLICY, BUT THERE CAN BE TRADE-OFFS BETWEEN THESE AIMS. WHERE TRADE-OFFS ARE EVIDENT, COST-BENEFIT ANALYSIS (CBA) HAS EMERGED AS A DOMINANT APPROACH TO RESOLVING THEM. WE HIGHLIGHT LIMITATIONS OF THIS APPROACH AND PROPOSE THAT CREATING ENVIRO-ETHICS COMMITTEES USING PRINCIPLES OF COLLABORATIVE GOVERNANCE WOULD PROVIDE A PRACTICAL MECHANISM FOR TRANSPARENTLY GRAPPLING WITH TRADE-OFFS AT VARIOUS LEVELS. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "S., DE SILVA, SHERMIN; N.L., JACEWICZ, NATALIE L.; K., KOVAKA, KAREN; K.M., FERRARO, KRISTY M.; C., CALLENDER, CRAIG; D.W., JAMIESON, DALE W.; A., PRAKASH, ASEEM",
+          "author_full_names": "DE SILVA, SHERMIN (36055957900); JACEWICZ, NATALIE L. (57188553598); KOVAKA, KAREN (57024138900); FERRARO, KRISTY M. (57224118396); CALLENDER, CRAIG (56264325000); JAMIESON, DALE W. (14519596500); PRAKASH, ASEEM (7202316609)",
+          "authors_id": "36055957900; 57188553598; 57024138900; 57224118396; 56264325000; 14519596500; 7202316609",
+          "authors_with_affiliations": "DE SILVA, SHERMIN, DEPARTMENT OF ECOLOGY, UNIVERSITY OF CALIFORNIA, SAN DIEGO, LA JOLLA, UNITED STATES, TRUNKS & LEAVES INC., PITTSFIELD, UNITED STATES; JACEWICZ, NATALIE L., SCHOOL OF LAW, UNIVERSITY OF SAN DIEGO, SAN DIEGO, UNITED STATES; KOVAKA, KAREN, DEPARTMENT OF PHILOSOPHY, UNIVERSITY OF CALIFORNIA, SAN DIEGO, LA JOLLA, UNITED STATES, INSTITUTE FOR PRACTICAL ETHICS, UNIVERSITY OF CALIFORNIA, SAN DIEGO, LA JOLLA, UNITED STATES; FERRARO, KRISTY M., YALE SCHOOL OF THE ENVIRONMENT, NEW HAVEN, UNITED STATES, DEPARTMENT OF BIOLOGY, MEMORIAL UNIVERSITY OF NEWFOUNDLAND, ST JOHN'S, CANADA; CALLENDER, CRAIG, DEPARTMENT OF PHILOSOPHY, UNIVERSITY OF CALIFORNIA, SAN DIEGO, LA JOLLA, UNITED STATES, INSTITUTE FOR PRACTICAL ETHICS, UNIVERSITY OF CALIFORNIA, SAN DIEGO, LA JOLLA, UNITED STATES; JAMIESON, DALE W., DEPARTMENT OF ENVIRONMENTAL STUDIES, NEW YORK UNIVERSITY, NEW YORK, UNITED STATES; PRAKASH, ASEEM, DEPARTMENT OF POLITICAL SCIENCE, UNIVERSITY OF WASHINGTON, SEATTLE, UNITED STATES",
+          "affiliations": "UNIVERSITY OF CALIFORNIA, SAN DIEGO, LA JOLLA, UNITED STATES; TRUNKS & LEAVES INC., PITTSFIELD, UNITED STATES; UNIVERSITY OF SAN DIEGO, SAN DIEGO, UNITED STATES; UNIVERSITY OF CALIFORNIA, SAN DIEGO, LA JOLLA, UNITED STATES; UNIVERSITY OF CALIFORNIA, SAN DIEGO, LA JOLLA, UNITED STATES; YALE SCHOOL OF THE ENVIRONMENT, NEW HAVEN, UNITED STATES; MEMORIAL UNIVERSITY OF NEWFOUNDLAND, ST JOHN'S, CANADA; NEW YORK UNIVERSITY, NEW YORK, UNITED STATES; UNIVERSITY OF WASHINGTON, SEATTLE, UNITED STATES",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "NPJ BIODIVERSITY",
+          "source_title": null,
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "22",
+          "doi": "10.1038/S44185-025-00092-8",
+          "issn": "27314243",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "SPRINGER NATURE",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS",
+          "cited_by": 0,
+          "references": "LEGAGNEUX, PIERRE, OUR HOUSE IS BURNING: DISCREPANCY IN CLIMATE CHANGE VS. BIODIVERSITY COVERAGE IN THE MEDIA AS COMPARED TO SCIENTIFIC LITERATURE, FRONTIERS IN ECOLOGY AND EVOLUTION, 5, JAN, (2018); VERISSIMO, DIOGO, HAS CLIMATE CHANGE TAKEN PROMINENCE OVER BIODIVERSITY CONSERVATION?, BIOSCIENCE, 64, 7, PP. 625-629, (2014); LITTLETON, EMMA, DYNAMIC MODELLING SHOWS SUBSTANTIAL CONTRIBUTION OF ECOSYSTEM RESTORATION TO CLIMATE CHANGE MITIGATION, ENVIRONMENTAL RESEARCH LETTERS, 16, 12, (2021); KEMP, LUKE, CLIMATE ENDGAME: EXPLORING CATASTROPHIC CLIMATE CHANGE SCENARIOS, PROCEEDINGS OF THE NATIONAL ACADEMY OF SCIENCES OF THE UNITED STATES OF AMERICA, 119, 34, (2022); UNDEFINED, (2011); HOWE, CAROLINE, CREATING WIN-WINS FROM TRADE-OFFS? ECOSYSTEM SERVICES FOR HUMAN WELL-BEING: A META-ANALYSIS OF ECOSYSTEM SERVICE TRADE-OFFS AND SYNERGIES IN THE REAL WORLD, GLOBAL ENVIRONMENTAL CHANGE, 28, 1, PP. 263-275, (2014); PHELPS, JACOB, BIODIVERSITY CO-BENEFITS OF POLICIES TO REDUCE FOREST-CARBON EMISSIONS, NATURE CLIMATE CHANGE, 2, 7, PP. 497-503, (2012); SOTO-NAVARRO, CAROLINA A., MAPPING CO-BENEFITS FOR CARBON STORAGE AND BIODIVERSITY TO INFORM CONSERVATION POLICY AND ACTION, PHILOSOPHICAL TRANSACTIONS OF THE ROYAL SOCIETY B: BIOLOGICAL SCIENCES, 375, 1794, (2020); BALDWIN-CANTELLO, WILLIAM, THE TRIPLE CHALLENGE: SYNERGIES, TRADE-OFFS AND INTEGRATED RESPONSES FOR CLIMATE, BIODIVERSITY, AND HUMAN WELLBEING GOALS, CLIMATE POLICY, 23, 6, PP. 782-799, (2023); SANTANGELI, ANDREA, GLOBAL CHANGE SYNERGIES AND TRADE-OFFS BETWEEN RENEWABLE ENERGY AND BIODIVERSITY, GCB BIOENERGY, 8, 5, PP. 941-951, (2016)",
+          "author_keywords": "NAN",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THE AUTHORS WISH TO THANK NYU\\U2019S CENTER FOR ENVIRONMENTAL AND ANIMAL PROTECTION, UC SAN DIEGO\\U2019S INSTITUTE FOR PRACTICAL ETHICS, AND THE BROOKS INSTITUTE FOR ANIMAL RIGHTS LAW AND POLICY FOR SPONSORING THE WORKSHOP ON NEW THINKING IN CONSERVATION.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105007438927",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105007438927&DOI=10.1038%2FS44185-025-00092-8&PARTNERID=40&MD5=5F881276B6955A650F5788440C28671D",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "CHEN W, 2025, J ENVIRON MANAGE",
+          "title": "INTEGRATING BIOLOGICAL MECHANISMS AND IDENTIFYING KEY CLIMATE REFUGIA TO ENHANCE BIODIVERSITY CLIMATE CHANGE ADAPTATION",
+          "abstract": "AS GLOBAL CLIMATE CHANGE ACCELERATES, IT IS IMPERATIVE TO OBTAIN A MORE ACCURATE UNDERSTANDING OF THE IMPACTS OF CLIMATE CHANGE ON BIODIVERSITY AND IDENTIFY CLIMATE REFUGIA TO GUIDE EFFECTIVE PROTECTION. THIS STUDY UTILIZED THE ENDANGERED TRAGOPAN CABOTI AS A MODEL ORGANISM. A SPECIES DISTRIBUTION MODEL WAS CONSTRUCTED VIA A HOLISTIC APPROACH THAT INCORPORATED VARIOUS BIOLOGICAL MECHANISMS, INCLUDING LOCAL ADAPTATION, DISPERSAL, RESPONSES TO ENVIRONMENTAL VARIATION, AND SPECIES INTERACTIONS. WE CONSIDERED FUTURE (2041–2060 AND 2081–2100) CONDITIONS (SSP126, SSP245, AND SSP585) AND IDENTIFIED THREE TYPES OF REFUGIA (STABLE REFUGIA, TRANSITIONAL REFUGIA, AND POTENTIAL REFUGIA). OUR RESEARCH SHOWS THAT: (1) MODELS THAT FACTORED IN BIOLOGICAL MECHANISMS DEMONSTRATED ENHANCED PREDICTIVE ACCURACY. (2) FUTURE SCENARIO PREDICTIONS INDICATE A SUBSTANTIAL REDUCTION (8.82 %–62.42 %) IN TRAGOPAN CABOTI HABITAT, WITH EVEN LESS (3.76 %–22.23 %) HABITAT AVAILABLE DUE TO DISPERSAL. (3) THE TWO SUBSPECIES OF TRAGOPAN CABOTI EXHIBIT DIVERGENT RESPONSES TO CLIMATE CHANGE: TRAGOPAN CABOTI CABOTI IS PARTICULARLY SENSITIVE TO CLIMATE CHANGE AND IS UNDERGOING A SIGNIFICANT HABITAT LOSS, WHILE TRAGOPAN CABOTI GUANGXIENSIS IS ANTICIPATED TO ACQUIRE NEW SUITABLE HABITATS. (4) PROTECTIVE ACTIONS, TAILORED TO THE CHARACTERISTICS OF EACH TYPE OF REFUGIA, INCLUDE HABITAT PRESERVATION FOR STABLE REFUGIA, FACILITATION OF SPECIES DISPERSAL FOR TRANSITIONAL REFUGIA, AND REDUCTION OF DISPERSAL BARRIERS FOR POTENTIAL REFUGIA. THE RESEARCH UNDERSCORES THE PRESSING NEED TO ADOPT SPECIES DISTRIBUTION MODELS GROUNDED IN BIOLOGICAL MECHANISMS AND TO IDENTIFY AND PROTECT CLIMATE REFUGIA, THEREBY ESTABLISHING A SCIENTIFIC BASIS FOR INFORMED AND EFFICACIOUS CONSERVATION EFFORTS TO ADAPT CLIMATE CHANGE. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "W., CHEN, WEIRONG; C., HUANG, CHENHAO; X., XU, XIN; Q., ZHANG, QIUYI; J., DENG, JINSONG",
+          "author_full_names": "CHEN, WEIRONG (58313263500); HUANG, CHENHAO (57811448000); XU, XIN (59513470200); ZHANG, QIUYI (59162815700); DENG, JINSONG (7402613376)",
+          "authors_id": "58313263500; 57811448000; 59513470200; 59162815700; 7402613376",
+          "authors_with_affiliations": "CHEN, WEIRONG, COLLEGE OF ENVIRONMENTAL AND RESOURCE SCIENCES, HANGZHOU, CHINA; HUANG, CHENHAO, COLLEGE OF ENVIRONMENTAL AND RESOURCE SCIENCES, HANGZHOU, CHINA; XU, XIN, COLLEGE OF ENVIRONMENTAL AND RESOURCE SCIENCES, HANGZHOU, CHINA, ZHEJIANG ECOLOGICAL CIVILIZATION ACADEMY, ANJI, CHINA; ZHANG, QIUYI, COLLEGE OF ENVIRONMENTAL AND RESOURCE SCIENCES, HANGZHOU, CHINA; DENG, JINSONG, COLLEGE OF ENVIRONMENTAL AND RESOURCE SCIENCES, HANGZHOU, CHINA, ZHEJIANG ECOLOGICAL CIVILIZATION ACADEMY, ANJI, CHINA",
+          "affiliations": "COLLEGE OF ENVIRONMENTAL AND RESOURCE SCIENCES, HANGZHOU, CHINA; ZHEJIANG ECOLOGICAL CIVILIZATION ACADEMY, ANJI, CHINA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "JOURNAL OF ENVIRONMENTAL MANAGEMENT",
+          "source_title": "J ENVIRON MANAGE",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "126947",
+          "doi": "10.1016/J.JENVMAN.2025.126947",
+          "issn": "03014797; 10958630",
+          "isbn": null,
+          "coden": "JEVMA",
+          "source": "SCOPUS",
+          "publisher": "ACADEMIC PRESS",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "ALSOS, INGER GREVE, GENETIC CONSEQUENCES OF CLIMATE CHANGE FOR NORTHERN PLANTS, PROCEEDINGS OF THE ROYAL SOCIETY B: BIOLOGICAL SCIENCES, 279, 1735, PP. 2042-2051, (2012); ANDERSON, ROBERT P., SPECIES-SPECIFIC TUNING INCREASES ROBUSTNESS TO SAMPLING BIAS IN MODELS OF SPECIES DISTRIBUTIONS: AN IMPLEMENTATION WITH MAXENT, ECOLOGICAL MODELLING, 222, 15, PP. 2796-2811, (2011); ASHCROFT, MICHAEL B., IDENTIFYING REFUGIA FROM CLIMATE CHANGE, JOURNAL OF BIOGEOGRAPHY, 37, 8, PP. 1407-1413, (2010); BÁLINT, MIKLÓS, CRYPTIC BIODIVERSITY LOSS LINKED TO GLOBAL CLIMATE CHANGE, NATURE CLIMATE CHANGE, 1, 6, PP. 313-318, (2011); BATEMAN, BROOKE L., BIOTIC INTERACTIONS INFLUENCE THE PROJECTED DISTRIBUTION OF A SPECIALIST MAMMAL UNDER CLIMATE CHANGE, DIVERSITY AND DISTRIBUTIONS, 18, 9, PP. 861-872, (2012); BRAMBILLA, MATTIA, IDENTIFYING CLIMATE REFUGIA FOR HIGH-ELEVATION ALPINE BIRDS UNDER CURRENT CLIMATE WARMING PREDICTIONS, GLOBAL CHANGE BIOLOGY, 28, 14, PP. 4276-4291, (2022); BROWN, JASON LEE, SDMTOOLBOX: A PYTHON-BASED GIS TOOLKIT FOR LANDSCAPE GENETIC, BIOGEOGRAPHIC AND SPECIES DISTRIBUTION MODEL ANALYSES, METHODS IN ECOLOGY AND EVOLUTION, 5, 7, PP. 694-700, (2014); CAHILL, ABIGAIL E., HOW DOES CLIMATE CHANGE CAUSE EXTINCTION?, PROCEEDINGS OF THE ROYAL SOCIETY B: BIOLOGICAL SCIENCES, 280, 1750, (2013); CARO, TIM, AN INCONVENIENT MISCONCEPTION: CLIMATE CHANGE IS NOT THE PRINCIPAL DRIVER OF BIODIVERSITY LOSS, CONSERVATION LETTERS, 15, 3, (2022); CARROLL, CARLOS, MAXIMIZING THE EFFECTIVENESS OF NATIONAL COMMITMENTS TO PROTECTED AREA EXPANSION FOR CONSERVING BIODIVERSITY AND ECOSYSTEM CARBON UNDER CLIMATE CHANGE, GLOBAL CHANGE BIOLOGY, 27, 15, PP. 3395-3414, (2021)",
+          "author_keywords": "BIOLOGICAL MECHANISM; CLIMATE ADAPTATION; CLIMATE CHANGE REFUGIA; CONSERVATION STRATEGY; SPECIES DISTRIBUTION MODEL; TRAGOPAN CABOTI; BIODIVERSITY; CLIMATE MODELS; CONSERVATION; ECOSYSTEMS; BIOLOGICAL MECHANISMS; CLIMATE ADAPTATION; CLIMATE CHANGE ADAPTATION; CLIMATE CHANGE REFUGIUM; CONSERVATION STRATEGIES; GLOBAL CLIMATE CHANGES; HOLISTIC APPROACH; MODEL ORGANISMS; SPECIES DISTRIBUTION MODELING; TRAGOPAN CABOTI; CLIMATE CHANGE; BIODIVERSITY; CLIMATE CHANGE; CMIP; GLOBAL CLIMATE; HOLISTIC APPROACH; ADAPTATION; ARTICLE; CLIMATE; CONTROLLED STUDY; HABITAT; LOCAL ADAPTATION; NONHUMAN; ORGANISMAL INTERACTION; PREDICTION; REFUGIUM; SPECIES DISTRIBUTION; SUBSPECIES",
+          "index_keywords": "BIODIVERSITY; CLIMATE MODELS; CONSERVATION; ECOSYSTEMS; BIOLOGICAL MECHANISMS; CLIMATE ADAPTATION; CLIMATE CHANGE ADAPTATION; CLIMATE CHANGE REFUGIUM; CONSERVATION STRATEGIES; GLOBAL CLIMATE CHANGES; HOLISTIC APPROACH; MODEL ORGANISMS; SPECIES DISTRIBUTION MODELING; TRAGOPAN CABOTI; CLIMATE CHANGE; BIODIVERSITY; CLIMATE CHANGE; CMIP; GLOBAL CLIMATE; HOLISTIC APPROACH; ADAPTATION; ARTICLE; CLIMATE; CONTROLLED STUDY; HABITAT; LOCAL ADAPTATION; NONHUMAN; ORGANISMAL INTERACTION; PREDICTION; REFUGIUM; SPECIES DISTRIBUTION; SUBSPECIES",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THIS RESEARCH WAS FUNDED BY THE NATIONAL NATURAL SCIENCE FOUNDATION OF CHINA (22376179) AND INTERGOVERNMENTAL INTERNATIONAL SCIENCE AND TECHNOLOGY INNOVATION COOPERATION PROGRAM UNDER NATIONAL KEY RESEARCH AND DEVELOPMENT PLAN (2024YFE0198600).",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105013743011",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105013743011&DOI=10.1016%2FJ.JENVMAN.2025.126947&PARTNERID=40&MD5=174A77ADE0900796E2A66EAC5F1AE109",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 98965,
+      "sample_rows": [
+        {
+          "sr": "THUILLER W, 2004, J BIOGEOGR",
+          "authorid": "THUILLER_W_WILFRIED_THUILLER_0000-0002-5388-5274",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "ALSOS I, 2012",
+          "authorid": "THUILLER_W_WILFRIED_THUILLER_0000-0002-5388-5274",
+          "authororder": 3,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "PEREIRA H, 2024, SCIENCE",
+          "authorid": "THUILLER_W_WILFRIED_THUILLER_0000-0002-5388-5274",
+          "authororder": 52,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 56013,
+      "sample_rows": [
+        {
+          "authorid": "THUILLER_W_WILFRIED_THUILLER_0000-0002-5388-5274",
+          "authorname": "THUILLER W.",
+          "authorfullname": "WILFRIED THUILLER",
+          "orcid": "0000-0002-5388-5274",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "ARAÚJO_MB_MIGUEL_B_ARAÚJO_0000-0002-5107-7265",
+          "authorname": "ARAÚJO M.B.",
+          "authorfullname": "MIGUEL B. ARAÚJO",
+          "orcid": "0000-0002-5107-7265",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "WATSON_J_JAMES_WATSON_0000-0003-4942-1984",
+          "authorname": "WATSON J.",
+          "authorfullname": "JAMES WATSON",
+          "orcid": "0000-0003-4942-1984",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 20156,
+      "sample_rows": [
+        {
+          "sr": "SANGAT SS, 2025, ",
+          "sr_ref": "SCHLAGER E, 1992, LAND ECON"
+        },
+        {
+          "sr": "SANGAT SS, 2025, ",
+          "sr_ref": "KAMBEL E, 2006"
+        },
+        {
+          "sr": "SANGAT SS, 2025, ",
+          "sr_ref": "HAVISER J, 2016"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1415,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": "JOURNAL OF WILDLIFE AND BIODIVERSITY",
+          "journal": "JOURNAL OF WILDLIFE AND BIODIVERSITY"
+        },
+        {
+          "journal_id": 2,
+          "source_title": "PLANT ARCHIVES",
+          "journal": "PLANT ARCHIVES"
+        },
+        {
+          "journal_id": 3,
+          "source_title": "PROCEEDINGS OF THE NATIONAL ACADEMY OF SCIENCES",
+          "journal": "PROCEEDINGS OF THE NATIONAL ACADEMY OF SCIENCES"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 18617,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "ZIA-UD-DIN M, 2023,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 2,
+          "sr": "TAREK AM, 2020,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 3,
+          "sr": "MA T, 2023,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 2267,
+      "sample_rows": [
+        {
+          "sr": "MYERS N, 2000, CAH REV THE",
+          "tos": "root",
+          "author": "MYERS N.; MITTERMEIER R.A.; MITTERMEIER C.G.; FONSECA G.A.B.D.; KENT J.",
+          "title": "BIODIVERSITY HOTSPOTS FOR CONSERVATION PRIORITIES",
+          "year": 2000,
+          "doi": "10.1038/35002501",
+          "author_keywords": "BIODIVERSITY HOTSPOT; GLOBAL BIODIVERSITY; SILVER BULLET; FLAGSHIP SPECIES; UMBRELLA SPECIES; CONSERVATION BIOLOGY"
+        },
+        {
+          "sr": "PARMESAN C, 2003, CAH REV THE",
+          "tos": "root",
+          "author": "PARMESAN C.; YOHE G.",
+          "title": "A GLOBALLY COHERENT FINGERPRINT OF CLIMATE CHANGE IMPACTS ACROSS NATURAL SYSTEMS",
+          "year": 2003,
+          "doi": "10.1038/NATURE01286",
+          "author_keywords": "TEMPORAL SCALES"
+        },
+        {
+          "sr": "THOMAS C, 2004, CAH REV THE",
+          "tos": "root",
+          "author": "THOMAS C.D.; CAMERON A.; GREEN R.E.; BAKKENES M.; BEAUMONT L.J.; COLLINGHAM Y.C.; ERASMUS B.; SIQUEIRA M.F.D.; GRAINGER A.; HANNAH L.; HUGHES L.; HUNTLEY B.; JAARSVELD A.S.V.; MIDGLEY G.F.; MILES L.; ORTEGA‐HUERTA M.A.; PETERSON A.T.; PHILLIPS O.L.; WILLIAMS S.E.",
+          "title": "EXTINCTION RISK FROM CLIMATE CHANGE",
+          "year": 2004,
+          "doi": "10.1038/NATURE02121",
+          "author_keywords": "EXTINCTION (OPTICAL MINERALOGY)"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 15979
+}

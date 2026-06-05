@@ -1,0 +1,1055 @@
+{
+  "db_name": "renacuajos",
+  "db_path": "db\\sqlite\\renacuajos.db",
+  "db_size_bytes": 5160960,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 5651,
+      "sample_rows": [
+        {
+          "sr": "DUELLMAN W, 1972",
+          "authorid": "DUELLMAN_WE_WILLIAM_E_DUELLMAN_0000-0001-9645-4397",
+          "affiliation": "NO AFFILIATION",
+          "country": "NO COUNTRY"
+        },
+        {
+          "sr": "INGER R, 1986, COPEIA",
+          "authorid": "DUELLMAN_WE_WILLIAM_E_DUELLMAN_0000-0001-9645-4397",
+          "affiliation": "NO AFFILIATION",
+          "country": "NO COUNTRY"
+        },
+        {
+          "sr": "LYNCH J, 1997",
+          "authorid": "DUELLMAN_WE_WILLIAM_E_DUELLMAN_0000-0001-9645-4397",
+          "affiliation": "NO AFFILIATION",
+          "country": "NO COUNTRY"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "column_19",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1283,
+      "sample_rows": [
+        {
+          "sr": "SERRANO OS, 2024, ",
+          "title": "CONGENITAL ANOMALIES IN AMERICAN CROCODILE (CROCODYLUS ACUTUS, CUVIER, 1807) EMBRYOS FROM A FARM BREEDER IN COLOMBIA",
+          "abstract": "THE AMERICAN CROCODILE (CROCODYLUS ACUTUS, CUVIER, 1807) (CLASS REPTILIA, FAMILY CROCODYLIDAE) IS A CROCODILE SPECIES INHABITING THE NEOTROPICS. CONGENITAL DEFECTS HAVE BEEN DESCRIBED IN ALMOST EVERY VERTEBRATE GROUP. IN CROCODILES, TERATOLOGY ALTERATIONS HAVE BEEN DESCRIBED IN CAPTIVE ANIMALS (PETS, ZOOS, FARMS) SUCH AS CROCODYLUS NILOTICUS OR GAVIALIS GANGETICUS. THE PRESENT STUDY AIMED TO CHARACTERIZE CONGENITAL MALFORMATIONS OF C. ACUTUS FROM A FARM IN LOMAS DE MATUNILLA, BALLESTAS, BOLÍVAR, COLOMBIA. A TOTAL OF 550 UNHATCHED EGGS WERE EXAMINED AFTER EMBRYO DEATH. A TOTAL OF 61 EMBRYOS PRESENTED MALFORMATIONS, WITH 42 DIFFERENT TYPES OF ANOMALIES OBSERVED. LIMB AND TAIL MALFORMATIONS (29%) WERE THE MOST COMMON MALFORMATIONS OBSERVED. SEVERAL MALFORMATIONS, SUCH AS CEPHALOTHORACOPAGUS, THORACOPAGUS, STERNOPAGUS, XIPHOPAGUS TWINS, CAMPYLORRACHIS SCOLIOSA, AND ACRANIA, WERE DOCUMENTED IN CROCODILES FOR THE FIRST TIME. RESEARCH IN TERATOLOGY ENHANCES OUR UNDERSTANDING OF CROCODILE BIOLOGY. IT PLAYS A ROLE IN THEIR CONSERVATION AND MANAGEMENT, THUS HELPING TO ENSURE THE LONG-TERM VIABILITY OF THESE SPECIES IN THEIR NATURAL HABITATS. © 2024 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2024,
+          "author": "O.S., SERRANO, OSCAR SIERRA; A., GARCÊS, ANDREIA; I.C.R., PIRES, ISABEL CRISTINA RIBEIRO; J.A., CALDERÓN MATEUS, JOHN ALEXANDER; J.M., OLIVERA, JUAN MEDINA; J.J., DÁVILA, JHESTEINER JULIO",
+          "author_full_names": "SERRANO, OSCAR SIERRA (59233794900); GARCÊS, ANDREIA (57204091369); PIRES, ISABEL CRISTINA RIBEIRO (58151331800); CALDERÓN MATEUS, JOHN ALEXANDER (59232768900); OLIVERA, JUAN MEDINA (59233625300); DÁVILA, JHESTEINER JULIO (59232769000)",
+          "authors_id": "59233794900; 57204091369; 58151331800; 59232768900; 59233625300; 59232769000",
+          "authors_with_affiliations": "SERRANO, OSCAR SIERRA, INDEPENDENT RESEARCHER, SINCELEJO, COLOMBIA; GARCÊS, ANDREIA, EXOTIC AND WILDLIFE SERVICE, UNIVERSITY OF TRÁS-OS-MONTES AND ALTO DOURO, VILA REAL, PORTUGAL, ASSOCIATE LABORATORY FOR ANIMAL AND VETERINARY SCIENCES (AL4ANIMALS), CENTRO DE CIÊNCIA ANIMAL E VETERINÁRIA, FOLHADELA, PORTUGAL; PIRES, ISABEL CRISTINA RIBEIRO, ASSOCIATE LABORATORY FOR ANIMAL AND VETERINARY SCIENCES (AL4ANIMALS), CENTRO DE CIÊNCIA ANIMAL E VETERINÁRIA, FOLHADELA, PORTUGAL; CALDERÓN MATEUS, JOHN ALEXANDER, PARQUE VIVARIUM DEL CARIBE, CARTAGENA, COLOMBIA, COCODRILOS DE COLOMBIA, CARTAGENA, COLOMBIA; OLIVERA, JUAN MEDINA, UNIVERSIDAD DE CÓRDOBA, MONTERIA, MONTERIA, COLOMBIA, INSTITUTO DE INVESTIGACIONES GEOGRÁFICAS DE INVESTIGACIONES GEOGRÁFICAS Y AMBIENTALES DEL CARIBE (GEOCARIBE), CÓRBORA, COLOMBIA; DÁVILA, JHESTEINER JULIO, PROGRAMA DE BIOLOGÍA, UNIVERSIDAD DE SUCRE, SINCELEJO, COLOMBIA",
+          "affiliations": "INDEPENDENT RESEARCHER, SINCELEJO, COLOMBIA; UNIVERSITY OF TRÁS-OS-MONTES AND ALTO DOURO, VILA REAL, PORTUGAL; CENTRO DE CIÊNCIA ANIMAL E VETERINÁRIA, FOLHADELA, PORTUGAL; PARQUE VIVARIUM DEL CARIBE, CARTAGENA, COLOMBIA; COCODRILOS DE COLOMBIA, CARTAGENA, COLOMBIA; UNIVERSIDAD DE CÓRDOBA, MONTERIA, MONTERIA, COLOMBIA; INSTITUTO DE INVESTIGACIONES GEOGRÁFICAS DE INVESTIGACIONES GEOGRÁFICAS Y AMBIENTALES DEL CARIBE (GEOCARIBE), CÓRBORA, COLOMBIA; UNIVERSIDAD DE SUCRE, SINCELEJO, COLOMBIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "VETERINARY SCIENCES",
+          "source_title": null,
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "317",
+          "doi": "10.3390/VETSCI11070317",
+          "issn": "23067381",
+          "column_19": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "MULTIDISCIPLINARY DIGITAL PUBLISHING INSTITUTE (MDPI)",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS; GREEN FINAL OPEN ACCESS; GREEN OPEN ACCESS",
+          "cited_by": 1,
+          "references": "BALAGUERA-REINA, SERGIO A., HEMATOLOGY AND BIOCHEMISTRY REFERENCE INTERVALS FOR AMERICAN CROCODILES (CROCODYLUS ACUTUS) IN SOUTH FLORIDA, FRONTIERS IN VETERINARY SCIENCE, 9, (2022); UNDEFINED; RAINWATER, KIMBERLY L., NOVEL PARANANNIZZIOPSIS SPECIES IN A WAGLER'S VIPER (TROPIDOLAEMUS WAGLERI), TENTACLED SNAKES (ERPETON TENTACULATUM), AND A RHINOCEROS SNAKE (RHYNCHOPHIS BOULENGERI) IN A ZOOLOGICAL COLLECTION, MEDICAL MYCOLOGY, 57, 7, PP. 825-832, (2019); ELLIS, TAMIR M., TOLERANCE OF SEA WATER BY THE AMERICAN CROCODILE, CROCODYLUS ACUTUS., JOURNAL OF HERPETOLOGY, 15, 2, PP. 187-192, (1981); JOURNAL OF HERPETOLOGY, (1978); PLATT, STEVEN G., NESTING ECOLOGY OF THE AMERICAN CROCODILE IN THE COASTAL ZONE OF BELIZE, COPEIA, 3, PP. 869-873, (2000); BARRAGÁN LARA, RENÉ, NEST TEMPERATURE ASSESSMENT IN AN AMERICAN CROCODILE (CROCODYLUS ACUTUS) POPULATION ON THE CENTRAL COAST OF OAXACA, MEXICO, JOURNAL OF THERMAL BIOLOGY, 99, (2021); BURKHART, JAMES G., OPEN WORKSHOP ON STRATEGIES FOR ASSESSING THE IMPLICATIONS OF MALFORMED FROGS FOR ENVIRONMENTAL HEALTH, RESEARCH TRIANGLE PARK, NC, USA, 4-5 DECEMBER 1997: STRATEGIES FOR ASSESSING THE IMPLICATIONS OF MALFORMED FROGS FOR ENVIRONMENTAL HEALTH, ENVIRONMENTAL HEALTH PERSPECTIVES, 108, 1, PP. 83-90, (2000); BRIGGS-GONZÁLEZ, VENETIA S., AMERICAN CROCODILES (CROCODYLUS ACUTUS) AS RESTORATION BIOINDICATORS IN THE FLORIDA EVERGLADES, PLOS ONE, 16, 5 MAY, (2021); PLATT, STEVEN G., STATUS AND CONSERVATION OF THE AMERICAN CROCODILE, CROCODYLUS ACUTUS, IN BELIZE, BIOLOGICAL CONSERVATION, 96, 1, PP. 13-20, (2000)",
+          "author_keywords": "CAIMÁN AGUJA; CROCODYLUS ACUTUS; EMBRYOS; MALFORMATIONS; TERATOLOGY; ANIMAL EXPERIMENT; ARTICLE; COLOMBIA; CONGENITAL MALFORMATION; CROCODYLUS ACUTUS; DATA EXTRACTION; INFORMATION PROCESSING; NONHUMAN; TERATOLOGY",
+          "index_keywords": "ANIMAL EXPERIMENT; ARTICLE; COLOMBIA; CONGENITAL MALFORMATION; CROCODYLUS ACUTUS; DATA EXTRACTION; INFORMATION PROCESSING; NONHUMAN; TERATOLOGY",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85199531489",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85199531489&DOI=10.3390%2FVETSCI11070317&PARTNERID=40&MD5=0BDC9F09AC28BFBDA56E9D4E9707B5DF",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "MARTÍN-MARÍN L, 2023, LUPUS",
+          "title": "PREVALENCE OF JUVENILE SYSTEMIC LUPUS ERYTHEMATOSUS IN COLOMBIA: AN APPROACH FROM THE NATIONAL HEALTH REGISTRY DATA",
+          "abstract": "BACKGROUND: SYSTEMIC LUPUS ERYTHEMATOSUS (SLE) IS A CHRONIC, SYSTEMIC, AUTOIMMUNE DISEASE OF MULTIFACTORIAL ORIGIN. THERE ARE NO PREVIOUS STUDIES IN COLOMBIA DESCRIBING JUVENILE SLE (JSLE) PREVALENCE, PROMPTING THIS DEMOGRAPHIC DESCRIPTION. OBJECTIVE: THIS STUDY AIMED FOR PREVALENCE CALCULATION AND EPIDEMIOLOGIC ANALYSIS OF JSLE) IN COLOMBIAN PATIENTS, AGES 0–19, FROM 2015 TO 2019. METHODS: THIS DESCRIPTIVE, CROSS-SECTIONAL STUDY SEARCHED THE COLOMBIAN MINISTRY OF HEALTH DATABASE FOR CODES OF THE INTERNATIONAL CLASSIFICATION OF DISEASES, 10TH REVISION (ICD-10) ASSOCIATED WITH JSLE TO ESTIMATE THE DISEASE PREVALENCE FOR THE TOTAL POPULATION AND FOR SPECIFIC AGE GROUPS AT NATIONAL AND REGIONAL LEVELS. CALCULATIONS USED INTERCENSAL ESTIMATES OF POPULATION BASED ON THE PROJECTIONS OF THE NATIONAL STATISTICS ADMINISTRATIVE DEPARTMENT (DANE) FROM THE MOST RECENT CENSUS. THIS PAPER PRESENTS A SOCIODEMOGRAPHIC ANALYSIS OF PATIENTS WITH JSLE. RESULTS: THE STUDY IDENTIFIED IN COLOMBIA, FROM 2015 TO 2019, 3680 CASES WITH JSLE AS THE PRINCIPAL DIAGNOSIS. CALCULATED PREVALENCE OF JSLE WAS 25 CASES PER 100,000 POPULATION, WITH HIGHEST FREQUENCY IN AGES 15–19 AND FEMALES (84%), WITH A FEMALE:MALE RATIO OF 5.1:1. CONCLUSION: ESTIMATED PREVALENCE OF JSLE IN COLOMBIA IS AT THE HIGHEST LIMIT OF WORLDWIDE FINDINGS. CONSISTENT WITH REPORTS IN THE LITERATURE, THE DISEASE INVOLVES FEMALES MORE FREQUENTLY THAN MALES. © 2023 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2023,
+          "author": "L., MARTÍN-MARÍN, LORENA; D.G., FERNÁNDEZ-AVILA, D. G.; G.P., ESPITIA-CARO, GREIS P.",
+          "author_full_names": "MARTÍN-MARÍN, LORENA (57218557812); FERNÁNDEZ-AVILA, D. G. (55432877700); ESPITIA-CARO, GREIS P. (58335800300)",
+          "authors_id": "57218557812; 55432877700; 58335800300",
+          "authors_with_affiliations": "MARTÍN-MARÍN, LORENA, DEPARTMENT OF PEDIATRICS, HOSPITAL UNIVERSITARIO SAN IGNACIO, BOGOTA, COLOMBIA, DEPARTMENT OF RHEUMATOLOGY, HOSPITAL UNIVERSITARIO SAN IGNACIO, BOGOTA, COLOMBIA; FERNÁNDEZ-AVILA, D. G., DEPARTMENT OF INTERNAL MEDICINE, HOSPITAL UNIVERSITARIO SAN IGNACIO, BOGOTA, COLOMBIA; ESPITIA-CARO, GREIS P., DEPARTMENT OF PEDIATRICS, HOSPITAL UNIVERSITARIO SAN IGNACIO, BOGOTA, COLOMBIA",
+          "affiliations": "HOSPITAL UNIVERSITARIO SAN IGNACIO, BOGOTA, COLOMBIA; HOSPITAL UNIVERSITARIO SAN IGNACIO, BOGOTA, COLOMBIA; HOSPITAL UNIVERSITARIO SAN IGNACIO, BOGOTA, COLOMBIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "LUPUS",
+          "source_title": "LUPUS",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.1177/09612033231184315",
+          "issn": "09612033; 14770962",
+          "column_19": null,
+          "coden": "LUPUE",
+          "source": "SCOPUS",
+          "publisher": "SAGE PUBLICATIONS LTD",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 1,
+          "references": "TAN, JUSTIN HUNG TIONG, CHILDHOOD-ONSET SYSTEMIC LUPUS ERYTHEMATOSUS IN SINGAPORE: CLINICAL PHENOTYPES, DISEASE ACTIVITY, DAMAGE, AND AUTOANTIBODY PROFILES, LUPUS, 24, 9, PP. 998-1005, (2015); BORTOLINI, MARIA FERNANDA FERRAZ, SYSTEMIC LUPUS ERYTHEMATOSUS IN CHILDREN AND ADULTS: A RETROSPECTIVE STUDY IN BRAZILIAN PATIENTS, LUPUS, 30, 7, PP. 1197-1202, (2021); TARR, TÜNDE, SIMILARITIES AND DIFFERENCES BETWEEN PEDIATRIC AND ADULT PATIENTS WITH SYSTEMIC LUPUS ERYTHEMATOSUS, LUPUS, 24, 8, PP. 796-803, (2015); HERSH, AIMEE O., PREDICTORS OF DISABILITY IN A CHILDHOOD-ONSET SYSTEMIC LUPUS ERYTHEMATOSUS COHORT: RESULTS FROM THE CARRA LEGACY REGISTRY, LUPUS, 27, 3, PP. 494-500, (2018); UGARTE-GIL, MANUEL FRANCISCO, LUPUS: THE NEW EPIDEMIC, LUPUS, 28, 9, PP. 1031-1050, (2019); FONSECA, ADRIANA RODRIGUES, COMPARISON AMONG ACR1997, SLICC AND THE NEW EULAR/ACR CLASSIFICATION CRITERIA IN CHILDHOOD-ONSET SYSTEMIC LUPUS ERYTHEMATOSUS, ADVANCES IN RHEUMATOLOGY, 59, 1, (2019); CIFRAS DE ASEGURAMIENTO EN SALUD CON CORTE DICIEMBRE, (2022); CENSO DE POBLACION Y VIVIENDA, (2000); PINELES, DAVID, WORLDWIDE INCIDENCE AND PREVALENCE OF PEDIATRIC ONSET SYSTEMIC LUPUS ERYTHEMATOSUS, LUPUS, 20, 11, PP. 1187-1192, (2011); ARANGO, CHRISTINE, EVALUATION OF THE SLICC CLASSIFICATION CRITERIA IN PATIENTS WITH JUVENILE SYSTEMIC LUPUS ERYTHEMATOSUS FOLLOWED UP IN A PEDIATRIC INSTITUTION IN BOGOTÁ, COLOMBIA, REVISTA COLOMBIANA DE REUMATOLOGIA, 25, 2, PP. 99-103, (2018)",
+          "author_keywords": "COLOMBIA; EPIDEMIOLOGY; JUVENILE SYSTEMIC LUPUS ERYTHEMATOSUS; PEDIATRICS; PREVALENCE; ADOLESCENT; ADULT; AGE DISTRIBUTION; ARTICLE; CHILD; COLOMBIA; COLOMBIAN; CONTROLLED STUDY; CROSS-SECTIONAL STUDY; DESCRIPTIVE RESEARCH; DISEASE REGISTRY; FEMALE; GEOGRAPHIC DISTRIBUTION; HUMAN; ICD-10; INFANT; JUVENILE SYSTEMIC LUPUS ERYTHEMATOSUS; MAJOR CLINICAL STUDY; MALE; NEWBORN; PREVALENCE; PUBLIC HEALTH SERVICE; SEX RATIO; SOCIODEMOGRAPHICS; SYSTEMIC LUPUS ERYTHEMATOSUS; COMPLICATION; EPIDEMIOLOGY; ROUTINELY COLLECTED HEALTH DATA; CROSS-SECTIONAL STUDIES; FEMALE; HUMANS; LUPUS ERYTHEMATOSUS, SYSTEMIC; MALE; PREVALENCE; ROUTINELY COLLECTED HEALTH DATA",
+          "index_keywords": "ADOLESCENT; ADULT; AGE DISTRIBUTION; ARTICLE; CHILD; COLOMBIA; COLOMBIAN; CONTROLLED STUDY; CROSS-SECTIONAL STUDY; DESCRIPTIVE RESEARCH; DISEASE REGISTRY; FEMALE; GEOGRAPHIC DISTRIBUTION; HUMAN; ICD-10; INFANT; JUVENILE SYSTEMIC LUPUS ERYTHEMATOSUS; MAJOR CLINICAL STUDY; MALE; NEWBORN; PREVALENCE; PUBLIC HEALTH SERVICE; SEX RATIO; SOCIODEMOGRAPHICS; SYSTEMIC LUPUS ERYTHEMATOSUS; COMPLICATION; EPIDEMIOLOGY; ROUTINELY COLLECTED HEALTH DATA; CROSS-SECTIONAL STUDIES; FEMALE; HUMANS; LUPUS ERYTHEMATOSUS, SYSTEMIC; MALE; PREVALENCE; ROUTINELY COLLECTED HEALTH DATA",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 37328161,
+          "eid": "2-S2.0-85162682225",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85162682225&DOI=10.1177%2F09612033231184315&PARTNERID=40&MD5=11D72FB704BD5B4CC8EE8D46C1AD9510",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "MONTILLA SO, 2023, ZOOTAXA",
+          "title": "A MULTIDISCIPLINARY APPROACH REVEALS A NEW SPECIES OF GLASSFROG FROM COLOMBIA (ANURA: CENTROLENIDAE: NYMPHARGUS)",
+          "abstract": "ANURANS OF THE FAMILY CENTROLENIDAE ARE A HIGHLY DIVERSE CLADE OF NEOTROPICAL TREEFROGS. IN THE LAST TWO DECADES, GLASSFROGS HAVE BECOME A MODEL SYSTEM FOR STUDIES IN ECOLOGY AND EVOLUTIONARY BIOLOGY, IN PART BECAUSE THEIR TAXONOMY AND PHYLOGENETIC RELATIONSHIPS ARE CONSIDERED RELATIVELY WELL ESTABLISHED. HOWEVER, THERE ARE STILL MANY GAPS IN OUR KNOWLEDGE, FOR EXAMPLE, WHICH MORPHOLOGICAL CHARACTERS ARE IMPORTANT FOR SPECIES DELIMITATION. CONSEQUENTLY, SEVERAL SPECIES COMPLEXES IN CENTROLENIDAE REMAIN UNRESOLVED. USING DATA ON EXTERNAL AND INTERNAL MORPHOLOGY OF ADULT INDIVIDUALS, TADPOLES, ADVERTISEMENT CALL TRAITS AND GENETIC SEQUENCES, WE DESCRIBE A NEW SPECIES OF GLASSFROG (NYMPHARGUS PIJAO SP. NOV.) ENDEMIC TO COLOMBIA THAT HAS BEEN PREVIOUSLY MISSASIGNED TO NYMPHARGUS GRIFFITHSI. WE INCLUDE IN THIS DESCRIPTION DATA OF THREE PHENOTYPIC CHARACTERS RELATED TO PECTORAL MUSCULATURE AND TESTIS SIZE, WHICH HAVE BEEN TRADITIONALLY OVERLOOKED IN STUDIES ABOUT THE TAXONOMY AND SYSTEMATICS OF GLASSFROGS. IN ADDITION, WE PRESENT DETAILS OF A LOW-COST METHOD IMPLEMENTED IN THE FIELD TO REAR TADPOLES OF THE NEW SPECIES. THIS METHODOLOGY CAN SOLVE COMMON PROBLEMS DURING THE MANAGEMENT AND CARE OF GLASSFROGS EGG MASSES AND TADPOLES, AND HENCE, PROMOTES THEIR DESCRIPTION FOR MORE SPECIES AND A BETTER KNOWLEDGE OF THE ANURAN BIODIVERSITY IN NEOTROPICS. © 2023 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2023,
+          "author": "S.O., MONTILLA, SEBASTIÁN O.; L.F., ARCILA-PÉREZ, LUISA FERNANDA; M.P., TORO-GÓMEZ, MARÍA PAULA; F., VARGAS-SALINAS, FERNANDO; M.A., RADA, MARCO A.",
+          "author_full_names": "MONTILLA, SEBASTIÁN O. (57219228549); ARCILA-PÉREZ, LUISA FERNANDA (57209511085); TORO-GÓMEZ, MARÍA PAULA (57981630400); VARGAS-SALINAS, FERNANDO (55893644900); RADA, MARCO A. (23135598500)",
+          "authors_id": "57219228549; 57209511085; 57981630400; 55893644900; 23135598500",
+          "authors_with_affiliations": "MONTILLA, SEBASTIÁN O., LABORATORIO DE ECOLOGÍA DE BOSQUES TROPICALES Y PRIMATOLOGÍA, UNIVERSIDAD DE LOS ANDES, COLOMBIA, BOGOTA, COLOMBIA, FUNDACIÓN PROYECTO PRIMATES, BOGOTA, COLOMBIA; ARCILA-PÉREZ, LUISA FERNANDA, PROGRAMA DE BIOLOGÍA, UNIVERSIDAD DEL QUINDIO, ARMENIA, COLOMBIA; TORO-GÓMEZ, MARÍA PAULA, PROGRAMA DE BIOLOGÍA, UNIVERSIDAD DEL QUINDIO, ARMENIA, COLOMBIA; VARGAS-SALINAS, FERNANDO, PROGRAMA DE BIOLOGÍA, UNIVERSIDAD DEL QUINDIO, ARMENIA, COLOMBIA; RADA, MARCO A., DEPARTMENT OF ZOOLOGY, UNIVERSIDADE DE SÃO PAULO, SAO PAULO, BRAZIL, INSTITUTO DE INVESTIGACIÓN DE RECURSOS BIOLÓGICOS ALEXANDER VON HUMBOLDT, BOGOTA, BOGOTA, COLOMBIA",
+          "affiliations": "UNIVERSIDAD DE LOS ANDES, COLOMBIA, BOGOTA, COLOMBIA; FUNDACIÓN PROYECTO PRIMATES, BOGOTA, COLOMBIA; UNIVERSIDAD DEL QUINDIO, ARMENIA, COLOMBIA; UNIVERSIDADE DE SÃO PAULO, SAO PAULO, BRAZIL; INSTITUTO DE INVESTIGACIÓN DE RECURSOS BIOLÓGICOS ALEXANDER VON HUMBOLDT, BOGOTA, BOGOTA, COLOMBIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "ZOOTAXA",
+          "source_title": "ZOOTAXA",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.11646/ZOOTAXA.5271.1.1",
+          "issn": "11755334; 11755326",
+          "column_19": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "MAGNOLIA PRESS",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 8,
+          "references": "TADPOLES THE BIOLOGY OF ANURAN LARVAE, (1999); HERPETOLOGICAL REVIEW, (2017); PUBLICACIONES DE LA ASOCIACION DE AMIGOS DE DONANA, (1992); PUBLICACIONES DE LA ASOCIACIO AMP X0301 N DE AMIGOS DE DON AMP X0303 ANA, (1996); TRIANEA, (1989); REV ACAD COLOMB CIEN, (1999); BASTO-RIASCOS, MARÍA CAMILA, REPRODUCTIVE ECOLOGY OF THE GLASS FROG ESPADARANA PROSOBLEPON (ANURA: CENTROLENIDAE) IN AN URBAN FOREST OF THE CENTRAL ANDES OF COLOMBIA, JOURNAL OF NATURAL HISTORY, 51, 41-42, PP. 2535-2550, (2017); KATALOG DER BATRACHIER SAMMLUNG IM MUSEUM DER SENCKENBERGISCHEN NATURFORSCHENDEN GESELLSHAFT IN FRANKFURT AM MAIN, (1892); BERICHT DER SENCKENBERGISCHEN NATURFORSCHENDEN GESELLSCHAFT IN FRANKFURT AM MAIN, (1893); ANNALS AND MAGAZINE OF NATURAL HISTORY, (1918)",
+          "author_keywords": "ANURANS; COLOMBIAN BIODIVERSITY; DIVERSITY; MORPHOLOGY; SPECIES COMPLEX; TADPOLE REARING; TAXONOMY; ANIMAL; ANURA; COLOMBIA; EVOLUTION; GENETICS; LARVA; MALE; PHYLOGENY; ANIMALS; BIOLOGICAL EVOLUTION; LARVA; MALE; PHYLOGENY",
+          "index_keywords": "ANIMAL; ANURA; COLOMBIA; EVOLUTION; GENETICS; LARVA; MALE; PHYLOGENY; ANIMALS; BIOLOGICAL EVOLUTION; LARVA; MALE; PHYLOGENY",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "WE THANK J.D. LYNCH AND M. RIVERA-CORREA (INSTITUTO DE CIENCIAS NATURALES ICN, UNIVERSIDAD NACIONAL DE COLOMBIA, BOGOTÁ-COLOMBIA), M. YÁNEZ-MUÑOZ (MUSEO ECUATORIANO DE CIENCIAS NATURALES-DHMECN, QUITO-ECUADOR), S. SÁNCHEZ-PACHECO (MUSEO DE HISTORIA NATURAL LORENZO URIBE-MPUJ AMFB, BOGOTÁ-COLOMBIA), J.M. DAZA (MUSEO DE HERPETOLOGÍA, UNIVERSIDAD DE ANTIOQUIA, MEDELLÍN-COLOMBIA) AND S. RON (MUSEO DE ZOOLOGÍA, PONTIFICIA UNIVERSIDAD CATÓLICA DEL ECUADOR-QCAZ, QUITO-ECUADOR) FOR ACCESS TO THE SPECIMENS UNDER THEIR CARE. THE AUTHORS ALSO THANK J. M. GUAYASAMIN FOR HIS HELP IN REVIEWING CENTROLENID SPECIMENS DEPOSITED AT THE ICN AND FOR COMMENTS ON PRELIMINARY VERSIONS OF THE MANUSCRIPT. T. GRANT, J. FAIVOVICH, J.D. LYNCH AND S. CASTROVIEJO-FISHER PROVIDED TO MR A FRAMEWORK ABOUT CENTROLENID CHARACTERS DISCUSSION. M. YÁNEZ-MUÑOZ, M.R. BUSTAMANTE, G. GONZÁLEZ-DURÁN L.A. COLOMA, S. CASTROVIEJO-FISHER, J. DELIA, W.E. DUELLMAN, A. ARTEAGA, P.M. RUIZ-CARRANZA (R.I.P), T. GRANT, M.H. ORTEGA-ANDRATE, AND S. R. RON SHARED CENTROLENID PHOTOGRAPHS. WE ARE ALSO GRATEFUL TO C. GONZÁLEZ-ACOSTA, D. GÓMEZ-MURCIA, D. RIVERA-ROBLES, C. HERNÁNDEZ, J. RÍOS-SOTO, M. MONTILLA, K. DURANGO-SERNA, S. DUARTE-MARÍN, Y. LÓPEZ-AGUIRRE, G. CHAVES-PORTILLA, G. GONZÁLEZ-DURÁN, S. ARROYO, J. J OSPINA-SARRIA AND M. RIVERA-CORREA FOR THEIR VALUABLE FIELD SUPPORT. TO A. M. OSPINA-L FOR THE ILLUSTRATION OF THE NEW SPECIES. THIS STUDY WAS SUPPORTED BY THE UNIVERSIDAD DEL QUINDÍO THROUGH THE PROJECT “DIVERSIDAD E HISTORIA NATURAL DE ANFIBIOS Y REPTILES EN EL DEPARTAMENTO DEL QUINDÍO, COLOMBIA’’. IN ADDITION, SCHOLARSHIP GRANT SUPPORT AND FIELD WORK WERE PROVIDED BY COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR (CAPES, PEC-PG), PNPD (PROC. 2016.1.263.41.6), FAPESP PROGRAMS (PROC. 2008/50928-1) AND CONSERVATION INTERNATIONAL-COLOMBIA (BECAS JORGE HERNÁNDEZ-CAMACHO) TO MR.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 37518145,
+          "eid": "2-S2.0-85162206337",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85162206337&DOI=10.11646%2FZOOTAXA.5271.1.1&PARTNERID=40&MD5=594671F95C51352394CB11FCA0557B38",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 5616,
+      "sample_rows": [
+        {
+          "sr": "DUELLMAN W, 1972",
+          "authorid": "DUELLMAN_WE_WILLIAM_E_DUELLMAN_0000-0001-9645-4397",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "INGER R, 1986, COPEIA",
+          "authorid": "DUELLMAN_WE_WILLIAM_E_DUELLMAN_0000-0001-9645-4397",
+          "authororder": 4,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "LYNCH J, 1997",
+          "authorid": "DUELLMAN_WE_WILLIAM_E_DUELLMAN_0000-0001-9645-4397",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3907,
+      "sample_rows": [
+        {
+          "authorid": "DUELLMAN_WE_WILLIAM_E_DUELLMAN_0000-0001-9645-4397",
+          "authorname": "DUELLMAN W.E.",
+          "authorfullname": "WILLIAM E. DUELLMAN",
+          "orcid": "0000-0001-9645-4397",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "LYNCH_JD_JOHN_D_LYNCH_0000-0002-6358-1610",
+          "authorname": "LYNCH J.D.",
+          "authorfullname": "JOHN D. LYNCH",
+          "orcid": "0000-0002-6358-1610",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "GUAYASAMIN_JM_JUAN_M_GUAYASAMIN_0000-0002-1048-2168",
+          "authorname": "GUAYASAMIN J.M.",
+          "authorfullname": "JUAN M. GUAYASAMIN",
+          "orcid": "0000-0002-1048-2168",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1651,
+      "sample_rows": [
+        {
+          "sr": "SERRANO OS, 2024, ",
+          "sr_ref": "BÁRCENAS‐IBARRA A, 2015"
+        },
+        {
+          "sr": "SERRANO OS, 2024, ",
+          "sr_ref": "BOEDE E, 2000"
+        },
+        {
+          "sr": "SERRANO OS, 2024, ",
+          "sr_ref": "PALMIERI C, 2013, J COMP PATHOL"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 266,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "PROCEEDINGS OF THE NATIONAL ACADEMY OF SCIENCES"
+        },
+        {
+          "journal_id": 12065,
+          "source_title": "CYBIUM",
+          "journal": "CYBIUM"
+        },
+        {
+          "journal_id": 12137,
+          "source_title": "J STAT SOFTW",
+          "journal": "JOURNAL OF STATISTICAL SOFTWARE"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1456,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "RADA MA, 2008,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "MUESES-CISNEROS JJ, 2008,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "MUESES-CISNEROS JJ, 2008,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 214,
+      "sample_rows": [
+        {
+          "sr": "SAVAGE J, 1967",
+          "tos": "root",
+          "author": "SAVAGE J.M.; HEYER W.R.",
+          "title": "VARIATION AND DISTRIBUTION IN THE TREE‐FROG GENUS <I>PHYLLOMEDUSA</I> IN COSTA RICA, CENTRAL AMERICA",
+          "year": 1967,
+          "doi": "10.1080/01650526709360400",
+          "author_keywords": "SUBSPECIES; TREE FROG; GEOGRAPHIC VARIATION"
+        },
+        {
+          "sr": "COCHRAN D, 1970",
+          "tos": "root",
+          "author": "COCHRAN D.M.; GOIN C.J.",
+          "title": "FROGS OF COLOMBIA",
+          "year": 1970,
+          "doi": "10.5479/SI.03629236.288.1",
+          "author_keywords": null
+        },
+        {
+          "sr": "COCHRAN D, 1970",
+          "tos": "root",
+          "author": "COCHRAN D.M.; GOIN C.J.",
+          "title": "FROGS OF COLUMBIA",
+          "year": 1970,
+          "doi": "10.5962/BHL.PART.6346",
+          "author_keywords": null
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 1283
+}

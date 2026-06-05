@@ -1,0 +1,1055 @@
+{
+  "db_name": "sostenibilidad",
+  "db_path": "db\\sqlite\\sostenibilidad.db",
+  "db_size_bytes": 14532608,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 13195,
+      "sample_rows": [
+        {
+          "sr": "SILVIUS G, 2014",
+          "authorid": "SILVIUS_G_GILBERT_SILVIUS_0000-0002-6494-3345",
+          "affiliation": "NO AFFILIATION",
+          "country": "NO COUNTRY"
+        },
+        {
+          "sr": "SILVIUS G, 2017",
+          "authorid": "SILVIUS_G_GILBERT_SILVIUS_0000-0002-6494-3345",
+          "affiliation": "UNIVERSITY OF JOHANNESBURG, ZA",
+          "country": "SOUTH AFRICA"
+        },
+        {
+          "sr": "DUBOIS O, 2020",
+          "authorid": "SILVIUS_G_GILBERT_SILVIUS_0000-0002-6494-3345",
+          "affiliation": "UNIVERSITY OF JOHANNESBURG, ZA",
+          "country": "SOUTH AFRICA"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 4383,
+      "sample_rows": [
+        {
+          "sr": "ROMERO-TORRES A, 2025, SUSTAINABILITY",
+          "title": "TOWARD SUSTAINABLE PROJECT MANAGEMENT PRACTICES: LESSONS FROM THE COVID-19 PANDEMIC USING THE MOST SIGNIFICANT CHANGE METHOD",
+          "abstract": "THE COVID-19 PANDEMIC PROMPTED A MAJOR SHIFT IN PROJECT MANAGEMENT PRACTICES, OFFERING A UNIQUE OPPORTUNITY TO ASSESS ORGANIZATIONAL RESILIENCE AND SUSTAINABILITY. THIS STUDY EXPLORES HOW PROJECT PROFESSIONALS IN QUEBEC ADAPTED TO THE EARLY MONTHS OF THE PANDEMIC, FOCUSING ON EMERGENT PRACTICES IN COMMUNICATION, DECISION MAKING, STAKEHOLDER ENGAGEMENT, RESOURCE MANAGEMENT, AND SCHEDULING. USING THE MOST SIGNIFICANT CHANGE (MSC) METHOD, WE COLLECTED AND ANALYZED 114 STORIES FROM PRACTITIONERS OPERATING AT BOTH STRATEGIC AND OPERATIONAL LEVELS ACROSS MULTIPLE SECTORS. THE FINDINGS REVEAL HOW PROJECT CONTRIBUTORS RECONFIGURED THEIR PRACTICES TO SUSTAIN VALUE DELIVERY AMID DISRUPTION—ADOPTING DIGITAL TOOLS, MODIFYING GOVERNANCE STRUCTURES, AND REDEFINING ENGAGEMENT STRATEGIES. OPERATIONAL CONTRIBUTORS SHOWED GREATER ADAPTABILITY, WHILE STRATEGIC ACTORS EXPERIENCED CHALLENGES WITH CONTROL AND OVERSIGHT. THESE STORIES ILLUSTRATE NOT ONLY REACTIVE ADAPTATIONS BUT ALSO THE FOUNDATIONS OF MORE RESILIENT AND SUSTAINABLE GOVERNANCE FRAMEWORKS. BY SURFACING LIVED EXPERIENCES AND PERCEPTIONS, THIS RESEARCH CONTRIBUTES METHODOLOGICALLY THROUGH ITS USE OF MSC AND CONCEPTUALLY BY LINKING CRISIS RESPONSE WITH LONG-TERM SUSTAINABILITY IN PROJECT CONTEXTS. OUR STUDY INVITES REFLECTION ON HOW TEMPORARY ADAPTATIONS MAY EVOLVE INTO EMBEDDED PRACTICES, REINFORCING THE INTERCONNECTION BETWEEN ADAPTABILITY, RESILIENCE, AND SUSTAINABILITY IN THE GOVERNANCE OF PROJECT-BASED ORGANIZATIONS. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "A., ROMERO-TORRES, ALEJANDRO; M.P., LEROUX, MARIE PIERRE; M.D., PRIMEAU, MARIE DOUCE; J., DELISLE, JULIE; T., COULON, THIBAUT",
+          "author_full_names": "ROMERO-TORRES, ALEJANDRO (56210133300); LEROUX, MARIE PIERRE (58051230900); PRIMEAU, MARIE DOUCE (56304084300); DELISLE, JULIE (57211568045); COULON, THIBAUT (56102782300)",
+          "authors_id": "56210133300; 58051230900; 56304084300; 57211568045; 56102782300",
+          "authors_with_affiliations": "ROMERO-TORRES, ALEJANDRO, DEPARTMENT OF MANAGEMENT, ÉCOLE DES SCIENCES DE LA GESTION, MONTREAL, CANADA; LEROUX, MARIE PIERRE, DEPARTMENT OF MANAGEMENT, ÉCOLE DES SCIENCES DE LA GESTION, MONTREAL, CANADA; PRIMEAU, MARIE DOUCE, UNIVERSITY OF MONTREAL, MONTREAL, CANADA; DELISLE, JULIE, DEPARTMENT OF MANAGEMENT, ÉCOLE DES SCIENCES DE LA GESTION, MONTREAL, CANADA; COULON, THIBAUT, DEPARTMENT OF MANAGEMENT, ÉCOLE DES SCIENCES DE LA GESTION, MONTREAL, CANADA",
+          "affiliations": "ÉCOLE DES SCIENCES DE LA GESTION, MONTREAL, CANADA; UNIVERSITY OF MONTREAL, MONTREAL, CANADA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "SUSTAINABILITY (SWITZERLAND)",
+          "source_title": "SUSTAINABILITY",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "5999",
+          "doi": "10.3390/SU17135999",
+          "issn": "20711050",
+          "isbn": "nan",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "MULTIDISCIPLINARY DIGITAL PUBLISHING INSTITUTE (MDPI)",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "SOTO-ACOSTA, PEDRO, COVID-19 PANDEMIC: SHIFTING DIGITAL TRANSFORMATION TO A HIGH-SPEED GEAR, INFORMATION SYSTEMS MANAGEMENT, 37, 4, PP. 260-266, (2020); SIMELI, IOANNA, BENEFITS AND CHALLENGES OF TELEWORKING FOR A SUSTAINABLE FUTURE: KNOWLEDGE GAINED THROUGH EXPERIENCE IN THE ERA OF COVID-19, SUSTAINABILITY (SWITZERLAND), 15, 15, (2023); NÜCHTER, VERENA, THE CONCEPT OF RESILIENCE IN RECENT SUSTAINABILITY RESEARCH, SUSTAINABILITY (SWITZERLAND), 13, 5, PP. 1-21, (2021); ARMENIA, STEFANO, SUSTAINABLE PROJECT MANAGEMENT: A CONCEPTUALIZATION-ORIENTED REVIEW AND A FRAMEWORK PROPOSAL FOR FUTURE STUDIES, SUSTAINABILITY (SWITZERLAND), 11, 9, (2019); TRABUCCO, MATTEO, ACHIEVING RESILIENCE AND BUSINESS SUSTAINABILITY DURING COVID-19: THE ROLE OF LEAN SUPPLY CHAIN PRACTICES AND DIGITALIZATION, SUSTAINABILITY (SWITZERLAND), 13, 22, (2021); SOCIAL BUSINESS, (2014); MÜLLER, RALF, THE COVID-19 PANDEMIC AND PROJECT MANAGEMENT RESEARCH, PROJECT MANAGEMENT JOURNAL, 51, 6, PP. 579-581, (2020); PROJECT MANAGER OF THE FUTURE DEVELOPING DIGITAL AGE PROJECT MANAGEMENT SKILLS TO THRIVE IN DISRUPTIVE TIMES, (2018); ARTIFICIAL INTELLIGENCE PMIS PULSE OF THE PROFESSION IN DEPTH REPORT, (2019); WALKER, DEREK HENRY THOMAS, THE FUTURE OF THE MANAGEMENT OF PROJECTS IN THE 2030S, INTERNATIONAL JOURNAL OF MANAGING PROJECTS IN BUSINESS, 12, 2, PP. 242-266, (2019)",
+          "author_keywords": "ADAPTATIVE CAPACITY; COVID-19; MOST SIGNIFICANT CHANGE; PROJECT MANAGEMENT PRACTICES; PROJECT SUSTAINABILITY; RESILIENCE; ADAPTIVE MANAGEMENT; COVID-19; GOVERNANCE APPROACH; MANAGEMENT PRACTICE; PROJECT MANAGEMENT; STAKEHOLDER; SUSTAINABILITY; SUSTAINABLE DEVELOPMENT; CANADA; QUEBEC [CANADA]",
+          "index_keywords": "ADAPTIVE MANAGEMENT; COVID-19; GOVERNANCE APPROACH; MANAGEMENT PRACTICE; PROJECT MANAGEMENT; STAKEHOLDER; SUSTAINABILITY; SUSTAINABLE DEVELOPMENT; CANADA; QUEBEC [CANADA]",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105010295934",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105010295934&DOI=10.3390%2FSU17135999&PARTNERID=40&MD5=F912A25CC1C2EFC70B9A9446C9AFE4BB",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "ALHAMMADI AD, 2025, ",
+          "title": "THE IMPACT OF TECHNOLOGICAL INNOVATION ON PROJECT MANAGEMENT PERFORMANCE: THE MEDIATING ROLES OF SUSTAINABILITY CULTURE AND TOP MANAGEMENT SUPPORT",
+          "abstract": "THIS STUDY INVESTIGATES THE INFLUENCE OF TECHNOLOGICAL INNOVATION, SUSTAINABILITY CULTURE, AND TOP MANAGEMENT SUPPORT ON PROJECT MANAGEMENT PERFORMANCE IN SAUDI ARABIA'S MANUFACTURING SECTOR. EMPLOYING A CROSS-SECTIONAL QUANTITATIVE RESEARCH DESIGN, DATA WAS COLLECTED FROM 293 EMPLOYEES USING A CONVENIENCE SAMPLING TECHNIQUE. STRUCTURAL EQUATION MODELING (SEM) WITH SMARTPLS SOFTWARE WAS UTILIZED FOR DATA ANALYSIS TO EXAMINE THE PROPOSED RELATIONSHIPS BETWEEN THE CONSTRUCTS. THE FINDINGS INDICATE THAT TECHNOLOGICAL INNOVATION HAS A SIGNIFICANT POSITIVE EFFECT ON BOTH SUSTAINABILITY CULTURE AND TOP MANAGEMENT SUPPORT. FURTHERMORE, BOTH SUSTAINABILITY CULTURE AND TOP MANAGEMENT SUPPORT WERE FOUND TO POSITIVELY INFLUENCE PROJECT MANAGEMENT PERFORMANCE. THE RESULTS UNDERSCORE THE CRITICAL ROLE OF TECHNOLOGICAL ADVANCEMENTS IN FOSTERING A CULTURE OF SUSTAINABILITY AND OBTAINING STRONG LEADERSHIP SUPPORT, WHICH IN TURN CONTRIBUTES TO ENHANCED PROJECT OUTCOMES. THIS STUDY OFFERS IMPORTANT INSIGHTS FOR THE MANUFACTURING SECTOR IN SAUDI ARABIA, PARTICULARLY AS IT ALIGNS WITH THE COUNTRY’S VISION 2030 OBJECTIVES, AIMING TO DIVERSIFY ITS ECONOMY THROUGH INNOVATION, SUSTAINABILITY, AND ENHANCED PROJECT PERFORMANCE. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "A.D., ALHAMMADI, ABDULAZIZ D.",
+          "author_full_names": "ALHAMMADI, ABDULAZIZ D. (57450126000)",
+          "authors_id": "57450126000",
+          "authors_with_affiliations": "ALHAMMADI, ABDULAZIZ D., DEPARTMENT OF BUSINESS ADMINISTRATION, SAUDI ELECTRONIC UNIVERSITY, RIYADH, SAUDI ARABIA",
+          "affiliations": "SAUDI ELECTRONIC UNIVERSITY, RIYADH, SAUDI ARABIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "JOURNAL OF PROJECT MANAGEMENT (CANADA)",
+          "source_title": "nan",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "nan",
+          "doi": "10.5267/J.JPM.2025.5.003",
+          "issn": "23718366; 23718374",
+          "isbn": "nan",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "GROWING SCIENCE",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "ABOAL, DIEGO, TECHNOLOGICAL AND NON-TECHNOLOGICAL INNOVATION AND PRODUCTIVITY IN SERVICES VIS-À-VIS MANUFACTURING SECTORS, ECONOMICS OF INNOVATION AND NEW TECHNOLOGY, 25, 5, PP. 435-454, (2015); ALANAZI, BADER S., A STATISTICAL MODEL FOR ANALYZING THE IMPACT OF GDP COMPONENTS ON THE MANUFACTURING SECTOR IN SAUDI ARABIA, STATISTICS, OPTIMIZATION AND INFORMATION COMPUTING, 13, 3, PP. 1035-1045, (2025); ALMOSABBEH, IMADEDDIN AHMED, THE RELATIONSHIP BETWEEN MANUFACTURING PRODUCTION AND ECONOMIC GROWTH IN THE KINGDOM OF SAUDI ARABIA, JOURNAL OF ECONOMIC STUDIES, 45, 4, PP. 674-690, (2018); BUSINESS AND MANAGEMENT RESEARCH, (2019); ASSORATGOON, WAEWKANEE, TOWARD A SUSTAINABILITY ORGANIZATIONAL CULTURE MODEL, JOURNAL OF CLEANER PRODUCTION, 400, (2023); AWAN, USAMA, WHEN AND HOW THE IMPLEMENTATION OF GREEN HUMAN RESOURCE MANAGEMENT AND DATA-DRIVEN CULTURE TO IMPROVE THE FIRM SUSTAINABLE ENVIRONMENTAL DEVELOPMENT?, SUSTAINABLE DEVELOPMENT, 31, 4, PP. 2726-2740, (2023); BABU, MUJAHID MOHIUDDIN, EXPLORING BIG DATA-DRIVEN INNOVATION IN THE MANUFACTURING SECTOR: EVIDENCE FROM UK FIRMS, ANNALS OF OPERATIONS RESEARCH, 333, 2-3, PP. 689-716, (2024); CHATTERJEE, SHESHADRI, DOES REMOTE WORK FLEXIBILITY ENHANCE ORGANIZATION PERFORMANCE? MODERATING ROLE OF ORGANIZATION POLICY AND TOP MANAGEMENT SUPPORT, JOURNAL OF BUSINESS RESEARCH, 139, PP. 1501-1512, (2022); CHEGE, SAMWEL MACHARIA, THE INFLUENCE OF TECHNOLOGY INNOVATION ON SME PERFORMANCE THROUGH ENVIRONMENTAL SUSTAINABILITY PRACTICES IN KENYA, TECHNOLOGY IN SOCIETY, 60, (2020); DEMIRKESEN, SEVILAY, IMPACT OF INTEGRATION MANAGEMENT ON CONSTRUCTION PROJECT MANAGEMENT PERFORMANCE, INTERNATIONAL JOURNAL OF PROJECT MANAGEMENT, 35, 8, PP. 1639-1654, (2017)",
+          "author_keywords": "CULTURE; INNOVATION; PERFORMANCE; PROJECT MANAGEMENT; SUSTAINABILITY",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105007448758",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105007448758&DOI=10.5267%2FJ.JPM.2025.5.003&PARTNERID=40&MD5=508821AAF30E9678D34CDED9B3CC4FC2",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "KHARUDDIN SB, 2025, ",
+          "title": "CROSS-DOMAIN PROJECT MANAGEMENT: RESEARCH ON THE TERNARY RELATIONSHIP BETWEEN ESG PERFORMANCE, SMART MANUFACTURING AND CORPORATE VALUE",
+          "abstract": "THIS STUDY SEEKS TO INVESTIGATE THE COMBINED EFFECTS OF ENVIRONMENTAL, SOCIAL, AND GOVERNANCE (ESG) PERFORMANCE AND SMART MANUFACTURING ON CORPORATE VALUE, WITH A SPECIFIC FOCUS ON THE MODERATING ROLES OF DIGITAL MATURITY AND THE ADOPTION OF ARTIFICIAL INTELLIGENCE (AI) AND BIG DATA. THE STUDY AIMS TO UNDERSTAND HOW THESE FACTORS INTERACT WITHIN CHINA’S MANUFACTURING INDUSTRY, A VITAL SECTOR UNDERGOING RAPID TECHNOLOGICAL ADVANCEMENTS AND REGULATORY CHANGES. A QUANTITATIVE RESEARCH APPROACH WAS ADOPTED, EMPLOYING A SURVEY-BASED METHODOLOGY TO COLLECT CROSS-SECTIONAL DATA FROM MANUFACTURING FIRMS IN CHINA. THE SURVEY TARGETED 800 CORPORATE EXECUTIVES, CHIEF INFORMATION OFFICERS (CIOS), AND ESG OFFICERS, UTILIZING STRUCTURED QUESTIONNAIRES WITH A 5-POINT LIKERT SCALE. IN TOTAL, 630 VALID RESPONSES WERE RECEIVED. DATA ANALYSIS WAS PERFORMED USING SPSS, INCORPORATING DESCRIPTIVE STATISTICS, CORRELATION ANALYSIS, AND REGRESSION ANALYSIS TO EXPLORE THE RELATIONSHIPS BETWEEN ESG PERFORMANCE, SMART MANUFACTURING, DIGITAL MATURITY, AI/BIG DATA ADOPTION, AND CORPORATE VALUE. THE RESULTS INDICATE A POSITIVE INFLUENCE OF BOTH ESG PERFORMANCE AND SMART MANUFACTURING ON CORPORATE VALUE. FURTHERMORE, DIGITAL MATURITY AND AI/BIG DATA ADOPTION WERE FOUND TO SIGNIFICANTLY MODERATE THESE RELATIONSHIPS. SPECIFICALLY, THE INTERACTION BETWEEN ESG PERFORMANCE, SMART MANUFACTURING, AND DIGITAL TECHNOLOGIES CONTRIBUTED TO ENHANCED CORPORATE VALUE, UNDERSCORING THE IMPORTANCE OF INTEGRATING TECHNOLOGY INTO SUSTAINABILITY INITIATIVES. THIS STUDY CONTRIBUTES TO THE EXISTING LITERATURE BY EXPLORING THE COMBINED IMPACT OF ESG AND SMART MANUFACTURING ON CORPORATE VALUE, WITH A UNIQUE EMPHASIS ON THE MODERATING ROLES OF DIGITAL MATURITY AND AI/BIG DATA ADOPTION. IT OFFERS NEW INSIGHTS FOR RESEARCHERS, POLICYMAKERS, AND PRACTITIONERS SEEKING TO ENHANCE CORPORATE SUSTAINABILITY AND TECHNOLOGICAL COMPETITIVENESS WITHIN THE MANUFACTURING SECTOR. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "S.B., KHARUDDIN, SAIRA B.; Y., CHEN, YUELIN; S.M., SHAH, SABARINA MOHAMMED",
+          "author_full_names": "KHARUDDIN, SAIRA B. (56862170300); CHEN, YUELIN (59953569600); SHAH, SABARINA MOHAMMED (57205442880)",
+          "authors_id": "56862170300; 59953569600; 57205442880",
+          "authors_with_affiliations": "KHARUDDIN, SAIRA B., SCHOOL OF BUSINESS AND ECONOMICS, UNIVERSITI PUTRA MALAYSIA, SERDANG, MALAYSIA; CHEN, YUELIN, SCHOOL OF BUSINESS AND ECONOMICS, UNIVERSITI PUTRA MALAYSIA, SERDANG, MALAYSIA; SHAH, SABARINA MOHAMMED, SCHOOL OF BUSINESS AND ECONOMICS, UNIVERSITI PUTRA MALAYSIA, SERDANG, MALAYSIA",
+          "affiliations": "UNIVERSITI PUTRA MALAYSIA, SERDANG, MALAYSIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "JOURNAL OF MODERN PROJECT MANAGEMENT",
+          "source_title": "nan",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "nan",
+          "doi": "10.19255/JMPM3515",
+          "issn": "23173963",
+          "isbn": "nan",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "EDITORA MUNDOS SOCIAIS",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "AL AMOSH, HAMZEH, ESG PERFORMANCE IN THE TIME OF COVID-19 PANDEMIC: CROSS-COUNTRY EVIDENCE, ENVIRONMENTAL SCIENCE AND POLLUTION RESEARCH, 30, 14, PP. 39978-39993, (2023); AYDOĞMUŞ, MAHMUT, IMPACT OF ESG PERFORMANCE ON FIRM VALUE AND PROFITABILITY, BORSA ISTANBUL REVIEW, 22, PP. S119-S127, (2022); BAG, SURAJIT, ROLE OF INSTITUTIONAL PRESSURES AND RESOURCES IN THE ADOPTION OF BIG DATA ANALYTICS POWERED ARTIFICIAL INTELLIGENCE, SUSTAINABLE MANUFACTURING PRACTICES AND CIRCULAR ECONOMY CAPABILITIES, TECHNOLOGICAL FORECASTING AND SOCIAL CHANGE, 163, (2021); BAI, XIONG, ESG PERFORMANCE, INSTITUTIONAL INVESTORS’ PREFERENCE AND FINANCING CONSTRAINTS: EMPIRICAL EVIDENCE FROM CHINA, BORSA ISTANBUL REVIEW, 22, PP. S157-S168, (2022); BI, YU, SEISMIC PERFORMANCE OF PRECAST CONCRETE SHEAR WALLS BASED ON GROUTED CORRUGATED METALLIC DUCT HYBRID CONNECTION, CONSTRUCTION AND BUILDING MATERIALS, 450, (2024); BROADSTOCK, DAVID C., THE ROLE OF ESG PERFORMANCE DURING TIMES OF FINANCIAL CRISIS: EVIDENCE FROM COVID-19 IN CHINA, FINANCE RESEARCH LETTERS, 38, (2021); CHEN, KEN ZEN, NAVIGATING DIGITAL TRANSFORMATION: THE ROLE OF MANAGEMENT INNOVATION IN ACHIEVING DIGITAL MATURITY, LEARNING ORGANIZATION, 32, 3, PP. 391-417, (2025); CHOI, SERIN, ESG ACTIVITY RECOGNITION ENHANCES ORGANIZATIONAL COMMITMENT AND SERVICE-ORIENTED ORGANIZATIONAL CITIZENSHIP BEHAVIOR AMONG INSURANCE CALL CENTER STAFF, HELIYON, 10, 11, (2024); LIBRARY PROGRESS INTERNATIONAL, (2024); DING, HAN, STATE OF AI-BASED MONITORING IN SMART MANUFACTURING AND INTRODUCTION TO FOCUSED SECTION, IEEE/ASME TRANSACTIONS ON MECHATRONICS, 25, 5, PP. 2143-2154, (2020)",
+          "author_keywords": "AI AND BIG DATA ADOPTION; CORPORATE VALUE; DIGITAL MATURITY; ESG PERFORMANCE; PROJECT MANAGEMENT; SMART MANUFACTURING",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105008563011",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105008563011&DOI=10.19255%2FJMPM3515&PARTNERID=40&MD5=EE44BD17844856C98DDD8144D04AF19F",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 13162,
+      "sample_rows": [
+        {
+          "sr": "SILVIUS G, 2014",
+          "authorid": "SILVIUS_G_GILBERT_SILVIUS_0000-0002-6494-3345",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "SILVIUS G, 2017",
+          "authorid": "SILVIUS_G_GILBERT_SILVIUS_0000-0002-6494-3345",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "DUBOIS O, 2020",
+          "authorid": "SILVIUS_G_GILBERT_SILVIUS_0000-0002-6494-3345",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 9958,
+      "sample_rows": [
+        {
+          "authorid": "SILVIUS_G_GILBERT_SILVIUS_0000-0002-6494-3345",
+          "authorname": "SILVIUS G.",
+          "authorfullname": "GILBERT SILVIUS",
+          "orcid": "0000-0002-6494-3345",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "CARVALHO_MMD_MARLY_MONTEIRO_DE_CARVALHO_0000-0003-0119-5316",
+          "authorname": "CARVALHO M.M.D.",
+          "authorfullname": "MARLY MONTEIRO DE CARVALHO",
+          "orcid": "0000-0003-0119-5316",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "SCHIPPER_R_RON_SCHIPPER_0000-0002-6494-3345",
+          "authorname": "SCHIPPER R.",
+          "authorfullname": "RON SCHIPPER",
+          "orcid": "0000-0002-6494-3345",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 6425,
+      "sample_rows": [
+        {
+          "sr": "ROMERO-TORRES A, 2025, SUSTAINABILITY",
+          "sr_ref": "AUBRY M, 2015, PROJ MANAG J"
+        },
+        {
+          "sr": "ROMERO-TORRES A, 2025, SUSTAINABILITY",
+          "sr_ref": "ANDRIOPOULOS C, 2008, ORGAN SCI"
+        },
+        {
+          "sr": "ROMERO-TORRES A, 2025, SUSTAINABILITY",
+          "sr_ref": "AITKEN A, 2007"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 560,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": "nan",
+          "journal": "APPLIED MECHANICS AND MATERIALS"
+        },
+        {
+          "journal_id": 2,
+          "source_title": "nan",
+          "journal": "JOURNAL OF GREEN ENGINEERING"
+        },
+        {
+          "journal_id": 3,
+          "source_title": "nan",
+          "journal": "JOURNAL OF INFRASTRUCTURE, POLICY AND DEVELOPMENT"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 5087,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "FATHI MS, 2012,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 2,
+          "sr": "ERZAIJ KR, 2020,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 3,
+          "sr": "ULLAH M, 2024,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 908,
+      "sample_rows": [
+        {
+          "sr": "ELKINGTON J, 1999",
+          "tos": "root",
+          "author": "ELKINGTON J.",
+          "title": "CANNIBALS WITH FORKS: THE TRIPLE BOTTOM LINE OF 21ST CENTURY BUSINESS",
+          "year": 1999,
+          "doi": "10.5860/CHOICE.36-3997",
+          "author_keywords": "TRIPLE BOTTOM LINE; LINE (GEOMETRY)"
+        },
+        {
+          "sr": "LABUSCHAGNE C, 2004",
+          "tos": "root",
+          "author": "LABUSCHAGNE C.; BRENT A.C.",
+          "title": "SUSTAINABLE PROJECT LIFE CYCLE MANAGEMENT: THE NEED TO INTEGRATE LIFE CYCLES IN THE MANUFACTURING SECTOR",
+          "year": 2004,
+          "doi": "10.1016/J.IJPROMAN.2004.06.003",
+          "author_keywords": "PRODUCT LIFE-CYCLE MANAGEMENT; EQUITY; INTERGENERATIONAL EQUITY; LIFE CYCLE COSTING; MANUFACTURING SECTOR"
+        },
+        {
+          "sr": "ESKEROD P, 2013",
+          "tos": "root",
+          "author": "ESKEROD P.; HUEMANN M.",
+          "title": "SUSTAINABLE DEVELOPMENT AND PROJECT STAKEHOLDER MANAGEMENT: WHAT STANDARDS SAY",
+          "year": 2013,
+          "doi": "10.1108/17538371311291017",
+          "author_keywords": "STAKEHOLDER MANAGEMENT"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 4383
+}

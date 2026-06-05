@@ -1,0 +1,1055 @@
+{
+  "db_name": "womm",
+  "db_path": "db\\sqlite\\womm.db",
+  "db_size_bytes": 10420224,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 8910,
+      "sample_rows": [
+        {
+          "sr": "HENNIG‐THURAU T, 2003, INT J ELECTRON COMM",
+          "authorid": "HENNIG‐THURAU_T_THORSTEN_HENNIG‐THURAU_0000-0003-1883-8971",
+          "affiliation": "BAUHAUS-UNIVERSITÄT WEIMAR, DE",
+          "country": "GERMANY"
+        },
+        {
+          "sr": "HENNIG‐THURAU T, 2004, J INTERACT MARK",
+          "authorid": "HENNIG‐THURAU_T_THORSTEN_HENNIG‐THURAU_0000-0003-1883-8971",
+          "affiliation": "BAUHAUS-UNIVERSITÄT WEIMAR, DE",
+          "country": "GERMANY"
+        },
+        {
+          "sr": "HOFMANN J, 2007, MARKET LETT",
+          "authorid": "HENNIG‐THURAU_T_THORSTEN_HENNIG‐THURAU_0000-0003-1883-8971",
+          "affiliation": "UNIVERSITY OF MÜNSTER, DE",
+          "country": "GERMANY"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3250,
+      "sample_rows": [
+        {
+          "sr": "BRAUN V, 2006",
+          "title": "USING THEMATIC ANALYSIS IN PSYCHOLOGY",
+          "abstract": "ABSTRACT THEMATIC ANALYSIS IS A POORLY DEMARCATED, RARELY ACKNOWLEDGED, YET WIDELY USED QUALITATIVE ANALYTIC METHOD WITHIN PSYCHOLOGY. IN THIS PAPER, WE ARGUE THAT IT OFFERS AN ACCESSIBLE AND THEORETICALLY FLEXIBLE APPROACH TO ANALYSING QUALITATIVE DATA. WE OUTLINE WHAT THEMATIC ANALYSIS IS, LOCATING IT IN RELATION TO OTHER QUALITATIVE ANALYTIC METHODS THAT SEARCH FOR THEMES OR PATTERNS, AND IN RELATION TO DIFFERENT EPISTEMOLOGICAL AND ONTOLOGICAL POSITIONS. WE THEN PROVIDE CLEAR GUIDELINES TO THOSE WANTING TO START THEMATIC ANALYSIS, OR CONDUCT IT IN A MORE DELIBERATE AND RIGOROUS WAY, AND CONSIDER POTENTIAL PITFALLS IN CONDUCTING THEMATIC ANALYSIS. FINALLY, WE OUTLINE THE DISADVANTAGES AND ADVANTAGES OF THEMATIC ANALYSIS. WE CONCLUDE BY ADVOCATING THEMATIC ANALYSIS AS A USEFUL AND FLEXIBLE METHOD FOR QUALITATIVE RESEARCH IN AND BEYOND PSYCHOLOGY. KEY WORDS: EPISTEMOLOGYFLEXIBILITYPATTERNSQUALITATIVE PSYCHOLOGYTHEMATIC ANALYSIS",
+          "year": 2006,
+          "author": "BRAUN V.; CLARKE V.",
+          "author_full_names": "VIRGINIA BRAUN; VICTORIA CLARKE",
+          "authors_id": null,
+          "authors_with_affiliations": "BRAUN V., UNIVERSITY OF AUCKLAND, NZ; CLARKE V., UNIVERSITY OF THE WEST OF ENGLAND, GB",
+          "affiliations": null,
+          "document_type": null,
+          "publication_stage": null,
+          "journal": "QUALITATIVE RESEARCH IN PSYCHOLOGY",
+          "source_title": null,
+          "page_start": "77",
+          "page_end": "77",
+          "page_count": 1,
+          "article_number": null,
+          "doi": "10.1191/1478088706QP063OA",
+          "issn": null,
+          "isbn": null,
+          "coden": null,
+          "source": null,
+          "publisher": null,
+          "language": null,
+          "open_access_indicator": null,
+          "cited_by": 149221,
+          "references": null,
+          "author_keywords": "THEMATIC ANALYSIS; THEMATIC MAP; QUALITATIVE ANALYSIS; THEMATIC STRUCTURE",
+          "index_keywords": null,
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": null,
+          "editors": null,
+          "sponsors": null,
+          "conference_name": null,
+          "conference_date": null,
+          "conference_location": null,
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": null,
+          "link": "HTTPS://OPENALEX.ORG/W1979290264",
+          "ismainarticle": "false"
+        },
+        {
+          "sr": "HU L, 1999",
+          "title": "CUTOFF CRITERIA FOR FIT INDEXES IN COVARIANCE STRUCTURE ANALYSIS: CONVENTIONAL CRITERIA VERSUS NEW ALTERNATIVES",
+          "abstract": "THIS ARTICLE EXAMINES THE ADEQUACY OF THE \"RULES OF THUMB\" CONVENTIONAL CUTOFF CRITERIA AND SEVERAL NEW ALTERNATIVES FOR VARIOUS FIT INDEXES USED TO EVALUATE MODEL FIT IN PRACTICE. USING A 2‐INDEX PRESENTATION STRATEGY, WHICH INCLUDES USING THE MAXIMUM LIKELIHOOD (ML)‐BASED STANDARDIZED ROOT MEAN SQUARED RESIDUAL (SRMR) AND SUPPLEMENTING IT WITH EITHER TUCKER‐LEWIS INDEX (TLI), BOLLEN'S (1989) FIT INDEX (BL89), RELATIVE NONCENTRALITY INDEX (RNI), COMPARATIVE FIT INDEX (CFI), GAMMA HAT, MCDONALD'S CENTRALITY INDEX (MC), OR ROOT MEAN SQUARED ERROR OF APPROXIMATION (RMSEA), VARIOUS COMBINATIONS OF CUTOFF VALUES FROM SELECTED RANGES OF CUTOFF CRITERIA FOR THE ML‐BASED SRMR AND A GIVEN SUPPLEMENTAL FIT INDEX WERE USED TO CALCULATE REJECTION RATES FOR VARIOUS TYPES OF TRUE‐POPULATION AND MISSPECIFIED MODELS; THAT IS, MODELS WITH MISSPECIFIED FACTOR COVARIANCE(S) AND MODELS WITH MISSPECIFIED FACTOR LOADING(S). THE RESULTS SUGGEST THAT, FOR THE ML METHOD, A CUTOFF VALUE CLOSE TO .95 FOR TLI, BL89, CFI, RNI, AND GAMMA HAT; A CUTOFF VALUE CLOSE TO .90 FOR MC; A CUTOFF VALUE CLOSE TO .08 FOR SRMR; AND A CUTOFF VALUE CLOSE TO .06 FOR RMSEA ARE NEEDED BEFORE WE CAN CONCLUDE THAT THERE IS A RELATIVELY GOOD FIT BETWEEN THE HYPOTHESIZED MODEL AND THE OBSERVED DATA. FURTHERMORE, THE 2‐INDEX PRESENTATION STRATEGY IS REQUIRED TO REJECT REASONABLE PROPORTIONS OF VARIOUS TYPES OF TRUE‐POPULATION AND MISSPECIFIED MODELS. FINALLY, USING THE PROPOSED CUTOFF CRITERIA, THE ML‐BASED TLI, MC, AND RMSEA TEND TO OVERREJECT TRUE‐POPULATION MODELS AT SMALL SAMPLE SIZE AND THUS ARE LESS PREFERABLE WHEN SAMPLE SIZE IS SMALL.",
+          "year": 1999,
+          "author": "HU L.; BENTLER P.M.",
+          "author_full_names": "LI‐TZE HU; PETER M. BENTLER",
+          "authors_id": null,
+          "authors_with_affiliations": "HU L., UNIVERSITY OF CALIFORNIA, SANTA CRUZ, US; BENTLER P., UNIVERSITY OF CALIFORNIA, LOS ANGELES, US",
+          "affiliations": null,
+          "document_type": null,
+          "publication_stage": null,
+          "journal": "STRUCTURAL EQUATION MODELING A MULTIDISCIPLINARY JOURNAL",
+          "source_title": null,
+          "page_start": "1",
+          "page_end": "1",
+          "page_count": 1,
+          "article_number": null,
+          "doi": "10.1080/10705519909540118",
+          "issn": null,
+          "isbn": null,
+          "coden": null,
+          "source": null,
+          "publisher": null,
+          "language": null,
+          "open_access_indicator": null,
+          "cited_by": 94509,
+          "references": null,
+          "author_keywords": "CUT-OFF",
+          "index_keywords": null,
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": null,
+          "editors": null,
+          "sponsors": null,
+          "conference_name": null,
+          "conference_date": null,
+          "conference_location": null,
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": null,
+          "link": "HTTPS://OPENALEX.ORG/W2071666535",
+          "ismainarticle": "false"
+        },
+        {
+          "sr": "AJZEN I, 1991, ORGAN BEHAV HUM DECIS PROCESS",
+          "title": "THE THEORY OF PLANNED BEHAVIOR",
+          "abstract": null,
+          "year": 1991,
+          "author": "AJZEN I.",
+          "author_full_names": "ICEK AJZEN",
+          "authors_id": null,
+          "authors_with_affiliations": "AJZEN I., UNIVERSITY OF MASSACHUSETTS AMHERST, US",
+          "affiliations": null,
+          "document_type": null,
+          "publication_stage": null,
+          "journal": "ORGANIZATIONAL BEHAVIOR AND HUMAN DECISION PROCESSES",
+          "source_title": "ORGAN BEHAV HUM DECIS PROCESS",
+          "page_start": "179",
+          "page_end": "179",
+          "page_count": 1,
+          "article_number": null,
+          "doi": "10.1016/0749-5978(91)90020-T",
+          "issn": null,
+          "isbn": null,
+          "coden": null,
+          "source": null,
+          "publisher": null,
+          "language": null,
+          "open_access_indicator": null,
+          "cited_by": 75031,
+          "references": null,
+          "author_keywords": "VALUE (MATHEMATICS)",
+          "index_keywords": null,
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": null,
+          "editors": null,
+          "sponsors": null,
+          "conference_name": null,
+          "conference_date": null,
+          "conference_location": null,
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": null,
+          "link": "HTTPS://OPENALEX.ORG/W2099697766",
+          "ismainarticle": "false"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 8894,
+      "sample_rows": [
+        {
+          "sr": "HENNIG‐THURAU T, 2003, INT J ELECTRON COMM",
+          "authorid": "HENNIG‐THURAU_T_THORSTEN_HENNIG‐THURAU_0000-0003-1883-8971",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "HENNIG‐THURAU T, 2004, J INTERACT MARK",
+          "authorid": "HENNIG‐THURAU_T_THORSTEN_HENNIG‐THURAU_0000-0003-1883-8971",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "HOFMANN J, 2007, MARKET LETT",
+          "authorid": "HENNIG‐THURAU_T_THORSTEN_HENNIG‐THURAU_0000-0003-1883-8971",
+          "authororder": 4,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 7173,
+      "sample_rows": [
+        {
+          "authorid": "HENNIG‐THURAU_T_THORSTEN_HENNIG‐THURAU_0000-0003-1883-8971",
+          "authorname": "HENNIG‐THURAU T.",
+          "authorfullname": "THORSTEN HENNIG‐THURAU",
+          "orcid": "0000-0003-1883-8971",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "MOLLICK_E_ETHAN_MOLLICK_0000-0001-9881-8502",
+          "authorname": "MOLLICK E.",
+          "authorfullname": "ETHAN MOLLICK",
+          "orcid": "0000-0001-9881-8502",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "WALSH_G_GIANFRANCO_WALSH_0000-0002-5723-8795",
+          "authorname": "WALSH G.",
+          "authorfullname": "GIANFRANCO WALSH",
+          "orcid": "0000-0002-5723-8795",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3562,
+      "sample_rows": [
+        {
+          "sr": "SONG M, 2025, CURR PSYCHOL",
+          "sr_ref": "WIEN A, 2012"
+        },
+        {
+          "sr": "SONG M, 2025, CURR PSYCHOL",
+          "sr_ref": "RAGHUNATHAN R, 2006, J MARKETING"
+        },
+        {
+          "sr": "SONG M, 2025, CURR PSYCHOL",
+          "sr_ref": "MCCRACKEN G, 1986, J CONSUM RES"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 525,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "INTERNATIONAL JOURNAL OF APPLIED BUSINESS AND ECONOMIC RESEARCH"
+        },
+        {
+          "journal_id": 2,
+          "source_title": null,
+          "journal": "LIBRARY PHILOSOPHY AND PRACTICE"
+        },
+        {
+          "journal_id": 3,
+          "source_title": null,
+          "journal": "MEDITERRANEAN JOURNAL OF SOCIAL SCIENCES"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3064,
+      "sample_rows": [
+        {
+          "journal_id": "1",
+          "sr": "MAS SR, 2014,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": "2",
+          "sr": "SUBEKTI P, 2020,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": "3",
+          "sr": "MAPILA K, 2014,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 291,
+      "sample_rows": [
+        {
+          "sr": "ARNDT J, 1967, J MARKETING RES",
+          "tos": "root",
+          "author": "ARNDT J.",
+          "title": "ROLE OF PRODUCT-RELATED CONVERSATIONS IN THE DIFFUSION OF A NEW PRODUCT",
+          "year": 1967,
+          "doi": "10.2307/3149462",
+          "author_keywords": null
+        },
+        {
+          "sr": "ARNDT J, 1967, J MARKETING RES",
+          "tos": "root",
+          "author": "ARNDT J.",
+          "title": "ROLE OF PRODUCT-RELATED CONVERSATIONS IN THE DIFFUSION OF A NEW PRODUCT",
+          "year": 1967,
+          "doi": "10.1177/002224376700400308",
+          "author_keywords": null
+        },
+        {
+          "sr": "GRANOVETTER M, 1973, AM J SOCIOL",
+          "tos": "root",
+          "author": "GRANOVETTER M.",
+          "title": "THE STRENGTH OF WEAK TIES",
+          "year": 1973,
+          "doi": "10.1086/225469",
+          "author_keywords": null
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 3250
+}

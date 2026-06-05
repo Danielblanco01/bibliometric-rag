@@ -1,0 +1,1055 @@
+{
+  "db_name": "time",
+  "db_path": "db\\sqlite\\time.db",
+  "db_size_bytes": 9334784,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 8846,
+      "sample_rows": [
+        {
+          "sr": "CHEN S, 2007, APPL MATH MODEL",
+          "authorid": "CHEN_S_SHYI‐MING_CHEN_0000-0002-7332-7018",
+          "affiliation": "NATIONAL CHUNG CHENG UNIVERSITY, TW",
+          "country": "TAIWAN (PROVINCE OF CHINA)"
+        },
+        {
+          "sr": "CHEN S, 2006",
+          "authorid": "CHEN_S_SHYI‐MING_CHEN_0000-0002-7332-7018",
+          "affiliation": "NATIONAL CHUNG CHENG UNIVERSITY, TW",
+          "country": "TAIWAN (PROVINCE OF CHINA)"
+        },
+        {
+          "sr": "LIN H, 2005, EXPERT SYST APPL",
+          "authorid": "CHEN_S_SHYI‐MING_CHEN_0000-0002-7332-7018",
+          "affiliation": "NATIONAL TAIWAN UNIVERSITY OF SCIENCE AND TECHNOLOGY, TW",
+          "country": "TAIWAN (PROVINCE OF CHINA)"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3075,
+      "sample_rows": [
+        {
+          "sr": "ALIAHMAD M, 2026, RELIAB ENG SYST SAFE",
+          "title": "SEQUENTIAL SPACE CONVERSION METHOD WITH MULTI-ARMED BANDIT ALGORITHM FOR TIME-VARIANT RELIABILITY AND DYNAMIC PROJECT MANAGEMENT",
+          "abstract": "TIME-VARIANT RELIABILITY ANALYSIS PLAYS A CRUCIAL ROLE IN ASSESSING UNCERTAINTIES IN ENGINEERING STRUCTURES THROUGHOUT THEIR LIFESPAN. GIVEN THE INHERENT TIME UNCERTAINTIES AND THEIR ASSOCIATED COST CORRELATIONS DURING THE CONSTRUCTION PHASE, PROJECT MANAGEMENT CAN BE FORMULATED AS A SPECIAL CASE OF TIME-VARIANT RELIABILITY ANALYSIS, WHERE THESE UNCERTAINTIES ARE RIGOROUSLY MODELED. HERE, WHEN THE TRADITIONAL APPROACHES SUCH AS THE CRITICAL PATH METHOD PROVIDE A DETERMINISTIC SOLUTION, THE PROJECT EVALUATION AND REVIEW TECHNIQUE (PERT) AND MONTE-CARLO METHOD CONSIDER ACTIVITY DURATIONS AS UNCERTAINTY AND SOLVE THE PROBLEM USING THE CENTRAL LIMIT THEOREM. HOWEVER, THESE METHODS OVERLOOK COST UNCERTAINTY, OFTEN LEADING TO OVERLY OPTIMISTIC EVALUATIONS. IN THIS STUDY, A MULTI-ARMED BANDIT (MAB) APPROACH IS COMBINED WITH THE SEQUENTIAL SPACE CONVERSION METHOD TO EFFICIENTLY HANDLE UNCERTAINTY QUANTIFICATION OF TIME-VARIANT SYSTEMS. THEN, A TIME-COST CORRELATION APPROACH IS SUGGESTED FOR THE DYNAMIC MODELING OF THE PLANNING PROBLEM, PROVIDING A COMPREHENSIVE SIMULATION FRAMEWORK FOR PROJECT MANAGEMENT. THE RESULTS DEMONSTRATE THAT THE PROPOSED METHOD ACHIEVES A SUPERIOR BALANCE BETWEEN ACCURACY AND COMPUTATIONAL EFFICIENCY IN TIME-VARIANT RELIABILITY ASSESSMENTS. MOREOVER, THE TIME-COST CORRELATION APPROACH PROVIDES MORE REALISTIC PROJECTIONS, REVEALING DISCREPANCIES OF UP TO 90 % COMPARED TO MODELS THAT CONSIDER ONLY TIME UNCERTAINTY IN PROJECT EVALUATION. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2026,
+          "author": "M., ALIAHMAD, MOSTAFA; M., MIRI, M.; M., RASHKI, MOHSEN",
+          "author_full_names": "ALIAHMAD, MOSTAFA (57194640339); MIRI, M. (36703390000); RASHKI, MOHSEN (55330705200)",
+          "authors_id": "57194640339; 36703390000; 55330705200",
+          "authors_with_affiliations": "ALIAHMAD, MOSTAFA, DEPARTMENT OF CIVIL ENGINEERING, UNIVERSITY OF SISTAN AND BALUCHESTAN, ZAHEDAN, IRAN; MIRI, M., DEPARTMENT OF CIVIL ENGINEERING, UNIVERSITY OF SISTAN AND BALUCHESTAN, ZAHEDAN, IRAN; RASHKI, MOHSEN, DEPARTMENT OF ARCHITECTURE, UNIVERSITY OF SISTAN AND BALUCHESTAN, ZAHEDAN, IRAN",
+          "affiliations": "UNIVERSITY OF SISTAN AND BALUCHESTAN, ZAHEDAN, IRAN; UNIVERSITY OF SISTAN AND BALUCHESTAN, ZAHEDAN, IRAN; UNIVERSITY OF SISTAN AND BALUCHESTAN, ZAHEDAN, IRAN",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "RELIABILITY ENGINEERING AND SYSTEM SAFETY",
+          "source_title": "RELIAB ENG SYST SAFE",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "111540",
+          "doi": "10.1016/J.RESS.2025.111540",
+          "issn": "09518320",
+          "isbn": "nan",
+          "coden": "RESSE",
+          "source": "SCOPUS",
+          "publisher": "ELSEVIER LTD",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "SONG, CHENXIAO, MONTE CARLO AND VARIANCE REDUCTION METHODS FOR STRUCTURAL RELIABILITY ANALYSIS: A COMPREHENSIVE REVIEW, PROBABILISTIC ENGINEERING MECHANICS, 73, (2023); LU, ZHAOHUI, NORMALIZATION OF CORRELATED RANDOM VARIABLES IN STRUCTURAL RELIABILITY ANALYSIS USING FOURTH-MOMENT TRANSFORMATION, STRUCTURAL SAFETY, 82, (2020); KIA, MEHDI, PROBABILISTIC SEISMIC DEMAND ANALYSIS OF STRUCTURES USING RELIABILITY APPROACHES, JOURNAL OF EARTHQUAKE AND TSUNAMI, 15, 3, (2021); AU, SIU KUI, ESTIMATION OF SMALL FAILURE PROBABILITIES IN HIGH DIMENSIONS BY SUBSET SIMULATION, PROBABILISTIC ENGINEERING MECHANICS, 16, 4, PP. 263-277, (2001); LU, YIXIN, META MODEL-BASED IMPORTANCE SAMPLING COMBINED WITH ADAPTIVE KRIGING METHOD FOR ESTIMATING FAILURE PROBABILITY FUNCTION, AEROSPACE SCIENCE AND TECHNOLOGY, 151, (2024); KOUTSOURELAKIS, STEVE, RELIABILITY OF STRUCTURES IN HIGH DIMENSIONS, PART I: ALGORITHMS AND APPLICATIONS, PROBABILISTIC ENGINEERING MECHANICS, 19, 4, PP. 409-417, (2004); CHIACHÍO, MANUEL, A NEW ALGORITHM FOR PROGNOSTICS USING SUBSET SIMULATION, RELIABILITY ENGINEERING AND SYSTEM SAFETY, 168, PP. 189-199, (2017); XIAN, JIANHUA, RELAXATION-BASED IMPORTANCE SAMPLING FOR STRUCTURAL RELIABILITY ANALYSIS, STRUCTURAL SAFETY, 106, (2024); RASHKI, MOHSEN, THE SOFT MONTE CARLO METHOD, APPLIED MATHEMATICAL MODELLING, 94, PP. 558-575, (2021); RASHKI, MOHSEN, SESC: A NEW SUBSET SIMULATION METHOD FOR RARE-EVENTS ESTIMATION, MECHANICAL SYSTEMS AND SIGNAL PROCESSING, 150, (2021)",
+          "author_keywords": "CORRELATION TIME-COST; MULTI-ARMED BANDIT; PROJECT MANAGEMENT; SIMULATION; TIME-VARIANT RELIABILITY; COMPUTATION THEORY; COMPUTATIONAL EFFICIENCY; COST BENEFIT ANALYSIS; CRITICAL PATH ANALYSIS; MONTE CARLO METHODS; PERT; PROBLEM SOLVING; RELIABILITY ANALYSIS; UNCERTAINTY ANALYSIS; CONVERSION METHODS; CORRELATION TIME; CORRELATION TIME-COST; COST CORRELATIONS; MULTIARMED BANDITS (MABS); SEQUENTIAL SPACES; SIMULATION; TIME COST; TIME-VARIANT RELIABILITY; UNCERTAINTY; PROJECT MANAGEMENT",
+          "index_keywords": "COMPUTATION THEORY; COMPUTATIONAL EFFICIENCY; COST BENEFIT ANALYSIS; CRITICAL PATH ANALYSIS; MONTE CARLO METHODS; PERT; PROBLEM SOLVING; RELIABILITY ANALYSIS; UNCERTAINTY ANALYSIS; CONVERSION METHODS; CORRELATION TIME; CORRELATION TIME-COST; COST CORRELATIONS; MULTIARMED BANDITS (MABS); SEQUENTIAL SPACES; SIMULATION; TIME COST; TIME-VARIANT RELIABILITY; UNCERTAINTY; PROJECT MANAGEMENT",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105013216204",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105013216204&DOI=10.1016%2FJ.RESS.2025.111540&PARTNERID=40&MD5=4EEFEDFEB16F72DEF669D7FA681B7748",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "CHATZIDAKI E, 2025, ",
+          "title": "IDENTIFYING PROJECT MANAGEMENT SKILLS IN INDUSTRY-DRIVEN CAPSTONE PROJECTS",
+          "abstract": "CAPSTONE PROJECTS PLAY A VITAL ROLE IN SOFTWARE ENGINEERING EDUCATION, OFFERING STUDENTS PRACTICAL EXPERIENCE IN ADDRESSING REAL-WORLD CHALLENGES WHILE BRIDGING THE GAP BETWEEN ACADEMIA AND INDUSTRY. THESE PROJECTS ENABLE STUDENTS TO DEVELOP ESSENTIAL PROJECT MANAGEMENT SKILLS, INCLUDING TIME MANAGEMENT, PROJECT PLANNING, DECISION-MAKING, AND RISK MANAGEMENT, WHICH ARE CRUCIAL FOR NAVIGATING THE COMPLEXITIES OF MODERN SOFTWARE DEVELOPMENT. THIS STUDY EXPLORES THE DEVELOPMENT OF PROJECT MANAGEMENT SKILLS AMONG UNIVERSITY STUDENTS PARTICIPATING IN SOFTWARE ENGINEERING CAPSTONE PROJECTS. THROUGH A THEMATIC ANALYSIS OF THE LEARNING ARTIFACTS PROVIDED BY STUDENT GROUPS, THE STUDY IDENTIFIES THE KEY SKILLS DEVELOPED DURING THESE PROJECTS. THE QUALITATIVE ANALYSIS, COMBINING INDUCTIVE AND DEDUCTIVE APPROACHES, REVEALS HOW STUDENTS DEMONSTRATED PLANNING, GOAL SETTING, AND ADAPTABILITY IN RESPONSE TO CHALLENGES. WHILE THE FINDINGS HIGHLIGHT THE EFFECTIVENESS OF CAPSTONE PROJECTS IN FOSTERING THESE COMPETENCIES, THEY ALSO IDENTIFY AREAS WHERE SKILL DEVELOPMENT CAN BE FURTHER ENHANCED. THESE INSIGHTS UNDERSCORE THE VALUE OF CAPSTONE PROJECTS IN PREPARING STUDENTS FOR THE DEMANDS OF PROFESSIONAL SOFTWARE ENGINEERING. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "E., CHATZIDAKI, ELENI; S., PAPAVLASOPOULOU, SOFIA; L., JACCHERI, LETIZIA; M.N., GIANNAKOS, MICHAIL N.",
+          "author_full_names": "CHATZIDAKI, ELENI (54396747400); PAPAVLASOPOULOU, SOFIA (57063398000); JACCHERI, LETIZIA (6508386763); GIANNAKOS, MICHAIL N. (36462343600)",
+          "authors_id": "54396747400; 57063398000; 6508386763; 36462343600",
+          "authors_with_affiliations": "CHATZIDAKI, ELENI, DEPARTMENT OF COMPUTER SCIENCE, NORGES TEKNISK-NATURVITENSKAPELIGE UNIVERSITET, TRONDHEIM, NORWAY; PAPAVLASOPOULOU, SOFIA, DEPARTMENT OF COMPUTER SCIENCE, NORGES TEKNISK-NATURVITENSKAPELIGE UNIVERSITET, TRONDHEIM, NORWAY; JACCHERI, LETIZIA, DEPARTMENT OF COMPUTER SCIENCE, NORGES TEKNISK-NATURVITENSKAPELIGE UNIVERSITET, TRONDHEIM, NORWAY; GIANNAKOS, MICHAIL N., DEPARTMENT OF COMPUTER SCIENCE, NORGES TEKNISK-NATURVITENSKAPELIGE UNIVERSITET, TRONDHEIM, NORWAY",
+          "affiliations": "NORGES TEKNISK-NATURVITENSKAPELIGE UNIVERSITET, TRONDHEIM, NORWAY",
+          "document_type": "CONFERENCE PAPER",
+          "publication_stage": "FINAL",
+          "journal": "PROCEEDINGS OF THE ACM SIGSOFT SYMPOSIUM ON THE FOUNDATIONS OF SOFTWARE ENGINEERING",
+          "source_title": "nan",
+          "page_start": "959",
+          "page_end": "969",
+          "page_count": 0,
+          "article_number": "nan",
+          "doi": "10.1145/3696630.3727252",
+          "issn": "15397521",
+          "isbn": "9798400712760; 9781595934680; 1595934685; 1581139896; 1581137435; 9781605583785; 9781595939951; 9781605582283; 9781450351058; 9781605587912",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "ASSOCIATION FOR COMPUTING MACHINERY",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "BENHART, BRADLEY LOUIS, ESTABLISHING NEW GRADUATE COMPETENCIES: PURDUE UNIVERSITY'S CONSTRUCTION MANAGEMENT CURRICULUM RESTRUCTURING, INTERNATIONAL JOURNAL OF CONSTRUCTION EDUCATION AND RESEARCH, 10, 1, PP. 19-38, (2014); CONRADI, REIDAR, VERSION MODELS FOR SOFTWARE CONFIGURATION MANAGEMENT, ACM COMPUTING SURVEYS, 30, 2, PP. 232-282, (1998); KRÜGER, JACOB, A VISION ON INTENTIONS IN SOFTWARE ENGINEERING, PP. 2117-2121, (2023); KHAKUREL, JAYDEN, THE EFFECT OF REAL-WORLD CAPSTONE PROJECT IN AN ACQUISITION OF SOFT SKILLS AMONG SOFTWARE ENGINEERING STUDENTS, PP. 36-44, (2020); ÇIÇO, ORGES, EXPLORING THE INTERSECTION BETWEEN SOFTWARE INDUSTRY AND SOFTWARE ENGINEERING EDUCATION - A SYSTEMATIC MAPPING OF SOFTWARE ENGINEERING TRENDS, JOURNAL OF SYSTEMS AND SOFTWARE, 172, (2021); FAN, YUANYUAN, IMPLEMENTATION OF INDUSTRY INPUTS IN HIGHER EDUCATION COURSES, PP. 9-16, (2021); CAPILUPPI, ANDREA, BOOTING AND REBOOTING ACADEMIA-INDUSTRY COLLABORATIONS WITHIN SOFTWARE ENGINEERING COURSES, IEEE SOFTWARE, 40, 6, PP. 63-71, (2023); VENSON, ELAINE, ACADEMY-INDUSTRY COLLABORATION AND THE EFFECTS OF THE INVOLVEMENT OF UNDERGRADUATE STUDENTS IN REAL WORLD ACTIVITIES, PROCEEDINGS - FRONTIERS IN EDUCATION CONFERENCE, FIE, 2016-NOVEMBER, (2016); JUVANE, MÁRCIA NÉVIA AGNALDO, ASSESSING MOZAMBIQUE'S SOFTWARE INDUSTRY TO FOSTER LOCAL UNIVERSITIES-INDUSTRY COLLABORATION, IEEE GLOBAL ENGINEERING EDUCATION CONFERENCE, EDUCON, 2020-APRIL, PP. 1740-1747, (2020); RAIBULET, CLAUDIA, INDUSTRIAL PROJECT-BASED COURSE ON SERVICE ORIENTED DESIGN -EXPERIENCE SHARING, PP. 20-24, (2022)",
+          "author_keywords": "CAPSTONE PROJECTS; INDUSTRY-DRIVEN CAPSTONE PROJECTS; PROJECT MANAGEMENT SKILLS; SOFTWARE ENGINEERING EDUCATION; EDUCATION COMPUTING; ENGINEERING EDUCATION; INDUSTRIAL MANAGEMENT; PROJECT MANAGEMENT; RISK MANAGEMENT; STUDENTS; CAPSTONE PROJECTS; DECISION MAKING MANAGEMENTS; INDUSTRY-DRIVEN CAPSTONE PROJECT; MANAGEMENT PROJECTS; PRACTICAL EXPERIENCE; PROJECT MANAGEMENT SKILLS; PROJECT PLANNING; REAL-WORLD; SOFTWARE ENGINEERING EDUCATION; SOFTWARE DESIGN",
+          "index_keywords": "EDUCATION COMPUTING; ENGINEERING EDUCATION; INDUSTRIAL MANAGEMENT; PROJECT MANAGEMENT; RISK MANAGEMENT; STUDENTS; CAPSTONE PROJECTS; DECISION MAKING MANAGEMENTS; INDUSTRY-DRIVEN CAPSTONE PROJECT; MANAGEMENT PROJECTS; PRACTICAL EXPERIENCE; PROJECT MANAGEMENT SKILLS; PROJECT PLANNING; REAL-WORLD; SOFTWARE ENGINEERING EDUCATION; SOFTWARE DESIGN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THE AUTHORS WOULD LIKE TO SINCERELY THANK ALL THE STUDENTS AND SUPERVISORS OF THE CUSTOMER DRIVEN PROJECT COURSE FROM NTNU FOR THEIR VALUABLE CONTRIBUTIONS TO THIS STUDY. THIS RESEARCH IS FUNDED BY THE EUROPEAN UNION. VIEWS AND OPINIONS EXPRESSED ARE, HOWEVER, THOSE OF THE AUTHOR(S) ONLY AND DO NOT NECESSARILY REFLECT THOSE OF THE EUROPEAN UNION. NEITHER THE EUROPEAN UNION NOR THE GRANTING AUTHORITY CAN BE HELD RESPONSIBLE FOR THEM. THIS RESEARCH HAS RECEIVED FUNDING FROM THE EUROPEAN UNION\\U2019S HORIZON \\\"STEAM LEARNING ECOLOGIES\\\" (SLES) PROJECT UNDER GRANT AGREEMENT NO. 101094648.",
+          "editors": "LI, J.",
+          "sponsors": "ACM SIGSOFT; BYTEDANCE; ET AL.; HUAWEI; RESEARCH COUNCIL OF NORWAY; U.S. NATIONAL SCIENCE FOUNDATION",
+          "conference_name": "33RD ACM INTERNATIONAL CONFERENCE ON THE FOUNDATIONS OF SOFTWARE ENGINEERING, FSE COMPANION 2025",
+          "conference_date": "NAN",
+          "conference_location": "TRONDHEIM",
+          "conference_code": 211130,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105013967921",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105013967921&DOI=10.1145%2F3696630.3727252&PARTNERID=40&MD5=FA6FB0BCBA169343DD992F82FD1C660B",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "RAFID MF, 2025, AUTOM CONSTR",
+          "title": "SIMULATION AS A DECISION-SUPPORT TOOL IN CONSTRUCTION PROJECT MANAGEMENT: SIMPHONY-DYNAMIC-AS-A-SERVICE",
+          "abstract": "SIMULATION CAN PLAY A KEY ROLE IN CONSTRUCTION PROJECT MANAGEMENT, ENABLING DECISION-MAKERS TO FORECAST THE IMPACT OF REAL-WORLD EVENTS, ALTERNATIVE SCHEDULING, AND RESOURCE-ALLOCATION DECISIONS. SUCH SIMULATION-BASED FORECASTING CAN SUBSTANTIALLY INFORM PROJECT MANAGEMENT BUT HAS NOT YET BEEN WIDELY ADOPTED IN THE CONSTRUCTION INDUSTRY. THIS PAPER DESCRIBES SIMPHONY-DYNAMIC-AS-A-SERVICE, AN ADVANCED SIMULATION TOOL THAT BRIDGES THE GAP BETWEEN SIMULATION SOFTWARE AND REAL-WORLD CONSTRUCTION PRACTICES. THE CONTRIBUTIONS ARE THE FOLLOWING: RE-ARCHITECTING SIMPHONY DYNAMICINTO A SET OF COORDINATED CLOUD-BASED MICRO-SERVICES. GROUNDING THE CONSTRUCTION PROJECT DATA IN A WELL-DEFINED PROJECT-MODELING LANGUAGE — DICON. OFFERING A VARIETY OF BROWSER-ACCESSIBLE USER INTERFACES, TAILORED TO THE NEEDS OF DIFFERENT STAKEHOLDERS. INCORPORATING CRITICAL-PATH COMPUTATION AND COMPARISONS TO ASSIST IN IDENTIFYING CRITICAL TASKS AND EVALUATING ALTERNATIVE SCHEDULES. THE PLATFORM PROVIDES APIS FOR REAL-TIME PROJECT PROGRESS TRACKING, ENHANCING MONITORING CAPABILITIES, AND ENABLING MODEL RE-SIMULATION FROM ANY POINT IN TIME FOR EXPLORING WHAT-IF SCENARIOS AND FACILITATING INFORMED DECISION-MAKING. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "M.F., RAFID, MUHTASIM FUAD; S., HAGUE, STEPHEN; S.M., ABOURIZK, SIMAAN M.; E., STROULIA, ELENI",
+          "author_full_names": "RAFID, MUHTASIM FUAD (59758316800); HAGUE, STEPHEN (7003650697); ABOURIZK, SIMAAN M. (7006555473); STROULIA, ELENI (6603883706)",
+          "authors_id": "59758316800; 7003650697; 7006555473; 6603883706",
+          "authors_with_affiliations": "RAFID, MUHTASIM FUAD, UNIVERSITY OF ALBERTA, EDMONTON, CANADA; HAGUE, STEPHEN, DEPARTMENT OF CIVIL ENGINEERING, UNIVERSITY OF ALBERTA, EDMONTON, CANADA; ABOURIZK, SIMAAN M., DEPARTMENT OF CIVIL ENGINEERING, UNIVERSITY OF ALBERTA, EDMONTON, CANADA; STROULIA, ELENI, UNIVERSITY OF ALBERTA, EDMONTON, CANADA",
+          "affiliations": "UNIVERSITY OF ALBERTA, EDMONTON, CANADA; UNIVERSITY OF ALBERTA, EDMONTON, CANADA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "AUTOMATION IN CONSTRUCTION",
+          "source_title": "AUTOM CONSTR",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "106198",
+          "doi": "10.1016/J.AUTCON.2025.106198",
+          "issn": "09265805",
+          "isbn": "nan",
+          "coden": "AUCOE",
+          "source": "SCOPUS",
+          "publisher": "ELSEVIER B.V.",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "CONSTRUCTION PROJECT MANAGEMENT, (2000); GALLOWAY, PATRICIA D., SURVEY OF THE CONSTRUCTION INDUSTRY RELATIVE TO THE USE OF CPM SCHEDULING FOR CONSTRUCTION PROJECTS, JOURNAL OF CONSTRUCTION ENGINEERING AND MANAGEMENT, 132, 7, PP. 697-711, (2006); MICROSOFT PROJECT, (2024); PRIMAVERA P6, (2024); HALPIN, DANIEL W., CYCLONE - METHOD FOR MODELING JOB SITE PROCESSES, AMERICAN SOCIETY OF CIVIL ENGINEERS, JOURNAL OF THE CONSTRUCTION DIVISION, 103, 3, PP. 489-499, (1977); MARTÍNEZ, JULIO C., GENERAL PURPOSE SIMULATION WITH STROBOSCOPE, WINTER SIMULATION CONFERENCE PROCEEDINGS, PP. 1159-1166, (1994); HAJJAR, DANY, SIMPHONY: AN ENVIRONMENT FOR BUILDING SPECIAL PURPOSE CONSTRUCTION SIMULATION TOOLS, WINTER SIMULATION CONFERENCE PROCEEDINGS, 2, PP. 998-1006, (1999); LABBAN, RAMZI ROY, DYNAMIC, DATA-DRIVEN SIMULATION IN CONSTRUCTION USING ADVANCED METADATA STRUCTURES AND BAYESIAN INFERENCE, PROCEEDINGS - WINTER SIMULATION CONFERENCE, 2021-DECEMBER, (2021); ZHENG, YUAN, A SHARED ONTOLOGY SUITE FOR DIGITAL CONSTRUCTION WORKFLOW, AUTOMATION IN CONSTRUCTION, 132, (2021); LLUCH, JOSE F., CONSTRUCTION OPERATIONS AND MICROCOMPUTERS., AMERICAN SOCIETY OF CIVIL ENGINEERS, JOURNAL OF THE CONSTRUCTION DIVISION, 108, CO1, PP. 129-145, (1982)",
+          "author_keywords": "BUILDING INFORMATION MODELING; CONSTRUCTION SIMULATION; PROJECT MANAGEMENT; COMPUTER SIMULATION LANGUAGES; MODELING LANGUAGES; ALTERNATIVE SCHEDULING; BUILDING INFORMATION MODELLING; CONSTRUCTION PROJECT MANAGEMENT; CONSTRUCTION SIMULATION; DECISION MAKERS; DECISION SUPPORTS; REAL-WORLD; RESOURCE ALLOCATION DECISION; SCHEDULING/ALLOCATION; SUPPORT TOOL; PROJECT MANAGEMENT",
+          "index_keywords": "COMPUTER SIMULATION LANGUAGES; MODELING LANGUAGES; ALTERNATIVE SCHEDULING; BUILDING INFORMATION MODELLING; CONSTRUCTION PROJECT MANAGEMENT; CONSTRUCTION SIMULATION; DECISION MAKERS; DECISION SUPPORTS; REAL-WORLD; RESOURCE ALLOCATION DECISION; SCHEDULING/ALLOCATION; SUPPORT TOOL; PROJECT MANAGEMENT",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THIS RESEARCH WAS SUPPORTED BY THE NATURAL SCIENCES AND ENGINEERING RESEARCH COUNCIL (NSERC) CANADA \\U201CFEDERATED PLATFORM FOR CONSTRUCTION SIMULATION\\U201D ALLIANCE GRANT. THE AUTHORS ALSO WISH TO THANK SAMUEL IWUCHUKWU FOR HIS CONTRIBUTION TO THE INITIAL STAGES OF SOFTWARE DEVELOPMENT AND CHRISTOPH SYDORA FOR MANY INSIGHTFUL CONVERSATIONS.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105003825548",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105003825548&DOI=10.1016%2FJ.AUTCON.2025.106198&PARTNERID=40&MD5=0C6030EB809D213D28B5D76FED683CEB",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 8836,
+      "sample_rows": [
+        {
+          "sr": "CHEN S, 2007, APPL MATH MODEL",
+          "authorid": "CHEN_S_SHYI‐MING_CHEN_0000-0002-7332-7018",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "CHEN S, 2006",
+          "authorid": "CHEN_S_SHYI‐MING_CHEN_0000-0002-7332-7018",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "LIN H, 2005, EXPERT SYST APPL",
+          "authorid": "CHEN_S_SHYI‐MING_CHEN_0000-0002-7332-7018",
+          "authororder": 3,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 7212,
+      "sample_rows": [
+        {
+          "authorid": "CHEN_S_SHYI‐MING_CHEN_0000-0002-7332-7018",
+          "authorname": "CHEN S.",
+          "authorfullname": "SHYI‐MING CHEN",
+          "orcid": "0000-0002-7332-7018",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "CHEN_S_SHI‐JIE_CHEN_0000-0002-8093-7244",
+          "authorname": "CHEN S.",
+          "authorfullname": "SHI‐JIE CHEN",
+          "orcid": "0000-0002-8093-7244",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "CHEN_S_SHIJIE_CHEN_0000-0002-8387-9174",
+          "authorname": "CHEN S.",
+          "authorfullname": "SHIJIE CHEN",
+          "orcid": "0000-0002-8387-9174",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3444,
+      "sample_rows": [
+        {
+          "sr": "ALIAHMAD M, 2026, RELIAB ENG SYST SAFE",
+          "sr_ref": "HAN S, 2014"
+        },
+        {
+          "sr": "ALIAHMAD M, 2026, RELIAB ENG SYST SAFE",
+          "sr_ref": "AU S, 2001, PROBAB ENG MECH"
+        },
+        {
+          "sr": "ALIAHMAD M, 2026, RELIAB ENG SYST SAFE",
+          "sr_ref": "WANG Z, 2013, RELIAB ENG SYST SAFE"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 511,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": "nan",
+          "journal": "ANNUAL CONFERENCE OF THE INTERNATIONAL GROUP FOR LEAN CONSTRUCTION, IGLC"
+        },
+        {
+          "journal_id": 2,
+          "source_title": "nan",
+          "journal": "APPLIED MECHANICS AND MATERIALS"
+        },
+        {
+          "journal_id": 3,
+          "source_title": "nan",
+          "journal": "INCAS BULLETIN"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 2919,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "MUSA MM, 2024,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 2,
+          "sr": "XIE H, 2013,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 2,
+          "sr": "LI Z, 2012,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 357,
+      "sample_rows": [
+        {
+          "sr": "MALCOLM D, 1959, OPER RES",
+          "tos": "root",
+          "author": "MALCOLM D.G.; ROSEBOOM J.H.; CLARK C.E.; FAZAR W.",
+          "title": "APPLICATION OF A TECHNIQUE FOR RESEARCH AND DEVELOPMENT PROGRAM EVALUATION",
+          "year": 1959,
+          "doi": "10.1287/OPRE.7.5.646",
+          "author_keywords": "COMPONENT (THERMODYNAMICS)"
+        },
+        {
+          "sr": "BOTTER C, 1982",
+          "tos": "root",
+          "author": "BOTTER C.H.",
+          "title": "PROJECT MANAGEMENT: A SYSTEMS APPROACH TO PLANNING, SCHEDULING AND CONTROLLING",
+          "year": 1982,
+          "doi": "10.1016/0377-2217(82)90164-3",
+          "author_keywords": "nan"
+        },
+        {
+          "sr": "1996",
+          "tos": "root",
+          "author": "nan",
+          "title": "A GUIDE TO THE PROJECT MANAGEMENT BODY OF KNOWLEDGE",
+          "year": 1996,
+          "doi": "10.5860/CHOICE.34-1636",
+          "author_keywords": "nan"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 3075
+}

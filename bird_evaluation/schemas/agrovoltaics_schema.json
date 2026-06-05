@@ -1,0 +1,1088 @@
+{
+  "db_name": "agrovoltaics",
+  "db_path": "db\\sqlite\\agrovoltaics.db",
+  "db_size_bytes": 6254592,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 7678,
+      "sample_rows": [
+        {
+          "sr": "KUMAR A, 2016, RENEW SUST ENERG REV",
+          "authorid": "KUMAR_A_ABHISHEK_KUMAR_0000-0003-2424-2445",
+          "affiliation": "ZHEJIANG UNIVERSITY, CN",
+          "country": "CHINA"
+        },
+        {
+          "sr": "PRAKASH O, 2016",
+          "authorid": "KUMAR_A_ANIL_KUMAR_0000-0002-2846-4347",
+          "affiliation": "PRINCE OF SONGKLA UNIVERSITY, TH",
+          "country": "THAILAND"
+        },
+        {
+          "sr": "AHMAD A, 2021, ENVIRON SCI POLLUT R",
+          "authorid": "KUMAR_A_ANIL_KUMAR_0000-0002-2846-4347",
+          "affiliation": "DELHI TECHNOLOGICAL UNIVERSITY, IN",
+          "country": "INDIA"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1766,
+      "sample_rows": [
+        {
+          "sr": "SINGH R, 2024, ACTA HORTIC",
+          "title": "EFFECTS OF ABOVE-CANOPY PHOTOVOLTAIC ARRAYS ON TRANSPIRATION AND ENERGY PRODUCTION IN A PEAR ORCHARD",
+          "abstract": "AGRIVOLTAICS IS A NEW APPROACH TO INTEGRATE PHOTOVOLTAIC ARRAYS AND AGRICULTURAL CROPS ON THE SAME LAND UNIT TO SIMULTANEOUSLY PROTECT CROPS FROM DIRECT SOLAR IRRADIANCE AND HARNESS SOLAR ENERGY. THIS STUDY EVALUATED THE EFFECTS OF SHADING CAST BY PHOTOVOLTAIC ARRAYS ON TRANSPIRATION OF PEAR TREES AND ON ENERGY PRODUCTION. TWO CONFIGURATIONS OF STATIC PHOTOVOLTAIC ARRAYS ORIENTED 45° WEST (45W) AND 5° WEST (5W) WERE INSTALLED ABOVE THE TREE CANOPIES AND COMPARED TO AN UNSHADED TREATMENT (CONTROL). THE EXPERIMENT WAS CONDUCTED IN SUMMER 2021-22 AT THE TATURA SMARTFARM (GOULBURN VALLEY, VICTORIA, AUSTRALIA) IN AN EXPERIMENTAL ‘ANP-0118’ ORCHARD – A BLUSH PEAR MARKETED AS LANYA™. DIFFERENT GROWTH STAGES WERE CONSIDERED: A) RAPID VEGETATIVE GROWTH (49-93 DAFB), B) RAPID FRUIT GROWTH (94-124 DAFB), C) PREHARVEST (125-140 DAFB), AND D) POSTHARVEST (141-168 DAFB). TRANSPIRATION WAS MEASURED BY SAP FLOW SENSORS USING THE HEAT PULSE VELOCITY METHOD. DIURNAL DYNAMICS OF TRANSPIRATION SHOWED THAT CONTROL AND 5W TREES ATTAINED MAXIMUM TRANSPIRATION IN LATE AFTERNOON, BETWEEN 1500 TO 1700 H AEST. THE TRANSPIRATION OF 5W TREES DIPPED AROUND SOLAR NOON DUE TO THE SHADE CAST BY THE PHOTOVOLTAIC ARRAYS. THE SHADE CAST BY THE 45W ARRAYS CAUSED A DECLINE IN THE TRANSPIRATION AROUND 1500 H AEST, BEFORE A TRANSPIRATION REDUCTION OCCURRED IN THE CONTROL AND 5W TREATMENTS. THE 5W CONFIGURATION OUTPERFORMED THE 45W ARRAYS WITH 1.8 MWH GREATER ENERGY PRODUCTION DURING THE STUDY PERIOD OF 119 DAYS IN THE FORMER. THIS RESEARCH INDICATED THAT ABOVE-CANOPY PHOTOVOLTAIC ARRAYS CAN BE EFFECTIVE TO MITIGATE WATER LOSS OF ‘ANP-0118’ PEARS. © 2024 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2024,
+          "author": "R., SINGH, R.; A., SCALISI, ALESSIO; L., MCCLYMONT, LEXIE; I., GOODWIN, IAN",
+          "author_full_names": "SINGH, R. (59383926800); SCALISI, ALESSIO (56132960800); MCCLYMONT, LEXIE (13005335400); GOODWIN, IAN (57201018439)",
+          "authors_id": "59383926800; 56132960800; 13005335400; 57201018439",
+          "authors_with_affiliations": "SINGH, R., TATURA SMARTFARM, AGRICULTURE VICTORIA, MELBOURNE, AUSTRALIA; SCALISI, ALESSIO, TATURA SMARTFARM, AGRICULTURE VICTORIA, MELBOURNE, AUSTRALIA; MCCLYMONT, LEXIE, TATURA SMARTFARM, AGRICULTURE VICTORIA, MELBOURNE, AUSTRALIA; GOODWIN, IAN, TATURA SMARTFARM, AGRICULTURE VICTORIA, MELBOURNE, AUSTRALIA, CENTRE FOR AGRICULTURAL INNOVATION, UNIVERSITY OF MELBOURNE, MELBOURNE, AUSTRALIA",
+          "affiliations": "AGRICULTURE VICTORIA, MELBOURNE, AUSTRALIA; UNIVERSITY OF MELBOURNE, MELBOURNE, AUSTRALIA",
+          "document_type": "CONFERENCE PAPER",
+          "publication_stage": "FINAL",
+          "journal": "ACTA HORTICULTURAE",
+          "source_title": "ACTA HORTIC",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.17660/ACTAHORTIC.2024.1409.12",
+          "issn": "05677572; 24066168",
+          "isbn": "9789066056831; 9789066059467; 9789462611382; 9789066056343; 9789066058262; 9789066051492; 9789462611375; 9789066052680; 9789462610842; 906605445X",
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "INTERNATIONAL SOCIETY FOR HORTICULTURAL SCIENCE",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "ADEH, ELNAZ HASSANPOUR, SOLAR PV POWER POTENTIAL IS GREATEST OVER CROPLANDS, SCIENTIFIC REPORTS, 9, 1, (2019); J AMER SOC HORT SCI, (1993); CASPARI, HORST W., TRANSPIRATION OF WELL-WATERED AND WATER-STRESSED ASIAN PEAR TREES AS DETERMINED BY LYSIMETRY, HEAT-PULSE, AND ESTIMATED BY A PENMAN-MONTEITH MODEL, AGRICULTURAL AND FOREST METEOROLOGY, 67, 1-2, PP. 13-27, (1993); CASPARI, HORST W., WATER USE, GROWTH, AND FRUIT YIELD OF 'HOSUI' ASIAN PEARS UNDER DEFICIT IRRIGATION, JOURNAL OF THE AMERICAN SOCIETY FOR HORTICULTURAL SCIENCE, 119, 3, PP. 383-388, (1994); HORTSCIENCE, (1992); GIRONA, JOAN, A COMPARATIVE STUDY OF APPLE AND PEAR TREE WATER CONSUMPTION MEASURED WITH TWO WEIGHING LYSIMETERS, IRRIGATION SCIENCE, 29, 1, PP. 55-63, (2011); PEACH TREE WATER USE, (2004); GOODWIN, IAN, EFFECTIVENESS OF NETTING IN DECREASING FRUIT SURFACE TEMPERATURE AND SUNBURN DAMAGE OF RED-BLUSHED PEAR, NEW ZEALAND JOURNAL OF CROP AND HORTICULTURAL SCIENCE, 46, 4, PP. 334-345, (2018); ADEH, ELNAZ HASSANPOUR, REMARKABLE AGRIVOLTAIC INFLUENCE ON SOIL MOISTURE, MICROMETEOROLOGY AND WATER-USE EFFICIENCY, PLOS ONE, 13, 11, (2018); MCCLYMONT, LEXIE, FRUIT SURFACE TEMPERATURE OF RED-BLUSHED PEAR: THRESHOLD FOR SUNBURN DAMAGE, NEW ZEALAND JOURNAL OF CROP AND HORTICULTURAL SCIENCE, 44, 4, PP. 262-273, (2016)",
+          "author_keywords": "AGRIVOLTAICS; EVAPOTRANSPIRATION; HEAT PULSE VELOCITY; PYRUS COMMUNIS; SHADING; SOLAR PANELS; WATER USE",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THIS RESEARCH WAS FUNDED BY THE GOVERNMENT OF VICTORIA, AUSTRALIA UNDER THE AGRICULTURE ENERGY INVESTMENT PLAN. THE AUTHORS ACKNOWLEDGE THE VALUABLE CONTRIBUTIONS OF BRUCE GILL, KATERINA ZISSIMOS, ASHA GOULD, DAVID HABERFIELD, JIM SELMAN, MARIO COMO AND LAURA PHILLIPS IN THIS RESEARCH.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85212835236",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85212835236&DOI=10.17660%2FACTAHORTIC.2024.1409.12&PARTNERID=40&MD5=BFB6D773031F6CB6B80783D86696034B",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "TIAN P, 2024, ",
+          "title": "EFFECT OF DEFICIT IRRIGATION ON POST-HARVEST QUALITY OF CUT CHRYSANTHEMUM “SHENMA”; 亏缺灌溉对切花菊“神马”采后品质的影响",
+          "abstract": "IN ORDER TO RESEARCH THE EFFECT OF DEFICIT IRRIGATION ON POST-HARVEST QUALITY OF CUT CHRYSANTHEMUMS, THE VARIETY \"SHENMA\" WAS SELECTED FOR TESTING, DIFFERENT IRRIGATION TREATMENTS. REFERRING TO THE REFERENCE EVAPOTRANSPIRATION (ET<INF>0</INF>) OF FRESH-CUT CHRYSANTHEMUMS, FOUR IRRIGATION TREATMENTS, T1 (90% ET<INF>0</INF>), T2 (75% ET<INF>0</INF>), T3 (50% ET<INF>0</INF>), AND CK (100% ET<INF>0</INF>) WERE ESTABLISHED. A FIELD EXPERIMENT WAS CONDUCTED IN A SOLAR GREENHOUSE AT NANJING INFORMATION ENGINEERING UNIVERSITY. THE FLOWER DIAMETER, FRESH WEIGHT, WATER BALANCE VALUE, AND LIFESPAN OF THE FRESH-CUT CHRYSANTHEMUMS WERE MEASURED, AND THE IMPACT OF THE DEFICIT IRRIGATION TREATMENTS ON THE APPEARANCE QUALITY OF THE FRESH-CUT CHRYSANTHEMUMS WAS INVESTIGATED. THE FINDINGS INDICATE THAT: (1) THE MODERATE DEFICIT IRRIGATION (T2) RESULTS IN THE LONGEST VASE LIFE OF THE FRESH-CUT CHRYSANTHEMUMS, WHILE THE SEVERE DEFICIT IRRIGATION (T3) RESULTS IN THE SHORTEST VASE LIFE. (2) THE MODERATE DEFICIT TREATMENT (T2) RESULTS IN THE LARGEST INCREASE IN FLOWER DIAMETER, WHILE THE SEVERE DEFICIT IRRIGATION (T3) RESULTS IN THE SMALLEST REDUCTION IN FLOWER DIAMETER AND THE FASTEST WILTING RATE. (3) THE MILD DEFICIT IRRIGATION (T1) ALLOWS THE FRESH-CUT CHRYSANTHEMUMS TO MAINTAIN A SIGNIFICANT FRESH WEIGHT. (4) THE MODERATE DEFICIT IRRIGATION (T2) MAINTAINS A HIGHER WATER BALANCE VALUE FOR THE FRESH-CUT CHRYSANTHEMUMS AFTER VASE PLANTING AND AT THE END OF THEIR LIFESPAN. TREATMENT (T2) SIGNIFICANTLY PROLONGS THE VASE LIFE OF CUT CHRYSANTHEMUMS, INCREASES FLOWER DIAMETER, AND ENHANCES WATER BALANCE VALUE. IT HAS GOOD WATER RETENTION AND APPEARANCE QUALITY, AND IS HIGHLY ORNAMENTAL. TREATMENT T2 IS THE OPTIMAL IRRIGATION AMOUNT FOR FRESH CUT CHRYSANTHEMUMS IN NANJING REGION. © 2024 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2024,
+          "author": "P., TIAN, PEI; X., JIANG, XIAODONG; C., ZOU, CHUNLI; J., ZHOU, JIANFEI; H., JIA, HAOYU",
+          "author_full_names": "TIAN, PEI (59420352900); JIANG, XIAODONG (55613240155); ZOU, CHUNLI (59419895500); ZHOU, JIANFEI (58773151600); JIA, HAOYU (59420957800)",
+          "authors_id": "59420352900; 55613240155; 59419895500; 58773151600; 59420957800",
+          "authors_with_affiliations": "TIAN, PEI, SCHOOL OF ECOLOGY AND APPLIED METEOROLOGY, NANJING UNIVERSITY OF INFORMATION SCIENCE & TECHNOLOGY, NANJING, CHINA, ULANQAB CENTRAL HOSPITAL, ULANQAB, CHINA; JIANG, XIAODONG, SCHOOL OF ECOLOGY AND APPLIED METEOROLOGY, NANJING UNIVERSITY OF INFORMATION SCIENCE & TECHNOLOGY, NANJING, CHINA; ZOU, CHUNLI, ULANQAB CENTRAL HOSPITAL, ULANQAB, CHINA; ZHOU, JIANFEI, SCHOOL OF ECOLOGY AND APPLIED METEOROLOGY, NANJING UNIVERSITY OF INFORMATION SCIENCE & TECHNOLOGY, NANJING, CHINA; JIA, HAOYU, ULANQAB CENTRAL HOSPITAL, ULANQAB, CHINA",
+          "affiliations": "NANJING UNIVERSITY OF INFORMATION SCIENCE & TECHNOLOGY, NANJING, CHINA; ULANQAB CENTRAL HOSPITAL, ULANQAB, CHINA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "CHINESE JOURNAL OF AGROMETEOROLOGY",
+          "source_title": null,
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.3969/J.ISSN.1000-6362.2024.10.007",
+          "issn": "10006362",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "EDITORIAL BOARD OF CHINESE JOURNAL OF AGROMETEOROLOGY",
+          "language": "CHINESE",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "CUI, YUNQI, REGULATION OF EXOGENOUS H2O2 ON MITOCHONDRIAL HOMEOSTASIS, GROWTH AND QUALITY OF SEDUM SARMENTOSUM UNDER DIFFERENT WATER CONDITIONS, CHINESE TRADITIONAL AND HERBAL DRUGS, 54, 23, PP. 7823-7831, (2023); SCIENTIA SILVAE SINICAE, (2011); JIANG, XIAODONG, EFFECT OF REGULATED DEFICIT IRRIGATION ON GREENHOUSE TOMATO PRODUCTION UNDER HIGH TEMPERATURE AND HIGH HUMIDITY ENVIRONMENT IN MEIYU SEASON, CHINESE JOURNAL OF AGROMETEOROLOGY, 44, 8, PP. 685-694, (2023); TRANSACTIONS OF THE CSAE, (2000); NORTH HORTIC, (2016); GAO, JIA, EFFECTS OF WATER DEFICIT ON QUALITY AND YIELD OF PEPPER UNDER MULCHED DRIP IRRIGATION IN COLD OASIS REGION, PAIGUAN JIXIE GONGCHENG XUEBAO/JOURNAL OF DRAINAGE AND IRRIGATION MACHINERY ENGINEERING, 39, 4, PP. 404-409, (2021); PENG, YOULIANG, EFFECT OF REDUCED FERTILIZATION AND REGULATED DEFICIT IRRIGATION COUPLING ON YIELD AND QUALITY OF MANGO IN A DRY-HOT REGION, JOURNAL OF PLANT NUTRITION AND FERTILIZERS, 28, 3, PP. 521-531, (2022); NORTHERN HORTICULTURE, (2022); XIAO, NANSHU, DROUGHT RISK ASSESSMENT OF TABLE GRAPES IN THE BOHAI RIM REGION BASED ON CROP WATER DEFICIT INDEX, CHINESE JOURNAL OF AGROMETEOROLOGY, 43, 5, PP. 380-391, (2022); ZHANG, MANYI, SIMULATION OF LIGHT RESPONSE OF PHOTOSYNTHESIS OF CUCUMIS SATIVUS L. LEAVES UNDER WATER STRESS, CHINESE JOURNAL OF AGROMETEOROLOGY, 38, 10, PP. 644-654, (2017)",
+          "author_keywords": "CUT CHRYSANTHEMUM; DEFICIT IRRIGATION; FLOWER DIAMETER; FRESH WEIGHT; VASE LIFE",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85209878035",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85209878035&DOI=10.3969%2FJ.ISSN.1000-6362.2024.10.007&PARTNERID=40&MD5=B7B5BCCE3CA722B82B13C614355AA6C7",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "PATIL SU, 2024, ",
+          "title": "THERMODYNAMIC ANALYSIS OF A DIRECT SOLAR TUNNEL GREENHOUSE DRYER FOR DRYING GRAPES: POSTHARVEST APPROACH",
+          "abstract": "THE DRYING EXPERIMENT DEMONSTRATED THAT THE GRAPES WERE EFFECTIVELY DEHYDRATED, REDUCING THEIR INITIAL MOISTURE CONTENT OF 82% TO A FINAL MOISTURE CONTENT OF 16% WET (W.B.). THIS WAS ACHIEVED IN 44 AND 68 HOURS, USING GREENHOUSE AND OPEN SOLAR DRYING METHODS, RESPECTIVELY. THE ESTIMATED EFFICIENCY OF THE DRYER WAS FOUND TO RANGE FROM 11% TO 39%, WHILE THE COLLECTION EFFICIENCY WAS DETERMINED TO BE BETWEEN 19% AND 67%. THE DRYING KINETICS OF GRAPES WAS INVESTIGATED AND COMPARED USING REGRESSION ANALYSIS. THE DRYING DATA WAS USED TO COMPARE SIX THIN-LAYER DRYING MODELS. WITH A CORRELATION VALUE OF 0.999 AND AN RMSE OF 0.0134, THE THOMPSON MODEL DESCRIBES GRAPE DEHYDRATION BEHAVIOUR QUITE ACCURATELY. EQUATIONS FOR HEAT AND MASS TRANSPORT ARE USED TO FORECAST THE TEMPERATURE OF THE GREENHOUSE'S DRYING AIR. THE EQUATIONS ARE SOLVED USING A GAUSS-JORDAN ELIMINATION TECHNIQUE, WHICH YIELDS A GOOD MATCH WITH EXPERIMENTAL TEMPERATURE MEASUREMENTS. THE PRE-TREATMENT OF GRAPE DRYING IS ALSO DISCUSSED, AND IT IS TRUE THAT THE DRYER OFFERS A NOTABLE IMPROVEMENT IN TERMS OF FLAVOR, FRAGRANCE, AND COLOR PRESERVATION. AS A RESULT, FARMERS MAY GET SUBSTANTIALLY HIGHER PRICES IN THE MARKET. © 2024 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2024,
+          "author": "S.U., PATIL, SUDHIR U.; R.C., PATIL, RAJENDRA C.; R.N., CHANDORE, R. N.; S.R., MADHUKAR, SONAR RAHULKUMAR; Y.S., KULKARNI, Y. S.; N.C., KHAIRNAR, N. C.",
+          "author_full_names": "PATIL, SUDHIR U. (57698016200); PATIL, RAJENDRA C. (57007750900); CHANDORE, R. N. (59365991100); MADHUKAR, SONAR RAHULKUMAR (59250758400); KULKARNI, Y. S. (57732270000); KHAIRNAR, N. C. (59366076900)",
+          "authors_id": "57698016200; 57007750900; 59365991100; 59250758400; 57732270000; 59366076900",
+          "authors_with_affiliations": "PATIL, SUDHIR U., DEPARTMENT OF MECHANICAL ENGINEERING, SAVITRIBAI PHULE PUNE UNIVERSITY, PUNE, INDIA; PATIL, RAJENDRA C., DEPARTMENT OF MECHANICAL ENGINEERING, SAVITRIBAI PHULE PUNE UNIVERSITY, PUNE, INDIA; CHANDORE, R. N., DEPARTMENT OF MECHANICAL ENGINEERING, SAVITRIBAI PHULE PUNE UNIVERSITY, PUNE, INDIA; MADHUKAR, SONAR RAHULKUMAR, DEPARTMENT OF MECHANICAL ENGINEERING, SAVITRIBAI PHULE PUNE UNIVERSITY, PUNE, INDIA; KULKARNI, Y. S., DEPARTMENT OF MECHANICAL ENGINEERING, SAVITRIBAI PHULE PUNE UNIVERSITY, PUNE, INDIA; KHAIRNAR, N. C., DEPARTMENT OF MECHANICAL ENGINEERING, SAVITRIBAI PHULE PUNE UNIVERSITY, PUNE, INDIA",
+          "affiliations": "SAVITRIBAI PHULE PUNE UNIVERSITY, PUNE, INDIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "INTERNATIONAL JOURNAL OF AGRICULTURAL TECHNOLOGY",
+          "source_title": null,
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": null,
+          "doi": null,
+          "issn": "26300192",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "ASSOCIATION OF AGRICULTURAL TECHNOLOGY IN SOUTHEAST ASIA",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "FOOD AND NUTRITION SCIENCES, (2015); DJEBLI, A., MODELING AND COMPARATIVE ANALYSIS OF SOLAR DRYING BEHAVIOR OF POTATOES, RENEWABLE ENERGY, 145, PP. 1494-1506, (2020); AZZOUZ, SOUFIEN, EFFECT OF DRYING TEMPERATURE ON THE RHEOLOGICAL CHARACTERISTICS OF DRIED SEEDLESS GRAPES, FOOD AND BIOPRODUCTS PROCESSING, 100, PP. 246-254, (2016); BALA, BILASH KANTI, SOLAR DRYING OF PINEAPPLE USING SOLAR TUNNEL DRIER, RENEWABLE ENERGY, 28, 2, PP. 183-190, (2003); BARNWAL, PRADYUMAN, GRAPE DRYING BY USING HYBRID PHOTOVOLTAIC-THERMAL (PV/T) GREENHOUSE DRYER: AN EXPERIMENTAL STUDY, SOLAR ENERGY, 82, 12, PP. 1131-1144, (2008); CARRANZA-CONCHA, JOSÉ, EFFECTS OF DRYING AND PRETREATMENT ON THE NUTRITIONAL AND FUNCTIONAL QUALITY OF RAISINS, FOOD AND BIOPRODUCTS PROCESSING, 90, 2, PP. 243-248, (2012); DOYMAZ, İ̇BRAHIM, INFLUENCE OF PRETREATMENT SOLUTION ON THE DRYING OF SOUR CHERRY, JOURNAL OF FOOD ENGINEERING, 78, 2, PP. 591-596, (2007); DUFFIE, JOHN A., SOLAR ENGINEERING OF THERMAL PROCESSES: FOURTH EDITION, (2013); EL KHADRAOUI, AYMEN, EXPERIMENTAL INVESTIGATION AND ECONOMIC EVALUATION OF A NEW MIXED-MODE SOLAR GREENHOUSE DRYER FOR DRYING OF RED PEPPER AND GRAPE, RENEWABLE ENERGY, 77, PP. 1-8, (2015); RENEWABLE AND SUSTAINABLE ENERGY REVIEWS, (2022)",
+          "author_keywords": "GRAPE; GREENHOUSE DRYER; POSTHARVEST; SOLAR ENERGY; THERMAL MODEL",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85206286517",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85206286517&PARTNERID=40&MD5=D97C50FD4BC9C97BE6996D431D3F6BCD",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 7683,
+      "sample_rows": [
+        {
+          "sr": "KUMAR A, 2016, RENEW SUST ENERG REV",
+          "authorid": "KUMAR_A_ABHISHEK_KUMAR_0000-0003-2424-2445",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "PRAKASH O, 2016",
+          "authorid": "KUMAR_A_ANIL_KUMAR_0000-0002-2846-4347",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "AHMAD A, 2021, ENVIRON SCI POLLUT R",
+          "authorid": "KUMAR_A_ANIL_KUMAR_0000-0002-2846-4347",
+          "authororder": 3,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 6253,
+      "sample_rows": [
+        {
+          "authorid": "KUMAR_A_ABHISHEK_KUMAR_0000-0003-2424-2445",
+          "authorname": "KUMAR A.",
+          "authorfullname": "ABHISHEK KUMAR",
+          "orcid": "0000-0003-2424-2445",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "KUMAR_A_ANIL_KUMAR_0000-0002-2846-4347",
+          "authorname": "KUMAR A.",
+          "authorfullname": "ANIL KUMAR",
+          "orcid": "0000-0002-2846-4347",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "KUMAR_A_ATUL_KUMAR_0000-0002-4680-4499",
+          "authorname": "KUMAR A.",
+          "authorfullname": "ATUL KUMAR",
+          "orcid": "0000-0002-4680-4499",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1874,
+      "sample_rows": [
+        {
+          "sr": "SINGH R, 2024, ACTA HORTIC",
+          "sr_ref": "SWANSON R, 1981, J EXP BOT"
+        },
+        {
+          "sr": "SINGH R, 2024, ACTA HORTIC",
+          "sr_ref": "GIRONA J, 2010, IRRIGATION SCI"
+        },
+        {
+          "sr": "SINGH R, 2024, ACTA HORTIC",
+          "sr_ref": "CASPARI H, 1993, AGRIC FOR METEOROL"
+        }
+      ]
+    },
+    "hoja_1": {
+      "columns": [
+        {
+          "name": "py",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 21,
+      "sample_rows": [
+        {
+          "py": 2025,
+          "total": 4
+        },
+        {
+          "py": 2024,
+          "total": 15
+        },
+        {
+          "py": 2023,
+          "total": 13
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 390,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "ELSEVIER EBOOKS"
+        },
+        {
+          "journal_id": 12067,
+          "source_title": "AGRIC FOR METEOROL",
+          "journal": "AGRICULTURAL AND FOREST METEOROLOGY"
+        },
+        {
+          "journal_id": 12207,
+          "source_title": "J QUANT SPECTROSC RADIAT TRANSF",
+          "journal": "JOURNAL OF QUANTITATIVE SPECTROSCOPY AND RADIATIVE TRANSFER"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1662,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "YANG X, 2019,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "SUN Y, 2012,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "CHALMERS D, 1992",
+          "year": 1992,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": 1992,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 141,
+      "sample_rows": [
+        {
+          "sr": "GOETZBERGER A, 1982",
+          "tos": "root",
+          "author": "GOETZBERGER A.; ZASTROW A.",
+          "title": "ON THE COEXISTENCE OF SOLAR-ENERGY CONVERSION AND PLANT CULTIVATION",
+          "year": 1982,
+          "doi": "10.1080/01425918208909875",
+          "author_keywords": "RADIANT ENERGY; FRACTION (CHEMISTRY); GROUND LEVEL"
+        },
+        {
+          "sr": "ALKHAMIS T, 2000, SOL ENERGY",
+          "tos": "root",
+          "author": "ALKHAMIS T.M.; EL-KHAZALI R.; KABLAN M.; ALHUSEIN M.",
+          "title": "HEATING OF A BIOGAS REACTOR USING A SOLAR ENERGY SYSTEM WITH TEMPERATURE CONTROL UNIT",
+          "year": 2000,
+          "doi": "10.1016/S0038-092X(00)00068-2",
+          "author_keywords": "BIOGAS; HEATING SYSTEM; HEATING ELEMENT"
+        },
+        {
+          "sr": "FUDHOLI A, 2009, RENEW SUST ENERG REV",
+          "tos": "root",
+          "author": "FUDHOLI A.; SOPIAN K.; RUSLAN M.; ALGHOUL M.; SULAIMAN M.",
+          "title": "REVIEW OF SOLAR DRYERS FOR AGRICULTURAL AND MARINE PRODUCTS",
+          "year": 2009,
+          "doi": "10.1016/J.RSER.2009.07.032",
+          "author_keywords": "SOLAR DRYER"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [
+    "hoja_1"
+  ],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 1766
+}

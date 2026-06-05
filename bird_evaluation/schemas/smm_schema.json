@@ -1,0 +1,1055 @@
+{
+  "db_name": "smm",
+  "db_path": "db\\sqlite\\smm.db",
+  "db_size_bytes": 3153920,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1861,
+      "sample_rows": [
+        {
+          "sr": "RÖHM P, 2017, J BUS ECON",
+          "authorid": "KUCKERTZ_A_ANDREAS_KUCKERTZ_0000-0002-1733-0706",
+          "affiliation": "UNIVERSITY OF HOHENHEIM, DE",
+          "country": "GERMANY"
+        },
+        {
+          "sr": "KOLLMANN T, 2006, INT J TECHNOL MANAGE",
+          "authorid": "KUCKERTZ_A_ANDREAS_KUCKERTZ_0000-0002-1733-0706",
+          "affiliation": "NO AFFILIATION",
+          "country": "NO COUNTRY"
+        },
+        {
+          "sr": "KOLLMANN T, 2014, J BUS RES",
+          "authorid": "KUCKERTZ_A_ANDREAS_KUCKERTZ_0000-0002-1733-0706",
+          "affiliation": "UNIVERSITY OF HOHENHEIM, DE",
+          "country": "GERMANY"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 585,
+      "sample_rows": [
+        {
+          "sr": "KAISER M, 2025, INT ENTREP MANAGE J",
+          "title": "EMOTIONS AND ENTREPRENEURIAL FINANCE: ANALYSIS OF VENTURE CAPITALISTS’ AND BUSINESS ANGELS’ DIGITAL FOOTPRINTS ON TWITTER",
+          "abstract": "EMOTIONS ARE A CENTRAL CONCEPT IN PREVIOUS ENTREPRENEURSHIP RESEARCH, BUT THIS IS MAINLY RELATED TO ENTREPRENEURS AND THEIR ENTREPRENEURIAL JOURNEY. HOWEVER, VENTURE CAPITALISTS (VCS) AND BUSINESS ANGELS (BAS), TWO CRITICAL INVESTORS IN THE ENTREPRENEURIAL FINANCE LITERATURE, ARE ESSENTIAL ACTORS IN THE ENTREPRENEURIAL PROCESS. STILL, LITTLE IS KNOWN ABOUT INVESTOR EMOTIONS IN THIS CONTEXT. THEREFORE, IN THIS STUDY, WE ASK HOW VENTURE CAPITALISTS DIFFER FROM BUSINESS ANGELS IN TERMS OF THEIR EXPRESSED EMOTIONS. TO THIS END, WE USE AN INCREASINGLY FAMILIAR RESEARCH APPROACH BY EXAMINING THE DIGITAL FOOTPRINTS OF THESE INVESTORS ON TWITTER. FOR THIS PURPOSE, WE IDENTIFY 822 INVESTORS FROM CRUNCHBASE AND ANALYZE THEIR 994,969 TWEETS WITH LINGUISTIC INQUIRY AND WORD COUNT (LIWC) AS A TEXT ANALYSIS TOOL. OUR RESULTS SHOW THAT VENTURE CAPITALISTS DISPLAY MORE POSITIVE EMOTIONS ON TWITTER THAN ANGEL INVESTORS, MEANING THAT WE FIND AN ASSOCIATION BETWEEN VCS AND EMOTIONAL TONE. FURTHERMORE, IN OUR POST-HOC ANALYSIS, WE EXPLORE FURTHER EXPLANATIONS FOR THE DIFFERENCES BETWEEN VC AND BA. IN DOING SO, WE SHOW DIFFERENCES IN THEIR EXPRESSED COGNITIVE PROCESSES AS WELL AS IN THEIR COMMUNICATED DRIVERS. IN BOTH CONCEPTS, WE FIND POSITIVE ASSOCIATIONS WITH THE INVESTOR TYPE OF VC. TO CONCLUDE THIS PAPER, WE DEVELOP IMPLICATIONS FOR PRACTICE AND FURTHER RESEARCH BASED ON THE RESULTS. © 2024 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "M., KAISER, MANUEL; A., KUCKERTZ, ANDREAS",
+          "author_full_names": "KAISER, MANUEL (57217069953); KUCKERTZ, ANDREAS (8728172700)",
+          "authors_id": "57217069953; 8728172700",
+          "authors_with_affiliations": "KAISER, MANUEL, ENTREPRENEURSHIP RESEARCH GROUP, UNIVERSITÄT HOHENHEIM, STUTTGART, GERMANY, FRAUNHOFER INSTITUTE FOR INDUSTRIAL ENGINEERING IAO, STUTTGART, GERMANY; KUCKERTZ, ANDREAS, ENTREPRENEURSHIP RESEARCH GROUP, UNIVERSITÄT HOHENHEIM, STUTTGART, GERMANY",
+          "affiliations": "UNIVERSITÄT HOHENHEIM, STUTTGART, GERMANY; FRAUNHOFER INSTITUTE FOR INDUSTRIAL ENGINEERING IAO, STUTTGART, GERMANY",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "INTERNATIONAL ENTREPRENEURSHIP AND MANAGEMENT JOURNAL",
+          "source_title": "INT ENTREP MANAGE J",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "35",
+          "doi": "10.1007/S11365-024-01018-9",
+          "issn": "15547191",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "SPRINGER",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; HYBRID GOLD OPEN ACCESS",
+          "cited_by": 0,
+          "references": "ALTMEIER, ANGELA, THE RELATIONSHIP BETWEEN BUSINESS ANGELS’ PSYCHOLOGICAL ATTRIBUTES AND INVESTMENTS IN SUCCESSFUL PORTFOLIO VENTURES: AN EMPIRICAL INVESTIGATION USING TWITTER DATA, BRITISH JOURNAL OF MANAGEMENT, 35, 2, PP. 629-643, (2024); BALDWIN, MARK W., RELATIONAL SCHEMAS AND THE PROCESSING OF SOCIAL INFORMATION, PSYCHOLOGICAL BULLETIN, 112, 3, PP. 461-484, (1992); BARON, ROBERT ALAN, THE ROLE OF AFFECT IN THE ENTREPRENEURIAL PROCESS, ACADEMY OF MANAGEMENT REVIEW, 33, 2, PP. 328-340, (2008); FELDMAN BARRETT, LISA FELDMAN, THE EXPERIENCE OF EMOTION, ANNUAL REVIEW OF PSYCHOLOGY, 58, PP. 373-403, (2007); BLOCK, JOERN HENDRICH, NEW PLAYERS IN ENTREPRENEURIAL FINANCE AND WHY THEY ARE THERE, SMALL BUSINESS ECONOMICS, 50, 2, PP. 239-250, (2018); BLOCK, JOERN HENDRICH, A PERSONALITY PERSPECTIVE ON BUSINESS ANGEL SYNDICATION ✰, JOURNAL OF BANKING AND FINANCE, 100, PP. 306-327, (2019); BLOCK, JOERN HENDRICH, HOW VENTURE CAPITAL FUNDING CHANGES AN ENTREPRENEUR’S DIGITAL IDENTITY: MORE SELF-CONFIDENCE AND PROFESSIONALISM BUT LESS AUTHENTICITY!, REVIEW OF MANAGERIAL SCIENCE, 18, 8, PP. 2287-2319, (2024); BLOCK, JOERN HENDRICH, SCHUMPETERIAN ENTREPRENEURIAL DIGITAL IDENTITY AND FUNDING FROM VENTURE CAPITAL FIRMS, JOURNAL OF TECHNOLOGY TRANSFER, 49, 1, PP. 119-157, (2024); BOLINO, MARK C., IMPRESSION MANAGEMENT IN ORGANIZATIONS: CRITICAL QUESTIONS, ANSWERS, AND AREAS FOR FUTURE RESEARCH, ANNUAL REVIEW OF ORGANIZATIONAL PSYCHOLOGY AND ORGANIZATIONAL BEHAVIOR, 3, PP. 377-406, (2016); BONINI, STEFANO, THE ROLE OF VENTURE CAPITAL IN THE EMERGING ENTREPRENEURIAL FINANCE ECOSYSTEM: FUTURE THREATS AND OPPORTUNITIES, VENTURE CAPITAL, 21, 2-3, PP. 137-175, (2019)",
+          "author_keywords": "BUSINESS ANGELS; COMPUTER-AIDED TEXT ANALYSIS (CATA); EMOTIONS; ENTREPRENEURIAL FINANCE; TWITTER; VENTURE CAPITAL",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85210506142",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85210506142&DOI=10.1007%2FS11365-024-01018-9&PARTNERID=40&MD5=DB0D99E3BC7D2E4372A26FCFA0321650",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "MAHMOUD MA, 2025, INT J ENTREPRENEURSHIP INNOV",
+          "title": "ENTREPRENEURIAL ORIENTATION AND SMES EXPORT PERFORMANCE: THE ROLE OF SOCIAL MEDIA CAPITAL AND BUSINESS NETWORK TIES",
+          "abstract": "DRAWING ON THE RESOURCE-BASED VIEW (RBV) THEORY, THE PURPOSE OF THIS RESEARCH IS TO EXAMINE THE INFLUENCE OF ENTREPRENEURIAL ORIENTATION (EO) ON SMALL- AND MEDIUM-SIZED ENTERPRISE (SME) EXPORT PERFORMANCE WITH THE MODERATING EFFECT OF SOCIAL MEDIA CAPITAL AND BUSINESS NETWORK TIES. A QUANTITATIVE SURVEY DESIGN WAS EMPLOYED FOR THIS STUDY. EMPIRICAL DATA FOR THIS PAPER WERE DRAWN FROM 369 GHANAIAN SME EXPORTING FIRMS, USING THE PURPOSIVE SAMPLING TECHNIQUE, AND THE HYPOTHESIZED RELATIONSHIPS WERE ANALYZED USING AMOS V.23 IN STRUCTURAL EQUATION MODELING. THE STUDY REVEALS THAT EXPORT PERFORMANCE OF SMES IS PRINCIPALLY DETERMINED BY THEIR EO. IN ADDITION, THIS EFFECT IS REINFORCED BY THE SOCIAL MEDIA CAPITAL AND BUSINESS NETWORK TIES, EXERTING A POSITIVE MODERATING ROLE. THE PAPER PROVIDES PRACTICAL IMPLICATIONS FOR SMES AND POLICYMAKERS ON THE NEED TO LEVERAGE SOCIAL MEDIA CAPITAL AND BUSINESS NETWORK TIES, GIVEN THEIR IMPORTANCE TO IMPROVING EXPORT PERFORMANCE, RATHER THAN FOCUSING SOLELY ON EO. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "M.A., MAHMOUD, MAHMOUD ABDULAI; D.D., GLI, DELI DOTSE; D., AMOAH, DOROTHY; E.Y., TWENEBOAH-KODUAH, ERNEST YAW",
+          "author_full_names": "MAHMOUD, MAHMOUD ABDULAI (36129594300); GLI, DELI DOTSE (57225890180); AMOAH, DOROTHY (58538819100); TWENEBOAH-KODUAH, ERNEST YAW (36497490800)",
+          "authors_id": "36129594300; 57225890180; 58538819100; 36497490800",
+          "authors_with_affiliations": "MAHMOUD, MAHMOUD ABDULAI, DEPARTMENT OF MARKETING AND ENTREPRENEURSHIP, UNIVERSITY OF GHANA BUSINESS SCHOOL, ACCRA, GHANA, DEPARTMENT OF MARKETING MANAGEMENT, COLLEGE OF BUSINESS AND ECONOMICS, JOHANNESBURG, SOUTH AFRICA; GLI, DELI DOTSE, DEPARTMENT OF MARKETING AND ENTREPRENEURSHIP, UNIVERSITY OF GHANA BUSINESS SCHOOL, ACCRA, GHANA; AMOAH, DOROTHY, DEPARTMENT OF MARKETING AND ENTREPRENEURSHIP, UNIVERSITY OF GHANA BUSINESS SCHOOL, ACCRA, GHANA; TWENEBOAH-KODUAH, ERNEST YAW, DEPARTMENT OF MARKETING AND ENTREPRENEURSHIP, UNIVERSITY OF GHANA BUSINESS SCHOOL, ACCRA, GHANA",
+          "affiliations": "UNIVERSITY OF GHANA BUSINESS SCHOOL, ACCRA, GHANA; COLLEGE OF BUSINESS AND ECONOMICS, JOHANNESBURG, SOUTH AFRICA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "INTERNATIONAL JOURNAL OF ENTREPRENEURSHIP AND INNOVATION",
+          "source_title": "INT J ENTREPRENEURSHIP INNOV",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.1177/14657503231193996",
+          "issn": "14657503; 20436882",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "SAGE PUBLICATIONS INC.",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 7,
+          "references": "ACHEAMPONG, GEORGE, NETWORK TIES AND SURVIVAL: A STUDY OF SMALL COMMERCIAL POULTRY FARMS IN GHANA, INTERNATIONAL JOURNAL OF ENTREPRENEURSHIP AND INNOVATION, 18, 1, PP. 14-24, (2017); INTERNATIONAL JOURNAL OF ACADEMIC RESEARCH IN BUSINESS AND SOCIAL SCIENCES, (2018); ALAYO, MIKEL, INTERNATIONALIZATION AND ENTREPRENEURIAL ORIENTATION OF FAMILY SMES: THE INFLUENCE OF THE FAMILY CHARACTER, INTERNATIONAL BUSINESS REVIEW, 28, 1, PP. 48-59, (2019); ANDERSON, BRIAN S., RECONCEPTUALIZING ENTREPRENEURIAL ORIENTATION, STRATEGIC MANAGEMENT JOURNAL, 36, 10, PP. 1579-1596, (2015); ANDERSON, JAMES C., STRUCTURAL EQUATION MODELING IN PRACTICE: A REVIEW AND RECOMMENDED TWO-STEP APPROACH, PSYCHOLOGICAL BULLETIN, 103, 3, PP. 411-423, (1988); PROCEDIA SOCIAL AND BEHAVIORAL SCIENCES, (2014); BAGOZZI, RICHARD P., ON THE EVALUATION OF STRUCTURAL EQUATION MODELS, JOURNAL OF THE ACADEMY OF MARKETING SCIENCE, 16, 1, PP. 74-94, (1988); ABU BAKAR, LILY JULIENTI, ASSESSING THE RELATIONSHIP BETWEEN FIRM RESOURCES AND PRODUCT INNOVATION PERFORMANCE: A RESOURCE-BASED VIEW, BUSINESS PROCESS MANAGEMENT JOURNAL, 16, 3, PP. 420-435, (2010); BARNEY, JAY BRYAN, FIRM RESOURCES AND SUSTAINED COMPETITIVE ADVANTAGE, JOURNAL OF MANAGEMENT, 17, 1, PP. 99-120, (1991); BARNEY, JAY BRYAN, IS THE RESOURCE-BASED \"VIEW\" A USEFUL PERSPECTIVE FOR STRATEGIC MANAGEMENT RESEARCH? YES, ACADEMY OF MANAGEMENT REVIEW, 26, 1, PP. 41-56, (2001)",
+          "author_keywords": "BUSINESS NETWORK TIES; ENTREPRENEURIAL ORIENTATION; EXPORT PERFORMANCE RESOURCE-BASED VIEW AND EMERGING ECONOMIES; SMES; SOCIAL MEDIA CAPITAL",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85168160759",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85168160759&DOI=10.1177%2F14657503231193996&PARTNERID=40&MD5=990A4287AAAEED10C607FDA49B5D565D",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "SIRAIT H, 2025, ",
+          "title": "EXPLORING THE DIFFUSION OF DIGITAL TECHNOLOGIES IN HIGHER EDUCATION ENTREPRENEURSHIP: THE IMPACT OF THE UTILIZATION OF AI AND TIKTOK ON STUDENT ENTREPRENEURIAL KNOWLEDGE, EXPERIENCE, AND BUSINESS PERFORMANCE",
+          "abstract": "THIS STUDY INVESTIGATES THE IMPACT OF DIGITAL TECHNOLOGY PROPAGATION, SPECIFICALLY ARTIFICIAL INTELLIGENCE (AI) AND THE TIKTOK APPLICATION, ON ENHANCING STUDENT ENTREPRENEURS’ ENTREPRENEURIAL KNOWLEDGE, BUSINESS EXPERIENCE, AND THE PERFORMANCE OF THEIR VENTURES. THIS RESEARCH EMPLOYS A MIXED-METHODS DESIGN, COMBINING QUALITATIVE AND QUANTITATIVE ELEMENTS, WITH THE QUANTITATIVE ASPECT ANALYZED THROUGH STRUCTURAL EQUATION MODELING–PARTIAL LEAST SQUARES (SEM–PLS) AND THE QUALITATIVE ASPECT ANALYZED THROUGH IN-DEPTH INTERVIEWS WITH STUDENT ENTREPRENEURS. THE SURVEY INCLUDED PARTICIPATION FROM 125 STUDENTS, WITH THREE ADDITIONAL STUDENTS SERVING AS KEY INFORMANTS. RESEARCH FINDINGS SUGGEST THAT AI DIRECTLY ENHANCES ENTREPRENEURIAL KNOWLEDGE AND BUSINESS PERFORMANCE, WHEREAS TIKTOK INDIRECTLY INFLUENCES BUSINESS SUCCESS BY AFFECTING THE ACQUISITION OF ENTREPRENEURIAL LEARNING. THE UTILIZATION OF AI HAS A SUBSTANTIAL DIRECT IMPACT ON ENTREPRENEURIAL EXPERTISE AND BUSINESS PERFORMANCE. IN CONTRAST, THE UTILIZATION OF TIKTOK HAS A MODERATE INFLUENCE ON ENTREPRENEURIAL KNOWLEDGE, WHICH IN TURN MEDIATES ITS EFFECT ON ENTREPRENEURIAL SUCCESS. OFFER PRACTICAL IMPLICATIONS FOR HIGHER EDUCATION INSTITUTIONS TO INTEGRATE AI-DRIVEN ANALYTICS AND SOCIAL MEDIA MARKETING STRATEGIES INTO ENTREPRENEURSHIP CURRICULA. FUTURE RESEARCH SHOULD INVESTIGATE THE REGULATORY FRAMEWORK, LONG-TERM IMPLICATIONS, AND THE INCLUSION OF OTHER DIGITAL PLATFORMS TO REFINE THE DIGITAL TRANSFORMATION OF ENTREPRENEURSHIP EDUCATION FURTHER. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "H., SIRAIT, HISAR; HENDRATMOKO; R.A., BASUKI, RIZQY AZIZ; R.A., DJUBAIR, RAHMAT AIDIL; G.T., HARDIPURA, GAVIN TORINNO; E., ENDRI, ENDRI",
+          "author_full_names": "SIRAIT, HISAR (60012242900); HENDRATMOKO (60012104700); BASUKI, RIZQY AZIZ (60012104800); DJUBAIR, RAHMAT AIDIL (60011402300); HARDIPURA, GAVIN TORINNO (60011255600); ENDRI, ENDRI (57221734842)",
+          "authors_id": "60012242900; 60012104700; 60012104800; 60011402300; 60011255600; 57221734842",
+          "authors_with_affiliations": "SIRAIT, HISAR, FACULTY OF BUSINESS AND ECONOMICS, KWIK KIAN GIE SCHOOL OF BUSINESS, JAKARTA, INDONESIA; HENDRATMOKO, NULL, FACULTY OF BUSINESS AND ECONOMICS, KWIK KIAN GIE SCHOOL OF BUSINESS, JAKARTA, INDONESIA; BASUKI, RIZQY AZIZ, FACULTY OF BUSINESS AND ECONOMICS, KWIK KIAN GIE SCHOOL OF BUSINESS, JAKARTA, INDONESIA; DJUBAIR, RAHMAT AIDIL, SCHOOL OF BUSINESS AND MANAGEMENT, UNIVERSITY OF TECHNOLOGY SARAWAK, SIBU, MALAYSIA; HARDIPURA, GAVIN TORINNO, FACULTY OF BUSINESS AND ECONOMICS, KWIK KIAN GIE SCHOOL OF BUSINESS, JAKARTA, INDONESIA; ENDRI, ENDRI, UNIVERSITAS MERCU BUANA, WEST JAKARTA, INDONESIA",
+          "affiliations": "KWIK KIAN GIE SCHOOL OF BUSINESS, JAKARTA, INDONESIA; UNIVERSITY OF TECHNOLOGY SARAWAK, SIBU, MALAYSIA; UNIVERSITAS MERCU BUANA, WEST JAKARTA, INDONESIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "ADMINISTRATIVE SCIENCES",
+          "source_title": null,
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "285",
+          "doi": "10.3390/ADMSCI15070285",
+          "issn": "20763387",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "MULTIDISCIPLINARY DIGITAL PUBLISHING INSTITUTE (MDPI)",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "ABI-RAFEH, JAD, ARTIFICIAL INTELLIGENCE-GENERATED SOCIAL MEDIA CONTENT CREATION AND MANAGEMENT STRATEGIES FOR PLASTIC SURGEONS, AESTHETIC SURGERY JOURNAL, 44, 7, PP. 769-778, (2024); ABROKWAH-LARBI, KWABENA, THE ROLE OF IOT AND XAI CONVERGENCE IN THE PREDICTION, EXPLANATION, AND DECISION OF CUSTOMER PERCEIVED VALUE (CPV) IN SMES: A THEORETICAL FRAMEWORK AND RESEARCH PROPOSITION PERSPECTIVE, DISCOVER INTERNET OF THINGS, 5, 1, (2025); ALI, MUHAMMAD SHAHBAZ, SYNERGIZING AI AND BUSINESS: MAXIMIZING INNOVATION, CREATIVITY, DECISION PRECISION, AND OPERATIONAL EFFICIENCY IN HIGH-TECH ENTERPRISES, JOURNAL OF OPEN INNOVATION: TECHNOLOGY, MARKET, AND COMPLEXITY, 10, 3, (2024); ALLEN, SCOTT J., ON THE CUTTING EDGE OR THE CHOPPING BLOCK? FOSTERING A DIGITAL MINDSET AND TECH LITERACY IN BUSINESS MANAGEMENT EDUCATION, JOURNAL OF MANAGEMENT EDUCATION, 44, 3, PP. 362-393, (2020); ALLIL, KAMAAL, INTEGRATING AI-DRIVEN MARKETING ANALYTICS TECHNIQUES INTO THE CLASSROOM: PEDAGOGICAL STRATEGIES FOR ENHANCING STUDENT ENGAGEMENT AND FUTURE BUSINESS SUCCESS, JOURNAL OF MARKETING ANALYTICS, 12, 2, PP. 142-168, (2024); JOURNAL OF APPLIED BUSINESS TAXATION AND ECONOMICS RESEARCH, (2023); ARSAWAN, I. WAYAN EDI, INVIGORATING EMPLOYEE’S INNOVATIVE WORK BEHAVIOR: EXPLORING THE SEQUENTIAL MEDIATING ROLE OF ORGANIZATIONAL COMMITMENT AND KNOWLEDGE SHARING, BUSINESS: THEORY AND PRACTICE, 23, 1, PP. 117-130, (2022); AI AND TECH IN BEHAVIORAL AND SOCIAL SCIENCES, (2023); BARNEY, JAY BRYAN, FIRM RESOURCES AND SUSTAINED COMPETITIVE ADVANTAGE, JOURNAL OF MANAGEMENT, 17, 1, PP. 99-120, (1991); BARTA, SERGIO, INFLUENCER MARKETING ON TIKTOK: THE EFFECTIVENESS OF HUMOR AND FOLLOWERS’ HEDONIC EXPERIENCE, JOURNAL OF RETAILING AND CONSUMER SERVICES, 70, (2023)",
+          "author_keywords": "ARTIFICIAL INTELLIGENCE; BUSINESS PERFORMANCE; DIGITAL MARKETING; ENTREPRENEURSHIP EDUCATION; TIKTOK",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THIS RESEARCH WAS SUPPORTED BY FUNDING FROM KWIK KIAN GIE SCHOOL OF BUSINESS, INDONESIA, AS THE PRIMARY SPONSOR, WITH ADDITIONAL SUPPORT FROM THE SCHOOL OF BUSINESS AND MANAGEMENT, UNIVERSITY OF TECHNOLOGY SARAWAK, MALAYSIA. THE AUTHORS GRATEFULLY ACKNOWLEDGE BOTH INSTITUTIONS FOR THEIR FINANCIAL AND ACADEMIC CONTRIBUTIONS TO THE COMPLETION OF THIS STUDY.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105011491751",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105011491751&DOI=10.3390%2FADMSCI15070285&PARTNERID=40&MD5=8A7E800B9F8229EB89E6122BDE6D1B72",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1860,
+      "sample_rows": [
+        {
+          "sr": "RÖHM P, 2017, J BUS ECON",
+          "authorid": "KUCKERTZ_A_ANDREAS_KUCKERTZ_0000-0002-1733-0706",
+          "authororder": 3,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "KOLLMANN T, 2006, INT J TECHNOL MANAGE",
+          "authorid": "KUCKERTZ_A_ANDREAS_KUCKERTZ_0000-0002-1733-0706",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "KOLLMANN T, 2014, J BUS RES",
+          "authorid": "KUCKERTZ_A_ANDREAS_KUCKERTZ_0000-0002-1733-0706",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1676,
+      "sample_rows": [
+        {
+          "authorid": "KUCKERTZ_A_ANDREAS_KUCKERTZ_0000-0002-1733-0706",
+          "authorname": "KUCKERTZ A.",
+          "authorfullname": "ANDREAS KUCKERTZ",
+          "orcid": "0000-0002-1733-0706",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "FISCH_C_CHRISTIAN_FISCH_0000-0003-3609-7193",
+          "authorname": "FISCH C.",
+          "authorfullname": "CHRISTIAN FISCH",
+          "orcid": "0000-0003-3609-7193",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "BLOCK_J_JOERN_BLOCK_0000-0003-4564-0346",
+          "authorname": "BLOCK J.",
+          "authorfullname": "JOERN BLOCK",
+          "orcid": "0000-0003-4564-0346",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 532,
+      "sample_rows": [
+        {
+          "sr": "KAISER M, 2025, INT ENTREP MANAGE J",
+          "sr_ref": "DREHER S, 2014"
+        },
+        {
+          "sr": "KAISER M, 2025, INT ENTREP MANAGE J",
+          "sr_ref": "HUANG L, 2015, ADM SCI Q"
+        },
+        {
+          "sr": "KAISER M, 2025, INT ENTREP MANAGE J",
+          "sr_ref": "GOSLING S, 2011, CYBERPSYCHOL BEHAV SOC NETW"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 275,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "ACADEMY OF MARKETING STUDIES JOURNAL"
+        },
+        {
+          "journal_id": 2,
+          "source_title": null,
+          "journal": "ENTREPRENEURIAL EXECUTIVE"
+        },
+        {
+          "journal_id": 3,
+          "source_title": null,
+          "journal": "ENTREPRENEURSHIP AND SUSTAINABILITY ISSUES"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 553,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "SHAFIGULLINA AV, 2016,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "TOOMBS LA, 2014,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 2,
+          "sr": "GEHO PR, 2012,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 299,
+      "sample_rows": [
+        {
+          "sr": "BARNEY J, 1991, J MANAGE",
+          "tos": "root",
+          "author": "BARNEY J.B.",
+          "title": "FIRM RESOURCES AND SUSTAINED COMPETITIVE ADVANTAGE",
+          "year": 1991,
+          "doi": "10.1177/014920639101700108",
+          "author_keywords": "RESOURCE-BASED VIEW; VALUE (MATHEMATICS)"
+        },
+        {
+          "sr": null,
+          "tos": "root",
+          "author": null,
+          "title": null,
+          "year": null,
+          "doi": "NONE",
+          "author_keywords": null
+        },
+        {
+          "sr": "SIRAIT H, 2025, ",
+          "tos": "trunk",
+          "author": "H., SIRAIT, HISAR; HENDRATMOKO; R.A., BASUKI, RIZQY AZIZ; R.A., DJUBAIR, RAHMAT AIDIL; G.T., HARDIPURA, GAVIN TORINNO; E., ENDRI, ENDRI",
+          "title": "EXPLORING THE DIFFUSION OF DIGITAL TECHNOLOGIES IN HIGHER EDUCATION ENTREPRENEURSHIP: THE IMPACT OF THE UTILIZATION OF AI AND TIKTOK ON STUDENT ENTREPRENEURIAL KNOWLEDGE, EXPERIENCE, AND BUSINESS PERFORMANCE",
+          "year": 2025,
+          "doi": "10.3390/ADMSCI15070285",
+          "author_keywords": "ARTIFICIAL INTELLIGENCE; BUSINESS PERFORMANCE; DIGITAL MARKETING; ENTREPRENEURSHIP EDUCATION; TIKTOK"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 585
+}

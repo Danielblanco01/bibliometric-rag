@@ -1,0 +1,1064 @@
+{
+  "db_name": "ai",
+  "db_path": "db\\sqlite\\ai.db",
+  "db_size_bytes": 16633856,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 17623,
+      "sample_rows": [
+        {
+          "sr": "GUO W, 2020, EXPERT SYST APPL",
+          "authorid": "VANHOUCKE_M_MARIO_VANHOUCKE_0000-0001-6702-3563",
+          "affiliation": "GHENT UNIVERSITY, BE",
+          "country": "BELGIUM"
+        },
+        {
+          "sr": "WAUTERS M, 2016",
+          "authorid": "VANHOUCKE_M_MARIO_VANHOUCKE_0000-0001-6702-3563",
+          "affiliation": "UNIVERSITY COLLEGE LONDON, GB",
+          "country": "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND"
+        },
+        {
+          "sr": "VANHOUCKE M, 2013",
+          "authorid": "VANHOUCKE_M_MARIO_VANHOUCKE_0000-0001-6702-3563",
+          "affiliation": "GHENT UNIVERSITY, BE",
+          "country": "BELGIUM"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 4999,
+      "sample_rows": [
+        {
+          "sr": "LÓPEZ FERREIRO MÁ, 2025, EXPERT SYST",
+          "title": "ARTIFICIAL INTELLIGENT APPLICATION IN PROJECT MANAGEMENT: AN ALGORITHM COMPARISON FOR SOLAR PLANTS PLANNING CONSTRUCTION",
+          "abstract": "CONSTRUCTION PLANNING IS A CRITICAL AND COMPLEX PHASE IN THE DEPLOYMENT OF LARGE-SCALE RENEWABLE ENERGY INFRASTRUCTURE. THIS STUDY APPLIES ARTIFICIAL INTELLIGENCE TECHNIQUES TO A DOMAIN-SPECIFIC PROBLEM THAT HAS TRADITIONALLY RELIED ON EXPERT JUDGEMENT: THE GENERATION OF DETAILED CONSTRUCTION SCHEDULES FOR PHOTOVOLTAIC POWER PLANTS. AS RENEWABLE GENERATION IS A KEY PART TO MEET THE CHALLENGES OF ENERGY TRANSITION, THE IMPLEMENTATION OF LARGE PROJECTS HAS INCREASED IN RECENT YEARS AND THIS TREND IS EXPECTED TO CONTINUE IN THE FUTURE. THE MAIN DIFFICULTY IN MEETING CONSTRUCTION DEADLINES IS THE ELABORATION OF AN ADEQUATE PLANNING. A TOOL THAT AUTOMATICALLY GENERATES SCHEDULES CAN BE OF GREAT HELP TO SET UP AN INITIAL BASELINE PLANNING. TO THIS END, THIS WORK COMPARES FIVE ARTIFICIAL INTELLIGENCE TECHNIQUES, ON A DATA SET CONSISTING OF REAL EXAMPLES OF SUCCESSFULLY COMPLETED PROJECTS. THE EVALUATION OF THE RESULTS OBTAINED ON TEST DATA SHOWS THAT ADAPTIVE NEURO-FUZZY INFERENCE SYSTEM (ANFIS) IS THE TECHNIQUE THAT OBTAINS THE BEST PERFORMANCE IN ALL ERROR METRICS, ALTHOUGH IT ENTAILS A HIGH COMPUTATIONAL COST. THE MODEL THUS OBTAINED MANAGES TO GENERATE A COMPLETE CONSTRUCTION SCHEDULE WITH AN ERROR OF 8% OF THE TOTAL DURATION. THE USE OF METRICS AS MAE, MSE AND (FORMULA PRESENTED.) PROVIDES A ROBUST UNDERSTANDING OF PREDICTION ACCURACY, VARIABILITY, AND FIT. THESE METRICS ARE COMMONLY USED IN PROJECT PLANNING EVALUATIONS AND HELP INTERPRET MODEL BEHAVIOUR UNDER DIFFERENT ERROR PROFILES. ADDITIONALLY, THE RESULTING 8% TOTAL DURATION ERROR IMPLIES A DEVIATION OF AROUND 24 DAYS IN A 300-DAY PROJECT, WHICH IS HIGHLY ACTIONABLE IN REAL-WORLD SOLAR PROJECT MANAGEMENT. THE FINDINGS NOT ONLY DEMONSTRATE THE FEASIBILITY OF USING AI FOR SOLAR CONSTRUCTION PLANNING, BUT ALSO LAY THE GROUNDWORK FOR THE DEVELOPMENT OF INTELLIGENT SOFTWARE TOOLS OR PLATFORMS THAT COULD SUPPORT PLANNERS IN THE RENEWABLE ENERGY SECTOR. WHILE THIS STUDY FOCUSES ON PHOTOVOLTAIC PLANTS, THE APPROACH IS EXTENDABLE TO OTHER POWER PLANTS AS WIND FARMS, COMBINED-CYCLE OR NUCLEAR PLANTS, OR EVEN TO OTHER CONSTRUCTION PROJECTS. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "M.Á., LÓPEZ FERREIRO, MANUEL ÁNGEL; J., GIL-RUÍZ, JESÚS; O., GARCÍA, OSCAR; L., DE-LA-FUENTE-VALENTÍN, LUIS",
+          "author_full_names": "LÓPEZ FERREIRO, MANUEL ÁNGEL (58990893200); GIL-RUÍZ, JESÚS (57224827360); GARCÍA, OSCAR (57613001000); DE-LA-FUENTE-VALENTÍN, LUIS (16416980300)",
+          "authors_id": "58990893200; 57224827360; 57613001000; 16416980300",
+          "authors_with_affiliations": "LÓPEZ FERREIRO, MANUEL ÁNGEL, INTERNATIONAL UNIVERSITY OF LA RIOJA, LOGRONO, SPAIN; GIL-RUÍZ, JESÚS, UNIVERSIDAD EUROPEA DE MADRID, VILLAVICIOSA DE ODON, SPAIN; GARCÍA, OSCAR, INTERNATIONAL UNIVERSITY OF LA RIOJA, LOGRONO, SPAIN; DE-LA-FUENTE-VALENTÍN, LUIS, INTERNATIONAL UNIVERSITY OF LA RIOJA, LOGRONO, SPAIN",
+          "affiliations": "INTERNATIONAL UNIVERSITY OF LA RIOJA, LOGRONO, SPAIN; UNIVERSIDAD EUROPEA DE MADRID, VILLAVICIOSA DE ODON, SPAIN",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "EXPERT SYSTEMS",
+          "source_title": "EXPERT SYST",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "E70105",
+          "doi": "10.1111/EXSY.70105",
+          "issn": "02664720; 14680394",
+          "isbn": "0896710742",
+          "coden": "EXSYE",
+          "source": "SCOPUS",
+          "publisher": "JOHN WILEY AND SONS INC",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "ADELI, HOJJAT, SCHEDULING/COST OPTIMIZATION AND NEURAL DYNAMICS MODEL FOR CONSTRUCTION, JOURNAL OF CONSTRUCTION ENGINEERING AND MANAGEMENT, 123, 4, PP. 450-458, (1997); AENGCHUAN, PRASERT, COMPARISON OF FUZZY INFERENCE SYSTEM (FIS), FIS WITH ARTIFICIAL NEURAL NETWORKS (FIS + ANN) AND FIS WITH ADAPTIVE NEURO-FUZZY INFERENCE SYSTEM (FIS + ANFIS) FOR INVENTORY CONTROL, JOURNAL OF INTELLIGENT MANUFACTURING, 29, 4, PP. 905-923, (2018); AGARWAL, ANURAG, A NEUROGENETIC APPROACH FOR THE RESOURCE-CONSTRAINED PROJECT SCHEDULING PROBLEM, COMPUTERS AND OPERATIONS RESEARCH, 38, 1, PP. 44-50, (2011); AGYEKUM-MENSAH, GEORGE, THE PROFESSIONALS' PERSPECTIVE ON THE CAUSES OF PROJECT DELAY IN THE CONSTRUCTION INDUSTRY, ENGINEERING, CONSTRUCTION AND ARCHITECTURAL MANAGEMENT, 24, 5, PP. 828-841, (2017); AZADEH, ALI H., A HYBRID COMPUTER SIMULATION-ADAPTIVE NEURO-FUZZY INFERENCE SYSTEM ALGORITHM FOR OPTIMIZATION OF DISPATCHING RULE SELECTION IN JOB SHOP SCHEDULING PROBLEMS UNDER UNCERTAINTY, INTERNATIONAL JOURNAL OF ADVANCED MANUFACTURING TECHNOLOGY, 79, 1-4, PP. 135-145, (2015); MACHINE LEARNING MASTERY, (2016); CHEN, MANYI, SCIENTIFIC AND TECHNOLOGICAL INNOVATION RAPID EMERGENCY RESOURCE CONSTRAINT-IMPROVED PARTICLE SWARM OPTIMIZATION PROJECT SCHEDULING METHOD, JOURNAL OF ADVANCED MANUFACTURING SYSTEMS, 22, 1, PP. 165-180, (2023); CHENG, MIN-YUAN, NOVEL APPROACH TO ESTIMATING SCHEDULE TO COMPLETION IN CONSTRUCTION PROJECTS USING SEQUENCE AND NONSEQUENCE LEARNING, JOURNAL OF CONSTRUCTION ENGINEERING AND MANAGEMENT, 145, 11, (2019); CHENG, MIN-YUAN, ARTIFICIAL INTELLIGENCE APPROACHES TO DYNAMIC PROJECT SUCCESS ASSESSMENT TAXONOMIC, LIFE SCIENCE JOURNAL, 9, 4, PP. 5156-5163, (2012); CHENG, MIN-YUAN, EVOLUTIONARY FUZZY HYBRID NEURAL NETWORK FOR CONCEPTUAL COST ESTIMATES IN CONSTRUCTION PROJECTS, PP. 512-519, (2009)",
+          "author_keywords": "ADAPTIVE NEURO-FUZZY INFERENCE; ARTIFICIAL INTELLIGENCE; CONSTRUCTION SCHEDULE; NEUROEVOLUTION; OPTIMIZATION; PROJECT PLANNING; COMPUTER AIDED SOFTWARE ENGINEERING; COMPUTER SOFTWARE; CONSTRUCTION; ENERGY POLICY; ERRORS; FUZZY INFERENCE; FUZZY SYSTEMS; PHOTOVOLTAICS; PROJECT MANAGEMENT; WIND POWER; ADAPTIVE NEURO-FUZZY INFERENCE; ALGORITHM COMPARISON; ARTIFICIAL INTELLIGENCE TECHNIQUES; ARTIFICIAL INTELLIGENT; CONSTRUCTION PLANNING; CONSTRUCTION SCHEDULES; INTELLIGENT APPLICATIONS; NEURO EVOLUTIONS; OPTIMISATIONS; PROJECT PLANNING; OPTIMIZATION",
+          "index_keywords": "COMPUTER AIDED SOFTWARE ENGINEERING; COMPUTER SOFTWARE; CONSTRUCTION; ENERGY POLICY; ERRORS; FUZZY INFERENCE; FUZZY SYSTEMS; PHOTOVOLTAICS; PROJECT MANAGEMENT; WIND POWER; ADAPTIVE NEURO-FUZZY INFERENCE; ALGORITHM COMPARISON; ARTIFICIAL INTELLIGENCE TECHNIQUES; ARTIFICIAL INTELLIGENT; CONSTRUCTION PLANNING; CONSTRUCTION SCHEDULES; INTELLIGENT APPLICATIONS; NEURO EVOLUTIONS; OPTIMISATIONS; PROJECT PLANNING; OPTIMIZATION",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105011824244",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105011824244&DOI=10.1111%2FEXSY.70105&PARTNERID=40&MD5=E2E241D2BA4A23FB5017B164535F7567",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "KOUDRIACHOV C, 2025, J SYST SOFTW",
+          "title": "SUCCESS WITH AGILE PROJECT MANAGEMENT: LOOKING BACK AND INTO THE FUTURE",
+          "abstract": "WE SHOW WHAT THE INFLUENTIAL FACTORS AND PRACTICAL STRATEGIES ARE THAT CONTRIBUTE TO AGILE PROJECT MANAGEMENT SUCCESS. THE RESEARCH MODEL COMPRISES THREE PEOPLE-RELATED FACTORS (PERSONAL CHARACTERISTICS, TEAM CAPABILITY, AND CUSTOMER INVOLVEMENT), THREE TECHNOLOGICAL FACTORS (GAMIFICATION, ARTIFICIAL INTELLIGENCE, AND MARKETING INTELLIGENCE), AND ONE DEPENDENT VARIABLE (AGILE PROJECT MANAGEMENT SUCCESS). BASED ON 143 QUESTIONNAIRE RESPONSES, OUR FINDINGS REAFFIRM THE POSITIVE IMPACT OF PERSONAL CHARACTERISTICS AND CUSTOMER INVOLVEMENT WHILE CHALLENGING THE ROLES OF GAMIFICATION AND TEAM CAPABILITY, SUGGESTING THAT THEIR EFFECTS ARE MORE CONTEXT-DEPENDENT THAN PREVIOUSLY THOUGHT. OUR FINDINGS ALSO HIGHLIGHT THAT AGILE PROJECT MANAGEMENT SUCCESS DEPENDS ON THE INTERPLAY BETWEEN REMOTE WORK AND TEAM CAPABILITY, WITH STRONG TEAM SKILLS BEING HIGHLY IMPORTANT FOR AGILE METHODOLOGIES, ESPECIALLY IN TRADITIONAL OFFICE SETTINGS. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "C., KOUDRIACHOV, CATARINA; C., TAM, CARLOS; M., APARICIO, MANUELA",
+          "author_full_names": "KOUDRIACHOV, CATARINA (59699738000); TAM, CARLOS (57188582570); APARICIO, MANUELA (7101936948)",
+          "authors_id": "59699738000; 57188582570; 7101936948",
+          "authors_with_affiliations": "KOUDRIACHOV, CATARINA, NOVA INFORMATION MANAGEMENT SCHOOL, UNIVERSIDADE NOVA DE LISBOA, LISBON, PORTUGAL; TAM, CARLOS, NOVA INFORMATION MANAGEMENT SCHOOL, UNIVERSIDADE NOVA DE LISBOA, LISBON, PORTUGAL; APARICIO, MANUELA, NOVA INFORMATION MANAGEMENT SCHOOL, UNIVERSIDADE NOVA DE LISBOA, LISBON, PORTUGAL",
+          "affiliations": "NOVA INFORMATION MANAGEMENT SCHOOL, UNIVERSIDADE NOVA DE LISBOA, LISBON, PORTUGAL",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "JOURNAL OF SYSTEMS AND SOFTWARE",
+          "source_title": "J SYST SOFTW",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "112428",
+          "doi": "10.1016/J.JSS.2025.112428",
+          "issn": "01641212",
+          "isbn": "nan",
+          "coden": "JSSOD",
+          "source": "SCOPUS",
+          "publisher": "ELSEVIER INC.",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; HYBRID GOLD OPEN ACCESS",
+          "cited_by": 0,
+          "references": "ABOU-SHOUK, MOHAMED A., THE IMPACT OF GAMIFICATION ADOPTION INTENTION ON BRAND AWARENESS AND LOYALTY IN TOURISM: THE MEDIATING EFFECT OF CUSTOMER ENGAGEMENT, JOURNAL OF DESTINATION MARKETING AND MANAGEMENT, 20, (2021); AGBEJULE, ADEBAYO, THE RELATIONSHIP BETWEEN TRADITIONAL PROJECT MANAGEMENT, AGILE PROJECT MANAGEMENT AND TEAMWORK QUALITY ON PROJECT SUCCESS, INTERNATIONAL JOURNAL OF ORGANIZATIONAL ANALYSIS, 30, 7, PP. 124-136, (2022); ALHAMMAD, MANAL M., CHALLENGES OF GAMIFICATION IN SOFTWARE PROCESS IMPROVEMENT, JOURNAL OF SOFTWARE: EVOLUTION AND PROCESS, 32, 6, (2020); AL-HASHEM, ADEL ODEH, MEDIATION IMPACT OF MARKETING INTELLIGENCE IN HE RELATIONSHIP BETWEEN TECHNOLOGY BASED KNOWLEDGE SHARING AND PRODUCT INNOVATION, TEM JOURNAL, 9, 2, PP. 688-693, (2020); PROCEDIA SOCIAL AND BEHAVIORAL SCIENCES, (2014); AGILE TRANSFORMATION PROCESSES IMPACT OF FACTORS IN THE SUCCESS OF FAILURE AN ONGOING WORK ON IDENTIYING AND CHARACTERING WHAT INFLUENCES TRANSFORMATIONS, (2022); ANNOSI, MARIA CARMELA, THE EVOLUTION OF LINE MANAGERS DURING AGILE TRANSFORMATION: FROM MISSIONARIES TO PRIESTS, CALIFORNIA MANAGEMENT REVIEW, 65, 4, PP. 116-136, (2023); UNDEFINED, (2019); BADEWI, AMGAD ALI, THE IMPACT OF PROJECT MANAGEMENT (PM) AND BENEFITS MANAGEMENT (BM) PRACTICES ON PROJECT SUCCESS: TOWARDS DEVELOPING A PROJECT BENEFITS GOVERNANCE FRAMEWORK, INTERNATIONAL JOURNAL OF PROJECT MANAGEMENT, 34, 4, PP. 761-778, (2016); UNDEFINED, (2023)",
+          "author_keywords": "ADAPTIVENESS; AGILE PROJECT MANAGEMENT; CRITICAL SUCCESS FACTORS; PROJECT STRATEGY; LEAN PRODUCTION; ADAPTIVENESS; AGILE PROJECT MANAGEMENT; CRITICAL SUCCESS FACTOR; GAMIFICATION; INFLUENTIAL FACTORS; PERSONAL CHARACTERISTICS; PROJECT MANAGEMENT SUCCESS; PROJECT STRATEGY; RESEARCH MODELS; SUCCESS FACTORS; PROJECT MANAGEMENT",
+          "index_keywords": "LEAN PRODUCTION; ADAPTIVENESS; AGILE PROJECT MANAGEMENT; CRITICAL SUCCESS FACTOR; GAMIFICATION; INFLUENTIAL FACTORS; PERSONAL CHARACTERISTICS; PROJECT MANAGEMENT SUCCESS; PROJECT STRATEGY; RESEARCH MODELS; SUCCESS FACTORS; PROJECT MANAGEMENT",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THIS WORK WAS SUPPORTED BY NATIONAL FUNDS THROUGH FCT (FUNDA\\U00E7\\U00E3O PARA A CI\\U00EANCIA E A TECNOLOGIA), UNDER THE PROJECT - UIDB/04152/2020 - CENTRO DE INVESTIGA\\U00E7\\U00E3O EM GEST\\U00E3O DE INFORMA\\U00E7\\U00E3O (MAGIC)/NOVA IMS) ( HTTPS://DOI.ORG/10.54499/UIDB/04152/2020.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105000271701",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105000271701&DOI=10.1016%2FJ.JSS.2025.112428&PARTNERID=40&MD5=87564A737E539B66F4221A00698D7C52",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "KIM J, 2025, ",
+          "title": "AI-POWERED FORECASTING OF ENVIRONMENTAL IMPACTS AND CONSTRUCTION COSTS TO ENHANCE PROJECT MANAGEMENT IN HIGHWAY PROJECTS",
+          "abstract": "THE ACCURATE EARLY-STAGE ESTIMATION OF ENVIRONMENTAL LOAD (EL) AND CONSTRUCTION COST (CC) IN ROAD INFRASTRUCTURE PROJECTS REMAINS A SIGNIFICANT CHALLENGE, CONSTRAINED BY LIMITED DATA AND THE COMPLEXITY OF CONSTRUCTION ACTIVITIES. TO ADDRESS THIS, OUR STUDY PROPOSES A MACHINE LEARNING-BASED PREDICTIVE FRAMEWORK UTILIZING ARTIFICIAL NEURAL NETWORKS (ANNS) AND DEEP NEURAL NETWORKS (DNNS), ENHANCED BY AUTOENCODER-DRIVEN FEATURE SELECTION. A STRUCTURED DATASET OF 150 COMPLETED NATIONAL ROAD PROJECTS IN SOUTH KOREA WAS COMPILED, COVERING BOTH PLANNING AND DESIGN PHASES. THE DATABASE FOCUSED ON 19 HIGH-IMPACT SUB-WORK TYPES TO REDUCE NOISE AND IMPROVE PREDICTION PRECISION. A HYBRID IMPUTATION APPROACH—COMBINING MEAN SUBSTITUTION WITH RANDOM FOREST REGRESSION—WAS APPLIED TO HANDLE 4.47% MISSING DATA IN THE DESIGN-PHASE INPUTS, REDUCING VARIANCE BY UP TO 5% AND IMPROVING DATA STABILITY. DIMENSIONALITY REDUCTION VIA AUTOENCODER RETAINED 16 CORE VARIABLES, PRESERVING 97% OF EXPLANATORY POWER WHILE MINIMIZING REDUNDANCY. ANN MODELS BENEFITED FROM CROSS-VALIDATION AND HYPERPARAMETER TUNING, ACHIEVING CONSISTENT PERFORMANCE ACROSS TRAINING AND VALIDATION SETS WITHOUT OVERFITTING (MSE = 0.06, RMSE = 0.24). THE OPTIMAL ANN YIELDED AVERAGE ERROR RATES OF 29.8% FOR EL AND 21.0% FOR CC AT THE DESIGN STAGE. DNN MODELS, WITH THEIR DEEPER ARCHITECTURES AND DROPOUT REGULARIZATION, FURTHER IMPROVED PERFORMANCE—ACHIEVING 27.1% (EL) AND 17.0% (CC) AVERAGE ERROR RATES AT THE PLANNING STAGE AND 24.0% (EL) AND 14.6% (CC) AT THE DESIGN STAGE. THESE RESULTS MET ALL PREDEFINED ACCURACY THRESHOLDS, UNDERSCORING THE DNN’S ADVANTAGE IN HANDLING COMPLEX, HIGH-VARIANCE DATA WHILE THE ANN EXCELLED IN STRUCTURED COST PREDICTION. OVERALL, THE SYNERGY BETWEEN DEEP LEARNING AND AUTOENCODER-BASED FEATURE SELECTION OFFERS A SCALABLE AND DATA-INFORMED APPROACH FOR ENHANCING EARLY-STAGE ENVIRONMENTAL AND ECONOMIC ASSESSMENTS IN ROAD INFRASTRUCTURE PLANNING—SUPPORTING MORE SUSTAINABLE AND EFFICIENT PROJECT MANAGEMENT. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "J., KIM, JOON-SOO",
+          "author_full_names": "KIM, JOON-SOO (59961102700)",
+          "authors_id": "59961102700",
+          "authors_with_affiliations": "KIM, JOON-SOO, DEPARTMENT OF HIGHWAY & TRANSPORTATION RESEARCH, KOREA INSTITUTE OF CIVIL ENGINEERING AND BUILDING TECHNOLOGY (KICT), GOYANG, SOUTH KOREA",
+          "affiliations": "KOREA INSTITUTE OF CIVIL ENGINEERING AND BUILDING TECHNOLOGY (KICT), GOYANG, SOUTH KOREA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "BUILDINGS",
+          "source_title": "nan",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "2546",
+          "doi": "10.3390/BUILDINGS15142546",
+          "issn": "20755309",
+          "isbn": "nan",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "MULTIDISCIPLINARY DIGITAL PUBLISHING INSTITUTE (MDPI)",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "HE, ANZHENG, AUTOMATED PIXEL-LEVEL DETECTION OF EXPANSION JOINTS ON ASPHALT PAVEMENT USING A DEEP-LEARNING-BASED APPROACH, STRUCTURAL CONTROL AND HEALTH MONITORING, 2023, (2023); WANG, YIKANG, DYNAMIC RESPONSE OF OWTS WITH SCOURED JACKET FOUNDATION SUBJECTED TO SEISMIC AND ENVIRONMENTAL LOADS, MARINE STRUCTURES, 103, (2025); MITTERMAYR, DAVID, FATIGUE CRACK GROWTH RESISTANCE UNDER SUPERIMPOSED MECHANICAL-ENVIRONMENTAL LOADS OF VIRGIN AND RECYCLED POLYSTYRENE USING CRACKED ROUND BAR SPECIMENS, ENGINEERING FRACTURE MECHANICS, 319, (2025); HOSSEIN HOSSEINI LAVASSANI, SEYED HOSSEIN, OPTIMIZATION OF SEMI-ACTIVE TUNED MASS DAMPER INERTER FOR ENHANCED VIBRATION CONTROL OF JACKET PLATFORMS USING MULTI-OBJECTIVE OPTIMIZATION DUE TO ENVIRONMENTAL LOAD, STRUCTURES, 78, (2025); ELMAS, FARUK, SOIL-MONOPILE INTERACTION ASSESSMENT OF OFFSHORE WIND TURBINES WITH COMPREHENSIVE SUBSURFACE MODELLING TO EARTHQUAKE AND ENVIRONMENTAL LOADS OF WIND AND WAVE, SOIL DYNAMICS AND EARTHQUAKE ENGINEERING, 192, (2025); LI, ZHAO, A REVIEW ON MODELING ENVIRONMENTAL LOADING EFFECTS AND THEIR CONTRIBUTIONS TO NONLINEAR VARIATIONS OF GLOBAL NAVIGATION SATELLITE SYSTEM COORDINATE TIME SERIES, ENGINEERING, 47, PP. 26-37, (2025); GHANIZADEH, ALI REZA, DEVELOPING BEARING CAPACITY MODEL FOR GEOGRID-REINFORCED STONE COLUMNS IMPROVED SOFT CLAY UTILIZING MARS-EBS HYBRID METHOD, TRANSPORTATION GEOTECHNICS, 38, (2023); CHENG, MIN-YUAN, HYBRID DEEP LEARNING MODEL FOR ACCURATE COST AND SCHEDULE ESTIMATION IN CONSTRUCTION PROJECTS USING SEQUENTIAL AND NON-SEQUENTIAL DATA, AUTOMATION IN CONSTRUCTION, 170, (2025); LIU, HAO, ACTUAL CONSTRUCTION COST PREDICTION USING HYPERGRAPH DEEP LEARNING TECHNIQUES, ADVANCED ENGINEERING INFORMATICS, 65, (2025); HABIB, OMAR, ENSEMBLE LEARNING FRAMEWORK FOR FORECASTING CONSTRUCTION COSTS, AUTOMATION IN CONSTRUCTION, 170, (2025)",
+          "author_keywords": "ANN; CONSTRUCTION COST; DNN; EARLY-STAGE ESTIMATION; ENVIRONMENTAL LOAD; MACHINE LEARNING; PROJECT MANAGEMENT; ROAD INFRASTRUCTURE; COMPLEX NETWORKS; CONSTRUCTION INDUSTRY; COST ESTIMATING; DATA REDUCTION; DEEP NEURAL NETWORKS; DIMENSIONALITY REDUCTION; ENVIRONMENTAL MANAGEMENT; FORECASTING; HIGHWAY ADMINISTRATION; HIGHWAY PLANNING; INFORMATION MANAGEMENT; LEARNING SYSTEMS; ROAD CONSTRUCTION; ROADS AND STREETS; SUSTAINABLE DEVELOPMENT; AUTO ENCODERS; CONSTRUCTION COSTS; DESIGN PHASE; EARLY-STAGE ESTIMATION; ENVIRONMENTAL LOADS; FEATURES SELECTION; MACHINE-LEARNING; NEURAL-NETWORKS; ROAD INFRASTRUCTURES; PROJECT MANAGEMENT",
+          "index_keywords": "COMPLEX NETWORKS; CONSTRUCTION INDUSTRY; COST ESTIMATING; DATA REDUCTION; DEEP NEURAL NETWORKS; DIMENSIONALITY REDUCTION; ENVIRONMENTAL MANAGEMENT; FORECASTING; HIGHWAY ADMINISTRATION; HIGHWAY PLANNING; INFORMATION MANAGEMENT; LEARNING SYSTEMS; ROAD CONSTRUCTION; ROADS AND STREETS; SUSTAINABLE DEVELOPMENT; AUTO ENCODERS; CONSTRUCTION COSTS; DESIGN PHASE; EARLY-STAGE ESTIMATION; ENVIRONMENTAL LOADS; FEATURES SELECTION; MACHINE-LEARNING; NEURAL-NETWORKS; ROAD INFRASTRUCTURES; PROJECT MANAGEMENT",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THIS RESEARCH WAS SUPPORTED BY BASIC SCIENCE RESEARCH PROGRAM THROUGH THE NATIONAL RESEARCH FOUNDATION OF KOREA (NRF) FUNDED BY THE MINISTRY OF EDUCATION (RS-2021-NR066174).",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105011613271",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105011613271&DOI=10.3390%2FBUILDINGS15142546&PARTNERID=40&MD5=9AC42F8A2A71BDD74B406A09FBAE316E",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder_1",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder_2",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 17616,
+      "sample_rows": [
+        {
+          "sr": "GUO W, 2020, EXPERT SYST APPL",
+          "authorid": "VANHOUCKE_M_MARIO_VANHOUCKE_0000-0001-6702-3563",
+          "authororder": 2,
+          "authororder_1": "false",
+          "authororder_2": null
+        },
+        {
+          "sr": "WAUTERS M, 2016",
+          "authorid": "VANHOUCKE_M_MARIO_VANHOUCKE_0000-0001-6702-3563",
+          "authororder": 2,
+          "authororder_1": "false",
+          "authororder_2": null
+        },
+        {
+          "sr": "VANHOUCKE M, 2013",
+          "authorid": "VANHOUCKE_M_MARIO_VANHOUCKE_0000-0001-6702-3563",
+          "authororder": 1,
+          "authororder_1": "false",
+          "authororder_2": null
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 14617,
+      "sample_rows": [
+        {
+          "authorid": "VANHOUCKE_M_MARIO_VANHOUCKE_0000-0001-6702-3563",
+          "authorname": "VANHOUCKE M.",
+          "authorfullname": "MARIO VANHOUCKE",
+          "orcid": "0000-0001-6702-3563",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "WANG_Y_YONGXIAN_WANG_0000-0002-6752-0436",
+          "authorname": "WANG Y.",
+          "authorfullname": "YONGXIAN WANG",
+          "orcid": "0000-0002-6752-0436",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "WANG_Y_YIKANG_WANG_0000-0001-6467-5953",
+          "authorname": "WANG Y.",
+          "authorfullname": "YIKANG WANG",
+          "orcid": "0000-0001-6467-5953",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 5588,
+      "sample_rows": [
+        {
+          "sr": "LÓPEZ FERREIRO MÁ, 2025, EXPERT SYST",
+          "sr_ref": "AENGCHUAN P, 2015, J INTELL MANUF"
+        },
+        {
+          "sr": "LÓPEZ FERREIRO MÁ, 2025, EXPERT SYST",
+          "sr_ref": "KACHITVICHYANUKUL V, 2012"
+        },
+        {
+          "sr": "LÓPEZ FERREIRO MÁ, 2025, EXPERT SYST",
+          "sr_ref": "ADELI H, 1997"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 729,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": "nan",
+          "journal": "APPLIED MECHANICS AND MATERIALS"
+        },
+        {
+          "journal_id": 2,
+          "source_title": "nan",
+          "journal": "ECONOMIC AFFAIRS (NEW DELHI)"
+        },
+        {
+          "journal_id": 3,
+          "source_title": "nan",
+          "journal": "INTERNATIONAL JOURNAL OF EMERGING TECHNOLOGY AND ADVANCED ENGINEERING"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 4303,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "ALZOBER W, 2014,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 1,
+          "sr": "WANG P, 2013,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 2,
+          "sr": "MALYUGA N, 2022,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 645,
+      "sample_rows": [
+        {
+          "sr": "1996",
+          "tos": "root",
+          "author": "nan",
+          "title": "96/05445 SENSITIVITY ANALYSIS OF ENERGY PERFORMANCE OF OFFICE BUILDINGS",
+          "year": 1996,
+          "doi": "10.1016/0140-6701(96)80114-7",
+          "author_keywords": "nan"
+        },
+        {
+          "sr": "1996",
+          "tos": "root",
+          "author": "nan",
+          "title": "A GUIDE TO THE PROJECT MANAGEMENT BODY OF KNOWLEDGE",
+          "year": 1996,
+          "doi": "10.5860/CHOICE.34-1636",
+          "author_keywords": "nan"
+        },
+        {
+          "sr": "1996",
+          "tos": "root",
+          "author": "nan",
+          "title": "OBJECT SOLUTIONS: MANAGING THE OBJECT-ORIENTED PROJECT",
+          "year": 1996,
+          "doi": "10.5860/CHOICE.33-4547",
+          "author_keywords": "RATIONAL UNIFIED PROCESS; SOFTWARE PROJECT MANAGEMENT"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 4999
+}

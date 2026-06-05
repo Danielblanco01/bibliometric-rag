@@ -1,0 +1,1055 @@
+{
+  "db_name": "networking",
+  "db_path": "db\\sqlite\\networking.db",
+  "db_size_bytes": 13709312,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 12318,
+      "sample_rows": [
+        {
+          "sr": "KRAUS S, 2017",
+          "authorid": "KRAUS_S_SASCHA_KRAUS_0000-0003-4886-7482",
+          "affiliation": "UNIVERSITY OF LIECHTENSTEIN, LI",
+          "country": "LIECHTENSTEIN"
+        },
+        {
+          "sr": "BURGER B, 2023",
+          "authorid": "KRAUS_S_SASCHA_KRAUS_0000-0003-4886-7482",
+          "affiliation": "FREE UNIVERSITY OF BOZEN-BOLZANO, IT",
+          "country": "ITALY"
+        },
+        {
+          "sr": "RICHTER C, 2017",
+          "authorid": "KRAUS_S_SASCHA_KRAUS_0000-0003-4886-7482",
+          "affiliation": "UNIVERSITY OF LIECHTENSTEIN, LI",
+          "country": "LIECHTENSTEIN"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 4439,
+      "sample_rows": [
+        {
+          "sr": "BAILEY CA, 2025, J ENTERPR EMERG ECON",
+          "title": "GRANDIOSE NARCISSISM AND ENTREPRENEURSHIP: A CONCEPTUAL FRAMEWORK AND FUTURE RESEARCH AGENDA",
+          "abstract": "PURPOSE: THIS PAPER AIMS TO EXPLORE HOW NARCISSISTIC TRAITS AND PERSONALITY INFLUENCE ENTREPRENEURIAL BEHAVIOUR. IN ENTREPRENEURSHIP AND PSYCHOLOGY, RESEARCH HAS SHOWN THAT NARCISSISM AND PERSONALITY HAVE “PRODUCTIVE” AND “UNPRODUCTIVE” INFLUENCES ON ENTREPRENEURIAL ACTIVITIES. THEREFORE, THIS PAPER EXPLORES THE ENTREPRENEUR FROM A SOCIAL CONSTRUCTIONIST PERSPECTIVE BY USING THE NARRATIVE FROM THE EMERGING LITERATURE. THE NARRATIVE FOCUS IS ON NARCISSISM, ENTREPRENEURIAL PERSONALITY AND THE INTENTION TO START A NEW VENTURE, FOCUSING ON ACTIVITIES IN THE EARLY STAGES OF ENTREPRENEURSHIP. DESIGN/METHODOLOGY/APPROACH: THIS STUDY DRAWS UPON THE NARCISSISM THEORY AND THE BIG FIVE PERSONALITY MODELS. USING THE CONCEPTUAL MODEL, THE AUTHORS IDENTIFY COMMONALITIES WITH ENTREPRENEURIAL ACTIVITIES SUCH AS PRODUCT AND SERVICE DEVELOPMENT, MARKET COMPETITIVE STRATEGIES, MARKETING, NETWORKING, PERFORMANCE MANAGEMENT, LEARNING FROM FAILURE AND FUND-RAISING ACTIVITIES. THE CONCEPTUAL FRAMEWORK DEMONSTRATES A CONNECTION BETWEEN NARCISSISM, THE BIG FIVE PERSONALITY AND ENTREPRENEURIAL ACTIVITIES. FINDINGS: THIS STUDY PROPOSES AN INNOVATIVE CONCEPTUAL FRAMEWORK FOR PRODUCTIVE ENTREPRENEURIAL BEHAVIOUR. PRODUCTIVE TRAITS OF THE GRANDIOSE NARCISSIST ARE EXTRAVERSION AND OPENNESS TO EXPERIENCE, WHICH MAY HAVE POSITIVE INFLUENCES ON THE ENTREPRENEURSHIP PROCESS. TRAITS SUCH AS ASSERTIVENESS, OVERCONFIDENCE AND INTELLECT HAVE BEEN FOUND TO BE INSTRUMENTAL IN RESOURCE ACQUISITION ACTIVITIES. FINDINGS ALSO SUGGEST THAT THE GRANDIOSE NARCISSIST WILL BE HIGH IN OPENNESS TO EXPERIENCE (INTELLECT) AND EXTRAVERSION (EXCITEMENT AND SOCIAL NETWORKING). THE NARCISSIST IS MOST LIKELY TO CHOOSE AN INTERNAL SOURCE OF FUNDING TO PROTECT THEIR FRAGILE EGO AND MAINTAIN CONTROL OVER THEIR ENTITIES. THOSE WITH HIGH EXTRAVERSION AND OPENNESS TO EXPERIENCE MAY BE MORE OPEN TO PURSUING EXTERNAL SOURCES OF FUNDING, AS THEY ARE MORE INCLINED TO HAVE SOCIAL NETWORKS AND ENJOY THE EXTERNAL PROCESS. THOUGH THE STUDY FOCUSES ON THE “DARK TRAIT PRODUCTIVITY” OF NARCISSISM, IT IS IMPORTANT NOT TO OVERLOOK THE DAMAGING SIDE OF THE NARCISSISTIC ENTREPRENEUR – “DARK TRAIT UNPRODUCTIVITY”. THE STUDY ALSO DISCUSSES THE UNPRODUCTIVE TRAITS OF NARCISSISTIC ENTREPRENEURS, SUCH AS CONSTANTLY CHASING GOALS, DEFLECTING AND BLAMING THE ENVIRONMENT AND OTHERS FOR FAILURE, EMBARKING ON RISKY FINANCIAL DECISIONS, A LACK OF EMPATHY IN TEAM DYNAMICS AND POOR STAKEHOLDER MANAGEMENT. ORIGINALITY/VALUE: THE INFLUENCE OF NARCISSISM ON ENTREPRENEURIAL ACTIVITIES AND ITS IMPACT HAVE GAINED TRACTION AMONG ACADEMIA AND PRACTITIONERS. YET, THIS IS AN INSUFFICIENTLY UNDERSTOOD AREA OF STUDY AND HAS NOT BEEN EXPLORED IN DEPTH. PREVIOUS RESEARCH HAS FOCUSED CHIEFLY ON ENTREPRENEURIAL INTENTIONS IN THE CONTEXT OF ENTREPRENEURSHIP, AND WHAT INFLUENCES THE CHOICE TO START A BUSINESS. THERE IS LIMITED RESEARCH THAT BRIDGES THE GAP BETWEEN ENTREPRENEURIAL FINANCE AND PSYCHOLOGY–NARCISSISM PERSONALITY. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "C.A., BAILEY, CAREEN ANGELLA; J.G., HUSSAIN, JAVED GHULAM; A.G., PSYCHOGIOS, ALEXANDROS G.",
+          "author_full_names": "BAILEY, CAREEN ANGELLA (59237838500); HUSSAIN, JAVED GHULAM (15070992900); PSYCHOGIOS, ALEXANDROS G. (24825698600)",
+          "authors_id": "59237838500; 15070992900; 24825698600",
+          "authors_with_affiliations": "BAILEY, CAREEN ANGELLA, BIRMINGHAM CITY BUSINESS SCHOOL, BIRMINGHAM, UNITED KINGDOM; HUSSAIN, JAVED GHULAM, BIRMINGHAM CITY BUSINESS SCHOOL, BIRMINGHAM, UNITED KINGDOM; PSYCHOGIOS, ALEXANDROS G., LOUGHBOROUGH UNIVERSITY, SCHOOL OF BUSINESS AND ECONOMICS, LOUGHBOROUGH, UNITED KINGDOM",
+          "affiliations": "BIRMINGHAM CITY BUSINESS SCHOOL, BIRMINGHAM, UNITED KINGDOM; BIRMINGHAM CITY BUSINESS SCHOOL, BIRMINGHAM, UNITED KINGDOM; LOUGHBOROUGH UNIVERSITY, SCHOOL OF BUSINESS AND ECONOMICS, LOUGHBOROUGH, UNITED KINGDOM",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "JOURNAL OF ENTREPRENEURSHIP IN EMERGING ECONOMIES",
+          "source_title": "J ENTERPR EMERG ECON",
+          "page_start": "629",
+          "page_end": "649",
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.1108/JEEE-01-2024-0001",
+          "issn": "20534612; 20534604",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "EMERALD PUBLISHING",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS",
+          "cited_by": 0,
+          "references": "INTERNATIONAL JOURNAL OF HIGHER EDUCATION MANAGEMENT IJHEM, (2016); ANDERSON, BRIAN S., RECONCEPTUALIZING ENTREPRENEURIAL ORIENTATION, STRATEGIC MANAGEMENT JOURNAL, 36, 10, PP. 1579-1596, (2015); NARCISSISTS WALLET THE NEXUS BETWEEN NARCISSISM AND FINANCIAL DECISION MAKING AMONG ASPIRING ENTREPRENEURS, (2023); BALDEGGER, URS, THE SELF-LOVING ENTREPRENEUR: DUAL NARCISSISM AND ENTREPRENEURIAL INTENTION, INTERNATIONAL JOURNAL OF ENTREPRENEURIAL VENTURING, 9, 4, PP. 373-391, (2017); BOETTKE, PÉTER J., NEW THINKING IN AUSTRIAN ECONOMICS, ANNUAL REVIEW OF ECONOMICS, 15, PP. 329-347, (2023); BOLLAERT, HELEN, THE NARCISSISM OF CROWDFUNDING ENTREPRENEURS, SMALL BUSINESS ECONOMICS, 55, 1, PP. 57-76, (2020); BRANDSTÄTTER, HERMANN, PERSONALITY ASPECTS OF ENTREPRENEURSHIP: A LOOK AT FIVE META-ANALYSES, PERSONALITY AND INDIVIDUAL DIFFERENCES, 51, 3, PP. 222-230, (2011); BRAUN, SUSANNE H., LEADER NARCISSISM AND OUTCOMES IN ORGANIZATIONS: A REVIEW AT MULTIPLE LEVELS OF ANALYSIS AND IMPLICATIONS FOR FUTURE RESEARCH, FRONTIERS IN PSYCHOLOGY, 8, MAY, (2017); BROWNELL, KATRINA M., FATAL ATTRACTION: A SYSTEMATIC REVIEW AND RESEARCH AGENDA OF THE DARK TRIAD IN ENTREPRENEURSHIP, JOURNAL OF BUSINESS VENTURING, 36, 3, (2021); BRUNELL, AMY B., LEADER EMERGENCE: THE CASE OF THE NARCISSISTIC LEADER, PERSONALITY AND SOCIAL PSYCHOLOGY BULLETIN, 34, 12, PP. 1663-1676, (2008)",
+          "author_keywords": "BIG FIVE; ENTREPRENEUR; ENTREPRENEURIAL BEHAVIOUR; ENTREPRENEURIAL FINANCE; FUND RAISING; GRANDIOSE NARCISSISM; PERSONALITY; PRODUCTIVE AND UNPRODUCTIVE ENTREPRENEURIAL BEHAVIOUR; RESOURCE ACQUISITION",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105002320306",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105002320306&DOI=10.1108%2FJEEE-01-2024-0001&PARTNERID=40&MD5=D17858591C97C4F424D7E2C2C3F61375",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "HELMI S, 2025, ",
+          "title": "EMPOWERING MSME WOMEN: A COMMUNITY-BASED APPROACH TO DIGITAL LITERACY AND MARKETING SKILLS",
+          "abstract": "THIS STUDY INVESTIGATES A COMMUNITY-BASED DIGITAL LITERACY EDUCATION MODEL AIMED AT EMPOWERING WOMEN MICRO, SMALL, AND MEDIUM ENTERPRISES (MSMES) BY IMPROVING THEIR DIGITAL LITERACY AND MARKETING SKILLS. THE RESEARCH ADDRESSES THE CRITICAL GAP IN DIGITAL COMPETENCY AMONG WOMEN ENTREPRENEURS, WHICH HINDERS THEIR ABILITY TO COMPETE IN AN INCREASINGLY DIGITALIZED MARKET. USING A QUALITATIVE CASE STUDY APPROACH, DATA WERE COLLECTED THROUGH IN-DEPTH INTERVIEWS WITH 15 MEMBERS OF THE MSME GROUP FROM THE INDONESIAN MUSLIM ENTREPRENEURSHIP ORGANIZATION IN PALEMBANG AND ANALYZED THEMATICALLY. THE FINDINGS REVEAL THAT MOST PARTICIPANTS POSSESS A HIGH SCHOOL EDUCATION AND LESS THAN FIVE YEARS OF BUSINESS EXPERIENCE, FACING SIGNIFICANT CHALLENGES IN ADOPTING DIGITAL TECHNOLOGIES AND ENSURING ONLINE SECURITY. TO ADDRESS THESE ISSUES, A COMPREHENSIVE COMMUNITY-BASED MODEL WAS DEVELOPED, COMPRISING DIGITAL LITERACY CLASS MENTOR-MENTEE PROGRAMMING, NETWORKING MEETINGS, BEST PRACTICES, AND SPECIAL SKILLS TRAINING. THIS MODEL EFFECTIVELY IMPROVED PARTICIPANTS' DIGITAL MARKETING CAPABILITIES, DEMONSTRATING ITS PRACTICAL POTENTIAL TO ENHANCE LOCAL ECONOMIC GROWTH BY SUPPORTING THE MARKETING EFFORTS OF WOMEN MSMES. THE STUDY'S NOVELTY LIES IN ITS INTEGRATED AND REPLICABLE FRAMEWORK, WHICH COMBINES DIGITAL LITERACY EDUCATION WITH HANDS-ON MARKETING SKILLS DEVELOPMENT TAILORED TO THE UNIQUE NEEDS OF WOMEN ENTREPRENEURS. THE PROPOSED MODEL HAS BROADER IMPLICATIONS, AS IT CAN BE ADAPTED FOR SIMILAR COMMUNITIES BEYOND THE STUDY’S SCOPE, CONTRIBUTING TO THE GLOBAL DISCOURSE ON FOSTERING DIGITAL INCLUSION AND ECONOMIC EMPOWERMENT AMONG WOMEN MSMES. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "S., HELMI, SULAIMAN; B., SETYADI, BAKTI; R.S., WEDADJATI, RATNA SESOTYA; M., ASRIADI AM, MUH; N., YAHYA, NURHIDAYAH",
+          "author_full_names": "HELMI, SULAIMAN (58880151100); SETYADI, BAKTI (59094408500); WEDADJATI, RATNA SESOTYA (57947188600); ASRIADI AM, MUH (58475648900); YAHYA, NURHIDAYAH (58868151500)",
+          "authors_id": "58880151100; 59094408500; 57947188600; 58475648900; 58868151500",
+          "authors_with_affiliations": "HELMI, SULAIMAN, POSTGRADUATE PROGRAM, UNIVERSITAS BINA DARMA, PALEMBANG, INDONESIA; SETYADI, BAKTI, ACCOUNTING STUDY PROGRAM, UNIVERSITAS BINA DARMA, PALEMBANG, INDONESIA; WEDADJATI, RATNA SESOTYA, SEKOLAH TINGGI PEMBANGUNAN MASYARAKAT DESA ‘APMD’, YOGYAKARTA, INDONESIA; ASRIADI AM, MUH, UNIVERSITAS PENDIDIKAN INDONESIA, BANDUNG, INDONESIA; YAHYA, NURHIDAYAH, UNIVERSITI TEKNOLOGI MARA, SHAH ALAM, MALAYSIA",
+          "affiliations": "UNIVERSITAS BINA DARMA, PALEMBANG, INDONESIA; UNIVERSITAS BINA DARMA, PALEMBANG, INDONESIA; SEKOLAH TINGGI PEMBANGUNAN MASYARAKAT DESA ‘APMD’, YOGYAKARTA, INDONESIA; UNIVERSITAS PENDIDIKAN INDONESIA, BANDUNG, INDONESIA; UNIVERSITI TEKNOLOGI MARA, SHAH ALAM, MALAYSIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "JURNAL ILMIAH ILMU TERAPAN UNIVERSITAS JAMBI",
+          "source_title": null,
+          "page_start": "313",
+          "page_end": "322",
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.22437/JIITUJ.V9I1.32670",
+          "issn": "25802240; 25802259",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "JAMBI UNIVERSITY",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS",
+          "cited_by": 1,
+          "references": "MATERIALS OF INTERNATIONAL PRACTICAL INTERNET CONFERENCE CHALLENGES OF SCIENCE, (2022); PROCEEDINGS OF THE 6TH INTERNATIONAL CONFERENCE ON CURRENT ISSUES IN EDUCATION ICCIE 2023 ADVANCES IN SOCIAL SCIENCE EDUCATION AND HUMANITIES RESEARCH; AUNG, THEINGI, MEDIATING FINANCIAL AND HSE ROLES IN RISK MANAGEMENT IMPACT ON MYANMAR CONSTRUCTION SUCCESS, JURNAL ILMIAH ILMU TERAPAN UNIVERSITAS JAMBI, 8, 1, PP. 379-397, (2024); INTERNATIONAL JOURNAL OF APPLIED FINANCE AND BUSINESS STUDIES, (2023); EDUFISIKA JURNAL PENDIDIKAN FISIKA, (2024); QUALITATIVE RESEARCH FOR EDUCATION AN INTRODUCTION TO THEORY AND METHODS, (1998); INTERVAL INDONESIAN JOURNAL OF MATHEMATICAL EDUCATION, (2023); CIAMPA, KATIA, THE DEVELOPMENT AND VALIDATION OF THE TEACHERS' SELF-EFFICACY BELIEFS FOR LITERACY INSTRUCTION IN THE 21ST CENTURY (TBLI21C) SCALE: A PILOT STUDY, JOURNAL OF RESEARCH IN READING, 44, 3, PP. 654-674, (2021); EDUCATIONAL RESEARCH PLANNING CONDUCTING AND EVALUATING QUANTITATIVE AND QUALITATIVE RESEARCH, (2002); RESEARCH DESIGN QUALITATIVE QUANTITATIVE AND MIXED METHODS APPROACHES, (2003)",
+          "author_keywords": "DIGITAL LITERACY; MARKETING SKILLS; MSME EMPOWERMENT",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85219004767",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85219004767&DOI=10.22437%2FJIITUJ.V9I1.32670&PARTNERID=40&MD5=D73A0AAFE57880FE38EC57A1E464375B",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "POLAS MRH, 2025, INT J BUS INF SYST",
+          "title": "ADOPTION OF DIGITAL BANKING TECHNOLOGIES BY NASCENT ENTREPRENEURS IN THE ERA OF TRANSFORMATIVE BUSINESS INFORMATION SYSTEMS",
+          "abstract": "NASCENT ENTREPRENEURS ARE THOSE PEOPLES WHO ARE IN THE EARLY STAGE OF STARTING A NEW BUSINESS. IN THIS STUDY, THE RESEARCHERS ATTEMPTED TO DETERMINE WHAT FACTORS TRIGGER A NASCENT ENTREPRENEUR TO ADOPT DIGITAL BANKING TECHNOLOGIES (APPLICATIONS AND SERVICES)? TO ANSWER THIS QUESTION, THIS RESEARCH TESTED THE DIRECT RELATIONSHIP BETWEEN PERCEIVED SECURITY FACTORS, THE INTERNET EXPERIENCE FACTORS, AND MARKETING EXPOSURE FACTORS WITH NASCENT ENTREPRENEUR’S ADOPTION OF DIGITAL BANKING TECHNOLOGY. MOREOVER, WE TESTED THE INDIRECT EFFECTS OF THESE THREE FACTORS WITH ENTREPRENEUR’S ADOPTION OF DIGITAL BANKING TECHNOLOGY THROUGH PERCEIVED USEFULNESS. THE STUDY HYPOTHESES WERE TESTED USING A SAMPLE OF 377 BANGLADESHI NASCENT ENTREPRENEURS WHO HAD PARTICIPATED IN AN ENTREPRENEURSHIP PROGRAM AND ARE IN THE PROCESS OF STARTING A BUSINESS. THE FINDINGS REVEALED THAT NASCENT ENTREPRENEURS WITH MARKETING EXPOSURE AND PERCEIVED SECURITY ARE MORE LIKELY TO EMPLOY DIGITAL BANKING TECHNOLOGY; PERCEIVED USEFULNESS MEDIATES THE RELATIONSHIP BETWEEN INTERNET EXPERIENCE, AND MARKETING EXPOSURE WITH ADOPTION OF DIGITAL BANKING TECHNOLOGY. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "M.R.H., POLAS, MOHAMMAD RASHED HASAN; A., AFSHAR JAHANSHAHI, ASGHAR",
+          "author_full_names": "POLAS, MOHAMMAD RASHED HASAN (57215569195); AFSHAR JAHANSHAHI, ASGHAR (58630674100)",
+          "authors_id": "57215569195; 58630674100",
+          "authors_with_affiliations": "POLAS, MOHAMMAD RASHED HASAN, DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING, SONARGAON UNIVERSITY, DHAKA, BANGLADESH; AFSHAR JAHANSHAHI, ASGHAR, IPADE BUSINESS SCHOOL, MEXICO, MEXICO",
+          "affiliations": "SONARGAON UNIVERSITY, DHAKA, BANGLADESH; IPADE BUSINESS SCHOOL, MEXICO, MEXICO",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "INTERNATIONAL JOURNAL OF BUSINESS INFORMATION SYSTEMS",
+          "source_title": "INT J BUS INF SYST",
+          "page_start": "200",
+          "page_end": "222",
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.1504/IJBIS.2025.144381",
+          "issn": "17460980; 17460972",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "INDERSCIENCE PUBLISHERS",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "ADAPA, SUJANA, CONSUMERS’ POST-ADOPTION BEHAVIOUR TOWARDS INTERNET BANKING: EMPIRICAL EVIDENCE FROM AUSTRALIA, BEHAVIOUR AND INFORMATION TECHNOLOGY, 36, 9, PP. 970-983, (2017); JOURNAL OF SUSTAINABLE TOURISM AND ENTREPRENEURSHIP, (2020); AFSHAN, SAHAR, INTERNET BANKING IN PAKISTAN: AN EXTENDED TECHNOLOGY ACCEPTANCE PERSPECTIVE, INTERNATIONAL JOURNAL OF BUSINESS INFORMATION SYSTEMS, 27, 3, PP. 383-410, (2018); ABDALLAH ALALWAN, ALI ABDALLAH, EXAMINING FACTORS INFLUENCING JORDANIAN CUSTOMERS’ INTENTIONS AND ADOPTION OF INTERNET BANKING: EXTENDING UTAUT2 WITH RISK, JOURNAL OF RETAILING AND CONSUMER SERVICES, 40, PP. 125-138, (2018); ABDALLAH ALALWAN, ALI ABDALLAH, CONSUMER ADOPTION OF INTERNET BANKING IN JORDAN: EXAMINING THE ROLE OF HEDONIC MOTIVATION, HABIT, SELF-EFFICACY AND TRUST, JOURNAL OF FINANCIAL SERVICES MARKETING, 20, 2, PP. 145-157, (2015); AL-HATTAMI, HAMOOD MOHAMMED, EFFECT OF AIS SUCCESS ON PERFORMANCE MEASURES OF SMES: EVIDENCE FROM YEMEN, INTERNATIONAL JOURNAL OF BUSINESS INFORMATION SYSTEMS, 36, 1, PP. 144-164, (2021); ALJAAFREH, ALI ODEH, INVESTIGATING THE ROLE OF ONLINE INITIAL TRUST IN EXPLAINING THE ADOPTION INTENTION OF INTERNET BANKING SERVICES, INTERNATIONAL JOURNAL OF BUSINESS INFORMATION SYSTEMS, 36, 4, PP. 474-505, (2021); ALKHOWAITER, WASSAN ABDULLAH, DIGITAL PAYMENT AND BANKING ADOPTION RESEARCH IN GULF COUNTRIES: A SYSTEMATIC LITERATURE REVIEW, INTERNATIONAL JOURNAL OF INFORMATION MANAGEMENT, 53, (2020); AL-SHARAFI, MOHAMMED A., INFORMATION CULTURE EFFECT ON E-COMMERCE ADOPTION IN SMALL AND MEDIUM ENTERPRISES: A STRUCTURAL EQUATION MODELLING APPROACH, INTERNATIONAL JOURNAL OF BUSINESS INFORMATION SYSTEMS, 35, 4, PP. 415-438, (2020); AL-SOMALI, SABAH ABDULLAH, AN INVESTIGATION INTO THE ACCEPTANCE OF ONLINE BANKING IN SAUDI ARABIA, TECHNOVATION, 29, 2, PP. 130-141, (2009)",
+          "author_keywords": "DIGITAL BANKING TECHNOLOGIES; MARKETING EXPOSURE; NASCENT ENTREPRENEURS; NETWORKING ABILITY; PERCEIVED SECURITY; PERCEIVED USEFULNESS",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85217865206",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85217865206&DOI=10.1504%2FIJBIS.2025.144381&PARTNERID=40&MD5=4F97896F3E2FBFAC27623181D9EB8519",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 12290,
+      "sample_rows": [
+        {
+          "sr": "KRAUS S, 2017",
+          "authorid": "KRAUS_S_SASCHA_KRAUS_0000-0003-4886-7482",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "BURGER B, 2023",
+          "authorid": "KRAUS_S_SASCHA_KRAUS_0000-0003-4886-7482",
+          "authororder": 3,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "RICHTER C, 2017",
+          "authorid": "KRAUS_S_SASCHA_KRAUS_0000-0003-4886-7482",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 9534,
+      "sample_rows": [
+        {
+          "authorid": "KRAUS_S_SASCHA_KRAUS_0000-0003-4886-7482",
+          "authorname": "KRAUS S.",
+          "authorfullname": "SASCHA KRAUS",
+          "orcid": "0000-0003-4886-7482",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "GILMORE_A_AUDREY_GILMORE_0000-0002-7547-1857",
+          "authorname": "GILMORE A.",
+          "authorfullname": "AUDREY GILMORE",
+          "orcid": "0000-0002-7547-1857",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "HULTMAN_CM_CLAES_M_HULTMAN_0000-0002-7892-2756",
+          "authorname": "HULTMAN C.M.",
+          "authorfullname": "CLAES M. HULTMAN",
+          "orcid": "0000-0002-7892-2756",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 5003,
+      "sample_rows": [
+        {
+          "sr": "BAILEY CA, 2025, J ENTERPR EMERG ECON",
+          "sr_ref": "HOGAN J, 1997"
+        },
+        {
+          "sr": "BAILEY CA, 2025, J ENTERPR EMERG ECON",
+          "sr_ref": "MILLER J, 2010, J PERS"
+        },
+        {
+          "sr": "BAILEY CA, 2025, J ENTERPR EMERG ECON",
+          "sr_ref": "SCHUMPETER J, 2017"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 682,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "ACADEMY OF ENTREPRENEURSHIP JOURNAL"
+        },
+        {
+          "journal_id": 2,
+          "source_title": null,
+          "journal": "ADVANCES IN MATHEMATICS: SCIENTIFIC JOURNAL"
+        },
+        {
+          "journal_id": 3,
+          "source_title": null,
+          "journal": "ENTREPRENEURSHIP AND SUSTAINABILITY ISSUES"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 4250,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "CHOI B, 2015,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 2,
+          "sr": "KHAIRUDDIN SMHS, 2021,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 3,
+          "sr": "MUSSAPIROV K, 2019,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 498,
+      "sample_rows": [
+        {
+          "sr": "ARMSTRONG J, 1977, J MARKETING RES",
+          "tos": "root",
+          "author": "ARMSTRONG J.S.; OVERTON T.",
+          "title": "ESTIMATING NONRESPONSE BIAS IN MAIL SURVEYS",
+          "year": 1977,
+          "doi": "10.1177/002224377701400320",
+          "author_keywords": "NON-RESPONSE BIAS"
+        },
+        {
+          "sr": "ARMSTRONG J, 1977, J MARKETING RES",
+          "tos": "root",
+          "author": "ARMSTRONG J.S.; OVERTON T.",
+          "title": "ESTIMATING NONRESPONSE BIAS IN MAIL SURVEYS",
+          "year": 1977,
+          "doi": "10.2307/3150783",
+          "author_keywords": "NON-RESPONSE BIAS"
+        },
+        {
+          "sr": "FORNELL C, 1981, J MARKETING RES",
+          "tos": "root",
+          "author": "FORNELL C.; LARCKER D.F.",
+          "title": "EVALUATING STRUCTURAL EQUATION MODELS WITH UNOBSERVABLE VARIABLES AND MEASUREMENT ERROR",
+          "year": 1981,
+          "doi": "10.1177/002224378101800104",
+          "author_keywords": "UNOBSERVABLE; EXPLANATORY POWER; ERRORS-IN-VARIABLES MODELS; LISREL; ASSERTION; SAMPLE (MATERIAL); GOODNESS OF FIT"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 4439
+}

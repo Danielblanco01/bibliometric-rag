@@ -1,0 +1,1055 @@
+{
+  "db_name": "highenthropy",
+  "db_path": "db\\sqlite\\highenthropy.db",
+  "db_size_bytes": 64303104,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 88668,
+      "sample_rows": [
+        {
+          "sr": "ZHANG L, 2021, CHEM COMMUN",
+          "authorid": "LI_X_XIANGLAN_LI_0000-0003-0992-1722",
+          "affiliation": "174TH HOSPITAL OF THE PEOPLE'S LIBERATION ARMY, CN",
+          "country": "CHINA"
+        },
+        {
+          "sr": "ZHANG L, 2021, CHEM COMMUN",
+          "authorid": "DENG_Z_ZIHUA_DENG_0009-0008-0778-3374",
+          "affiliation": "174TH HOSPITAL OF THE PEOPLE'S LIBERATION ARMY, CN",
+          "country": "CHINA"
+        },
+        {
+          "sr": "ZHANG L, 2021, CHEM COMMUN",
+          "authorid": "LI_A_ANG_LI_0000-0002-9802-9359",
+          "affiliation": "174TH HOSPITAL OF THE PEOPLE'S LIBERATION ARMY, CN",
+          "country": "CHINA"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 12532,
+      "sample_rows": [
+        {
+          "sr": "HAO J, 2025, COLLOIDS SURF, A",
+          "title": "BIFUNCTIONAL FECONICRM HIGH-ENTROPY ALLOY NANOPARTICLES FOR COUPLED HYDROGEN EVOLUTION AND GLYCEROL OXIDATION",
+          "abstract": "HIGH-ENTROPY ALLOYS (HEAS) OFFER CATALYTIC PROMISE DUE TO THEIR DIVERSE ATOMIC CONFIGURATIONS. HOWEVER, RATIONALLY ENGINEERING THEIR COMPOSITION AND UNDERSTANDING SYNERGISTIC EFFECTS WITHIN THESE COMPLEX MULTI-ELEMENTAL SYSTEMS REMAIN SIGNIFICANT CHALLENGES. TO ADDRESS THIS, WE HEREIN INVESTIGATED AN INTEGRATED SYSTEM FOR H<INF>2</INF> PRODUCTION, COUPLING THE ALKALINE HYDROGEN EVOLUTION REACTION (HER) WITH THE GLYCEROL OXIDATION REACTION (GOR). THE GOR SERVES AS AN ANODIC REPLACEMENT FOR OXYGEN EVOLUTION REACTION (OER), ENABLING BOTH EFFICIENT H<INF>2</INF> GENERATION AND EFFECTIVE GLYCEROL-TO-FORMATE CONVERSION. THE CARBON NANOFIBER-SUPPORTED FECONICRM (M: PT, PD, IR) HEA NANOPARTICLES (FECONICRM/CNFS) WERE SYNTHESIZED AS MODEL CATALYSTS. THE FECONICRIR/CNFS DEMONSTRATED EXCEPTIONAL HER PERFORMANCE, ACHIEVING A LOW OVERPOTENTIAL OF 42 MV AT 10 MA CM−2 AND REMARKABLE DURABILITY. IN SITU ELECTROCHEMICAL RAMAN CHARACTERIZATION FURTHER ELUCIDATED THE SPECIFIC FUNCTIONS OF VARIOUS ACTIVE SITES DURING HER PROCESS. CAPITALIZING ON THEIR MULTI-SITE CHARACTERISTICS, THE FECONICRIR/CNFS ALSO EXHIBITED A SIGNIFICANTLY LOWER ANODIC POTENTIAL OF 1.26 V VS. RHE FOR THE GOR COMPARED TO OER, WITH FORMATE IDENTIFIED AS THE DOMINANT PRODUCT AT A HIGH FARADAIC EFFICIENCY (FE<INF>FA</INF>) OF 86.2 %. THE HIGH ACTIVITIES OBSERVED FOR BOTH HER AND GOR MOTIVATED THE CONSTRUCTION OF AN INTEGRATED HER || GOR SYSTEM, WHICH ACHIEVED A LOW CELL VOLTAGE OF 1.32 V AT 10 MA CM−2. THIS WORK OFFERS VALUABLE INSIGHTS FOR THE RATIONAL COMPOSITION ENGINEERING OF HIGH-PERFORMANCE HEA CATALYSTS TAILORED FOR SPECIFIC FUNCTIONALITIES. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "J., HAO, JIACE; S., SUN, SHUHUI; Y., ZHOU, YING; X., PAN, XIAODAN; M., DU, MINGLIANG; H., ZHU, HAN",
+          "author_full_names": "HAO, JIACE (57208437822); SUN, SHUHUI (60043010900); ZHOU, YING (57112815000); PAN, XIAODAN (25625282700); DU, MINGLIANG (8852763100); ZHU, HAN (55557113900)",
+          "authors_id": "57208437822; 60043010900; 57112815000; 25625282700; 8852763100; 55557113900",
+          "authors_with_affiliations": "HAO, JIACE, KEY LABORATORY OF SYNTHETIC AND BIOLOGICAL COLLOIDS, JIANGNAN UNIVERSITY, WUXI, CHINA; SUN, SHUHUI, KEY LABORATORY OF SYNTHETIC AND BIOLOGICAL COLLOIDS, JIANGNAN UNIVERSITY, WUXI, CHINA; ZHOU, YING, COLLEGE OF TEXTILE SCIENCE AND ENGINEERING (INTERNATIONAL INSTITUTE OF SILK), ZHEJIANG SCI-TECH UNIVERSITY, HANGZHOU, CHINA; PAN, XIAODAN, ZHEJIANG SCI-TECH UNIVERSITY, HANGZHOU, CHINA; DU, MINGLIANG, KEY LABORATORY OF SYNTHETIC AND BIOLOGICAL COLLOIDS, JIANGNAN UNIVERSITY, WUXI, CHINA; ZHU, HAN, KEY LABORATORY OF SYNTHETIC AND BIOLOGICAL COLLOIDS, JIANGNAN UNIVERSITY, WUXI, CHINA",
+          "affiliations": "JIANGNAN UNIVERSITY, WUXI, CHINA; ZHEJIANG SCI-TECH UNIVERSITY, HANGZHOU, CHINA; ZHEJIANG SCI-TECH UNIVERSITY, HANGZHOU, CHINA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "COLLOIDS AND SURFACES A: PHYSICOCHEMICAL AND ENGINEERING ASPECTS",
+          "source_title": "COLLOIDS SURF, A",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "138019",
+          "doi": "10.1016/J.COLSURFA.2025.138019",
+          "issn": "18734359; 09277757",
+          "isbn": "nan",
+          "coden": "CPEAE",
+          "source": "SCOPUS",
+          "publisher": "ELSEVIER B.V.",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "YAO, YONGGANG, CARBOTHERMAL SHOCK SYNTHESIS OF HIGH-ENTROPY-ALLOY NANOPARTICLES, SCIENCE, 359, 6383, PP. 1489-1494, (2018); ZHAO, JIANQIANG, CONSTRUCTING HIGH ENTROPY ALLOY/MOC HETEROSTRUCTURE AS EFFICIENT AND STABLE CATALYSTS FOR OXYGEN EVOLUTION REACTION, APPLIED CATALYSIS A: GENERAL, 681, (2024); GUAN, WENQING, HIGH-ENTROPY HETEROSTRUCTURES MODULATED BY OXYPHILIC TRANSITION METALS FOR EFFICIENT OXYGEN EVOLUTION REACTION, NANO ENERGY, 134, (2025); HU, JUE, IN SITU RECONSTRUCTION OF HIGH-ENTROPY HETEROSTRUCTURE CATALYSTS FOR STABLE OXYGEN EVOLUTION ELECTROCATALYSIS UNDER INDUSTRIAL CONDITIONS, ADVANCED MATERIALS, 36, 14, (2024); MEI, YUNJIE, HIGH-ENTROPY ALLOY WITH MO-COORDINATION AS EFFICIENT ELECTROCATALYST FOR OXYGEN EVOLUTION REACTION, ACS CATALYSIS, 12, 17, PP. 10808-10817, (2022); HAO, JIACE, SUPPRESSION OF STRUCTURAL HETEROGENEITY IN HIGH-ENTROPY INTERMETALLICS FOR ELECTROCATALYTIC UPGRADING OF WASTE PLASTICS, ANGEWANDTE CHEMIE - INTERNATIONAL EDITION, 64, 7, (2025); REN, PENGFEI, HIGH-ENTROPY ENVIRONMENTS ENABLE METAL SURFACE-CATALYZED NUCLEOPHILIC ELECTROOXIDATION, ANGEWANDTE CHEMIE - INTERNATIONAL EDITION, 64, 22, (2025); BATCHELOR, THOMAS A.A., HIGH-ENTROPY ALLOYS AS A DISCOVERY PLATFORM FOR ELECTROCATALYSIS, JOULE, 3, 3, PP. 834-845, (2019); CHEN, ZHIWEN, UNUSUAL SABATIER PRINCIPLE ON HIGH ENTROPY ALLOY CATALYSTS FOR HYDROGEN EVOLUTION REACTIONS, NATURE COMMUNICATIONS, 15, 1, (2024); HAO, JIACE, INTEGRATING FEW-ATOM LAYER METAL ON HIGH-ENTROPY ALLOYS TO CATALYZE NITRATE REDUCTION IN TANDEM, NATURE COMMUNICATIONS, 15, 1, (2024)",
+          "author_keywords": "ELECTROCATALYSIS; ELECTROSPINNING; GLYCEROL OXIDATION REACTION; HIGH-ENTROPY ALLOYS; HYDROGEN EVOLUTION; BENZOIC ACID; FORMIC ACID; GLYCEROL; BINARY ALLOYS; CARBON NANOFIBERS; CATALYST ACTIVITY; COBALT ALLOYS; ENTROPY; GLYCEROL; HIGH-ENTROPY ALLOYS; HYDROGEN EVOLUTION REACTION; HYDROGEN PRODUCTION; IRON ALLOYS; NANOPARTICLES; OXIDATION; URANIUM ALLOYS; ALLOY NANOPARTICLE; BI-FUNCTIONAL; EVOLUTION REACTIONS; GLYCEROL OXIDATION; GLYCEROL OXIDATION REACTION; HIGH ENTROPY ALLOYS; HYDROGEN EVOLUTION REACTIONS; HYDROGEN-EVOLUTION; OXIDATION REACTIONS; OXYGEN EVOLUTION; ELECTROCATALYSIS; BENZOIC ACID; CARBON NANOFIBER; FORMIC ACID; GLYCEROL; METAL ALLOY NANOPARTICLE; AQUEOUS SOLUTION; ARTICLE; CHEMICAL COMPOSITION; CONTROLLED STUDY; CRYSTAL STRUCTURE; CURRENT DENSITY; ELECTROCATALYSIS; ELECTROCHEMICAL ANALYSIS; ELECTROSPINNING; HYDROGEN EVOLUTION; HYDROGEN EVOLUTION REACTION; OXIDATION; OXYGEN ENHANCEMENT RATIO; OXYGEN EVOLUTION REACTION; RAMAN SPECTROMETRY; REFERENCE ELECTRODE",
+          "index_keywords": "BINARY ALLOYS; CARBON NANOFIBERS; CATALYST ACTIVITY; COBALT ALLOYS; ENTROPY; GLYCEROL; HIGH-ENTROPY ALLOYS; HYDROGEN EVOLUTION REACTION; HYDROGEN PRODUCTION; IRON ALLOYS; NANOPARTICLES; OXIDATION; URANIUM ALLOYS; ALLOY NANOPARTICLE; BI-FUNCTIONAL; EVOLUTION REACTIONS; GLYCEROL OXIDATION; GLYCEROL OXIDATION REACTION; HIGH ENTROPY ALLOYS; HYDROGEN EVOLUTION REACTIONS; HYDROGEN-EVOLUTION; OXIDATION REACTIONS; OXYGEN EVOLUTION; ELECTROCATALYSIS; BENZOIC ACID; CARBON NANOFIBER; FORMIC ACID; GLYCEROL; METAL ALLOY NANOPARTICLE; AQUEOUS SOLUTION; ARTICLE; CHEMICAL COMPOSITION; CONTROLLED STUDY; CRYSTAL STRUCTURE; CURRENT DENSITY; ELECTROCATALYSIS; ELECTROCHEMICAL ANALYSIS; ELECTROSPINNING; HYDROGEN EVOLUTION; HYDROGEN EVOLUTION REACTION; OXIDATION; OXYGEN ENHANCEMENT RATIO; OXYGEN EVOLUTION REACTION; RAMAN SPECTROMETRY; REFERENCE ELECTRODE",
+          "chemicals_cas": "BENZOIC ACID, 532-32-1, 582-25-2, 65-85-0, 766-76-7; FORMIC ACID, 64-18-6, 71-47-6; GLYCEROL, 56-81-5",
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THIS STUDY WAS SUPPORTED BY THE NATIONAL NATURAL SCIENCE FOUNDATION OF CHINA (NSFC) (52273058), BASIC RESEARCH PROGRAM OF JIANGSU (BK2022030167), AND THE FUNDAMENTAL RESEARCH FUNDS FOR THE CENTRAL UNIVERSITIES. WE THANK TONGDE WANG AND GUOHUA GAO (TONGJI UNIVERSITY) FOR THE TECHNICAL SUPPORT ON VASP SIMULATIONS.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105013254112",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105013254112&DOI=10.1016%2FJ.COLSURFA.2025.138019&PARTNERID=40&MD5=60C49344771E0D24B206DF236B4BF279",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "ZHANG T, 2025, NAT COMMUN",
+          "title": "ATOMICALLY THIN HIGH-ENTROPY OXIDES VIA NAKED METAL ION SELF-ASSEMBLY FOR PROTON EXCHANGE MEMBRANE ELECTROLYSIS",
+          "abstract": "DESIGNING EFFICIENT RUTHENIUM-BASED CATALYSTS AS PRACTICAL ANODES IS OF CRITICAL IMPORTANCE IN PROTON EXCHANGE MEMBRANE WATER ELECTROLYSIS. HERE, WE DEVELOP A SELF-ASSEMBLY TECHNIQUE TO SYNTHESIZE 1 NM-THICK RUTILE-STRUCTURED HIGH-ENTROPY OXIDES (RUIRFECOCRO<INF>2</INF>) FROM NAKED METAL IONS ASSEMBLY AND OXIDATION AT AIR-MOLTEN SALT INTERFACE. THE RUIRFECOCRO<INF>2</INF> REQUIRES AN OVERPOTENTIAL OF 185 MV AT 10 M A CM−2 AND MAINTAINS THE HIGH ACTIVITY FOR OVER 1000 H IN AN ACIDIC ELECTROLYTE VIA THE ADSORPTION EVOLUTION MECHANISM. WE DISCUSS THE ROLE OF EACH ELEMENT IN THE RUIRFECOCRO<INF>2</INF> AND FIND THAT THE CR, CO, AND IR SITES CONTRIBUTE TO THE CATALYTIC ACTIVITY, WHILE THE CR ATOMS WEAKEN THE RU-O BOND COVALENCY AND IMPROVES THE CATALYST STABILITY. THE ASSEMBLED PROTON EXCHANGE MEMBRANE ELECTROLYZER OPERATES STABLY FOR MORE THAN 600 H AT A LARGE CURRENT OF 1 A CM−2. THE NAKED ION ASSEMBLY DEMONSTRATED IN THIS WORK MAY PROVIDE AN EFFECTIVE PATHWAY FOR THE CONTROLLED SYNTHESIS OF A DIVERSITY OF HIGH-ENTROPY MATERIALS. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "T., ZHANG, TAO; Q., LIU, QINGYI; H., BAO, HAOMING; M., WANG, MINGYUE; N., WANG, NANA; B., ZHANG, BAO; H.J., FAN, HONG JIN",
+          "author_full_names": "ZHANG, TAO (59789743100); LIU, QINGYI (59870639100); BAO, HAOMING (57189254928); WANG, MINGYUE (58796072400); WANG, NANA (55863502700); ZHANG, BAO (57875918600); FAN, HONG JIN (7402553723)",
+          "authors_id": "59789743100; 59870639100; 57189254928; 58796072400; 55863502700; 57875918600; 7402553723",
+          "authors_with_affiliations": "ZHANG, TAO, SCHOOL OF PHYSICAL AND MATHEMATICAL SCIENCES, SINGAPORE CITY, SINGAPORE; LIU, QINGYI, SCHOOL OF PHYSICAL AND MATHEMATICAL SCIENCES, SINGAPORE CITY, SINGAPORE; BAO, HAOMING, SCHOOL OF CHEMISTRY, SCHOOL OF CHEMISTRY, CHEMICAL ENGINEERING AND BIOTECHNOLOGY, SINGAPORE CITY, SINGAPORE; WANG, MINGYUE, FACULTY OF ENGINEERING AND INFORMATION SCIENCES, UNIVERSITY OF WOLLONGONG, WOLLONGONG, AUSTRALIA; WANG, NANA, CENTRE FOR CLEAN ENERGY TECHNOLOGY, UNIVERSITY OF TECHNOLOGY SYDNEY, SYDNEY, AUSTRALIA; ZHANG, BAO, SCHOOL OF MATERIALS AND ENERGY, UNIVERSITY OF ELECTRONIC SCIENCE AND TECHNOLOGY OF CHINA, CHENGDU, CHINA; FAN, HONG JIN, SCHOOL OF PHYSICAL AND MATHEMATICAL SCIENCES, SINGAPORE CITY, SINGAPORE",
+          "affiliations": "SCHOOL OF PHYSICAL AND MATHEMATICAL SCIENCES, SINGAPORE CITY, SINGAPORE; SCHOOL OF CHEMISTRY, CHEMICAL ENGINEERING AND BIOTECHNOLOGY, SINGAPORE CITY, SINGAPORE; UNIVERSITY OF WOLLONGONG, WOLLONGONG, AUSTRALIA; UNIVERSITY OF TECHNOLOGY SYDNEY, SYDNEY, AUSTRALIA; UNIVERSITY OF ELECTRONIC SCIENCE AND TECHNOLOGY OF CHINA, CHENGDU, CHINA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "NATURE COMMUNICATIONS",
+          "source_title": "NAT COMMUN",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "1037",
+          "doi": "10.1038/S41467-025-56189-Y",
+          "issn": "20411723",
+          "isbn": "nan",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "NATURE RESEARCH",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 16,
+          "references": "WANG, YUANNAN, NANO-METAL DIBORIDES-SUPPORTED ANODE CATALYST WITH STRONGLY COUPLED TAOX/IRO2 CATALYTIC LAYER FOR LOW-IRIDIUM-LOADING PROTON EXCHANGE MEMBRANE ELECTROLYZER, NATURE COMMUNICATIONS, 14, 1, (2023); WEN, YUNZHOU, STABILIZING HIGHLY ACTIVE RU SITES BY SUPPRESSING LATTICE OXYGEN PARTICIPATION IN ACIDIC WATER OXIDATION, JOURNAL OF THE AMERICAN CHEMICAL SOCIETY, 143, 17, PP. 6482-6490, (2021); PANG, BINGQIAN, RU DOPED IR NANOWIRES FOR HIGH-EFFICIENT AND DURABLE PROTON EXCHANGE MEMBRANE WATER ELECTROLYZERS, ADVANCED FUNCTIONAL MATERIALS, 34, 52, (2024); ZHAO, GUOQIANG, METALLIC RU─RU INTERACTION IN RUTHENIUM OXIDE ENABLING DURABLE PROTON EXCHANGE MEMBRANE WATER ELECTROLYSIS, ADVANCED MATERIALS, 36, 30, (2024); PEI, ZHIHAO, ELECTROCATALYTIC ACIDIC OXYGEN EVOLUTION: FROM CATALYST DESIGN TO INDUSTRIAL APPLICATIONS, MATTER, 6, 12, PP. 4128-4144, (2023); SUN, PANPAN, DESIGNING 3D TRANSITION METAL CATION-DOPED MRUOX AS DURABLE ACIDIC OXYGEN EVOLUTION ELECTROCATALYSTS FOR PEM WATER ELECTROLYZERS, JOURNAL OF THE AMERICAN CHEMICAL SOCIETY, 146, 22, PP. 15515-15524, (2024); XUE, YANRONG, STABILIZING RUTHENIUM DIOXIDE WITH CATION-ANCHORED SULFATE FOR DURABLE OXYGEN EVOLUTION IN PROTON-EXCHANGE MEMBRANE WATER ELECTROLYZERS, NATURE COMMUNICATIONS, 14, 1, (2023); CHEN, DING, BICONTINUOUS RUO2 NANOREACTORS FOR ACIDIC WATER OXIDATION, NATURE COMMUNICATIONS, 15, 1, (2024); LIN, YICHAO, CHROMIUM-RUTHENIUM OXIDE SOLID SOLUTION ELECTROCATALYST FOR HIGHLY EFFICIENT OXYGEN EVOLUTION REACTION IN ACIDIC MEDIA, NATURE COMMUNICATIONS, 10, 1, (2019); LEE, KANGJAE, MODULATING THE VALENCE ELECTRONIC STRUCTURE USING EARTH-ABUNDANT ALUMINUM FOR HIGH-PERFORMANCE ACIDIC OXYGEN EVOLUTION REACTION, CHEM, 9, 12, PP. 3600-3612, (2023)",
+          "author_keywords": "CHROMIUM; COBALT; IRIDIUM; IRON OXIDE; PROTON; RUTHENIUM; TITANIUM DIOXIDE; WATER; OXIDE; SODIUM CHLORIDE; CHROMIUM; COBALT; IRIDIUM; IRON OXIDE; METAL OXIDE; PROTON; RUTHENIUM; TITANIUM DIOXIDE; WATER; ELECTROLYTE; METAL ION; OXIDE; SODIUM CHLORIDE; ADSORPTION; CATALYST; ELECTROKINESIS; ENTROPY; MEMBRANE; OXIDATION; ARTICLE; ATOM; CONTROLLED STUDY; COVALENT BOND; CURRENT DENSITY; ELECTRIC POTENTIAL; LEACHING; OXYGEN EVOLUTION REACTION; PARTICLE SIZE; SYNTHESIS; THICKNESS; VAPORIZATION; WATER ELECTROLYSIS; ANODE ELECTRODE; ARTICLE; CATALYSIS; ELECTROLYSIS; NONHUMAN; PHARMACEUTICS",
+          "index_keywords": "CHROMIUM; COBALT; IRIDIUM; IRON OXIDE; METAL OXIDE; PROTON; RUTHENIUM; TITANIUM DIOXIDE; WATER; ELECTROLYTE; METAL ION; OXIDE; SODIUM CHLORIDE; ADSORPTION; CATALYST; ELECTROKINESIS; ENTROPY; MEMBRANE; OXIDATION; ARTICLE; ATOM; CONTROLLED STUDY; COVALENT BOND; CURRENT DENSITY; ELECTRIC POTENTIAL; LEACHING; OXYGEN EVOLUTION REACTION; PARTICLE SIZE; SYNTHESIS; THICKNESS; VAPORIZATION; WATER ELECTROLYSIS; ANODE ELECTRODE; ARTICLE; CATALYSIS; ELECTROLYSIS; NONHUMAN; PHARMACEUTICS",
+          "chemicals_cas": "CHROMIUM, 16065-83-1, 7440-47-3, 14092-98-9; COBALT, 7440-48-4; IRIDIUM, 13967-67-4, 7439-88-5; IRON OXIDE, 1332-37-2; PROTON, 12408-02-5, 12586-59-3; RUTHENIUM, 7440-18-8; TITANIUM DIOXIDE, 1317-70-0, 1317-80-2, 13463-67-7, 51745-87-0; WATER, 7732-18-5; OXIDE, 16833-27-5; SODIUM CHLORIDE, 7647-14-5, 23724-87-0, 49658-21-1",
+          "molecular_sequence_numbers": null,
+          "funding_texts": "WE ACKNOWLEDGE THE FINANCIAL SUPPORT FROM THE SINGAPORE MINISTRY OF EDUCATION BY TIER 1 (RG80/22, RG125/21, H.J.F), THE SINGAPORE MINISTRY OF EDUCATION BY TIER 2 (MOE-T2EP50121-0006, H.J.F.), THE UNIVERSITY OF ELECTRONIC SCIENCE AND TECHNOLOGY OF CHINA FOR STARTUP FUNDING (A1098531023601467, B.Z.), AND THE SUPPORT OF COMPUTATIONAL RESOURCES PROVIDED BY THE HIGH-PERFORMANCE COMPUTING PLATFORM OF UNIVERSITY OF ELECTRONIC SCIENCE AND TECHNOLOGY OF CHINA.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 39863593,
+          "eid": "2-S2.0-85217000710",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85217000710&DOI=10.1038%2FS41467-025-56189-Y&PARTNERID=40&MD5=98ADF8DCE2D77B9F9667E269F28AB9C3",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "QIN J, 2025, J COLLOID INTERF SCI",
+          "title": "IRON MODULATED HIGH ENTROPY ENGINEERING BOOSTING ALKALINE OXYGEN EVOLUTION",
+          "abstract": "DEVELOPMENT AND SYNTHESIS OF COST-EFFECTIVE, EFFICIENT, AND STABLE ELECTROCATALYSTS FOR THE OXYGEN EVOLUTION REACTION (OER) PLAY A PIVOTAL ROLE IN ADVANCING LARGE-SCALE HYDROGEN PRODUCTION THROUGH WATER ELECTROLYSIS. HEREIN, A UNIQUE CAULIFLOWER-LIKE HIGH-ENTROPY ALLOY FECONIZNP CATALYST WAS SUCCESSFULLY SYNTHESIZED ON NICKEL FOAM THROUGH A FACILE ONE-STEP ELECTRODEPOSITION STRATEGY. THE AS-PREPARED CATALYST DEMONSTRATES OUTSTANDING OER PERFORMANCE IN ALKALINE CONDITIONS, ACHIEVING AN ULTRALOW TAFEL SLOPE OF 30 MV DEC−1 ALONG WITH REMARKABLY LOW OVERPOTENTIALS OF 226 MV AND 278 MV AT CURRENT DENSITIES OF 10 MA CM−2 AND 100 MA CM−2, RESPECTIVELY. NOTABLY, THE CATALYST EXHIBITS EXTRAORDINARY DURABILITY, MAINTAINING ITS INITIAL MORPHOLOGICAL INTEGRITY AND ELEMENTAL COMPOSITION EVEN AFTER 700 H OF CONTINUOUS OPERATION UNDER HIGH-CURRENT-DENSITY CONDITIONS, AS CONFIRMED BY POST-STABILITY CHARACTERIZATION. EXPERIMENTAL ANALYSIS REVEALS THAT THE INCORPORATION OF FE SIGNIFICANTLY ENHANCES THE CATALYTIC ACTIVITY BY OPTIMIZING THE ELECTRONIC STRUCTURE AND FACILITATING RAPID CHARGE TRANSFER DURING THE OER PROCESS. THE SYNERGISTIC INTERPLAY BETWEEN FE AND THE OTHER CONSTITUENT ELEMENTS (CO, NI, ZN, P) CREATES MULTIPLE ACTIVE SITES AND MODULATES THE ADSORPTION ENERGY OF OXYGEN INTERMEDIATES AS REVEALED BY DENSITY FUNCTIONAL THEORY (DFT) CALCULATIONS, THEREBY SUBSTANTIALLY IMPROVING REACTION KINETICS. THIS MULTI-ELEMENT COLLABORATION NOT ONLY ACCELERATES THE OXYGEN EVOLUTION PROCESS BUT ALSO ENSURES STRUCTURAL STABILITY THROUGH ENTROPY STABILIZATION EFFECTS. OUR FINDINGS HIGHLIGHT THE CRITICAL ROLE OF FE IN HIGH-ENTROPY ALLOY SYSTEMS FOR OER CATALYSIS AND OFFER VALUABLE DESIGN PRINCIPLES FOR DEVELOPING ADVANCED MULTI-COMPONENT ELECTROCATALYSTS. THIS WORK ESTABLISHES A NEW PARADIGM FOR ENGINEERING HIGH-PERFORMANCE, DURABLE ELECTROCATALYSTS THROUGH STRATEGIC ELEMENTAL COMBINATIONS IN HIGH-ENTROPY SYSTEMS. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "J., QIN, JUNHAO; M., TANG, MINGWEI; H., ZHANG, HAO; J., TIAN, JINSEN; J., SHEN, JUN",
+          "author_full_names": "QIN, JUNHAO (59001699200); TANG, MINGWEI (59314553300); ZHANG, HAO (59880518300); TIAN, JINSEN (59892966500); SHEN, JUN (35099428100)",
+          "authors_id": "59001699200; 59314553300; 59880518300; 59892966500; 35099428100",
+          "authors_with_affiliations": "QIN, JUNHAO, COLLEGE OF MECHATRONICS AND CONTROL ENGINEERING, SHENZHEN UNIVERSITY, SHENZHEN, CHINA; TANG, MINGWEI, COLLEGE OF MECHATRONICS AND CONTROL ENGINEERING, SHENZHEN UNIVERSITY, SHENZHEN, CHINA; ZHANG, HAO, COLLEGE OF MECHATRONICS AND CONTROL ENGINEERING, SHENZHEN UNIVERSITY, SHENZHEN, CHINA; TIAN, JINSEN, COLLEGE OF MECHATRONICS AND CONTROL ENGINEERING, SHENZHEN UNIVERSITY, SHENZHEN, CHINA; SHEN, JUN, DEPARTMENT OF MATERIALS SCIENCE AND ENGINEERING, FUJIAN UNIVERSITY OF TECHNOLOGY, FUZHOU, CHINA",
+          "affiliations": "SHENZHEN UNIVERSITY, SHENZHEN, CHINA; FUJIAN UNIVERSITY OF TECHNOLOGY, FUZHOU, CHINA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "JOURNAL OF COLLOID AND INTERFACE SCIENCE",
+          "source_title": "J COLLOID INTERF SCI",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "138286",
+          "doi": "10.1016/J.JCIS.2025.138286",
+          "issn": "10957103; 00219797",
+          "isbn": "nan",
+          "coden": "JCISA",
+          "source": "SCOPUS",
+          "publisher": "ACADEMIC PRESS INC.",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "TIAN, JINSEN SEN, AMORPHOUS/CRYSTALLINE NIZR HETEROJUNCTION NANORODS FOR ALKALINE HYDROGEN EVOLUTION REACTION PREPARED BY MAGNETRON SPUTTERING, JOURNAL OF ALLOYS AND COMPOUNDS, 1013, (2025); TIAN, JINSEN SEN, DEALLOYING OF AN AMORPHOUS TICURU ALLOY RESULTS IN A NANOSTRUCTURED ELECTROCATALYST FOR HYDROGEN EVOLUTION REACTION, CARBON ENERGY, 5, 8, (2023); TIAN, JINSEN SEN, MICROSTRUCTURES AND HYDROGEN EVOLUTION REACTION PERFORMANCE OF RU-M(M=CU, NI AND NB) SYSTEM BY MAGNETRON SPUTTERING: THE MIXING ENTHALPY EFFECT, JOURNAL OF ALLOYS AND COMPOUNDS, 1002, (2024); QIAN, FANGREN, ASYMMETRIC ACTIVE SITES ORIGINATE FROM HIGH-ENTROPY METAL SELENIDES BY JOULE HEATING TO BOOST ELECTROCATALYTIC WATER OXIDATION, JOULE, 8, 8, PP. 2342-2356, (2024); LIU, XUE, DOUBLE BONUSES ACHIEVED IN SINGLE-ATOM CATALYSTS FOR EFFICIENT OXYGEN EVOLUTION: ENHANCED REACTION KINETICS AND REINFORCED ELECTROCHEMICAL RECONSTRUCTION, ADVANCED FUNCTIONAL MATERIALS, 34, 13, (2024); QIN, JUNHAO, NANOPOROUS NIPT ALLOY BY DEALLOYING OF AMORPHOUS NIZRPT METALLIC GLASS FOR ALKALINE HYDROGEN EVOLUTION REACTION, CHEMICAL ENGINEERING JOURNAL, 490, (2024); SCHUMACHER, SIMON, HIGH-THROUGHPUT DISCOVERY OF HYDROGEN EVOLUTION ELECTROCATALYSTS IN THE COMPLEX SOLID SOLUTION SYSTEM CO-CR-FE-MO-NI, JOURNAL OF MATERIALS CHEMISTRY A, 10, 18, PP. 9981-9987, (2022); ZHANG, HAO, DEALLOYING OF TICUPT AMORPHOUS ALLOY FOR HYDROGEN EVOLUTION REACTION CATALYSTS, INTERNATIONAL JOURNAL OF HYDROGEN ENERGY, 82, PP. 952-958, (2024); ZHAO, JIANQIANG, CONSTRUCTING HIGH ENTROPY ALLOY/MOC HETEROSTRUCTURE AS EFFICIENT AND STABLE CATALYSTS FOR OXYGEN EVOLUTION REACTION, APPLIED CATALYSIS A: GENERAL, 681, (2024); ZHOU, PENGFEI, CORROSION ENGINEERING BOOSTING BULK FE50MN30CO10CR10 HIGH-ENTROPY ALLOY AS HIGH-EFFICIENT ALKALINE OXYGEN EVOLUTION REACTION ELECTROCATALYST, JOURNAL OF MATERIALS SCIENCE AND TECHNOLOGY, 109, PP. 267-275, (2022)",
+          "author_keywords": "ALKALINE OER; CATALYSTS; ELECTRODEPOSITION; FECONIZNP; HEA; COBALT; IRON; NICKEL; OXYGEN; PHOSPHORUS; ZINC; HYDROGEN; BINARY ALLOYS; CATALYST ACTIVITY; COST EFFECTIVENESS; DENSITY FUNCTIONAL THEORY; DESIGN FOR TESTABILITY; ELECTROCATALYSTS; ELECTROLYSIS; ENTROPY; GAS ADSORPTION; HIGH-ENTROPY ALLOYS; HYDROGEN EVOLUTION REACTION; HYDROGEN PRODUCTION; IRON; IRON ALLOYS; OXYGEN; REACTION INTERMEDIATES; REACTION KINETICS; STABILITY; ALKALINE OXYGEN EVOLUTION REACTION; ALKALINES; COST EFFECTIVE; EVOLUTION REACTIONS; HEA; HIGH ENTROPY ALLOYS; LARGE SCALE HYDROGEN PRODUCTION; OXYGEN EVOLUTION; WATER ELECTROLYSIS; ]+ CATALYST; ELECTRODEPOSITION; COBALT; IRON; NICKEL; OXYGEN; PHOSPHORUS; ZINC; ALLOY; HYDROGEN; ADSORPTION; ALKALINITY; ARTICLE; CATALYSIS; CATALYST; CAULIFLOWER; CHEMICAL REACTION KINETICS; CURRENT DENSITY; DENSITY FUNCTIONAL THEORY; ELECTRODEPOSITION; ELECTRON TRANSPORT; ENTROPY; NONHUMAN; OXYGEN ENHANCEMENT RATIO; OXYGEN EVOLUTION; OXYGEN EVOLUTION REACTION; WATER ELECTROLYSIS; ARTICLE; CONTROLLED STUDY; FOAM; SYNTHESIS",
+          "index_keywords": "BINARY ALLOYS; CATALYST ACTIVITY; COST EFFECTIVENESS; DENSITY FUNCTIONAL THEORY; DESIGN FOR TESTABILITY; ELECTROCATALYSTS; ELECTROLYSIS; ENTROPY; GAS ADSORPTION; HIGH-ENTROPY ALLOYS; HYDROGEN EVOLUTION REACTION; HYDROGEN PRODUCTION; IRON; IRON ALLOYS; OXYGEN; REACTION INTERMEDIATES; REACTION KINETICS; STABILITY; ALKALINE OXYGEN EVOLUTION REACTION; ALKALINES; COST EFFECTIVE; EVOLUTION REACTIONS; HEA; HIGH ENTROPY ALLOYS; LARGE SCALE HYDROGEN PRODUCTION; OXYGEN EVOLUTION; WATER ELECTROLYSIS; ]+ CATALYST; ELECTRODEPOSITION; COBALT; IRON; NICKEL; OXYGEN; PHOSPHORUS; ZINC; ALLOY; HYDROGEN; ADSORPTION; ALKALINITY; ARTICLE; CATALYSIS; CATALYST; CAULIFLOWER; CHEMICAL REACTION KINETICS; CURRENT DENSITY; DENSITY FUNCTIONAL THEORY; ELECTRODEPOSITION; ELECTRON TRANSPORT; ENTROPY; NONHUMAN; OXYGEN ENHANCEMENT RATIO; OXYGEN EVOLUTION; OXYGEN EVOLUTION REACTION; WATER ELECTROLYSIS; ARTICLE; CONTROLLED STUDY; FOAM; SYNTHESIS",
+          "chemicals_cas": "COBALT, 7440-48-4; IRON, 14093-02-8, 53858-86-9, 7439-89-6; NICKEL, 7440-02-0; OXYGEN, 7782-44-7; PHOSPHORUS, 7723-14-0; ZINC, 7440-66-6, 14378-32-6; HYDROGEN, 12385-13-6, 1333-74-0",
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THE AUTHORS ACKNOWLEDGE THE FINANCIAL SUPPORT FROM SHENZHEN NATURAL SCIENCE FUND (THE STABLE SUPPORT PLAN PROGRAM 20220804103149001 ).",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 40582199,
+          "eid": "2-S2.0-105009303752",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105009303752&DOI=10.1016%2FJ.JCIS.2025.138286&PARTNERID=40&MD5=1538B1D12D3920360A357C6DD4F2314F",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 88758,
+      "sample_rows": [
+        {
+          "sr": "MEI Y, 2022, ACS CATAL",
+          "authorid": "ZHANG_Y_YUE_ZHANG_0000-0002-2526-2002",
+          "authororder": 4,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "ZHAO J, 2024, APPL CATAL, A",
+          "authorid": "ZHANG_Y_YUE_ZHANG_0000-0002-0821-3874",
+          "authororder": 5,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "GUAN W, 2024, NANO ENERGY",
+          "authorid": "ZHANG_Y_YUE_ZHANG_0000-0002-5182-8620",
+          "authororder": 3,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 57130,
+      "sample_rows": [
+        {
+          "authorid": "ZHANG_Y_YUE_ZHANG_0000-0002-2526-2002",
+          "authorname": "ZHANG Y.",
+          "authorfullname": "YUE ZHANG",
+          "orcid": "0000-0002-2526-2002",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "ZHANG_Y_YUE_ZHANG_0000-0002-0821-3874",
+          "authorname": "ZHANG Y.",
+          "authorfullname": "YUE ZHANG",
+          "orcid": "0000-0002-0821-3874",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "ZHANG_Y_YUE_ZHANG_0000-0002-5182-8620",
+          "authorname": "ZHANG Y.",
+          "authorfullname": "YUE ZHANG",
+          "orcid": "0000-0002-5182-8620",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 23310,
+      "sample_rows": [
+        {
+          "sr": "HAO J, 2025, COLLOIDS SURF, A",
+          "sr_ref": "NIELSEN I, 2006"
+        },
+        {
+          "sr": "HAO J, 2025, COLLOIDS SURF, A",
+          "sr_ref": "NØRSKOV J, 2005, J ELECTROCHEM SOC"
+        },
+        {
+          "sr": "HAO J, 2025, COLLOIDS SURF, A",
+          "sr_ref": "MASLAR J, 2001, J RAMAN SPECTROSC"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 515,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": "nan",
+          "journal": "APPLIED CATALYSIS B ENVIRONMENT AND ENERGY"
+        },
+        {
+          "journal_id": 12133,
+          "source_title": "HYDROMETALLURGY",
+          "journal": "HYDROMETALLURGY"
+        },
+        {
+          "journal_id": 12157,
+          "source_title": "J ELECTRON SPECTROS RELAT PHENOMENA",
+          "journal": "JOURNAL OF ELECTRON SPECTROSCOPY AND RELATED PHENOMENA"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 23131,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "CHE Y, 2024,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 1,
+          "sr": "WANG J, 2024,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 1,
+          "sr": "JIA Z, 2022,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3924,
+      "sample_rows": [
+        {
+          "sr": "PERDEW J, 1996, PHYS REV LETT",
+          "tos": "root",
+          "author": "PERDEW J.P.; BURKE K.; ERNZERHOF M.",
+          "title": "GENERALIZED GRADIENT APPROXIMATION MADE SIMPLE",
+          "year": 1996,
+          "doi": "10.1103/PHYSREVLETT.77.3865",
+          "author_keywords": "LINEAR SCALE; SPIN DENSITY; KOHN–SHAM EQUATIONS"
+        },
+        {
+          "sr": "KRESSE G, 1996",
+          "tos": "root",
+          "author": "KRESSE G.; FURTHMÜLLER J.",
+          "title": "EFFICIENT ITERATIVE SCHEMES FOR<I>AB INITIO</I>TOTAL-ENERGY CALCULATIONS USING A PLANE-WAVE BASIS SET",
+          "year": 1996,
+          "doi": "10.1103/PHYSREVB.54.11169",
+          "author_keywords": "BASIS (LINEAR ALGEBRA)"
+        },
+        {
+          "sr": "YEH J, 2004, ADV ENG MATER",
+          "tos": "root",
+          "author": "YEH J.; CHEN S.; LIN S.; GAN J.; CHIN T.; SHUN T.; TSAU C.; CHANG S.",
+          "title": "NANOSTRUCTURED HIGH‐ENTROPY ALLOYS WITH MULTIPLE PRINCIPAL ELEMENTS: NOVEL ALLOY DESIGN CONCEPTS AND OUTCOMES",
+          "year": 2004,
+          "doi": "10.1002/ADEM.200300567",
+          "author_keywords": "HIGH-ENTROPY ALLOYS"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 12532
+}

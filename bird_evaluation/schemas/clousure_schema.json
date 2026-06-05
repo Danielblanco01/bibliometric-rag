@@ -1,0 +1,1055 @@
+{
+  "db_name": "clousure",
+  "db_path": "db\\sqlite\\clousure.db",
+  "db_size_bytes": 10498048,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 9819,
+      "sample_rows": [
+        {
+          "sr": "OLIVEIRA C, 2017, PROCEDIA COMPUT SCI",
+          "authorid": "FERNANDES_G_GABRIELA_FERNANDES_0000-0002-2715-9826",
+          "affiliation": "UNIVERSITY OF MINHO, PT",
+          "country": "PORTUGAL"
+        },
+        {
+          "sr": "LALMI A, 2021, PROCEDIA COMPUT SCI",
+          "authorid": "FERNANDES_G_GABRIELA_FERNANDES_0000-0002-2715-9826",
+          "affiliation": "UNIVERSITY OF COIMBRA, PT",
+          "country": "PORTUGAL"
+        },
+        {
+          "sr": "FERNANDES G, 2022",
+          "authorid": "FERNANDES_G_GABRIELA_FERNANDES_0000-0002-2715-9826",
+          "affiliation": "UNIVERSITY OF SOUTHAMPTON, GB",
+          "country": "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3412,
+      "sample_rows": [
+        {
+          "sr": "GAGGIOTTI H, 2025, ",
+          "title": "STRATEGIC ORGANIZATIONAL EUTHANASIA: THE COST OF DYING STRATEGICALLY IN PROJECT MANAGEMENT",
+          "abstract": "PURPOSE: THIS PAPER AIMS TO EXPLORE THE COMPLEX EXPERIENCE OF “DEADLINES” IN PROJECT MANAGEMENT, HIGHLIGHTING HOW THEY SIGNIFY BOTH PROJECT COMPLETION AND THE INITIATION OF NEW ONES, CREATING REPETITIVE CYCLES OF DYING AND LIVING. IT EXAMINES EMOTIONAL RESPONSES TO THIS STRATEGIC EUTHANASIA, AIMING TO CLARIFY THE PARADOX OF LIVING AND DYING IN PROJECT WORK. THE PAPER ADDRESSES TWO KEY QUESTIONS: WHAT DOES “DEADLINE” MEAN BEYOND ITS CONVENTIONAL USE, AND HOW DO PARTICIPANTS INTERPRET ITS ARRIVAL DURING PROJECT EXECUTION? BY SITUATING THE DISCUSSION WITHIN STRATEGIC MANAGEMENT FRAMEWORKS, IT RECONCEPTUALIZES DEADLINES AS INTRICATE TEMPORAL-SPATIAL CONSTRUCTS THAT EMBODY SIMULTANEOUS EXPERIENCES OF LIFE AND DEATH. DESIGN/METHODOLOGY/APPROACH: THIS PAPER IS GROUNDED IN A QUALITATIVE RESEARCH DESIGN, EMPLOYING TWO YEARS OF INTERMITTENT FIELDWORK (2009-2010) AND SUBSEQUENT ETHNOGRAPHIC OBSERVATIONS WITHIN A COMPLEX PROJECT AIMED AT MASTER-PLANNING A MAJOR UNIVERSITY CAMPUS EXPANSION. THE RESEARCH INVOLVED IN-DEPTH, SEMISTRUCTURED INTERVIEWS WITH EIGHT KEY PARTICIPANTS FROM THE PROJECT TEAM, INCLUDING THE PROJECT MANAGER AND A REPRESENTATIVE FROM THE CLIENT UNIVERSITY. FINDINGS: THE FINDINGS INDICATE THAT PROJECT MEMBERS VIEW DEADLINES AS PARADOXICAL SYMBOLS OF LIFE AND DEATH, SIGNIFYING THE CONCLUSION OF ONE PROJECT WHILE PROMPTING THE PURSUIT OF ANOTHER. SHAPED BY CLIENT EXPECTATIONS AND PROJECT MANAGEMENT LANGUAGE, DEADLINES ARE SEEN AS NONNEGOTIABLE BOUNDARIES THAT LEAD TO PASSIVE COMPLIANCE AND STRATEGIC EUTHANASIA. THIS CREATES EXISTENTIAL TENSION, AS MEETING DEADLINES EQUATES TO PROFESSIONAL SURVIVAL BUT OFTEN COMPROMISES QUALITY AND INTEGRITY. ULTIMATELY, THE RESEARCH HIGHLIGHTS THAT DEADLINES ARE NOT JUST TEMPORAL MARKERS; THEY REFLECT A LIVED EXPERIENCE OF SACRIFICE AND COMPROMISE THAT IMPACTS INDIVIDUAL WELL-BEING AND THE ETHICAL DIMENSIONS OF PROJECT WORK. ORIGINALITY/VALUE: THE PAPER OFFERS AN ORIGINAL PERSPECTIVE ON THE CONCEPT OF DEADLINES WITHIN PROJECT MANAGEMENT BY FRAMING THEM AS EXISTENTIAL PHENOMENA THAT EVOKE EMOTIONAL RESPONSES TIED TO THE NOTION OF DEATH. BY ANALYZING THE DUALITY INHERENT IN THE TERM “DEADLINE” – SYMBOLIZING BOTH THE CONCLUSION OF A PROJECT AND THE VITAL PRECONDITION FOR FUTURE ENDEAVORS – THE AUTHORS DELVE INTO THE IMPLICATIONS OF MANAGING TEMPORAL EVENTS IN PROJECT-BASED SETTINGS. THROUGH THIS LENS, THE PAPER CONTRIBUTES NOVEL INSIGHTS TO STRATEGIC MANAGEMENT LITERATURE, EMPHASIZING THE NEED TO CONSIDER EMOTIONAL EXPERIENCES IN THE STUDY OF ORGANIZATIONAL PROCESSES. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "H., GAGGIOTTI, HUGO; S.J.K., CICMIL, SVETLANA J.K.; V.A., IWOWO, VANESSA A.",
+          "author_full_names": "GAGGIOTTI, HUGO (35096181100); CICMIL, SVETLANA J.K. (6602640167); IWOWO, VANESSA A. (56595633600)",
+          "authors_id": "35096181100; 6602640167; 56595633600",
+          "authors_with_affiliations": "GAGGIOTTI, HUGO, UNIVERSITY OF THE WEST OF ENGLAND, BRISTOL, UNITED KINGDOM; CICMIL, SVETLANA J.K., UNIVERSITY OF THE WEST OF ENGLAND, BRISTOL, UNITED KINGDOM; IWOWO, VANESSA A., BIRKBECK, UNIVERSITY OF LONDON, LONDON, UNITED KINGDOM",
+          "affiliations": "UNIVERSITY OF THE WEST OF ENGLAND, BRISTOL, UNITED KINGDOM; BIRKBECK, UNIVERSITY OF LONDON, LONDON, UNITED KINGDOM",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "STRATEGY AND LEADERSHIP",
+          "source_title": "nan",
+          "page_start": "476",
+          "page_end": "487",
+          "page_count": 0,
+          "article_number": "nan",
+          "doi": "10.1108/SL-10-2024-0113",
+          "issn": "10878572",
+          "isbn": "nan",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "EMERALD PUBLISHING",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "AKHTER, NAVEED, IF WE CAN'T HAVE IT, THEN NO ONE SHOULD: SHUTTING DOWN VERSUS SELLING IN FAMILY BUSINESS PORTFOLIOS, STRATEGIC ENTREPRENEURSHIP JOURNAL, 10, 4, PP. 371-394, (2016); ALBERT, LUMINA S., FOUNDING RESOURCES AND INTENTIONAL EXIT SALES STRATEGIES: AN IMPRINTING PERSPECTIVE, GROUP AND ORGANIZATION MANAGEMENT, 41, 6, PP. 823-846, (2016); ANNOSI, MARIA CARMELA, LEARNING IN AN AGILE SETTING: A MULTILEVEL RESEARCH STUDY ON THE EVOLUTION OF ORGANIZATIONAL ROUTINES, JOURNAL OF BUSINESS RESEARCH, 110, PP. 554-566, (2020); ITS ONLY TEMPORARY TIME AND LEARNING IN INTER ORGANIZATIONAL PROJECTS, (2011); BANERJEE, SUBHABRATA BOBBY, NECROCAPITALISM, ORGANIZATION STUDIES, 29, 12, PP. 1541-1563, (2008); BROOKES, NAOMI J., AN ISLAND OF CONSTANCY IN A SEA OF CHANGE: RETHINKING PROJECT TEMPORALITIES WITH LONG-TERM MEGAPROJECTS, INTERNATIONAL JOURNAL OF PROJECT MANAGEMENT, 35, 7, PP. 1213-1224, (2017); BURKE, CATRIONA M., ON TEMPORARY ORGANIZATIONS: A REVIEW, SYNTHESIS AND RESEARCH AGENDA, HUMAN RELATIONS, 69, 6, PP. 1235-1258, (2016); DEAD MAN WORKING, (2012); CHIRICO, FRANCESCO, TO MERGE, SELL, OR LIQUIDATE? SOCIOEMOTIONAL WEALTH, FAMILY CONTROL, AND THE CHOICE OF BUSINESS EXIT, JOURNAL OF MANAGEMENT, 46, 8, PP. 1342-1379, (2020); CICMIL, SVETLANA J.K., THE PROJECT (MANAGEMENT) DISCOURSE AND ITS CONSEQUENCES: ON VULNERABILITY AND UNSUSTAINABILITY IN PROJECT-BASED WORK, NEW TECHNOLOGY, WORK AND EMPLOYMENT, 31, 1, PP. 58-76, (2016)",
+          "author_keywords": "DEADLINES; DEATH; MILESTONES; ORGANIZATIONAL ETHNOGRAPHY; PROJECT MANAGEMENT; STRATEGY",
+          "index_keywords": "NAN",
+          "chemicals_cas": "nan",
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105002233822",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105002233822&DOI=10.1108%2FSL-10-2024-0113&PARTNERID=40&MD5=0C116F4A1F46186C53D2F4A1EEE5D31A",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "LOPES A, 2025, ",
+          "title": "EXPLORING THE ROLE OF ORGANIZATIONAL LEARNING IN ENHANCING PROJECT MANAGEMENT METHODS WITHIN THE EVENT PROJECT-BASED SECTOR",
+          "abstract": "THIS STUDY EXPLORES HOW ORGANIZATIONAL LEARNING (OL) IMPACTS PROJECT MANAGEMENT PRACTICES WITHIN EVENT PROJECT-BASED ORGANIZATIONS (EPBOS), ADDRESSING THE QUESTION: HOW DOES OL INFLUENCE PROJECT MANAGEMENT IN BRAZILIAN EPBOS? USING A QUALITATIVE APPROACH, SEMISTRUCTURED INTERVIEWS WERE CONDUCTED WITH 15 OWNERS AND MANAGERS OF BRAZILIAN EPBOS. THE STUDY ANALYZED CHALLENGES IN DISSEMINATING LESSONS LEARNED, WITH DATA EXAMINED THROUGH THEMATIC ANALYSIS. FINDINGS SHOW THAT OL SIGNIFICANTLY ENHANCES PROJECT MANAGEMENT BY FOSTERING RISK PREPAREDNESS AND AGILITY. LEARNING FROM PAST PROJECTS ENABLES EPBOS TO MANAGE VARIABILITY AND UNCERTAINTY MORE EFFECTIVELY, STRATEGICALLY LEVERAGING RESOURCES TO ENSURE EVENT QUALITY AND CLIENT SATISFACTION. OL IS KEY IN OPTIMIZING PROJECT MANAGEMENT STRATEGIES, GIVING EPBOS A STRATEGIC ADVANTAGE IN DYNAMIC ENVIRONMENTS. THE STUDY’S FOCUS ON BRAZILIAN EPBOS SUGGESTS FUTURE RESEARCH SHOULD INCLUDE DIVERSE CULTURAL CONTEXTS. PRACTICAL IMPLICATIONS HIGHLIGHT THE IMPORTANCE OF STRUCTURED LEARNING TO IMPROVE OPERATIONAL EFFICIENCY AND EVENT QUALITY. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "A., LOPES, ANDRESSA; I.C., SCAFUTO, ISABEL CRISTINA; F.A.R., SERRA, FERNANDO ANTÔNIO RIBEIRO; M.P., FERREIRA, MANUEL PORTUGAL; E.A.A., MACCARI, EMERSON ANTÔNIO ANTONIO",
+          "author_full_names": "LOPES, ANDRESSA (59543019500); SCAFUTO, ISABEL CRISTINA (57193386707); SERRA, FERNANDO ANTÔNIO RIBEIRO (36242358000); FERREIRA, MANUEL PORTUGAL (7402787382); MACCARI, EMERSON ANTÔNIO ANTONIO (35334819100)",
+          "authors_id": "59543019500; 57193386707; 36242358000; 7402787382; 35334819100",
+          "authors_with_affiliations": "LOPES, ANDRESSA, GRADUATE PROGRAM OF PROJECT MANAGEMENT, UNIVERSIDADE NOVE DE JULHO, SAO PAULO, BRAZIL; SCAFUTO, ISABEL CRISTINA, GRADUATE PROGRAM OF PROJECT MANAGEMENT, UNIVERSIDADE NOVE DE JULHO, SAO PAULO, BRAZIL; SERRA, FERNANDO ANTÔNIO RIBEIRO, GRADUATE PROGRAM OF PROJECT MANAGEMENT, UNIVERSIDADE NOVE DE JULHO, SAO PAULO, BRAZIL; FERREIRA, MANUEL PORTUGAL, SCHOOL OF TECHNOLOGY AND MANAGEMENT, LEIRIA, PORTUGAL; MACCARI, EMERSON ANTÔNIO ANTONIO, GRADUATE PROGRAM OF PROJECT MANAGEMENT, UNIVERSIDADE NOVE DE JULHO, SAO PAULO, BRAZIL",
+          "affiliations": "UNIVERSIDADE NOVE DE JULHO, SAO PAULO, BRAZIL; UNIVERSIDADE NOVE DE JULHO, SAO PAULO, BRAZIL; SCHOOL OF TECHNOLOGY AND MANAGEMENT, LEIRIA, PORTUGAL",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "EVENT MANAGEMENT",
+          "source_title": "nan",
+          "page_start": "17",
+          "page_end": "38",
+          "page_count": 0,
+          "article_number": "nan",
+          "doi": "10.3727/152599524X17229013810167",
+          "issn": "15259951",
+          "isbn": "nan",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "COGNIZANT COMMUNICATION CORPORATION",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "ABSON, EMMA, HOW EVENT MANAGERS LEAD: APPLYING COMPETENCY SCHOOL THEORY TO EVENT MANAGEMENT, EVENT MANAGEMENT, 21, 4, PP. 403-419, (2017); AGHA, NOLA, A THEORETICAL COMPARISON OF THE ECONOMIC IMPACT OF LARGE AND SMALL EVENTS, INTERNATIONAL JOURNAL OF SPORT FINANCE, 10, 3, PP. 199-216, (2015); RESEARCH IN ORGANIZATIONAL BEHAVIOR, (1986); AL-SOBAI, KHALIFA MOHAMMED, PERSPECTIVES ON THE CAPABILITIES FOR THE SELECTION OF STRATEGIC PROJECTS, SUSTAINABILITY (SWITZERLAND), 12, 19, (2020); ANDERSSON, TOMMY DANIEL G., STAKEHOLDER MANAGEMENT STRATEGIES OF FESTIVALS, JOURNAL OF CONVENTION AND EVENT TOURISM, 9, 3, PP. 199-220, (2008); ORGANIZATIONAL BEHAVIOR AND HUMAN DECISION PROCESSES, (2000); ARTTO, KARLOS A., THE INTEGRATIVE ROLE OF THE PROJECT MANAGEMENT OFFICE IN THE FRONT END OF INNOVATION, INTERNATIONAL JOURNAL OF PROJECT MANAGEMENT, 29, 4, PP. 408-421, (2011); ATKINSON, ROGER, FUNDAMENTAL UNCERTAINTIES IN PROJECTS AND THE SCOPE OF PROJECT MANAGEMENT, INTERNATIONAL JOURNAL OF PROJECT MANAGEMENT, 24, 8, PP. 687-698, (2006); BARTSCH, VERA, LEARNING IN PROJECT-BASED ORGANIZATIONS: THE ROLE OF PROJECT TEAMS' SOCIAL CAPITAL FOR OVERCOMING BARRIERS TO LEARNING, INTERNATIONAL JOURNAL OF PROJECT MANAGEMENT, 31, 2, PP. 239-251, (2013); REVISTA DE ADMINISTRACAO, (2004)",
+          "author_keywords": "EVENT MANAGEMENT; EVENT PROJECT-BASED ORGANIZATIONS (EPBOS); ORGANIZATIONAL LEARNING; PROJECT MANAGEMENT",
+          "index_keywords": "NAN",
+          "chemicals_cas": "nan",
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85216978416",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85216978416&DOI=10.3727%2F152599524X17229013810167&PARTNERID=40&MD5=389DF61A2C0841D72CB4A4E7130679D6",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "ALGHURIED A, 2025, J ASIAN ARCHIT BUILD",
+          "title": "ASSESSING THE CRITICAL SUCCESS FACTORS FOR THE SUSTAINABLE CONSTRUCTION PROJECT MANAGEMENT OF SAUDI ARABIA",
+          "abstract": "THE CONSTRUCTION SECTOR IN SAUDI ARABIA FACES SIGNIFICANT CHALLENGES IN ACHIEVING SUSTAINABILITY IN PROJECT MANAGEMENT, ENCOMPASSING ACTIVITIES FROM DESIGN TO PROJECT COMPLETION. THIS RESEARCH AIMS TO IDENTIFY AND EVALUATE THE CRITICAL SUCCESS FACTORS (CSFS) ESSENTIAL FOR SUSTAINABLE CONSTRUCTION PROJECT MANAGEMENT IN SAUDI ARABIA. THROUGH AN EXTENSIVE LITERATURE REVIEW, 24 CSFS WERE IDENTIFIED, REFLECTING THE SECTOR’S COMPLEX DYNAMICS. A DETAILED SURVEY OF INDUSTRY EXPERTS ASSESSED THE IMPORTANCE OF THESE FACTORS USING A LIKERT SCALE, WITH FURTHER ANALYSIS CONDUCTED THROUGH THE RELATIVE IMPORTANCE INDEX (RII) AND ANALYTIC HIERARCHY PROCESS (AHP). THE CSFS WERE CATEGORIZED INTO FIVE GROUPS: HUMAN RESOURCES AND STAKEHOLDER REQUIREMENTS, SUSTAINABLE PROJECT DELIVERY AND STAKEHOLDER ENGAGEMENT, STRATEGIC PLANNING AND ALIGNMENT, PROJECT MANAGEMENT PRACTICES AND LEADERSHIP, AND COMPLIANCE AND GOVERNANCE. STAKEHOLDERS EMPHASIZED THE ADOPTION OF MODERN TOOLS AND PROCESSES TO OVERCOME CHALLENGES AND IMPROVE PROJECT OUTCOMES. THE STUDY HIGHLIGHTED FIVE KEY CSFS: EFFECTIVE STRATEGIC PLANNING, ADHERENCE TO ANTI-CORRUPTION MEASURES, EFFICIENT RESOURCE ALLOCATION, PROJECT MANAGERS’ EXPERTISE, AND ROBUST POLICY ENFORCEMENT. THESE FACTORS ARE PIVOTAL IN ADVANCING SUSTAINABLE CONSTRUCTION PROJECT MANAGEMENT IN SAUDI ARABIA. THE STUDY PROVIDES A STRUCTURED FRAMEWORK FOR EVALUATING CSFS AND OFFERS PRACTICAL INSIGHTS TO STAKEHOLDERS FOR PROMOTING SUSTAINABILITY WITHIN THE CONSTRUCTION SECTOR, PARTICULARLY IN SAUDI ARABIA AND THE MIDDLE EAST. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "A., ALGHURIED, ABDULLAH",
+          "author_full_names": "ALGHURIED, ABDULLAH (57218646270)",
+          "authors_id": "57218646270",
+          "authors_with_affiliations": "ALGHURIED, ABDULLAH, DEPARTMENT OF INDUSTRIAL ENGINEERING, UNIVERSITY OF TABUK, TABUK, SAUDI ARABIA",
+          "affiliations": "UNIVERSITY OF TABUK, TABUK, SAUDI ARABIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "AIP",
+          "journal": "JOURNAL OF ASIAN ARCHITECTURE AND BUILDING ENGINEERING",
+          "source_title": "J ASIAN ARCHIT BUILD",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "nan",
+          "doi": "10.1080/13467581.2025.2454616",
+          "issn": "13472852; 13467581",
+          "isbn": "nan",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "TAYLOR AND FRANCIS LTD.",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS",
+          "cited_by": 2,
+          "references": "SAUDI JOURNAL OF CIVIL ENGINEERING, (2021); AKTER, JHUMANA, ASSESSMENT AND ANALYSIS OF THE EFFECTS OF IMPLEMENTING BUILDING INFORMATION MODELLING AS A LEAN MANAGEMENT TOOL IN CONSTRUCTION MANAGEMENT, INTERNATIONAL JOURNAL OF BUILDING PATHOLOGY AND ADAPTATION, 43, 4, PP. 877-894, (2025); AKTER, JHUMANA, OPTIMIZING THERMAL INSULATION IN SUBTROPICAL MONSOON CLIMATE RELIGIOUS BUILDINGS: MATERIAL SELECTION AND THICKNESS ASSESSMENT, WORLD JOURNAL OF ENGINEERING, 22, 2, PP. 407-418, (2025); BEYOND THE USABILITY LAB, (2010); ALGAHTANY, MOHAMMED, INTRODUCING A NEW RISK MANAGEMENT MODEL TO THE SAUDI ARABIAN CONSTRUCTION INDUSTRY, PROCEDIA ENGINEERING, 145, PP. 940-947, (2016); ALHOWAISH, ABDULKARIM K., CAUSALITY BETWEEN THE CONSTRUCTION SECTOR AND ECONOMIC GROWTH: THE CASE OF SAUDI ARABIA, INTERNATIONAL REAL ESTATE REVIEW, 18, 1, PP. 131-147, (2015); MIDDLE EAST J MANAG, (2016); ALSHIHRI, SAAD, RISK FACTORS THAT LEAD TO TIME AND COST OVERRUNS OF BUILDING PROJECTS IN SAUDI ARABIA, BUILDINGS, 12, 7, (2022); ALSULAMY, SALEH HAMED, INVESTIGATING CRITICAL FAILURE DRIVERS OF CONSTRUCTION PROJECT AT PLANNING STAGE IN SAUDI ARABIA, FRONTIERS IN ENGINEERING AND BUILT ENVIRONMENT, 2, 3, PP. 154-166, (2022); ALTENEIJI, KHALIFA, A REVIEW OF CRITICAL SUCCESS FACTORS FOR PUBLIC–PRIVATE PARTNERSHIPS IN AFFORDABLE HOUSING, INTERNATIONAL JOURNAL OF SYSTEM ASSURANCE ENGINEERING AND MANAGEMENT, 11, 6, PP. 1192-1203, (2020)",
+          "author_keywords": "CONSTRUCTION PROJECT MANAGEMENT; CRITICAL SUCCESS FACTORS; QUESTIONNAIRE SURVEY; SAUDI ARABIA; SUSTAINABLE PROJECT PERFORMANCE; RESOURCE ALLOCATION; STRATEGIC PLANNING; CONSTRUCTION PROJECT MANAGEMENT; CONSTRUCTION SECTORS; CRITICAL SUCCESS FACTOR; PROJECT PERFORMANCE; QUESTIONNAIRE SURVEYS; SAUDI ARABIA; SUCCESS FACTORS; SUSTAINABLE CONSTRUCTION; SUSTAINABLE PROJECT; SUSTAINABLE PROJECT PERFORMANCE; PROJECT MANAGEMENT",
+          "index_keywords": "RESOURCE ALLOCATION; STRATEGIC PLANNING; CONSTRUCTION PROJECT MANAGEMENT; CONSTRUCTION SECTORS; CRITICAL SUCCESS FACTOR; PROJECT PERFORMANCE; QUESTIONNAIRE SURVEYS; SAUDI ARABIA; SUCCESS FACTORS; SUSTAINABLE CONSTRUCTION; SUSTAINABLE PROJECT; SUSTAINABLE PROJECT PERFORMANCE; PROJECT MANAGEMENT",
+          "chemicals_cas": "nan",
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85216661667",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85216661667&DOI=10.1080%2F13467581.2025.2454616&PARTNERID=40&MD5=DC3CCCF22D636BE9C3379DEEE7DEBE00",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 9779,
+      "sample_rows": [
+        {
+          "sr": "OLIVEIRA C, 2017, PROCEDIA COMPUT SCI",
+          "authorid": "FERNANDES_G_GABRIELA_FERNANDES_0000-0002-2715-9826",
+          "authororder": 3,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "LALMI A, 2021, PROCEDIA COMPUT SCI",
+          "authorid": "FERNANDES_G_GABRIELA_FERNANDES_0000-0002-2715-9826",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "FERNANDES G, 2022",
+          "authorid": "FERNANDES_G_GABRIELA_FERNANDES_0000-0002-2715-9826",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 7815,
+      "sample_rows": [
+        {
+          "authorid": "FERNANDES_G_GABRIELA_FERNANDES_0000-0002-2715-9826",
+          "authorname": "FERNANDES G.",
+          "authorfullname": "GABRIELA FERNANDES",
+          "orcid": "0000-0002-2715-9826",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "HOBBS_B_BRIAN_HOBBS_0000-0002-9475-3841",
+          "authorname": "HOBBS B.",
+          "authorfullname": "BRIAN HOBBS",
+          "orcid": "0000-0002-9475-3841",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "NONAKA_I_IKUJIRO_NONAKA_0000-0003-4823-5098",
+          "authorname": "NONAKA I.",
+          "authorfullname": "IKUJIRO NONAKA",
+          "orcid": "0000-0003-4823-5098",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3972,
+      "sample_rows": [
+        {
+          "sr": "GAGGIOTTI H, 2025, ",
+          "sr_ref": "CICMIL S, 2006"
+        },
+        {
+          "sr": "ALGHURIED A, 2025, J ASIAN ARCHIT BUILD",
+          "sr_ref": "COSTANTINO F, 2015"
+        },
+        {
+          "sr": "ALGHURIED A, 2025, J ASIAN ARCHIT BUILD",
+          "sr_ref": "ALBERT B, 2010"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 549,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": "nan",
+          "journal": "APPLIED MECHANICS AND MATERIALS"
+        },
+        {
+          "journal_id": 2,
+          "source_title": "nan",
+          "journal": "INTERNATIONAL JOURNAL OF MECHANICAL ENGINEERING AND TECHNOLOGY"
+        },
+        {
+          "journal_id": 3,
+          "source_title": "nan",
+          "journal": "INTERNATIONAL JOURNAL OF MULTIMEDIA AND UBIQUITOUS ENGINEERING"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3269,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "ZHANG L, 2014,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 2,
+          "sr": "RAMESH E, 2018,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 3,
+          "sr": "FIAZ MW, 2013,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 394,
+      "sample_rows": [
+        {
+          "sr": "BOTTER C, 1982",
+          "tos": "root",
+          "author": "BOTTER C.H.",
+          "title": "PROJECT MANAGEMENT: A SYSTEMS APPROACH TO PLANNING, SCHEDULING AND CONTROLLING",
+          "year": 1982,
+          "doi": "10.1016/0377-2217(82)90164-3",
+          "author_keywords": "nan"
+        },
+        {
+          "sr": "MEREDITH J, 1989",
+          "tos": "root",
+          "author": "MEREDITH J.R.; MANTEL S.J.",
+          "title": "PROJECT MANAGEMENT — A MANAGERIAL APPROACH",
+          "year": 1989,
+          "doi": "10.1016/0377-2217(89)90451-7",
+          "author_keywords": "SCOPE (COMPUTER SCIENCE); SUBSEA; SYSTEM INTEGRATION"
+        },
+        {
+          "sr": "NONAKA I, 1994, ORGAN SCI",
+          "tos": "root",
+          "author": "NONAKA I.",
+          "title": "A DYNAMIC THEORY OF ORGANIZATIONAL KNOWLEDGE CREATION",
+          "year": 1994,
+          "doi": "10.1287/ORSC.5.1.14",
+          "author_keywords": "TACIT KNOWLEDGE; KNOWLEDGE CREATION; EXPLICIT KNOWLEDGE; DYNAMIC CAPABILITIES; THEME (COMPUTING)"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 3412
+}

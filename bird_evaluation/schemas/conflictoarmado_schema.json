@@ -1,0 +1,1091 @@
+{
+  "db_name": "conflictoarmado",
+  "db_path": "db\\sqlite\\conflictoarmado.db",
+  "db_size_bytes": 18149376,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 15479,
+      "sample_rows": [
+        {
+          "sr": "GÓMEZ–RESTREPO C, 2023, SCI REP",
+          "authorid": "ORCID:0000-0002-9013-5384",
+          "affiliation": "PONTIFICIA UNIVERSIDAD JAVERIANA, CO",
+          "country": "COLOMBIA"
+        },
+        {
+          "sr": "GÓMEZ–RESTREPO C, 2016, REV COLOMB PSIQUIATR",
+          "authorid": "ORCID:0000-0002-9013-5384",
+          "affiliation": "HOSPITAL UNIVERSITARIO SAN IGNACIO, CO",
+          "country": "COLOMBIA"
+        },
+        {
+          "sr": "MARTÍNEZ N, 2016, REV COLOMB PSIQUIATR",
+          "authorid": "ORCID:0000-0002-9013-5384",
+          "affiliation": "PONTIFICIA UNIVERSIDAD JAVERIANA, CO",
+          "country": "COLOMBIA"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 6395,
+      "sample_rows": [
+        {
+          "sr": "AM SUÁREZ, 2025, ",
+          "title": "THE IMPACT OF ARMED CONFLICT ON EDUCATIONAL OUTCOMES IN COLOMBIA: A MULTILEVEL ANALYSIS USING OPEN DATA FROM PERIODS OF HIGH AND LOW CONFLICT INTENSITY",
+          "abstract": "COLOMBIA'S ARMED CONFLICT HAS PROFOUNDLY AFFECTED THE LIVES AND EDUCATION OF ITS YOUTH. THIS STUDY INVESTIGATES THE IMPACT OF ARMED CONFLICT ON EDUCATIONAL OUTCOMES BY USING A THREE-LEVEL HIERARCHICAL LINEAR MODEL (HLM) TO ANALYZE STUDENTS’ ACADEMIC PERFORMANCE AT THE MUNICIPAL SCHOOL AND INDIVIDUAL LEVELS. DATA WERE GATHERED FOR THE YEARS 2002, MARKED BY THE HIGHEST CONFLICT INTENSITY, AND 2017, THE LOWEST CONFLICT INTENSITY FOLLOWING THE PEACE AGREEMENT. A MUNICIPAL-LEVEL CONFLICT INTENSITY INDEX WAS CREATED BY INTEGRATING DATA ON HOMICIDES, FORCED DISAPPEARANCES, KIDNAPPINGS, DISPLACEMENT, AND THE RECRUITMENT OF MINORS, RESULTING IN A MORE ACCURATE ASSESSMENT OF VIOLENCE IN EACH MUNICIPALITY. THE ENROLLMENT OF CONFLICT VICTIMS AT THE SCHOOL LEVEL CAPTURES THE DIRECT IMPACT OF VIOLENCE ON STUDENTS, SERVING AS AN ADDITIONAL LENS THROUGH WHICH TO ASSESS THE CONFLICT'S INFLUENCE ON EDUCATIONAL OUTCOMES. THE MEASURE OF ACADEMIC PERFORMANCE WAS THE SABER 11 RESULTS, COLOMBIA'S NATIONAL LARGE-SCALE ASSESSMENT PROGRAM, WHICH EVALUATES ALL GRADUATING HIGH SCHOOL STUDENTS IN CORE COMPETENCIES, INCLUDING READING, QUANTITATIVE REASONING, SCIENCE, ENGLISH AS A FOREIGN LANGUAGE (EFL), AND CIVICS AND CITIZENSHIP. THE FINDINGS REVEAL A SIGNIFICANT IMPACT OF VIOLENCE ON EDUCATIONAL OUTCOMES IN BOTH YEARS. ADDITIONALLY, WHILE THE ENROLLMENT OF CONFLICT-AFFECTED STUDENTS NEGATIVELY PREDICTED ACADEMIC PERFORMANCE IN 2002, THIS EFFECT WAS NOT SIGNIFICANT IN 2017, DESPITE A HIGHER PROPORTION OF VICTIMIZED STUDENTS ENROLLED IN SCHOOLS. THE RESULTS ALSO ALIGN WITH PREVIOUS RESEARCH INDICATING THAT FEMALE STUDENTS, THOSE FROM LOW SOCIO-ECONOMIC BACKGROUNDS, AND THOSE ATTENDING PUBLIC OR RURAL SCHOOLS CONSISTENTLY PERFORM AT LOWER LEVELS. IN CONTRAST, MALE STUDENTS, THOSE FROM WEALTHIER FAMILIES, PRIVATE SCHOOLS, AND URBAN AREAS TEND TO ACHIEVE HIGHER EDUCATIONAL OUTCOMES. THIS RESEARCH ENHANCES THE UNDERSTANDING OF HOW ARMED CONFLICT INFLUENCES EDUCATION AND PROVIDES EVIDENCE TO GUIDE TARGETED INTERVENTIONS, PARTICULARLY IN POST-CONFLICT REGIONS. THE FINDINGS AIM TO INFORM STRATEGIES FOR CONFLICT PREVENTION AND RESOLUTION WITHIN COLOMBIA'S EDUCATIONAL SYSTEM, SUPPORTING EQUITABLE AND RESILIENT LEARNING ENVIRONMENTS. © 2025 THE AUTHORS",
+          "year": 2025,
+          "author": "SUÁREZ, A.M.; GÓMEZ, R.L.",
+          "author_full_names": "ANA MARIA SUAREZ; RICARDO L. GOMEZ",
+          "authors_id": "54884455800; 57218570277",
+          "authors_with_affiliations": "SUÁREZ, ANA MARÍA, COLLEGE OF EDUCATION, UNIVERSITY OF ANTIOQUIA, MEDELLIN, DC, UNITED STATES; GÓMEZ, RICARDO L., COLLEGE OF EDUCATION, UNIVERSITY OF ANTIOQUIA, MEDELLIN, DC, UNITED STATES",
+          "affiliations": "COLLEGE OF EDUCATION, UNIVERSITY OF ANTIOQUIA, MEDELLIN, DC, UNITED STATES",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "INTERNATIONAL JOURNAL OF EDUCATIONAL RESEARCH OPEN",
+          "source_title": "nan",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "100499",
+          "doi": "10.1016/J.IJEDRO.2025.100499",
+          "issn": "26663740",
+          "isbn": "nan",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "ELSEVIER LTD",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS",
+          "cited_by": 0,
+          "references": "UNDEFINED, (2016); UNDEFINED, (2021); AHMAD, NASIR, INTERNAL DISPLACEMENT: RELATIONSHIP OF MENTAL HEALTH AND EDUCATION OF CHILDREN IN SWAT, PAKISTAN, PAKISTAN JOURNAL OF MEDICAL SCIENCES, 36, 5, PP. 909-913, (2020); ARCHER, LOUISE, NOT GIRLY, NOT SEXY, NOT GLAMOROUS': PRIMARY SCHOOL GIRLS' AND PARENTS' CONSTRUCTIONS OF SCIENCE ASPIRATIONS1, PEDAGOGY, CULTURE AND SOCIETY, 21, 1, PP. 171-194, (2013); ARIZA, JOHN FREDY, ARMED CONFLICT AND ACADEMIC PERFORMANCE. A SPATIAL APPROACH FOR COLOMBIA, CRIME, LAW AND SOCIAL CHANGE, 80, 5, PP. 503-523, (2023); ASSEFA, YALALEM, THE IMPACT OF ARMED VIOLENCE ON STUDENTS' EDUCATIONAL ATTAINMENT AND THE ROLE OF PARENTS IN RESILIENCE SCHOOLING AND THE EDUCATION PROCESS, HELIYON, 8, 12, (2022); BEYOND GREED WHY ARMED GROUPS TAX, (2021); UNDEFINED, (2021); FEDESARROLLO COLECCIONES EDUCACION, (2003); BATES, DOUGLAS M., FITTING LINEAR MIXED-EFFECTS MODELS USING LME4, JOURNAL OF STATISTICAL SOFTWARE, 67, 1, (2015)",
+          "author_keywords": "ARMED CONFLICT; COLOMBIA; EDUCATION; MULTILEVEL ANALYSIS; OPEN DATA; YOUTH",
+          "index_keywords": "NAN",
+          "chemicals_cas": "nan",
+          "molecular_sequence_numbers": null,
+          "funding_texts": "FUNDING TEXT 1: WE THANK THE ADMINISTRATIVE STAFF OF THE COLLEGE OF EDUCATION AND THE OFFICE OF THE VICE CHANCELLOR FOR RESEARCH AT UNIVERSITY OF ANTIOQUIA FOR THEIR SUPPORT DURING THIS STUDY. WE ALSO ACKNOWLEDGE THE BLIND REVIEWERS FOR THEIR CONSTRUCTIVE FEEDBACK, WHICH IMPROVED THE QUALITY OF THIS WORK. THE INTERPRETATIONS, CONCLUSIONS, AND ANALYSES ARE SOLELY THE RESPONSIBILITY OF THE AUTHORS AND DO NOT REPRESENT OR BIND MINCIENCIAS OR THE AFFILIATED INSTITUTIONS. THE ORIGINAL DATA, DATA DICTIONARIES, AND CODE FILES SUPPORTING THE CONCLUSIONS OF THIS ARTICLE ARE AVAILABLE UPON REQUEST.; FUNDING TEXT 2: THIS STUDY WAS SUPPORTED BY THE MINISTRY OF SCIENCE, TECHNOLOGY, AND INNOVATION OF COLOMBIA (MINCIENCIAS) THROUGH GRANT #CT 213-2023, AWARDED UNDER THE \\U201CPROGRAMA ORQU\\U00EDDEAS, MUJERES EN LA CIENCIA: AGENTES PARA LA PAZ\\U201D (ORCHIDS PROGRAM, WOMEN IN SCIENCE: AGENTS FOR PEACE). ADDITIONAL FUNDING WAS PROVIDED BY UNIVERSITY OF ANTIOQUIA.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105008585116",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105008585116&DOI=10.1016%2FJ.IJEDRO.2025.100499&PARTNERID=40&MD5=BF6B651F319A35527501DB3BEFECB137",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "MÁ PARADA-BERNAL, 2025, ",
+          "title": "WOMEN JOURNALISTS AND POLITICAL VIOLENCE IN COLOMBIA: A HISTORICAL ANALYSIS OF CRIMES AGAINST HUMANITY SINCE THE 20TH CENTURY; MULHERES JORNALISTAS E VIOLÊNCIA POLÍTICA NA COLÔMBIA: ANÁLISE HISTÓRICA DE CRIMES DE LESA-HUMANIDADE DESDE O SÉCULO XX; MUJERES PERIODISTAS Y VIOLENCIA POLÍTICA EN COLOMBIA: ANÁLISIS HISTÓRICO DE CRÍMENES DE LESA HUMANIDAD DESDE EL SIGLO XX",
+          "abstract": "THIS ARTICLE EXPLORES THE FIELD OF RESEARCH THAT EXAMINES THE RELATIONSHIP BETWEEN JOURNALISM, HUMAN RIGHTS AND POLITICAL VIOLENCE. SPECIFICALLY, IT ADDRESSES THE INVESTIGATION OF CASES THAT HAVE BEEN CLASSIFIED BY NATIONAL OR INTERNATIONAL JURISDICTIONS AS CRIMES AGAINST HUMANITY, COMMITTED AGAINST WOMEN JOURNALISTS IN COLOMBIA IN THE COURSE OF THEIR PROFESSIONAL DUTIES, ESPECIALLY DURING THE INTERNAL ARMED CONFLICT SINCE THE 20TH CENTURY. TO THIS END, AND BASED ON A VARIETY OF DOCUMENTARY SOURCES, THE ARTICLE ANALYZES THE CASES OF SILVIA MARGARITA DUZÁN SÁENZ, DIANA TURBAY QUINTERO, ELSA CONSTANZA ALVARADO CHACÓN, JINETH BEDOYA LIMA AND CLAUDIA JULIETA DUQUE ORREGO. THE AIM IS TO IDENTIFY COMMON FEATURES IN TERMS OF PATTERNS OF VIOLENCE AND EXPLANATORY CONTEXTS, AS WELL AS THE APPLICATION OF THE PRINCIPLES OF TRUTH, JUSTICE, REPARATION AND NON-REPETITION. © 2025 UNIVERSIDAD NACIONAL DE COLOMBIA. ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "PARADA-BERNAL, M.Á.; CHOACHÍ-GONZÁLEZ, H.A.",
+          "author_full_names": "MIGUEL BERNAL; HELBERTH AUGUSTO CHOACHI-GONZALEZ",
+          "authors_id": "60089404800; 60088971200",
+          "authors_with_affiliations": "PARADA-BERNAL, MIGUEL ÁNGEL, UNIVERSIDADE DE SANTIAGO DE COMPOSTELA, SANTIAGO DE COMPOSTELA, A CORUNA, SPAIN, UNIVERSITÉ RENNES 2, RENNES, BRITTANY, FRANCE, UNIVERSIDAD DISTRITAL FRANCISCO JOSÉ DE CALDAS, BOGOTA, COLOMBIA; CHOACHÍ-GONZÁLEZ, HELBERTH AUGUSTO, UNIVERSIDAD NACIONAL DE COLOMBIA, BOGOTA, COLOMBIA, UNIVERSIDAD PEDAGÓGICA NACIONAL, BOGOTA, BOGOTA, COLOMBIA",
+          "affiliations": "UNIVERSIDADE DE SANTIAGO DE COMPOSTELA, SANTIAGO DE COMPOSTELA, A CORUNA, SPAIN; UNIVERSITÉ RENNES 2, RENNES, BRITTANY, FRANCE; UNIVERSIDAD DISTRITAL FRANCISCO JOSÉ DE CALDAS, BOGOTA, COLOMBIA; UNIVERSIDAD NACIONAL DE COLOMBIA, BOGOTA, COLOMBIA; UNIVERSIDAD PEDAGÓGICA NACIONAL, BOGOTA, BOGOTA, COLOMBIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "HISTORELO",
+          "source_title": "nan",
+          "page_start": "167",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "nan",
+          "doi": "10.15446/HISTORELO.V17N40.114465",
+          "issn": "2145132X",
+          "isbn": "nan",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+          "language": "SPANISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS",
+          "cited_by": 0,
+          "references": "SIGNO Y PENSAMIENTO, (1996); MARIO Y ELSA HOY Y SIEMPRE, (1998); VIOLENCIA CONTRA LOS PERIODISTAS CONFIGURACION DEL FENOMENO METODOLOGIAS Y MECANISMOS DE INTERVENCION DE ORGANIZACIONES INTERNACIONALES DE DEFENSA DE LA LIBERTAD DE EXPRESION, (2019); JUSTICIA Y PAZ TIERRAS Y TERRITORIOS EN LAS VERSIONES DE LOS PARAMILITARES, (2012); LA PALABRA Y EL SILENCIO LA VIOLENCIA CONTRA PERIODISTAS EN COLOMBIA 1977 2015, (2015); TODO PASO FRENTE A NUESTROS OJOS EL GENOCIDIO DE LA UNION PATRIOTICA 1984 2002, (2018); ASESINATOS DE MARIO CALDERON ELSA Y CARLOS ALVARADO SON CRIMENES DE LESA HUMANIDAD FISCALIA, (2017); LINEAMIENTOS METODOLOGICOS ESCUCHAR RECONOCER Y COMPRENDER PARA TRANSFORMAR, (2019); HAY FUTURO SI HAY VERDAD INFORME FINAL DE LA COMISION PARA EL ESCLARECIMIENTO DE LA VERDAD LA CONVIVENCIA Y LA NO REPETICION, (2022); MARIO Y ELSA HOY Y SIEMPRE, (1998)",
+          "author_keywords": "ARMED CONFLICT; CRIME AGAINST HUMANITY; GENDER-BASED VIOLENCE; JOURNALISM; JUSTICE",
+          "index_keywords": "NAN",
+          "chemicals_cas": "nan",
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105015306805",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105015306805&DOI=10.15446%2FHISTORELO.V17N40.114465&PARTNERID=40&MD5=BB2038F837A5452FB19072BD5789D91A",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "S SVALLFORS, 2025, SOC SCI MED",
+          "title": "ARMED CONFLICT AND BIRTHWEIGHT: THE ROLE OF ORGANIZED VIOLENCE AND ANTI-COCA FUMIGATION IN COLOMBIA",
+          "abstract": "ARMED CONFLICT HAS BEEN ASSOCIATED WITH ADVERSE PREGNANCY OUTCOMES, WITH LONG-TERM NEGATIVE HEALTH EFFECTS FOR CURRENT AND FUTURE GENERATIONS. THIS STUDY ANALYZES BIRTHWEIGHT IN COLOMBIA, WHERE A LONG-STANDING CONFLICT HAS CREATED MULTIPLE STRESSORS THAT MAY IMPAIR MATERNAL AND CHILD HEALTH, INCLUDING HIGH LEVELS OF CONFLICT MORTALITY AND ANTI-COCA FUMIGATION. WE ANALYZE BIRTHS IN 2000–2016 USING DEMOGRAPHIC AND HEALTH SURVEY DATA FROM 2004/2005, 2009/2010 AND 2015/2016, WHICH IDENTIFIED WOMEN'S BIRTHS IN THE LAST FIVE YEARS, COMBINED WITH MONTHLY INFORMATION ABOUT LOCAL ORGANIZED VIOLENCE AND ANTI-COCA FUMIGATION. FIXED EFFECTS MODELS ACCOUNT FOR THE MOTHER'S CHARACTERISTICS AND PREGNANCY-RELATED FACTORS. WE ASSESS BOTH MAIN EFFECTS AND HETEROGENEOUS EFFECTS ACCORDING TO THE MOTHER'S LEVEL OF EDUCATION, EXPOSURE DURING DIFFERENT TRIMESTERS AND AT TWO LEVELS OF SPATIAL AGGREGATION, AS WELL AS THE COMPOUNDING RISKS OF BEING EXPOSED TO BOTH VIOLENCE AND FUMIGATION. OUR STUDY SHOWS THAT LOCAL EXPOSURE TO ORGANIZED VIOLENCE DURING PREGNANCY IS DETRIMENTAL TO INTRAUTERINE GROWTH, RESULTING IN LOWER BIRTHWEIGHT. MORE LOCALIZED EXPOSURE TO FUMIGATION WAS NOT SIGNIFICANTLY RELATED TO BIRTHWEIGHT, POTENTIALLY DUE TO THE LOW SHARE OF SAMPLED WOMEN BEING EXPOSED AND SELECTION INTO LIVE BIRTH. HOWEVER, EXPOSURE MEASURED AT MORE AGGREGATED LEVELS SIGNIFICANTLY PREDICTED REDUCED INTRAUTERINE GROWTH. THESE WITHIN-FAMILY EFFECTS ARE PARTICULARLY STRONG AMONG LESS EDUCATED MOTHERS. FURTHER, OUR FINDINGS SUGGEST COMPOUNDING RISKS OF EXPOSURE TO BOTH HAZARDS. THE FINDINGS INDICATE A SCARRING EFFECT FROM ARMED CONFLICT ON NEWBORNS THAT MAY IMPAIR THEIR FUTURE HEALTH AND SOCIOECONOMIC STATUS OUTCOMES. THE RESULTS HIGHLIGHT THE CRITICAL ROLE THAT CONTEXT PLAYS IN SHAPING INDIVIDUAL HEALTH OUTCOMES AND THE IMPORTANCE OF INTERSECTIONAL APPROACHES IN FUTURE RESEARCH AND INTERVENTIONS. © 2025 THE AUTHORS",
+          "year": 2025,
+          "author": "SVALLFORS, S.; BILLINGSLEY, S.; ØSTBY, G.; ARADHYA, S.",
+          "author_full_names": "SIGNE SVALLFORS; SUNNEE BILLINGSLEY; GUDRUN ØSTBY; SIDDARTHA ARADHYA",
+          "authors_id": "57207815898; 26434243800; 23668703700; 57220398467",
+          "authors_with_affiliations": "SVALLFORS, SIGNE, DEPARTMENT OF SOCIOLOGY, STOCKHOLMS UNIVERSITET, STOCKHOLM, STOCKHOLM, SWEDEN; BILLINGSLEY, SUNNEE, DEPARTMENT OF SOCIOLOGY, STOCKHOLMS UNIVERSITET, STOCKHOLM, STOCKHOLM, SWEDEN; ØSTBY, GUDRUN, INTERNATIONAL PEACE RESEARCH INSTITUTE, OSLO, OSLO, OSLO, NORWAY; ARADHYA, SIDDARTHA, DEPARTMENT OF SOCIOLOGY, STOCKHOLMS UNIVERSITET, STOCKHOLM, STOCKHOLM, SWEDEN",
+          "affiliations": "DEPARTMENT OF SOCIOLOGY, STOCKHOLMS UNIVERSITET, STOCKHOLM, STOCKHOLM, SWEDEN; INTERNATIONAL PEACE RESEARCH INSTITUTE, OSLO, OSLO, OSLO, NORWAY",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "SOCIAL SCIENCE AND MEDICINE",
+          "source_title": "SOC SCI MED",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "118285",
+          "doi": "10.1016/J.SOCSCIMED.2025.118285",
+          "issn": "18735347; 02779536",
+          "isbn": "nan",
+          "coden": "SSMDE",
+          "source": "SCOPUS",
+          "publisher": "ELSEVIER LTD",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; HYBRID GOLD OPEN ACCESS",
+          "cited_by": 0,
+          "references": "ALMOND, DOUGLAS, KILLING ME SOFTLY: THE FETAL ORIGINS HYPOTHESIS, JOURNAL OF ECONOMIC PERSPECTIVES, 25, 3, PP. 153-172, (2011); EL SISTEMA DE ASPERSIONES AEREAS DEL PLAN COLOMBIA Y SUS IMPACTOS SOBRE EL ECOSISTEMA Y LA SALUD EN LA FRONTERA ECUATORIANA, (2007); BARKER, DAVID J.P., FETAL ORIGINS OF CORONARY HEART DISEASE, BMJ, 311, 6998, (1995); BAUER, GRETA R., INCORPORATING INTERSECTIONALITY THEORY INTO POPULATION HEALTH RESEARCH METHODOLOGY: CHALLENGES AND THE POTENTIAL TO ADVANCE HEALTH EQUITY, SOCIAL SCIENCE AND MEDICINE, 110, PP. 10-17, (2014); BENNER, PETER, MODELING GLYPHOSATE AERIAL SPRAY DRIFT AT THE ECUADOR-COLOMBIA BORDER, APPLIED MATHEMATICAL MODELLING, 40, 1, PP. 373-387, (2016); BEN-SHLOMO, YOAV, A LIFE COURSE APPROACH TO CHRONIC DISEASE EPIDEMIOLOGY: CONCEPTUAL MODELS, EMPIRICAL CHALLENGES AND INTERDISCIPLINARY PERSPECTIVES, INTERNATIONAL JOURNAL OF EPIDEMIOLOGY, 31, 2, PP. 285-293, (2002); BLANC, ANN KLIMAS, MONITORING LOW BIRTH WEIGHT: AN EVALUATION OF INTERNATIONAL ESTIMATES AND AN UPDATED ESTIMATION PROCEDURE, BULLETIN OF THE WORLD HEALTH ORGANIZATION, 83, 3, PP. 178-185, (2005); BOEKE, CAROLINE E., VALIDITY OF MATERNAL BIRTHWEIGHT RECALL AMONG COLOMBIAN CHILDREN, MATERNAL AND CHILD HEALTH JOURNAL, 16, 4, PP. 753-759, (2012); BOZZOLI, CARLOS GUILLERMO, THE WEIGHT OF THE CRISIS: EVIDENCE FROM NEWBORNS IN ARGENTINA, REVIEW OF ECONOMICS AND STATISTICS, 96, 3, PP. 550-562, (2014); BROWN, RYAN P., THE MEXICAN DRUG WAR AND EARLY-LIFE HEALTH: THE IMPACT OF VIOLENT CRIME ON BIRTH OUTCOMES, DEMOGRAPHY, 55, 1, PP. 319-340, (2018)",
+          "author_keywords": "ARMED CONFLICT; BIRTHWEIGHT; CHILD HEALTH; COLOMBIA; GLYPHOSATE; MATERNAL HEALTH; ORGANIZED VIOLENCE",
+          "index_keywords": "GLYPHOSATE; CHILD HEALTH; MATERNAL HEALTH; POLITICAL VIOLENCE; PREGNANCY; PUBLIC HEALTH; ACCURACY; ADOLESCENT; ADULT; ADVERSE OUTCOME; ANTICOCA FUMIGATION; ARTICLE; BIRTH WEIGHT; CHILD; CHILDHOOD; COHORT ANALYSIS; COLOMBIA; CONTROLLED STUDY; DEMOGRAPHICS; EDUCATION; EDUCATIONAL STATUS; FEMALE; FIRST TRIMESTER PREGNANCY; FUMIGATION; GESTATIONAL AGE; GOVERNMENT; HEALTH SURVEY; HOUSEHOLD INCOME; HUMAN; INTRAUTERINE GROWTH RETARDATION; LIVE BIRTH; MAJOR CLINICAL STUDY; MATERNAL AGE; MATERNAL WELFARE; MORTALITY; ORGANIZED VIOLENCE; PERINATAL MORTALITY; PHYSIOLOGICAL STRESS; PREGNANCY OUTCOME; PRENATAL EXPOSURE; PREVALENCE; RETROSPECTIVE STUDY; SCIENTIFIC LITERATURE; SECOND TRIMESTER PREGNANCY; SENSITIVITY ANALYSIS; SOCIAL STATUS; SOCIOLOGY; SPATIAL ANALYSIS; SPONTANEOUS ABORTION; THIRD TRIMESTER PREGNANCY; VIOLENCE; WAR; YOUNG ADULT; EPIDEMIOLOGY; NEWBORN; PSYCHOLOGY; ADOLESCENT; ADULT; ARMED CONFLICTS; BIRTH WEIGHT; FEMALE; HUMANS; INFANT, NEWBORN; PREGNANCY; PREGNANCY OUTCOME; VIOLENCE",
+          "chemicals_cas": "GLYPHOSATE, 1071-83-6",
+          "molecular_sequence_numbers": null,
+          "funding_texts": "SS ACKNOWLEDGES SUPPORT FROM THE KNUT & ALICE WALLENBERG FOUNDATION (GRANT NUMBER 2023.0151).",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 40479802,
+          "eid": "2-S2.0-105007292172",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105007292172&DOI=10.1016%2FJ.SOCSCIMED.2025.118285&PARTNERID=40&MD5=A39E48E1486FF4A9CC8D4117F2368A83",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "openalex_work_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "openalexauthorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "personid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 15699,
+      "sample_rows": [
+        {
+          "sr": "GÓMEZ–RESTREPO C, 2023, SCI REP",
+          "openalex_work_id": "nan",
+          "authorid": "ORCID:0000-0002-9013-5384",
+          "authororder": 1,
+          "correspondingauthor": "false",
+          "openalexauthorid": "nan",
+          "personid": "ORCID:0000-0002-9013-5384"
+        },
+        {
+          "sr": "GÓMEZ–RESTREPO C, 2016, REV COLOMB PSIQUIATR",
+          "openalex_work_id": "nan",
+          "authorid": "ORCID:0000-0002-9013-5384",
+          "authororder": 1,
+          "correspondingauthor": "false",
+          "openalexauthorid": "nan",
+          "personid": "ORCID:0000-0002-9013-5384"
+        },
+        {
+          "sr": "MARTÍNEZ N, 2016, REV COLOMB PSIQUIATR",
+          "openalex_work_id": "nan",
+          "authorid": "ORCID:0000-0002-9013-5384",
+          "authororder": 6,
+          "correspondingauthor": "false",
+          "openalexauthorid": "nan",
+          "personid": "ORCID:0000-0002-9013-5384"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "openalexauthorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "personid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 12102,
+      "sample_rows": [
+        {
+          "authorid": "ORCID:0000-0002-9013-5384",
+          "authorname": "GÓMEZ–RESTREPO C.",
+          "authorfullname": "CARLOS GÓMEZ–RESTREPO",
+          "orcid": "0000-0002-9013-5384",
+          "researcherid": null,
+          "email": null,
+          "openalexauthorid": "nan",
+          "personid": "ORCID:0000-0002-9013-5384"
+        },
+        {
+          "authorid": "ORCID:0000-0003-2201-7404",
+          "authorname": "CAMPO‐ARIAS A.",
+          "authorfullname": "ADALBERTO CAMPO‐ARIAS",
+          "orcid": "0000-0003-2201-7404",
+          "researcherid": null,
+          "email": null,
+          "openalexauthorid": "nan",
+          "personid": "ORCID:0000-0003-2201-7404"
+        },
+        {
+          "authorid": "ORCID:0000-0002-9461-7997",
+          "authorname": "HERAZO E.",
+          "authorfullname": "EDWIN HERAZO",
+          "orcid": "0000-0002-9461-7997",
+          "researcherid": null,
+          "email": null,
+          "openalexauthorid": "nan",
+          "personid": "ORCID:0000-0002-9461-7997"
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 6506,
+      "sample_rows": [
+        {
+          "sr": "AM SUÁREZ, 2025, ",
+          "sr_ref": "AHMAD N, 2020, PAK J MED SCI"
+        },
+        {
+          "sr": "AM SUÁREZ, 2025, ",
+          "sr_ref": "ARCHER L, 2013, PEDAGOG CULT SOC"
+        },
+        {
+          "sr": "AM SUÁREZ, 2025, ",
+          "sr_ref": "ARIZA J, 2023"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 914,
+      "sample_rows": [
+        {
+          "journal_id": 12002,
+          "source_title": "J HIST BEHAV SCI",
+          "journal": "JOURNAL OF THE HISTORY OF THE BEHAVIORAL SCIENCES"
+        },
+        {
+          "journal_id": 12005,
+          "source_title": "J TRAUMA STRESS",
+          "journal": "JOURNAL OF TRAUMATIC STRESS"
+        },
+        {
+          "journal_id": 12006,
+          "source_title": "J VOCAT BEHAV",
+          "journal": "JOURNAL OF VOCATIONAL BEHAVIOR"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3351,
+      "sample_rows": [
+        {
+          "journal_id": 12002,
+          "sr": "JAWORSKI G, 1998, J HIST BEHAV SCI",
+          "year": 1998,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": 1998,
+          "journal_abbr": "nan"
+        },
+        {
+          "journal_id": 12005,
+          "sr": "BONANNO G, 2024, J TRAUMA STRESS",
+          "year": 2024,
+          "rank": 3633,
+          "title": "JOURNAL OF TRAUMATIC STRESS",
+          "type": "journal",
+          "issn": "15736598",
+          "eissn": "08949867",
+          "sjr": "1,185",
+          "sjr_best_quartile": "Q1",
+          "h_index": 161,
+          "total_docs_1999": null,
+          "total_docs_3years": 373,
+          "total_refs": 4809,
+          "total_citations_3years": 1223,
+          "citable_docs_3years": 354,
+          "citations_doc_2years": "2,73",
+          "ref_doc": "47,15",
+          "female": "-",
+          "overton": 0,
+          "sdg": 36,
+          "country": "United States",
+          "region": "Northern America",
+          "publisher": "Wiley-Blackwell",
+          "coverage": "1988-2025",
+          "categories": "Clinical Psychology (Q1); Psychiatry and Mental Health (Q1)",
+          "areas": "Medicine; Psychology",
+          "year_1": 2024,
+          "journal_abbr": "J TRAUMA STRESS"
+        },
+        {
+          "journal_id": 12005,
+          "sr": "CAMPBELL‐SILLS L, 2007, J TRAUMA STRESS",
+          "year": 2007,
+          "rank": 1970,
+          "title": "JOURNAL OF TRAUMATIC STRESS",
+          "type": "journal",
+          "issn": "15736598",
+          "eissn": "08949867",
+          "sjr": "1,340",
+          "sjr_best_quartile": "Q1",
+          "h_index": 161,
+          "total_docs_1999": null,
+          "total_docs_3years": 247,
+          "total_refs": 3669,
+          "total_citations_3years": 685,
+          "citable_docs_3years": 240,
+          "citations_doc_2years": "2,11",
+          "ref_doc": "35,28",
+          "female": "47,93",
+          "overton": 58,
+          "sdg": 0,
+          "country": "United States",
+          "region": "Northern America",
+          "publisher": "Wiley-Blackwell",
+          "coverage": "1988-2025",
+          "categories": "Clinical Psychology (Q1); Psychiatry and Mental Health (Q1)",
+          "areas": "Medicine; Psychology",
+          "year_1": 2007,
+          "journal_abbr": "J TRAUMA STRESS"
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 783,
+      "sample_rows": [
+        {
+          "sr": "FEARON J, 2003, AM POLIT SCI REV",
+          "tos": "root",
+          "author": "FEARON J.D.; LAITIN D.D.",
+          "title": "ETHNICITY, INSURGENCY, AND CIVIL WAR",
+          "year": 2003,
+          "doi": "10.1017/S0003055403000534",
+          "author_keywords": "INSURGENCY; ETHNIC GROUP; SPANISH CIVIL WAR; POLITICS; POLITICAL SCIENCE; GUERRILLA WARFARE; DEVELOPMENT ECONOMICS; DICTATORSHIP; LAW; POLITICAL ECONOMY; SOCIOLOGY; DEMOCRACY; ECONOMICS"
+        },
+        {
+          "sr": "COLLIER P, 2004, OXF ECON PAP",
+          "tos": "root",
+          "author": "COLLIER P.",
+          "title": "GREED AND GRIEVANCE IN CIVIL WAR",
+          "year": 2004,
+          "doi": "10.1093/OEP/GPF064",
+          "author_keywords": "GRIEVANCE; EXPLANATORY POWER; POLITICS; SPANISH CIVIL WAR; PROXY (STATISTICS); POLITICAL ECONOMY; POWER (PHYSICS); ETHNIC GROUP; INEQUALITY; POLITICAL SCIENCE; POLITICAL REPRESSION; CIVIL RIGHTS; SOCIOLOGY; DEVELOPMENT ECONOMICS; LAW; ECONOMICS"
+        },
+        {
+          "sr": "FRANCO S, 2006",
+          "tos": "root",
+          "author": "FRANCO S.; RODRÍGUEZ C.; NARANJO C.B.; BÁEZ L.C.; ROZO P.",
+          "title": "THE EFFECTS OF THE ARMED CONFLICT ON THE LIFE AND HEALTH IN COLOMBIA",
+          "year": 2006,
+          "doi": "10.1590/S1413-81232006000200013",
+          "author_keywords": "ARMED CONFLICT; INDIGENOUS; ETHNIC GROUP; INTERNAL CONFLICT; CONTEXT (ARCHAEOLOGY); HOMICIDE; CRIMINOLOGY; POPULATION; FORCED MIGRATION; POLITICAL SCIENCE; DISPLACEMENT (PSYCHOLOGY); POISON CONTROL; SUICIDE PREVENTION; PSYCHOLOGY; MEDICINE; ENVIRONMENTAL HEALTH; GEOGRAPHY; LAW"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 6395
+}

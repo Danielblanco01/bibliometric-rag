@@ -1,0 +1,1115 @@
+{
+  "db_name": "biomarcadores",
+  "db_path": "db\\sqlite\\biomarcadores.db",
+  "db_size_bytes": 64270336,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 93706,
+      "sample_rows": [
+        {
+          "sr": "LUO Z, 2019, SENS ACTUATORS B CHEM",
+          "authorid": "WANG_Y_YIMIN_WANG_0000-0003-2515-6602",
+          "affiliation": "SICHUAN UNIVERSITY, CN",
+          "country": "CHINA"
+        },
+        {
+          "sr": "QIU Q, 2024, BIOSENS BIOELECTRON",
+          "authorid": "WANG_Y_YIXIAN_WANG_0000-0002-2932-6042",
+          "affiliation": "ZHEJIANG UNIVERSITY, CN",
+          "country": "CHINA"
+        },
+        {
+          "sr": "GUO W, 2014, CELL DEATH DIFFER",
+          "authorid": "WANG_Y_Y_WANG_0000-0002-2932-6042",
+          "affiliation": "PEKING UNIVERSITY, CN",
+          "country": "CHINA"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 10996,
+      "sample_rows": [
+        {
+          "sr": "NSAIRAT H, 2026, CLIN CHIM ACTA",
+          "title": "APTAMER BIOSENSORS IN EARLY BREAST CANCER DETECTION",
+          "abstract": "BREAST CANCER, A LEADING CAUSE OF CANCER-RELATED MORTALITY AMONG WOMEN, NECESSITATES THE DEVELOPMENT OF SENSITIVE AND SPECIFIC DIAGNOSTIC TOOLS FOR EARLY DETECTION AND PERSONALIZED TREATMENT. AN APTAMER-BASED BIOSENSOR (APTASENSOR) IS A BIOSENSOR THAT UTILIZES APTAMERS AS ITS BIORECOGNITION ELEMENT SUCH AS SINGLE-STRANDED DNA OR RNA MOLECULES THAT ARE SPECIFICALLY SELECTED TO BIND TO A TARGET MOLECULE WITH HIGH AFFINITY. APTASENSORS HAVE EMERGED AS PROMISING ALTERNATIVES TO TRADITIONAL METHODS, OFFERING ADVANTAGES SUCH AS HIGH AFFINITY, SPECIFICITY, AND EASE OF SYNTHESIS. THIS REVIEW PROVIDES AN OVERVIEW OF RECENT ADVANCEMENTS IN APTASENSOR TECHNOLOGY FOR BREAST CANCER DIAGNOSTICS, FOCUSING ON THE DETECTION OF KEY BIOMARKERS. IN THIS REVIEW, FIRST AFTER AN OVERVIEW TO DIFFERENT TYPES OF APTASENSORS, WE DISCUSS THE DIFFERENT TYPE OF APTAMER IMMOBILIZATION METHODS ON SENSOR SURFACES USING COVALENT, ADSORPTION, AND THIOL-BASED SELF-ASSEMBLY TECHNIQUES. FURTHERMORE, WE PRESENT DIFFERENT APTASENSOR PLATFORMS, INCLUDING ELECTROCHEMICAL AND OPTICAL APPROACHES, HIGHLIGHTING THEIR DESIGN PRINCIPLES, PERFORMANCE CHARACTERISTICS, AND CLINICAL APPLICATIONS. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2026,
+          "author": "H., NSAIRAT, HAMDI; O.Q.B., ALLELA, OMER QUTAIBA B.; A., SHAREEF, ABDULKAREEM; S.R., JYOTHI, S. RENUKA; P.P., NAYAK, PRIYA PRIYADARSHINI; A.S., CHAUHAN, ASHISH SINGH; H.N., SAMEER, HAYDER NAJI; A., YASEEN, AHMED; Z.H., ATHAB, ZAINAB H.; M., ADIL, MOHANED",
+          "author_full_names": "NSAIRAT, HAMDI (57211348104); ALLELA, OMER QUTAIBA B. (36112733000); SHAREEF, ABDULKAREEM (60000442600); JYOTHI, S. RENUKA (59454814500); NAYAK, PRIYA PRIYADARSHINI (59725979000); CHAUHAN, ASHISH SINGH (59307962500); SAMEER, HAYDER NAJI (58110179700); YASEEN, AHMED (57862443900); ATHAB, ZAINAB H. (59473030000); ADIL, MOHANED (58127772100)",
+          "authors_id": "57211348104; 36112733000; 60000442600; 59454814500; 59725979000; 59307962500; 58110179700; 57862443900; 59473030000; 58127772100",
+          "authors_with_affiliations": "NSAIRAT, HAMDI, FACULTY OF PHARMACY, AL-AHLIYYA AMMAN UNIVERSITY, AMMAN, JORDAN; ALLELA, OMER QUTAIBA B., COLLEGE OF PHARMACY, ALNOOR UNIVERSITY, NINEVEH, IRAQ; SHAREEF, ABDULKAREEM, AHL AL BAYT UNIVERSITY, KARBALA, IRAQ; JYOTHI, S. RENUKA, DEPARTMENT OF BIOTECHNOLOGY AND GENETICS, JAIN (DEEMED-TO-BE UNIVERSITY), BENGALURU, INDIA; NAYAK, PRIYA PRIYADARSHINI, DEPARTMENT OF MEDICAL ONCOLOGY, SIKSHA O ANUSANDHAN (DEEMED TO BE UNIVERSITY), BHUBANESWAR, INDIA; CHAUHAN, ASHISH SINGH, UTTARANCHAL INSTITUTE OF PHARMACEUTICAL SCIENCES, UTTARANCHAL UNIVERSITY, DEHRADUN, INDIA; SAMEER, HAYDER NAJI, COLLAGE OF PHARMACY, NATIONAL UNIVERSITY OF SCIENCE AND TECHNOLOGY, AN NASIRIYAH, IRAQ; YASEEN, AHMED, GILGAMESH UNIVERSITY, BAGHDAD, IRAQ; ATHAB, ZAINAB H., DEPARTMENT OF PHARMACY, AL-ZAHRAWI UNIVERSITY COLLEGE, KARBALA, IRAQ; ADIL, MOHANED, PHARMACY COLLEGE, AL-FARAHIDI UNIVERSITY, BAGHDAD, IRAQ",
+          "affiliations": "AL-AHLIYYA AMMAN UNIVERSITY, AMMAN, JORDAN; ALNOOR UNIVERSITY, NINEVEH, IRAQ; AHL AL BAYT UNIVERSITY, KARBALA, IRAQ; JAIN (DEEMED-TO-BE UNIVERSITY), BENGALURU, INDIA; SIKSHA O ANUSANDHAN (DEEMED TO BE UNIVERSITY), BHUBANESWAR, INDIA; UTTARANCHAL UNIVERSITY, DEHRADUN, INDIA; NATIONAL UNIVERSITY OF SCIENCE AND TECHNOLOGY, AN NASIRIYAH, IRAQ; GILGAMESH UNIVERSITY, BAGHDAD, IRAQ; AL-ZAHRAWI UNIVERSITY COLLEGE, KARBALA, IRAQ; AL-FARAHIDI UNIVERSITY, BAGHDAD, IRAQ",
+          "document_type": "REVIEW",
+          "publication_stage": "FINAL",
+          "journal": "CLINICA CHIMICA ACTA",
+          "source_title": "CLIN CHIM ACTA",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "120536",
+          "doi": "10.1016/J.CCA.2025.120536",
+          "issn": "00098981; 18733492",
+          "isbn": "nan",
+          "coden": "CCATA",
+          "source": "SCOPUS",
+          "publisher": "ELSEVIER B.V.",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "SMOLARZ, BEATA, BREAST CANCER—EPIDEMIOLOGY, CLASSIFICATION, PATHOGENESIS AND TREATMENT (REVIEW OF LITERATURE), CANCERS, 14, 10, (2022); ORRANTIA-BORUNDA, ERASMO, SUBTYPES OF BREAST CANCER, PP. 31-42, (2022); MOL CLIN ONCOL, (2017); NOVODCHUK, INNA, GRAPHENE-BASED FIELD EFFECT TRANSISTOR BIOSENSORS FOR BREAST CANCER DETECTION: A REVIEW ON BIOSENSING STRATEGIES, CARBON, 172, PP. 431-453, (2021); AZAMJAH, NASRINDOKHT, GLOBAL TREND OF BREAST CANCER MORTALITY RATE: A 25-YEAR STUDY, ASIAN PACIFIC JOURNAL OF CANCER PREVENTION, 20, 7, PP. 2015-2020, (2019); DESANTIS, CAROL E., INTERNATIONAL VARIATION IN FEMALE BREAST CANCER INCIDENCE AND MORTALITY RATES, CANCER EPIDEMIOLOGY BIOMARKERS AND PREVENTION, 24, 10, PP. 1495-1506, (2015); HE, ZIYU, A REVIEW ON METHODS FOR DIAGNOSIS OF BREAST CANCER CELLS AND TISSUES, CELL PROLIFERATION, 53, 7, (2020); ASANO, TEIZO, EPITOPE MAPPING OF AN ANTI-HER2 MONOCLONAL ANTIBODY (H20MAB-181) USING ENZYME-LINKED IMMUNOSORBENT ASSAY, MONOCLONAL ANTIBODIES IN IMMUNODIAGNOSIS AND IMMUNOTHERAPY, 40, 6, PP. 255-260, (2021); CAN RES, (2022); XU, KEYING, DISCORDANCE BETWEEN IMMUNOHISTOCHEMISTRY AND ERB-B2 RECEPTOR TYROSINE KINASE 2 MRNA TO DETERMINE HUMAN EPIDERMAL GROWTH FACTOR RECEPTOR 2 LOW STATUS FOR BREAST CANCER, JOURNAL OF MOLECULAR DIAGNOSTICS, 24, 7, PP. 775-783, (2022)",
+          "author_keywords": "APTASENSOR; BIOMARKER; BIOSENSOR; BREAST CANCER; APTAMER; BIOLOGICAL MARKER; SINGLE STRANDED DNA; ADSORPTION; APTASENSOR; BIOSENSOR; BREAST CANCER; CANCER DIAGNOSIS; DIAGNOSIS; HUMAN; NONHUMAN; PERSONALIZED MEDICINE; REVIEW; THERAPY",
+          "index_keywords": "APTAMER; BIOLOGICAL MARKER; SINGLE STRANDED DNA; ADSORPTION; APTASENSOR; BIOSENSOR; BREAST CANCER; CANCER DIAGNOSIS; DIAGNOSIS; HUMAN; NONHUMAN; PERSONALIZED MEDICINE; REVIEW; THERAPY",
+          "chemicals_cas": "nan",
+          "molecular_sequence_numbers": "nan",
+          "funding_texts": "AUTHORS ARE GRATEFUL FROM ALNOOR UNIVERSITY, MOSUL, IRAQ.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105012718754",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105012718754&DOI=10.1016%2FJ.CCA.2025.120536&PARTNERID=40&MD5=DE0C9AE39AAA390A5921A45076D0186C",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "LOEHR AR, 2025, SCI REP",
+          "title": "ANALYSIS OF A MOUSE GERM CELL TUMOR MODEL ESTABLISHES PLURIPOTENCY-ASSOCIATED MIRNAS AS CONSERVED SERUM BIOMARKERS FOR GERM CELL CANCER DETECTION",
+          "abstract": "MALIGNANT TESTICULAR GERM CELLS TUMORS (TGCTS) ARE THE MOST COMMON SOLID CANCERS IN YOUNG MEN. CURRENT TGCT DIAGNOSTICS INCLUDE CONVENTIONAL SERUM PROTEIN MARKERS, BUT THESE LACK THE SENSITIVITY AND SPECIFICITY TO SERVE AS ACCURATE MARKERS ACROSS ALL TGCT SUBTYPES. MICRORNAS (MIRNAS) ARE SMALL NON-CODING REGULATORY RNAS AND INFORMATIVE BIOMARKERS FOR SEVERAL DISEASES. IN HUMANS, MIRNAS OF THE MIR-371-373 CLUSTER ARE DETECTABLE IN THE SERUM OF PATIENTS WITH MALIGNANT TGCTS AND OUTPERFORM EXISTING SERUM PROTEIN MARKERS FOR BOTH INITIAL DIAGNOSIS AND SUBSEQUENT DISEASE MONITORING. WE PREVIOUSLY DEVELOPED A GENETICALLY ENGINEERED MOUSE MODEL FEATURING MALIGNANT MIXED TGCTS CONSISTING OF PLURIPOTENT EMBRYONAL CARCINOMA (EC) AND DIFFERENTIATED TERATOMA THAT, LIKE THE CORRESPONDING HUMAN MALIGNANCIES, ORIGINATE IN UTERO AND ARE HIGHLY CHEMOSENSITIVE. HERE, WE REPORT THAT MIRNAS IN THE MOUSE MIR-290-295 CLUSTER, HOMOLOGS OF THE HUMAN MIR-371-373 CLUSTER, WERE DETECTABLE IN SERUM FROM MICE WITH MALIGNANT TGCTS BUT NOT FROM TUMOR-FREE CONTROL MICE OR MICE WITH BENIGN TERATOMAS. MIR-291-293 WERE EXPRESSED AND SECRETED SPECIFICALLY BY PLURIPOTENT EC CELLS, AND EXPRESSION WAS LOST FOLLOWING DIFFERENTIATION INDUCED BY THE DRUG THIORIDAZINE. NOTABLY, MIR-291-293 LEVELS WERE SIGNIFICANTLY HIGHER IN THE SERUM OF PREGNANT DAMS CARRYING TUMOR-BEARING FETUSES COMPARED TO THAT OF CONTROL DAMS. THESE FINDINGS REVEAL THAT EXPRESSION OF THE MIR-290-295 AND MIR-371-373 CLUSTERS IN MICE AND HUMANS, RESPECTIVELY, IS A CONSERVED FEATURE OF MALIGNANT TGCTS, FURTHER VALIDATING THE MOUSE MODEL AS REPRESENTATIVE OF THE HUMAN DISEASE. THESE DATA ALSO HIGHLIGHT THE POTENTIAL OF SERUM MIR-371-373 ASSAYS TO IMPROVE PATIENT OUTCOMES THROUGH EARLY TGCT DETECTION, POSSIBLY EVEN PRENATALLY. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "A.R., LOEHR, AMANDA R.; D.M., TIMMERMAN, DENNIS M.; M., LIU, MICHELLE; A.J.M., GILLIS, AD J.M.; M.M., MATTHEWS, MELIA M.; J.C.B., BLOOM, JORDANA C.B.; P.K., NICHOLLS, PETER K.; D.C., PAGE, DAVID C.; A.D., MILLER, ANDREW DAVID; L.H., LOOIJENGA, LEENDERT H.J.",
+          "author_full_names": "LOEHR, AMANDA R. (57209221492); TIMMERMAN, DENNIS M. (57223815068); LIU, MICHELLE (58664434600); GILLIS, AD J.M. (57205408485); MATTHEWS, MELIA M. (58189227600); BLOOM, JORDANA C.B. (57193391664); NICHOLLS, PETER K. (26434832400); PAGE, DAVID C. (7401724478); MILLER, ANDREW DAVID (23973410800); LOOIJENGA, LEENDERT H.J. (7004873470)",
+          "authors_id": "57209221492; 57223815068; 58664434600; 57205408485; 58189227600; 57193391664; 26434832400; 7401724478; 23973410800; 7004873470",
+          "authors_with_affiliations": "LOEHR, AMANDA R., DEPARTMENT OF BIOMEDICAL SCIENCES, CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE, ITHACA, UNITED STATES; TIMMERMAN, DENNIS M., PRINCESS MÁXIMA CENTER FOR PEDIATRIC ONCOLOGY, UTRECHT, NETHERLANDS; LIU, MICHELLE, DEPARTMENT OF BIOMEDICAL SCIENCES, CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE, ITHACA, UNITED STATES; GILLIS, AD J.M., PRINCESS MÁXIMA CENTER FOR PEDIATRIC ONCOLOGY, UTRECHT, NETHERLANDS; MATTHEWS, MELIA M., DEPARTMENT OF BIOMEDICAL SCIENCES, CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE, ITHACA, UNITED STATES; BLOOM, JORDANA C.B., WHITEHEAD INSTITUTE, CAMBRIDGE, UNITED STATES; NICHOLLS, PETER K., FACULTY OF LIFE SCIENCES, UNIVERSITY OF BRADFORD, BRADFORD, UNITED KINGDOM; PAGE, DAVID C., WHITEHEAD INSTITUTE, CAMBRIDGE, UNITED STATES, HOWARD HUGHES MEDICAL INSTITUTE, CHEVY CHASE, UNITED STATES, DEPARTMENT OF BIOLOGY, MASSACHUSETTS INSTITUTE OF TECHNOLOGY, CAMBRIDGE, UNITED STATES; MILLER, ANDREW DAVID, DEPARTMENT OF BIOMEDICAL SCIENCES, CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE, ITHACA, UNITED STATES; LOOIJENGA, LEENDERT H.J., PRINCESS MÁXIMA CENTER FOR PEDIATRIC ONCOLOGY, UTRECHT, NETHERLANDS, DEPARTMENT OF PATHOLOGY, UNIVERSITY MEDICAL CENTER UTRECHT, UTRECHT, NETHERLANDS",
+          "affiliations": "CORNELL UNIVERSITY COLLEGE OF VETERINARY MEDICINE, ITHACA, UNITED STATES; PRINCESS MÁXIMA CENTER FOR PEDIATRIC ONCOLOGY, UTRECHT, NETHERLANDS; WHITEHEAD INSTITUTE, CAMBRIDGE, UNITED STATES; UNIVERSITY OF BRADFORD, BRADFORD, UNITED KINGDOM; HOWARD HUGHES MEDICAL INSTITUTE, CHEVY CHASE, UNITED STATES; MASSACHUSETTS INSTITUTE OF TECHNOLOGY, CAMBRIDGE, UNITED STATES; UNIVERSITY MEDICAL CENTER UTRECHT, UTRECHT, NETHERLANDS",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "SCIENTIFIC REPORTS",
+          "source_title": "SCI REP",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "4452",
+          "doi": "10.1038/S41598-025-88554-8",
+          "issn": "20452322",
+          "isbn": "nan",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "NATURE RESEARCH",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS; GREEN ACCEPTED OPEN ACCESS; GREEN OPEN ACCESS",
+          "cited_by": 2,
+          "references": "UNDEFINED; CHENG, LIANG, TESTICULAR CANCER, NATURE REVIEWS DISEASE PRIMERS, 4, 1, (2018); BARONI, TIZIANO, ON THE ORIGIN OF TESTICULAR GERM CELL TUMORS: FROM GONOCYTES TO TESTICULAR CANCER, FRONTIERS IN ENDOCRINOLOGY, 10, JUN, (2019); PIERPONT, TIMOTHY M., CHEMOTHERAPY-INDUCED DEPLETION OF OCT4-POSITIVE CANCER STEM CELLS IN A MOUSE MODEL OF MALIGNANT TESTICULAR CANCER, CELL REPORTS, 21, 7, PP. 1896-1909, (2017); SPERGER, JAMIE M., GENE EXPRESSION PATTERNS IN HUMAN EMBRYONIC STEM CELLS AND HUMAN PLURIPOTENT GERM CELL TUMORS, PROCEEDINGS OF THE NATIONAL ACADEMY OF SCIENCES OF THE UNITED STATES OF AMERICA, 100, 23, PP. 13350-13355, (2003); BLOOM, JORDANA C.B., GERMLINE GENOME PROTECTION: IMPLICATIONS FOR GAMETE QUALITY AND GERM CELL TUMORIGENESIS, ANDROLOGY, 7, 4, PP. 516-526, (2019); ANDREWS, PETER W., EMBRYONIC STEM (ES) CELLS AND EMBRYONAL CARCINOMA (EC) CELLS: OPPOSITE SIDES OF THE SAME COIN, BIOCHEMICAL SOCIETY TRANSACTIONS, 33, 6, PP. 1526-1530, (2005); DIECKMANN, KLAUS PETER, CONTEMPORARY DIAGNOSTIC WORK-UP OF TESTICULAR GERM CELL TUMOURS, NATURE REVIEWS UROLOGY, 10, 12, PP. 703-712, (2013); JAVADPOUR, NASSER, THE ROLE OF BIOLOGIC TUMOR MARKERS IN TESTICULAR CANCER, CANCER, 45, 7 SUPPL, PP. 1755-1761, (1980); LANGE, PAUL H., BIOLOGICAL MARKERS IN UROLOGIC CANCER, CANCER, 60, 3 S, PP. 464-472, (1987)",
+          "author_keywords": "CANCER STEM CELL; MICRORNA; MOUSE MODEL; PLURIPOTENCY; SERUM BIOMARKER; TESTICULAR GERM CELL TUMOR; BIOMARKERS, TUMOR; MICRORNAS; MICRORNA; TUMOR MARKER; ANIMAL; BLOOD; DIAGNOSIS; DISEASE MODEL; FEMALE; GENE EXPRESSION REGULATION; GENETICS; GERM CELL AND EMBRYONAL NEOPLASMS; HUMAN; MALE; METABOLISM; MOUSE; PATHOLOGY; PLURIPOTENT STEM CELL; TESTICULAR GERM CELL TUMOR; TESTIS TUMOR; ANIMALS; BIOMARKERS, TUMOR; DISEASE MODELS, ANIMAL; FEMALE; GENE EXPRESSION REGULATION, NEOPLASTIC; HUMANS; MALE; MICE; MICRORNAS; NEOPLASMS, GERM CELL AND EMBRYONAL; PLURIPOTENT STEM CELLS; TESTICULAR GERM CELL TUMOR; TESTICULAR NEOPLASMS",
+          "index_keywords": "MICRORNA; TUMOR MARKER; ANIMAL; BLOOD; DIAGNOSIS; DISEASE MODEL; FEMALE; GENE EXPRESSION REGULATION; GENETICS; GERM CELL AND EMBRYONAL NEOPLASMS; HUMAN; MALE; METABOLISM; MOUSE; PATHOLOGY; PLURIPOTENT STEM CELL; TESTICULAR GERM CELL TUMOR; TESTIS TUMOR; ANIMALS; BIOMARKERS, TUMOR; DISEASE MODELS, ANIMAL; FEMALE; GENE EXPRESSION REGULATION, NEOPLASTIC; HUMANS; MALE; MICE; MICRORNAS; NEOPLASMS, GERM CELL AND EMBRYONAL; PLURIPOTENT STEM CELLS; TESTICULAR GERM CELL TUMOR; TESTICULAR NEOPLASMS",
+          "chemicals_cas": "BIOMARKERS, TUMOR; MICRORNAS",
+          "molecular_sequence_numbers": "nan",
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 39910147,
+          "eid": "2-S2.0-85218290727",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85218290727&DOI=10.1038%2FS41598-025-88554-8&PARTNERID=40&MD5=0CFFA47F4B68E5C2B48AAC64D7BD2BEA",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "ZHENG H, 2025, ",
+          "title": "MULTI-COHORT ANALYSIS IDENTIFIES A BLOOD-BASED IMMUNE TRANSCRIPTOMIC SIGNATURE FOR EARLY LUNG CANCER DETECTION",
+          "abstract": "EARLY DIAGNOSIS OF LUNG CANCER IS CRITICAL FOR TIMELY INTERVENTION AND REDUCING MORTALITY. THE IMMUNE SYSTEM AND CANCER ARE INTRICATELY LINKED, WHICH PROVIDES A UNIQUE OPPORTUNITY TO MONITOR CHANGES IN THE IMMUNE SYSTEM AS A BIOMARKER OF CANCER DEVELOPMENT. WE COLLECTED BULK BLOOD TRANSCRIPTOME FROM 432 LUNG CANCER CASES, 8154 HEALTHY CONTROLS, AND 14,187 SAMPLES WITH OTHER DISEASES FROM 241 DATASETS FOR DISCOVERY. WE ALSO OBTAINED A PROSPECTIVELY ENROLLED COHORT OF 371 SUBJECTS (172 WITH LUNG CANCER) AND 454 SUBJECTS FROM THE FRAMINGHAM HEART STUDY (42 WITH LUNG CANCER) FOR VALIDATION. FURTHERMORE, WE INTEGRATED SINGLE-CELL RNA SEQUENCING PROFILES OF 1,022,063 CELLS FROM 260 BLOOD, LYMPH NODE, OR LUNG TISSUE SAMPLES FROM LUNG CANCER PATIENTS AND OTHER SAMPLES ACROSS 15 DATASETS. WE PERFORMED A MULTI-COHORT BLOOD TRANSCRIPTOME META-ANALYSIS AND IDENTIFIED 6 GENES CONSISTENTLY DIFFERENTIALLY EXPRESSED BETWEEN LUNG CANCER AND OTHER SAMPLES. USING THE 6-GENE SIGNATURE, WE DEFINED A LUNG CANCER SCORE THAT WAS PRIMARILY DERIVED FROM MYELOID CELLS AND WAS CONSISTENTLY HIGHER IN TUMOR-ASSOCIATED MACROPHAGES AND FIBROBLASTS THAN THEIR NORMAL COUNTERPARTS. IN THE PROSPECTIVELY ENROLLED COHORT, THE DIAGNOSTIC CLASSIFIER USING THE LUNG CANCER SCORE HAD AN AUROC OF 0.822 (95% CI: 0.78–0.864) FOR DISTINGUISHING PATIENTS WITH LUNG CANCER FROM CONTROL OR BENIGN SAMPLES. THE CLASSIFIERS COULD ALSO POTENTIALLY REDUCE THE NEED FOR ADDITIONAL TESTING IN 37% OF PATIENTS WITH BENIGN LUNG CONDITIONS AT 90% SENSITIVITY. IMPORTANTLY, THE LUNG CANCER SCORE WAS ALSO SIGNIFICANTLY ASSOCIATED WITH AN ELEVATED RISK OF FUTURE LUNG CANCER DIAGNOSIS IN THE FRAMINGHAM COHORT STUDY. TOGETHER, WE IDENTIFIED A ROBUST BLOOD-BASED IMMUNE GENE SIGNATURE FOR EARLY DETECTION OF LUNG CANCER, WHICH HAS POTENTIAL FOR FURTHER CLINICAL DEVELOPMENT TO AID EARLY CANCER DETECTION AND DIAGNOSIS. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "H., ZHENG, HONG; A.M., RAO, ADITYA MANOHAR; A., GANESAN, ANANTHAKRISHNAN; H.T., SOH, HYONGSOK T.; B.A.J., PONDER, BRUCE A.J.; R.C., RINTOUL, ROBERT C.; P.J., KHATRI, PURVESH J.",
+          "author_full_names": "ZHENG, HONG (57188689147); RAO, ADITYA MANOHAR (57221038406); GANESAN, ANANTHAKRISHNAN (57476063300); SOH, HYONGSOK T. (59914764600); PONDER, BRUCE A.J. (36068231800); RINTOUL, ROBERT C. (6602134551); KHATRI, PURVESH J. (7004042184)",
+          "authors_id": "57188689147; 57221038406; 57476063300; 59914764600; 36068231800; 6602134551; 7004042184",
+          "authors_with_affiliations": "ZHENG, HONG, TRANSPLANTATION AND INFECTION, STANFORD UNIVERSITY SCHOOL OF MEDICINE, STANFORD, UNITED STATES, STANFORD UNIVERSITY SCHOOL OF MEDICINE, STANFORD, UNITED STATES; RAO, ADITYA MANOHAR, TRANSPLANTATION AND INFECTION, STANFORD UNIVERSITY SCHOOL OF MEDICINE, STANFORD, UNITED STATES; GANESAN, ANANTHAKRISHNAN, TRANSPLANTATION AND INFECTION, STANFORD UNIVERSITY SCHOOL OF MEDICINE, STANFORD, UNITED STATES, STANFORD UNIVERSITY SCHOOL OF MEDICINE, STANFORD, UNITED STATES; SOH, HYONGSOK T., STANFORD ENGINEERING, STANFORD, UNITED STATES, STANFORD UNIVERSITY SCHOOL OF MEDICINE, STANFORD, UNITED STATES; PONDER, BRUCE A.J., CANCER RESEARCH UK CAMBRIDGE INSTITUTE, CAMBRIDGE, UNITED KINGDOM, DEPARTMENT OF ONCOLOGY, CAMBRIDGE, UNITED KINGDOM; RINTOUL, ROBERT C., CANCER RESEARCH UK CAMBRIDGE INSTITUTE, CAMBRIDGE, UNITED KINGDOM, DEPARTMENT OF ONCOLOGY, CAMBRIDGE, UNITED KINGDOM, ROYAL PAPWORTH HOSPITAL NHS FOUNDATION TRUST, CAMBRIDGE, UNITED KINGDOM, THORACIC CANCER PROGRAMME, CANCER RESEARCH UK, LONDON, UNITED KINGDOM; KHATRI, PURVESH J., TRANSPLANTATION AND INFECTION, STANFORD UNIVERSITY SCHOOL OF MEDICINE, STANFORD, UNITED STATES, STANFORD UNIVERSITY SCHOOL OF MEDICINE, STANFORD, UNITED STATES",
+          "affiliations": "STANFORD UNIVERSITY SCHOOL OF MEDICINE, STANFORD, UNITED STATES; STANFORD UNIVERSITY SCHOOL OF MEDICINE, STANFORD, UNITED STATES; STANFORD ENGINEERING, STANFORD, UNITED STATES; STANFORD UNIVERSITY SCHOOL OF MEDICINE, STANFORD, UNITED STATES; CANCER RESEARCH UK CAMBRIDGE INSTITUTE, CAMBRIDGE, UNITED KINGDOM; DEPARTMENT OF ONCOLOGY, CAMBRIDGE, UNITED KINGDOM; ROYAL PAPWORTH HOSPITAL NHS FOUNDATION TRUST, CAMBRIDGE, UNITED KINGDOM; CANCER RESEARCH UK, LONDON, UNITED KINGDOM",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "NPJ PRECISION ONCOLOGY",
+          "source_title": "nan",
+          "page_start": "nan",
+          "page_end": "nan",
+          "page_count": 0,
+          "article_number": "246",
+          "doi": "10.1038/S41698-025-01043-Z",
+          "issn": "2397768X",
+          "isbn": "nan",
+          "coden": "nan",
+          "source": "SCOPUS",
+          "publisher": "NATURE RESEARCH",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "SUNG, HYUNA, GLOBAL CANCER STATISTICS 2020: GLOBOCAN ESTIMATES OF INCIDENCE AND MORTALITY WORLDWIDE FOR 36 CANCERS IN 185 COUNTRIES, CA-A CANCER JOURNAL FOR CLINICIANS, 71, 3, PP. 209-249, (2021); SIEGEL, REBECCA L., CANCER STATISTICS, 2021, CA-A CANCER JOURNAL FOR CLINICIANS, 71, 1, PP. 7-33, (2021); ABERLE, DENISE R., REDUCED LUNG-CANCER MORTALITY WITH LOW-DOSE COMPUTED TOMOGRAPHIC SCREENING, NEW ENGLAND JOURNAL OF MEDICINE, 365, 5, PP. 395-409, (2011); DE KONING, HENRICUS JOHANNES, REDUCED LUNG-CANCER MORTALITY WITH VOLUME CT SCREENING IN A RANDOMIZED TRIAL, NEW ENGLAND JOURNAL OF MEDICINE, 382, 6, PP. 503-513, (2020); KRIST, ALEX H., SCREENING FOR LUNG CANCER: US PREVENTIVE SERVICES TASK FORCE RECOMMENDATION STATEMENT, JAMA, 325, 10, PP. 962-970, (2021); COMPUTED TOMOGRAPHY CT SCANNERS; EDELMAN SAUL, EDUARDO, THE CHALLENGES OF IMPLEMENTING LOW-DOSE COMPUTED TOMOGRAPHY FOR LUNG CANCER SCREENING IN LOW- AND MIDDLE-INCOME COUNTRIES, NATURE CANCER, 1, 12, PP. 1140-1152, (2020); EBERTH, JAN M., GEOGRAPHIC AVAILABILITY OF LOW-DOSE COMPUTED TOMOGRAPHY FOR LUNG CANCER SCREENING IN THE UNITED STATES, 2017, PREVENTING CHRONIC DISEASE, 15, 10, (2018); ZAHND, WHITNEY E., LUNG CANCER SCREENING UTILIZATION: A BEHAVIORAL RISK FACTOR SURVEILLANCE SYSTEM ANALYSIS, AMERICAN JOURNAL OF PREVENTIVE MEDICINE, 57, 2, PP. 250-255, (2019); MIDTHUN, DAVID E., EARLY DETECTION OF LUNG CANCER, F1000RESEARCH, 5, (2016)",
+          "author_keywords": "NAN",
+          "index_keywords": "NAN",
+          "chemicals_cas": "nan",
+          "molecular_sequence_numbers": "nan",
+          "funding_texts": "THIS WORK WAS SUPPORTED BY A CANCER RESEARCH UK CAMBRIDGE CENTRE EARLY DETECTION PUMP PRIMING AWARD TO R.C.R., B.A.J.P., H.T.S., AND P.K. R.C.R. IS PART-FUNDED BY THE NIHR CAMBRIDGE BIOMEDICAL RESEARCH CENTRE (NIHR203312) AND CANCER RESEARCH UK CAMBRIDGE CENTRE [CTRQQR-2021\\\\100012] AND ROYAL PAPWORTH HOSPITAL, CAMBRIDGE. THE VIEWS EXPRESSED ARE THOSE OF THE AUTHORS AND NOT NECESSARILY THOSE OF THE NIHR OR THE UK DEPARTMENT OF HEALTH AND SOCIAL CARE. WE THANK THE ROYAL PAPWORTH HOSPITAL RESEARCH AND DEVELOPMENT DEPARTMENT AND PAPWORTH TRIALS UNIT COLLABORATION FOR OVERSEEING THE CLINICAL PHASE OF THE WORK, INCLUDING THEIR STAFF, AMANDA STONE, JENNY CASTEDO, THERESA GREEN, ANNE JOY, TANIA PETTETT, VICTORIA SENIOR, ANNE THOMSON, AND VICTORIA TUCK FOR ASSISTANCE WITH SAMPLE AND DATA COLLECTION. WE THANK DR. EMMANUELLE FAURE-KUMAR AT THE INTEGRATIVE MOLECULAR TECHNOLOGIES CORE AT UCLA AND DR. SIMONE THAIR AT THE SCHOOL OF MEDICINE, STANFORD UNIVERSITY, FOR HELPING WITH NANOSTRING GENE EXPRESSION MEASUREMENT.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105011212232",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105011212232&DOI=10.1038%2FS41698-025-01043-Z&PARTNERID=40&MD5=9833BF623C119B730B3B7AF3A5A7BC98",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 94047,
+      "sample_rows": [
+        {
+          "sr": "LUO Z, 2019, SENS ACTUATORS B CHEM",
+          "authorid": "WANG_Y_YIMIN_WANG_0000-0003-2515-6602",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "QIU Q, 2024, BIOSENS BIOELECTRON",
+          "authorid": "WANG_Y_YIXIAN_WANG_0000-0002-2932-6042",
+          "authororder": 9,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "GUO W, 2014, CELL DEATH DIFFER",
+          "authorid": "WANG_Y_Y_WANG_0000-0002-2932-6042",
+          "authororder": 12,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 66768,
+      "sample_rows": [
+        {
+          "authorid": "WANG_Y_YIMIN_WANG_0000-0003-2515-6602",
+          "authorname": "WANG Y.",
+          "authorfullname": "YIMIN WANG",
+          "orcid": "0000-0003-2515-6602",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "WANG_Y_YIXIAN_WANG_0000-0002-2932-6042",
+          "authorname": "WANG Y.",
+          "authorfullname": "YIXIAN WANG",
+          "orcid": "0000-0002-2932-6042",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "WANG_Y_Y_WANG_0000-0002-2932-6042",
+          "authorname": "WANG Y.",
+          "authorfullname": "Y WANG",
+          "orcid": "0000-0002-2932-6042",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 13170,
+      "sample_rows": [
+        {
+          "sr": "NSAIRAT H, 2026, CLIN CHIM ACTA",
+          "sr_ref": "BALAMURUGAN S, 2007, ANAL BIOANAL CHEM"
+        },
+        {
+          "sr": "NSAIRAT H, 2026, CLIN CHIM ACTA",
+          "sr_ref": "SONG K, 2012, AH S SENS"
+        },
+        {
+          "sr": "NSAIRAT H, 2026, CLIN CHIM ACTA",
+          "sr_ref": "ZHU X, 2012, ANAL CHIM ACTA"
+        }
+      ]
+    },
+    "figure_1_data": {
+      "columns": [
+        {
+          "name": "py",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "scopus",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "wos",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tc_sum_all",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 21,
+      "sample_rows": [
+        {
+          "py": 2025,
+          "total": 20,
+          "scopus": 16,
+          "wos": 16,
+          "tc_sum_all": 14
+        },
+        {
+          "py": 2024,
+          "total": 25,
+          "scopus": 21,
+          "wos": 15,
+          "tc_sum_all": 314
+        },
+        {
+          "py": 2023,
+          "total": 21,
+          "scopus": 20,
+          "wos": 12,
+          "tc_sum_all": 308
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1298,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": "nan",
+          "journal": "AMERICAN JOURNAL OF TRANSLATIONAL RESEARCH"
+        },
+        {
+          "journal_id": 2,
+          "source_title": "nan",
+          "journal": "JOURNAL OF BIOMEDICINE AND BIOTECHNOLOGY"
+        },
+        {
+          "journal_id": 3,
+          "source_title": "nan",
+          "journal": "PUBMED"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 12088,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "LI J, 2020,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 2,
+          "sr": "WU Q, 2011,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        },
+        {
+          "journal_id": 3,
+          "sr": "AHN E, 2025,",
+          "year": null,
+          "rank": null,
+          "title": "nan",
+          "type": "nan",
+          "issn": "nan",
+          "eissn": "nan",
+          "sjr": "nan",
+          "sjr_best_quartile": "nan",
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": "nan",
+          "ref_doc": "nan",
+          "female": "nan",
+          "overton": null,
+          "sdg": null,
+          "country": "nan",
+          "region": "nan",
+          "publisher": "nan",
+          "coverage": "nan",
+          "categories": "nan",
+          "areas": "nan",
+          "year_1": null,
+          "journal_abbr": "nan",
+          "title_clean": "nan"
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1498,
+      "sample_rows": [
+        {
+          "sr": "LIVAK K, 2001, METHODS",
+          "tos": "root",
+          "author": "LIVAK K.J.; SCHMITTGEN T.D.",
+          "title": "ANALYSIS OF RELATIVE GENE EXPRESSION DATA USING REAL-TIME QUANTITATIVE PCR AND THE 2−ΔΔCT METHOD",
+          "year": 2001,
+          "doi": "10.1006/METH.2001.1262",
+          "author_keywords": "QUANTITATIVE ANALYSIS; SAMPLE (MATERIAL)"
+        },
+        {
+          "sr": "LI Y, 2004, CLIN CANCER RES",
+          "tos": "root",
+          "author": "LI Y.; JOHN M.A.S.; ZHOU X.; KIM Y.; SINHA U.K.; JORDAN R.C.; EISELE D.W.; ABEMAYOR E.; ELASHOFF D.; PARK N.; WONG D.T.",
+          "title": "SALIVARY TRANSCRIPTOME DIAGNOSTICS FOR ORAL CANCER DETECTION",
+          "year": 2004,
+          "doi": "10.1158/1078-0432.CCR-04-1167",
+          "author_keywords": "FOLD CHANGE"
+        },
+        {
+          "sr": "LI Y, 2004, J DENT RES",
+          "tos": "root",
+          "author": "LI Y.; ZHOU X.; JOHN M.; WONG D.T.",
+          "title": "RNA PROFILING OF CELL-FREE SALIVA USING MICROARRAY TECHNOLOGY",
+          "year": 2004,
+          "doi": "10.1177/154405910408300303",
+          "author_keywords": "nan"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [
+    "figure_1_data"
+  ],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 10996
+}

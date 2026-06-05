@@ -1,0 +1,1055 @@
+{
+  "db_name": "microcontent",
+  "db_path": "db\\sqlite\\microcontent.db",
+  "db_size_bytes": 8540160,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 7686,
+      "sample_rows": [
+        {
+          "sr": "RAHARDJA U, 2021",
+          "authorid": "RAHARDJA_U_UNTUNG_RAHARDJA_0000-0002-2166-2412",
+          "affiliation": "NO AFFILIATION",
+          "country": "NO COUNTRY"
+        },
+        {
+          "sr": "AINI Q, 2022",
+          "authorid": "RAHARDJA_U_UNTUNG_RAHARDJA_0000-0002-2166-2412",
+          "affiliation": "NO AFFILIATION",
+          "country": "NO COUNTRY"
+        },
+        {
+          "sr": "LUTFIANI N, 2022",
+          "authorid": "RAHARDJA_U_UNTUNG_RAHARDJA_0000-0002-2166-2412",
+          "affiliation": "NO AFFILIATION",
+          "country": "NO COUNTRY"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3187,
+      "sample_rows": [
+        {
+          "sr": "MALDONADO-GONZÁLEZ M, 2025, REV VENEZ GERENC",
+          "title": "MEXICAN FASHION INFLUENCERS: A CHARACTERIZATION OF WOMEN’S DIGITAL ENTREPRENEURSHIP; FASHION INFLUENCERS MEXICANAS: CARACTERIZACIÓN DEL EMPRENDIMIENTO DIGITAL FEMENINO",
+          "abstract": "THIS EXPLORATORY-DESCRIPTIVE STUDY ANALYZES THE IMPACT AND STRATEGIES OF 10 MEXICAN FASHION INFLUENCERS ON DIGITAL PLATFORMS, CONSIDERING THEIR GROWING PROMINENCE IN THE FASHION INDUSTRY AS DRIVERS OF INNOVATIVE BUSINESS MODELS AND PROMOTERS OF LOCAL AND INTERNATIONAL CONSUMPTION. THE RESEARCH ADOPTED A METHODOLOGICAL APPROACH BASED ON THE CHARACTERIZATION OF PROFILES AND DIGITAL NETNOGRAPHY, CLASSIFYING PARTICIPANTS IN MACRO AND MEGA CATEGORIES. THE SAMPLE INCLUDED 1,694 PUBLICATIONS MADE IN 2024. THE FINDINGS SHOW A STRONG PRESENCE OF INTERNATIONAL BRANDS SUCH AS FENDI, DIOR, SEPHORA AND REVOLVE, ALONG WITH THE PROMOTION OF MEXICAN COMPANIES SUCH AS RENATTA COSMETICS, AMUSE APPAREL AND BALBINA CONCEPT, WHICH STRENGTHENS THE LOCAL MARKET. INFLUENCERS WITH MORE THAN ONE MILLION FOLLOWERS WERE IDENTIFIED AS PRIORITIZING TIKTOK AS THEIR DOMINANT PLATFORM. FOUR OF THEM HAVE DEVELOPED THEIR OWN BUSINESSES IN FASHION, BEAUTY AND WELLNESS. IT IS CONCLUDED THAT THESE WOMEN ARE NOT ONLY CONTENT CREATORS, BUT ALSO ACT AS KEY AGENTS IN THE TRANSFORMATION OF THE DIGITAL MARKET THROUGH INNOVATIVE BUSINESS STRATEGIES. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "M., MALDONADO-GONZÁLEZ, MELISSA; S.E., GONZÁLEZ-MORENO, SONIA ESTHER; T.B., LEÓN-ALBERCA, TATIANA BETZABÉ; A., TORRES-TOUKOUMIDIS, ANGEL",
+          "author_full_names": "MALDONADO-GONZÁLEZ, MELISSA (60029769500); GONZÁLEZ-MORENO, SONIA ESTHER (57224305573); LEÓN-ALBERCA, TATIANA BETZABÉ (57219653316); TORRES-TOUKOUMIDIS, ANGEL (57191501691)",
+          "authors_id": "60029769500; 57224305573; 57219653316; 57191501691",
+          "authors_with_affiliations": "MALDONADO-GONZÁLEZ, MELISSA, UNIVERSIDAD AUTÓNOMA DE CHIHUAHUA, CHIHUAHUA, MEXICO; GONZÁLEZ-MORENO, SONIA ESTHER, UNIVERSIDAD AUTÓNOMA DE CHIHUAHUA, CHIHUAHUA, MEXICO; LEÓN-ALBERCA, TATIANA BETZABÉ, UNIVERSIDAD DE HUELVA, HUELVA, SPAIN, UNIVERSIDAD ANDINA SIMÓN BOLÍVAR, ECUADOR, QUITO, ECUADOR, UNIVERSIDAD NACIONAL DE EDUCACIÓN, ECUADOR, AZOGUES, ECUADOR; TORRES-TOUKOUMIDIS, ANGEL, UNIVERSIDAD DE HUELVA, HUELVA, SPAIN, UNIVERSIDAD DE VALLADOLID, VALLADOLID, SPAIN, UNIVERSIDAD POLITÉCNICA SALESIANA, CUENCA, ECUADOR",
+          "affiliations": "UNIVERSIDAD AUTÓNOMA DE CHIHUAHUA, CHIHUAHUA, MEXICO; UNIVERSIDAD DE HUELVA, HUELVA, SPAIN; UNIVERSIDAD ANDINA SIMÓN BOLÍVAR, ECUADOR, QUITO, ECUADOR; UNIVERSIDAD NACIONAL DE EDUCACIÓN, ECUADOR, AZOGUES, ECUADOR; UNIVERSIDAD DE VALLADOLID, VALLADOLID, SPAIN; UNIVERSIDAD POLITÉCNICA SALESIANA, CUENCA, ECUADOR",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "REVISTA VENEZOLANA DE GERENCIA",
+          "source_title": "REV VENEZ GERENC",
+          "page_start": "711",
+          "page_end": "725",
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.52080/RVGLUZ.30.ESPECIAL13.45",
+          "issn": "13159984",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "UNIVERSIDAD DEL ZULIA",
+          "language": "SPANISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "ABIDIN, CRYSTAL, VISIBILITY LABOUR: ENGAGING WITH INFLUENCERS' FASHION BRANDS AND #OOTD ADVERTORIAL CAMPAIGNS ON INSTAGRAM, MEDIA INTERNATIONAL AUSTRALIA, 161, 1, PP. 86-100, (2016); ARAL, SINAN, SOCIAL INFLUENCE MAXIMIZATION UNDER EMPIRICAL INFLUENCE MODELS, NATURE HUMAN BEHAVIOUR, 2, 6, PP. 375-382, (2018); BRECHAS DE GENERO EN EL ACCESO AL FINANCIAMIENTO EMPRESARIAL EN URUGUAY HALLAZGOS DE UNA ENCUESTA APLICADA, (2024); BEICHERT, MAXIMILIAN, REVENUE GENERATION THROUGH INFLUENCER MARKETING, JOURNAL OF MARKETING, 88, 4, PP. 40-63, (2024); REVISTA FACULTAD DE CIENCIAS ECONOMICAS INVESTIGACION Y REFLEXION, (2013); SUMA DE NEGOCIOS, (2015); CUADERNOS DEL CENTRO DE ESTUDIOS EN DISENO Y COMUNICACION, (2015); UNIVERSIDAD EMPRESA, (2019); RECAI REVISTA DE ESTUDIOS DE CONTADURIA ADMINISTRACION E INFORMATICA, (2021); SILVA, MARIANNY JESSICA DE BRITO, AVATAR MARKETING: A STUDY ON THE ENGAGEMENT AND AUTHENTICITY OF VIRTUAL INFLUENCERS ON INSTAGRAM, SOCIAL NETWORK ANALYSIS AND MINING, 12, 1, (2022)",
+          "author_keywords": "BRAND STRATEGIES; DIGITAL MARKETING; FASHION INFLUENCERS; SOCIAL MEDIA; WOMEN’S ENTREPRENEURSHIP; ENTREPRENEUR; MARKETING; SOCIAL MEDIA; WOMENS STATUS",
+          "index_keywords": "ENTREPRENEUR; MARKETING; SOCIAL MEDIA; WOMENS STATUS",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105012619504",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105012619504&DOI=10.52080%2FRVGLUZ.30.ESPECIAL13.45&PARTNERID=40&MD5=CFA36EF0E1A078269A1CF7090B4419CD",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "JOSHI A, 2025, J FINANC",
+          "title": "NAVIGATING REGULATORY TERRAIN: EMPOWERING TRANSLATION TECHNOLOGISTS IN BIOMEDICAL INNOVATION",
+          "abstract": "THE MODERN ERA OF STARTUP FOUNDERS IN MEDTECH HAS BEEN MADE POSSIBLE BY TRAINING IN A WIDE RANGE OF SKILL SETS OBTAINED THROUGH ACADEMIC AND PROFESSIONAL PROGRAMS, LEADING THE WAY IN NANOMATERIAL BIOMEDICAL DEVICE INNOVATION. NAVIGATING REGULATORY UNCERTAINTY SERVES AS A CRUCIAL \"VALLEY OF DEATH\" FOR ACADEMIA SPIN-OFF BUSINESS VENTURES. THIS CHAPTER PROVIDES AN OVERVIEW OF THE FUNDAMENTALS OF RISK MANAGEMENT, MARKETING STRATEGIES, AND REGULATORY COMPLIANCE FOR BIOMEDICAL ENTREPRENEURS BASED ON THE DISTINCT PERSPECTIVES OF STARTUP REGULATORY CONSULTANTS AND FOUNDERS. THE LEGAL FRAMEWORKS AND PROCEDURES FOR PRODUCT APPROVAL IN THE US AND INDIA ARE COVERED, ALONG WITH TECHNIQUES AND APPROACHES FOR ORGANIZING AND CARRYING OUT PRECLINICAL AND CLINICAL RESEARCH. ADDITIONALLY, IP TACTICS TO PROTECT CREATIONS AND EXPLOIT MARKET OPPORTUNITIES WILL BE BRIEFLY COVERED, ALONGSIDE RISK MANAGEMENT, QUALITY ASSURANCE, AND IP STRATEGIES. THESE CONCLUSIONS ARE SUPPORTED BY ACTUAL PRODUCT SUCCESS STORIES. THE PURPOSE OF THIS CHAPTER IS TO INSTILL CONFIDENCE IN READERS REGARDING NAVIGATING UNCHARTED TERRITORIES OF INNOVATION IN THE BIOMEDICAL SCIENCES, TRANSFORMING BREAKTHROUGHS INTO MARKET-READY PRODUCTS. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "A., JOSHI, AKSHAY",
+          "author_full_names": "JOSHI, AKSHAY (60064894900)",
+          "authors_id": "60064894900",
+          "authors_with_affiliations": "JOSHI, AKSHAY, INDIAN INSTITUTE OF TECHNOLOGY DELHI, NEW DELHI, INDIA",
+          "affiliations": "INDIAN INSTITUTE OF TECHNOLOGY DELHI, NEW DELHI, INDIA",
+          "document_type": "BOOK CHAPTER",
+          "publication_stage": "FINAL",
+          "journal": "NAN",
+          "source_title": "J FINANC",
+          "page_start": "393",
+          "page_end": "405",
+          "page_count": 0,
+          "article_number": null,
+          "doi": null,
+          "issn": null,
+          "isbn": "9798895306000; 9798895307076",
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "NOVA SCIENCE PUBLISHERS INC.",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "ABDAL DAYEM, AHMED, THE ROLE OF REACTIVE OXYGEN SPECIES (ROS) IN THE BIOLOGICAL ACTIVITIES OF METALLIC NANOPARTICLES, INTERNATIONAL JOURNAL OF MOLECULAR SCIENCES, 18, 1, (2017); AHAMED, MAQUSOOD BASHEER, AG-DOPING REGULATES THE CYTOTOXICITY OF TIO2 NANOPARTICLES VIA OXIDATIVE STRESS IN HUMAN CANCER CELLS, SCIENTIFIC REPORTS, 7, 1, (2017); ANSARI, MOHAMMAD AZAM, ELECTRON MICROSCOPIC ULTRASTRUCTURAL STUDY ON THE TOXICOLOGICAL EFFECTS OF AGNPS ON THE LIVER, KIDNEY AND SPLEEN TISSUES OF ALBINO MICE, ENVIRONMENTAL TOXICOLOGY AND PHARMACOLOGY, 44, PP. 30-43, (2016); BAJPAI, VIVEK KUMAR, PROSPECTS OF USING NANOTECHNOLOGY FOR FOOD PRESERVATION, SAFETY, AND SECURITY, JOURNAL OF FOOD AND DRUG ANALYSIS, 26, 4, PP. 1201-1214, (2018); BERMEJO-NOGALES, AZUCENA, EFFECTS OF A SILVER NANOMATERIAL ON CELLULAR ORGANELLES AND TIME COURSE OF OXIDATIVE STRESS IN A FISH CELL LINE (PLHC-1), COMPARATIVE BIOCHEMISTRY AND PHYSIOLOGY PART - C: TOXICOLOGY AND PHARMACOLOGY, 190, PP. 54-65, (2016); BROWN, TRACI ANN, ALTERATIONS IN DNA METHYLATION CORRESPONDING WITH LUNG INFLAMMATION AND AS A BIOMARKER FOR DISEASE DEVELOPMENT AFTER MWCNT EXPOSURE, NANOTOXICOLOGY, 10, 4, PP. 453-461, (2016); MATERIALS, (2020); CASTER, JOSEPH M., EFFECT OF PARTICLE SIZE ON THE BIODISTRIBUTION, TOXICITY, AND EFFICACY OF DRUG-LOADED POLYMERIC NANOPARTICLES IN CHEMORADIOTHERAPY, NANOMEDICINE: NANOTECHNOLOGY, BIOLOGY, AND MEDICINE, 13, 5, PP. 1673-1683, (2017); CHECA, JAVIER, REACTIVE OXYGEN SPECIES: DRIVERS OF PHYSIOLOGICAL AND PATHOLOGICAL PROCESSES, JOURNAL OF INFLAMMATION RESEARCH, 13, PP. 1057-1073, (2020); CHIA, SINGLING, REDUCING ZNO NANOPARTICLES TOXICITY THROUGH SILICA COATING, HELIYON, 2, 10, (2016)",
+          "author_keywords": "INTELLECTUAL PROPERTY MANAGEMENT; QUALITY ASSURANCE; REGULATORY AFFAIRS; RISK MANAGEMENT; TRANSLATION MEDTECH INNOVATIONS; BIOMEDICAL EQUIPMENT; CLINICAL RESEARCH; COMMERCE; ENGINEERS; MARKETING; REGULATORY COMPLIANCE; TRANSLATION (LANGUAGES); ACADEMIC PROGRAM; BIOMEDICAL DEVICES; BIOMEDICAL INNOVATION; INTELLECTUAL PROPERTY MANAGEMENT; PROFESSIONAL PROGRAMS; REGULATORY AFFAIR; RISKS MANAGEMENT; SKILL SETS; TRANSLATION MEDTECH INNOVATION; UNCERTAINTY; QUALITY ASSURANCE; RISK MANAGEMENT",
+          "index_keywords": "BIOMEDICAL EQUIPMENT; CLINICAL RESEARCH; COMMERCE; ENGINEERS; MARKETING; REGULATORY COMPLIANCE; TRANSLATION (LANGUAGES); ACADEMIC PROGRAM; BIOMEDICAL DEVICES; BIOMEDICAL INNOVATION; INTELLECTUAL PROPERTY MANAGEMENT; PROFESSIONAL PROGRAMS; REGULATORY AFFAIR; RISKS MANAGEMENT; SKILL SETS; TRANSLATION MEDTECH INNOVATION; UNCERTAINTY; QUALITY ASSURANCE; RISK MANAGEMENT",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-105014054184",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105014054184&PARTNERID=40&MD5=E1857F95883545471E6FA78E9DF4673E",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "GUO S, 2025, J TRAVEL RES",
+          "title": "INFLUENTIAL AND WORTHY: A VIDEO-CENTRIC EXPLORATION OF TRAVEL INFLUENCERS’ VALUE CHAIN LOGIC",
+          "abstract": "INFLUENCER MARKETING HAS USHERED IN A NEW MODE OF ELECTRONIC COMMERCE, NECESSITATING RESEARCH TO EXPLORE THIS EMERGING BUSINESS LOGIC. THIS STUDY, GROUNDED IN COMMUNICATION AND PERSUASION THEORY, DEVELOPS A THEORETICAL FRAMEWORK OF TRAVEL INFLUENCERS’ VALUE CHAIN LOGIC. IT ELUCIDATES HOW THESE INFLUENCERS’ COMMUNICATION STRATEGIES DRIVE THEIR AUDIENCE MEMBERS’ ONLINE ENGAGEMENT AND INFLUENCERS’ BUSINESS VALUE ON SHORT VIDEO PLATFORMS. A MULTI-METHOD DESIGN AND VIDEO-CENTRIC APPROACH REVEALED THREE DIMENSIONS OF INFLUENCERS’ COMMUNICATION STRATEGIES—PHYSICAL ATTRACTIVENESS, CONTENT RICHNESS, AND SOCIAL ACTIVITY—THAT SIGNIFICANTLY SHAPED AUDIENCE MEMBERS’ ONLINE ENGAGEMENT WITH THE CONTENT. SUCH ENGAGEMENT IN TURN HAD A POSITIVE IMPACT ON INFLUENCERS’ BUSINESS VALUE. THESE FINDINGS HELP TO CLARIFY VALUE CHAIN LOGIC IN INFLUENCER MARKETING AND CARRY MANAGERIAL IMPLICATIONS FOR INFLUENCERS AND TRAVEL BRANDS. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "S., GUO, SIQI; N., DENG, NING; Z., HE, ZEYA",
+          "author_full_names": "GUO, SIQI (59132916700); DENG, NING (57200690700); HE, ZEYA (57201129017)",
+          "authors_id": "59132916700; 57200690700; 57201129017",
+          "authors_with_affiliations": "GUO, SIQI, SCHOOL OF TOURISM SCIENCES, BEIJING INTERNATIONAL STUDIES UNIVERSITY, BEIJING, CHINA; DENG, NING, SCHOOL OF TOURISM SCIENCES, BEIJING INTERNATIONAL STUDIES UNIVERSITY, BEIJING, CHINA; HE, ZEYA, SHANDONG UNIVERSITY, JINAN, CHINA",
+          "affiliations": "BEIJING INTERNATIONAL STUDIES UNIVERSITY, BEIJING, CHINA; SHANDONG UNIVERSITY, JINAN, CHINA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "JOURNAL OF TRAVEL RESEARCH",
+          "source_title": "J TRAVEL RES",
+          "page_start": "1355",
+          "page_end": "1375",
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.1177/00472875241249428",
+          "issn": "00472875; 15526763",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "SAGE PUBLICATIONS LTD",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 4,
+          "references": "AL-OKAILY, NOUR SALAH, A MODEL FOR TOUR GUIDE PERFORMANCE, INTERNATIONAL JOURNAL OF HOSPITALITY AND TOURISM ADMINISTRATION, 23, 6, PP. 1077-1101, (2022); ALMAHDI, MARYAM HUSAIN, IN INFLUENCERS WE TRUST? A MODEL OF TRUST TRANSFER IN SOCIAL MEDIA INFLUENCER MARKETING, STUDIES IN COMPUTATIONAL INTELLIGENCE, 1037, PP. 159-173, (2022); NLP ENRICHED AUTOMATIC VIDEO SEGMENTATION, (2018); ARAN, OYA, BROADCASTING ONESELF: VISUAL DISCOVERY OF VLOGGING STYLES, IEEE TRANSACTIONS ON MULTIMEDIA, 16, 1, PP. 201-215, (2014); ARORA, ANUJA, MEASURING SOCIAL MEDIA INFLUENCER INDEX- INSIGHTS FROM FACEBOOK, TWITTER AND INSTAGRAM, JOURNAL OF RETAILING AND CONSUMER SERVICES, 49, PP. 86-101, (2019); ATIQ, MADIHA, INFLUENCER MARKETING ON INSTAGRAM: A SEQUENTIAL MEDIATION MODEL OF STORYTELLING CONTENT AND AUDIENCE ENGAGEMENT VIA RELATABILITY AND TRUST, INFORMATION (SWITZERLAND), 13, 7, (2022); ACADEMY OF MANAGEMENT REVIEW, (1989); BAKHSHI, SAEIDEH, FACES ENGAGE US: PHOTOS WITH FACES ATTRACT MORE LIKES AND COMMENTS ON INSTAGRAM, CONFERENCE ON HUMAN FACTORS IN COMPUTING SYSTEMS - PROCEEDINGS, PP. 965-974, (2014); BELLO-BRAVO, JULIA MARIA, MEASURING THE IMPACT AND REACH OF INFORMAL EDUCATIONAL VIDEOS ON YOUTUBE: THE CASE OF SCIENTIFIC ANIMATIONS WITHOUT BORDERS, HELIYON, 7, 12, (2021); BERSCHEID, ELLEN SAUMER, PHYSICAL ATTRACTIVENESS, ADVANCES IN EXPERIMENTAL SOCIAL PSYCHOLOGY, 7, C, PP. 157-215, (1974)",
+          "author_keywords": "COMMUNICATION AND PERSUASION THEORY; COMMUNICATION STRATEGIES; INFLUENCER MARKETING; ONLINE ENGAGEMENT; VIDEO; COMMUNICATION; ELECTRONIC COMMERCE; INTERNET; MARKETING; VIDEOGRAPHY",
+          "index_keywords": "COMMUNICATION; ELECTRONIC COMMERCE; INTERNET; MARKETING; VIDEOGRAPHY",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THE AUTHOR(S) DISCLOSED RECEIPT OF THE FOLLOWING FINANCIAL SUPPORT FOR THE RESEARCH, AUTHORSHIP, AND/OR PUBLICATION OF THIS ARTICLE: NING DENG ACKNOWLEDGES THE SUPPORT BY THE NATIONAL NATURAL SCIENCE FOUNDATION OF CHINA [GRANT NUMBER 72172007].",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85193531625",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85193531625&DOI=10.1177%2F00472875241249428&PARTNERID=40&MD5=88945DB2BB164B18EFB62A9CC0E61261",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 7663,
+      "sample_rows": [
+        {
+          "sr": "RAHARDJA U, 2021",
+          "authorid": "RAHARDJA_U_UNTUNG_RAHARDJA_0000-0002-2166-2412",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "AINI Q, 2022",
+          "authorid": "RAHARDJA_U_UNTUNG_RAHARDJA_0000-0002-2166-2412",
+          "authororder": 3,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "LUTFIANI N, 2022",
+          "authorid": "RAHARDJA_U_UNTUNG_RAHARDJA_0000-0002-2166-2412",
+          "authororder": 3,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 6547,
+      "sample_rows": [
+        {
+          "authorid": "RAHARDJA_U_UNTUNG_RAHARDJA_0000-0002-2166-2412",
+          "authorname": "RAHARDJA U.",
+          "authorfullname": "UNTUNG RAHARDJA",
+          "orcid": "0000-0002-2166-2412",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "LIANG_C_CHAO-TUNG_LIANG_0000-0001-6608-7717",
+          "authorname": "LIANG C.",
+          "authorfullname": "CHAO-TUNG LIANG",
+          "orcid": "0000-0001-6608-7717",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "LIANG_C_CHAOYUN_LIANG_0000-0003-3659-0033",
+          "authorname": "LIANG C.",
+          "authorfullname": "CHAOYUN LIANG",
+          "orcid": "0000-0003-3659-0033",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3366,
+      "sample_rows": [
+        {
+          "sr": "MALDONADO-GONZÁLEZ M, 2025, REV VENEZ GERENC",
+          "sr_ref": "CASTRO M, 2015"
+        },
+        {
+          "sr": "MALDONADO-GONZÁLEZ M, 2025, REV VENEZ GERENC",
+          "sr_ref": "JONES M, 2008"
+        },
+        {
+          "sr": "MALDONADO-GONZÁLEZ M, 2025, REV VENEZ GERENC",
+          "sr_ref": "MARWICK A, 2015, PUBLIC CULTURE"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 613,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "ACADEMY OF ENTREPRENEURSHIP JOURNAL"
+        },
+        {
+          "journal_id": 2,
+          "source_title": null,
+          "journal": "CHOICE REVIEWS ONLINE"
+        },
+        {
+          "journal_id": 3,
+          "source_title": null,
+          "journal": "ENTREPRENEURIAL EXECUTIVE"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 2779,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "ANKIT K, 2021,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 2,
+          "sr": "MISRA S, 2024,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 2,
+          "sr": "KUMAR A, 2024,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 183,
+      "sample_rows": [
+        {
+          "sr": "EISENHARDT K, 1989, ACAD MANAGE REV",
+          "tos": "root",
+          "author": "EISENHARDT K.M.",
+          "title": "BUILDING THEORIES FROM CASE STUDY RESEARCH",
+          "year": 1989,
+          "doi": "10.5465/AMR.1989.4308385",
+          "author_keywords": "ORGANIZATIONAL BEHAVIOR"
+        },
+        {
+          "sr": "EISENHARDT K, 1989, ACAD MANAGE REV",
+          "tos": "root",
+          "author": "EISENHARDT K.M.",
+          "title": "BUILDING THEORIES FROM CASE STUDY RESEARCH",
+          "year": 1989,
+          "doi": "10.2307/258557",
+          "author_keywords": "ORGANIZATIONAL BEHAVIOR"
+        },
+        {
+          "sr": "BARNEY J, 1991, J MANAGE",
+          "tos": "root",
+          "author": "BARNEY J.B.",
+          "title": "FIRM RESOURCES AND SUSTAINED COMPETITIVE ADVANTAGE",
+          "year": 1991,
+          "doi": "10.1177/014920639101700108",
+          "author_keywords": "RESOURCE-BASED VIEW; VALUE (MATHEMATICS)"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 3187
+}

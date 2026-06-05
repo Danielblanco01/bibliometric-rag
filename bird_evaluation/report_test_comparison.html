@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>BIRD Evaluation Report -- Bibliometric RAG</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+         max-width: 1000px; margin: 0 auto; padding: 2rem; background: #f8f9fa; color: #333; }
+  h1 { color: #2c3e50; border-bottom: 3px solid #2980b9; padding-bottom: .5rem; }
+  h2 { color: #34495e; margin-top: 2rem; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; background: white;
+          border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+  th, td { padding: .75rem 1rem; text-align: left; }
+  th { background: #34495e; color: white; }
+  tr:nth-child(even) { background: #f1f3f5; }
+  tr:hover { background: #e9ecef; }
+  .badge { display: inline-block; padding: .2rem .6rem; border-radius: 4px;
+            color: white; font-size: .85rem; font-weight: 600; }
+  .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+             gap: 1rem; margin: 1rem 0; }
+  .card { background: white; border-radius: 8px; padding: 1.5rem; text-align: center;
+          box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+  .card h3 { margin: 0 0 .5rem; font-size: .9rem; color: #666; text-transform: uppercase; }
+  .card .value { font-size: 2rem; font-weight: 700; color: #2c3e50; }
+  footer { margin-top: 3rem; text-align: center; color: #999; font-size: .85rem; }
+</style>
+</head>
+<body>
+
+<h1>Evaluacion BIRD -- Bibliometric RAG</h1>
+<p>Dataset: 160 preguntas | Generado: 2026-06-05 09:53</p>
+
+<h2>Resumen global</h2>
+<div class="summary">
+  <div class="card"><h3>zero-shot (3b)</h3><div class="value">5.63%</div><small>EX</small></div>
+  <div class="card"><h3>zero-shot (7b)</h3><div class="value">30.00%</div><small>EX</small></div>
+</div>
+
+<h2>Comparacion de metodos</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Metodo</th>
+      <th>EX (Accuracy)</th>
+      <th>VES (Efficiency)</th>
+      <th>Preguntas</th>
+    </tr>
+  </thead>
+  <tbody>
+
+        <tr>
+            <td><span class="badge" style="background:#555">zero-shot (3b)</span></td>
+            <td>5.63%</td>
+            <td>0.0580</td>
+            <td>160</td>
+        </tr>
+
+        <tr>
+            <td><span class="badge" style="background:#555">zero-shot (7b)</span></td>
+            <td>30.00%</td>
+            <td>0.3048</td>
+            <td>160</td>
+        </tr>
+  </tbody>
+</table>
+
+<h2>Por dificultad</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Dificultad</th>
+<th>zero-shot (3b)</th><th>zero-shot (7b)</th>
+  </tr>
+  </thead>
+  <tbody>
+<tr><td>simple</td><td>3.12%</td><td>12.50%</td></tr><tr><td>medium</td><td>6.25%</td><td>42.19%</td></tr><tr><td>hard</td><td>6.25%</td><td>26.56%</td></tr>
+  </tbody>
+</table>
+
+<h2>Por categoria</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Categoria</th>
+<th>zero-shot (3b)</th><th>zero-shot (7b)</th>
+  </tr>
+  </thead>
+  <tbody>
+<tr><td>author_ranking</td><td>12.50%</td><td>28.12%</td></tr><tr><td>basic_count</td><td>3.12%</td><td>12.50%</td></tr><tr><td>country_analysis</td><td>0.00%</td><td>0.00%</td></tr><tr><td>quartile_filter</td><td>0.00%</td><td>56.25%</td></tr><tr><td>tree_of_science</td><td>12.50%</td><td>53.12%</td></tr>
+  </tbody>
+</table>
+
+<footer>
+  <p>Evaluacion estilo BIRD (BIg Bench for LaRge-scale Database Grounded Text-to-SQL)</p>
+  <p>Universidad Nacional de Colombia -- William Andres Velasquez Ruiz</p>
+</footer>
+
+</body>
+</html>

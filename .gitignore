@@ -24,6 +24,7 @@ ENV/
 .env                    # Variables de entorno locales — NUNCA al repo
 data/raw/*.xlsx         # El Excel de Scopus (puede tener datos privados)
 data/db/*.db            # BD SQLite generada localmente
+node_modules/            # Dependencias de Node (si se usan para algo)
 
 # Vector store (se regenera con el script de indexación)
 chroma_db/

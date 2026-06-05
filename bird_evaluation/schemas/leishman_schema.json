@@ -1,0 +1,1055 @@
+{
+  "db_name": "leishman",
+  "db_path": "db\\sqlite\\leishman.db",
+  "db_size_bytes": 18845696,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 21976,
+      "sample_rows": [
+        {
+          "sr": "CONTRERAS-GUTIÉRREZ M, 2014",
+          "authorid": "VÉLEZ_ID_IVÁN_DARÍO_VÉLEZ_0000-0003-2227-4662",
+          "affiliation": "UNIVERSIDAD DE ANTIOQUIA, CO",
+          "country": "COLOMBIA"
+        },
+        {
+          "sr": "GUTIÉRREZ M, 2021, ACTA TROP",
+          "authorid": "VÉLEZ_ID_IVÁN_DARÍO_VÉLEZ_0000-0003-2227-4662",
+          "affiliation": "UNIVERSIDAD DE ANTIOQUIA, CO",
+          "country": "COLOMBIA"
+        },
+        {
+          "sr": "ARBELÁEZ N, 2019, AM J TROP MED HYG",
+          "authorid": "VÉLEZ_ID_IVÁN_DARÍO_VÉLEZ_0000-0003-2227-4662",
+          "affiliation": "UNIVERSIDAD DE ANTIOQUIA, CO",
+          "country": "COLOMBIA"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3492,
+      "sample_rows": [
+        {
+          "sr": "ALEMÁN-SANTOS M, 2024, INT J TROP INSECT SCI",
+          "title": "MOLECULAR SCREENING OF HERITABLE BACTERIAL ENDOSYMBIONTS IN SOUTH AMERICAN SANDFLIES FROM NORTHERN COLOMBIA",
+          "abstract": "SANDFLIES ARE INSECTS OF IMPORTANCE IN PUBLIC HEALTH FOR THEIR ROLE AS VECTORS OF DIFFERENT PATHOGENS OF HUMAN INTEREST SUCH AS LEISHMANIA, RECENT STUDIES FOR VECTOR CONTROL ARE FOCUSED INTO THE MICROBIOTA LOOKING FOR NEW AGENTS FOR ALTERNATIVE BIOLOGICAL CONTROL. THIS RESEARCH AIMS TO DETERMINE WOLBACHIA AND CARDINIUM PREVALENCE AND STRAIN IDENTITY AMONG FEMALE PHLEBOTOMINE COLLECTED IN NORTHERN COLOMBIA. THE SANDFLIES WERE CAPTURED WITH SHANNON TRAPS, CDC, AND SEARCH FOR DIURNAL RESTING SITES FROM RURAL, PERIURBAN, AND URBAN AREAS OF SAMPUÉS, SINCELEJO, COLOSÓ, AND OVEJAS MUNICIPALITIES. THE FEMALES WERE TAXONOMICALLY DETERMINED, AND MOLECULAR DETECTION OF BACTERIAL ENDOSYMBIONTS. PCR PRODUCTS WERE SEQUENCED AND MOLECULAR PHYLOGENY OF THE ENDOSYMBIONTS WITH THE SEQUENCES OBTAINED WAS CARRIED OUT. FIVE HUNDRED FORTY-FOUR PHLEBOTOMINE FEMALES BELONGING TO ELEVEN SPECIES OF LUTZOMYIA WERE CAPTURED. WOLBACHIA STRAINS WERE FOUND IN SEVEN SAMPLES OF THREE PHLEBOTOMINE SPECIES AND CARDINIUM IN THIRTY-THREE SAMPLES OF EIGHT LUTZOMYIA SPECIES, WITH PREVALENCE OF 1.2% AND 6.06%, RESPECTIVELY. THE PHYLOGENETIC ANALYSIS WITH THE WSP GENE OF WOLBACHIA REVEALS THE INFECTION BY SUPERGROUP B STRAINS IN L. C. CAYENNENSIS AND FOR THE FIRST TIME INFECTION IN L. TRINIDADENSIS. PHYLOGENETIC ANALYSIS OF THE 16 S GENE INDICATES THE PRESENCE OF SUPERGROUP A STRAINS OF CARDINIUM IN L. C. CAYENNENSIS, L. EVANSI, AND L. MICROPYIGA. THESE FINDINGS CONTRIBUTE TO KNOWLEDGE ABOUT PREVALENCE, DISTRIBUTION AND STRAIN DIVERSITY OF WOLBACHIA AND CARDINIUM IN SOUTH AMERICAN SANDFLIES, BACTERIAL ENDOSYMBIONTS POTENTIALLY RELEVANT FOR A FUTURE EFFECTIVE BIOLOGICAL CONTROL FOR SANDFLY-BORNE DISEASES. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2024,
+          "author": "M., ALEMÁN-SANTOS, MAIRA; G.J., ARRIETA, GERMÁN J.; S., MÁTTAR, SALIM; L.E., PATERNINA, LUÍS ENRIQUE",
+          "author_full_names": "ALEMÁN-SANTOS, MAIRA (59187878300); ARRIETA, GERMÁN J. (7801423200); MÁTTAR, SALIM (7005860176); PATERNINA, LUÍS ENRIQUE (23486385600)",
+          "authors_id": "59187878300; 7801423200; 7005860176; 23486385600",
+          "authors_with_affiliations": "ALEMÁN-SANTOS, MAIRA, INSTITUTO DE INVESTIGACIONES BIOLÓGICAS DEL TRÓPICO, UNIVERSIDAD DE CÓRDOBA, MONTERIA, MONTERIA, COLOMBIA; ARRIETA, GERMÁN J., INSTITUTO DE INVESTIGACIONES BIOLÓGICAS DEL TRÓPICO, UNIVERSIDAD DE CÓRDOBA, MONTERIA, MONTERIA, COLOMBIA, PUBLIC HEALTH AND HEALTH AUDIT MANAGEMENT GROUP, CORPORACIÓN UNIVERSITARIA DEL CARIBE, SINCELEJO, COLOMBIA; MÁTTAR, SALIM, INSTITUTO DE INVESTIGACIONES BIOLÓGICAS DEL TRÓPICO, UNIVERSIDAD DE CÓRDOBA, MONTERIA, MONTERIA, COLOMBIA; PATERNINA, LUÍS ENRIQUE, FACULTY OF EDUCATION, UNIVERSIDAD DE SUCRE, SINCELEJO, COLOMBIA",
+          "affiliations": "UNIVERSIDAD DE CÓRDOBA, MONTERIA, MONTERIA, COLOMBIA; CORPORACIÓN UNIVERSITARIA DEL CARIBE, SINCELEJO, COLOMBIA; UNIVERSIDAD DE SUCRE, SINCELEJO, COLOMBIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "INTERNATIONAL JOURNAL OF TROPICAL INSECT SCIENCE",
+          "source_title": "INT J TROP INSECT SCI",
+          "page_start": "3057",
+          "page_end": "3065",
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.1007/S42690-024-01397-0",
+          "issn": "17427592; 17427584",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "SPRINGER NATURE",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "AHMED, MUHAMMAD Z., EVIDENCE FOR COMMON HORIZONTAL TRANSMISSION OF WOLBACHIA AMONG BUTTERFLIES AND MOTHS, BMC EVOLUTIONARY BIOLOGY, 16, 1, (2016); CIENC INNOV SALUD, (2021); ALEXANDER, BRUCE, CONTROL OF PHLEBOTOMINE SANDFLIES, MEDICAL AND VETERINARY ENTOMOLOGY, 17, 1, PP. 1-18, (2003); AZPURUA, JORGE, LUTZOMYIA SAND FLY DIVERSITY AND RATES OF INFECTION BY WOLBACHIA AND AN EXOTIC LEISHMANIA SPECIES ON BARRO COLORADO ISLAND, PANAMA, PLOS NEGLECTED TROPICAL DISEASES, 4, 3, (2010); BATES, PAUL ANDREW, RECENT ADVANCES IN PHLEBOTOMINE SAND FLY RESEARCH RELATED TO LEISHMANIASIS CONTROL, PARASITES AND VECTORS, 8, 1, (2015); AM J TROP MED HYG, (2012); BONFANTE-GARRIDO, RAFAEL, NATURAL INFECTION OF LUTZOMYIA TRINIDADENSIS (DIPTERA: PSYCHODIDAE) WITH LEISHMANIA IN BARQUISIMETO, VENEZUELA., MEMORIAS DO INSTITUTO OSWALDO CRUZ, 85, 4, (1990); BORDBAR, ALI, THREE STRAINS OF WOLBACHIA PIPIENTIS AND HIGH RATES OF INFECTION IN IRANIAN SANDFLY SPECIES, BULLETIN OF ENTOMOLOGICAL RESEARCH, 104, 2, PP. 195-202, (2014); BOURTZIS, KOSTAS, WOLBACHIA INFECTIONS AND ARTHROPOD REPRODUCTION: WOLBACHIA CAN CAUSE CYTOPLASMIC INCOMPATIBILITY PARTHENOGENESIS, AND FEMINIZATION IN MANY ARTHROPODS, BIOSCIENCE, 48, 4, PP. 287-293, (1998); BREEUWER, JOHANNES A.J., PHYLOGENY OF CYTOPLASMIC INCOMPATIBILITY MICROORGANISMS IN THE PARASITOID WASP GENUS NASONIA (HYMENOPTERA: PTEROMALIDAE) BASED ON 16S RIBOSOMAL DNA SEQUENCES, INSECT MOLECULAR BIOLOGY, 1, 1, PP. 25-36, (1992)",
+          "author_keywords": "BIOLOGICAL CONTROL AGENTS; INSECT VECTOR; LEISHMANIA; PHYLOGENETIC; PREVALENCE; WOLBACHIA",
+          "index_keywords": "NAN",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85212106064",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85212106064&DOI=10.1007%2FS42690-024-01397-0&PARTNERID=40&MD5=DD68712B9B73DC1D6BCCC725ED8D3BEC",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "DEL MAR CASTRO M, 2024, AM J TROP MED HYG",
+          "title": "EFFECTIVENESS OF ANTILEISHMANIAL TREATMENTS IN THREE ENDEMIC AREAS OF COLOMBIA: A COMMUNITY-BASED COHORT STUDY",
+          "abstract": "THE EFFECTIVENESS OF TREATMENT OF CUTANEOUS LEISHMANIASIS (CL) IN RURAL SETTINGS REMAINS UNDEREXPLORED. THIS STUDY ASSESSED THE EFFECTIVENESS OF STANDARD ANTILEISHMANIAL TREATMENTS USING A COMMUNITY-BASED APPROACH SUPPORTED BY MOBILE HEALTH (MHEALTH) IN THREE RURAL AREAS OF COLOMBIA. FROM JANUARY 2018 TO SEPTEMBER 2021, WE ASSESSED TREATMENT OUTCOMES, ADHERENCE, AND ADVERSE DRUG REACTIONS IN CL PATIENTS, WITH THE SUPPORT OF THE GUARAL1ST APP. TREATMENT DECISIONS WERE MADE BY PROVIDERS AT HEALTH FACILITIES AT EACH SITE IN ACCORDANCE WITH NATIONAL GUIDELINES, WHEREAS TREATMENT FOLLOW-UP AND PRESUMPTIVE CASE IDENTIFICATION WERE MADE BY TRAINED COMMUNITY LEADERS AND HEALTH AGENTS AT THE COMMUNITY LEVEL. IN TOTAL, 231 PARTICIPANTS RECEIVED ANTILEISHMANIAL TREATMENT (63 RECEIVED MILTEFOSINE, 110 MEGLUMINE ANTIMONIATE, AND 58 PENTAMIDINE). DISEASE PRESENTATION WAS MILD (MEDIAN NUMBER OF LESIONS 5 1, INTERQUARTILE RANGE [IQR]: 1–2) AND OF SHORT DURATION (1.5 MONTHS, IQR: 1–3). THE STRATEGY YIELDED INFORMATION ON THE THERAPEUTIC OUTCOMES IN 81% OF STUDY PARTICIPANTS. EFFECTIVENESS, MEASURED AS THE PROPORTION OF CURE AT 90 TO 180 DAYS, WAS 86.3% (95% CI: 73.3–93.48) FOR MILTEFOSINE; 77.6% (67.5–85.3) FOR MEGLUMINE ANTIMONIATE, AND 73.1% (59.0–83.6) FOR PENTAMIDINE. THE EFFECTIVENESS OF PENTAMIDINE IN CHILDREN #10 YEARS OLD WAS 79.4% (61.6–90.3). THIS IS ONE OF THE FEW REPORTS OF EFFECTIVENESS OF PENTAMIDINE IN CHILDREN WITH PROSPECTIVE DATA COLLECTION IN THE AMERICAS. ADVERSE DRUG REACTIONS OCCURRED IN 32% OF PATIENTS, MOST FREQUENTLY WITH MEGLUMINE ANTIMONIATE. OUR FINDINGS DEMONSTRATE THAT STANDARD ANTILEISHMANIAL TREATMENTS ARE EFFECTIVE IN RURAL AREAS WHERE THE DISEASE IS ENDEMIC AND THAT MHEALTH HAS A PIVOTAL ROLE IN IMPROVING PATIENT FOLLOW-UP AND DATA COLLECTION ON THERAPEUTIC OUTCOMES. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2024,
+          "author": "M., DEL MAR CASTRO, MARIA; A.M., DEL CASTILLO, ALEJANDRA MARÍA; R.M., CASTILLO, RUTH MABEL; A., COSSIO, ALEXANDRA; P.C., GRAJALES, PATRICIA CASTAÑO; Y., GUTIÉRREZ, YEISON; N.D.E., ALEXANDER, NEAL DOUGLAS EDWARD",
+          "author_full_names": "DEL MAR CASTRO, MARIA (57204849478); DEL CASTILLO, ALEJANDRA MARÍA (57203132658); CASTILLO, RUTH MABEL (57222331194); COSSIO, ALEXANDRA (55820774800); GRAJALES, PATRICIA CASTAÑO (57216772654); GUTIÉRREZ, YEISON (59469882300); ALEXANDER, NEAL DOUGLAS EDWARD (7203015251)",
+          "authors_id": "57204849478; 57203132658; 57222331194; 55820774800; 57216772654; 59469882300; 7203015251",
+          "authors_with_affiliations": "DEL MAR CASTRO, MARIA, CENTRO INTERNACIONAL DE ENTRENAMIENTO E INVESTIGACIONES MEDICAS, CALI, COLOMBIA, UNIVERSIDAD ICESI, CALI, COLOMBIA; DEL CASTILLO, ALEJANDRA MARÍA, CENTRO INTERNACIONAL DE ENTRENAMIENTO E INVESTIGACIONES MEDICAS, CALI, COLOMBIA; CASTILLO, RUTH MABEL, CENTRO INTERNACIONAL DE ENTRENAMIENTO E INVESTIGACIONES MEDICAS, CALI, COLOMBIA, UNIVERSIDAD ICESI, CALI, COLOMBIA; COSSIO, ALEXANDRA, CENTRO INTERNACIONAL DE ENTRENAMIENTO E INVESTIGACIONES MEDICAS, CALI, COLOMBIA, UNIVERSIDAD ICESI, CALI, COLOMBIA; GRAJALES, PATRICIA CASTAÑO, CENTRO INTERNACIONAL DE ENTRENAMIENTO E INVESTIGACIONES MEDICAS, CALI, COLOMBIA; GUTIÉRREZ, YEISON, CENTRO INTERNACIONAL DE ENTRENAMIENTO E INVESTIGACIONES MEDICAS, CALI, COLOMBIA; ALEXANDER, NEAL DOUGLAS EDWARD, CENTRO INTERNACIONAL DE ENTRENAMIENTO E INVESTIGACIONES MEDICAS, CALI, COLOMBIA, UNIVERSIDAD ICESI, CALI, COLOMBIA",
+          "affiliations": "CENTRO INTERNACIONAL DE ENTRENAMIENTO E INVESTIGACIONES MEDICAS, CALI, COLOMBIA; UNIVERSIDAD ICESI, CALI, COLOMBIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "AMERICAN JOURNAL OF TROPICAL MEDICINE AND HYGIENE",
+          "source_title": "AM J TROP MED HYG",
+          "page_start": "1206",
+          "page_end": "1214",
+          "page_count": 0,
+          "article_number": null,
+          "doi": "10.4269/AJTMH.24-0367",
+          "issn": "14761645; 00029637",
+          "isbn": null,
+          "coden": "AJTHA",
+          "source": "SCOPUS",
+          "publisher": "AMERICAN SOCIETY OF TROPICAL MEDICINE AND HYGIENE",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "LEISHMANIOSES INFORME EPIDEMIOLOGICO DAS AMERICAS, (2022); INFORME DE EVENTO LEISHMANIASIS, (2022); EID, DANIEL EID, LEISHMANIASIS PATIENTS' PILGRIMAGE TO ACCESS HEALTH CARE IN RURAL BOLIVIA: A QUALITATIVE STUDY USING HUMAN RIGHTS TO HEALTH APPROACH, BMC INTERNATIONAL HEALTH AND HUMAN RIGHTS, 19, 1, (2019); BAUTISTA-GOMEZ, MARTHA MILENA, BARRIERS TO CUTANEOUS LEISHMANIASIS CARE FACED BY INDIGENOUS COMMUNITIES OF RURAL AREAS IN COLOMBIA: A QUALITATIVE STUDY, BMC INFECTIOUS DISEASES, 22, 1, (2022); PALACIOS, RICARDO, TREATMENT FAILURE IN CHILDREN IN A RANDOMIZED CLINICAL TRIAL WITH 10 AND 20 DAYS OF MEGLUMINE ANTIMONATE FOR CUTANEOUS LEISHMANIASIS DUE TO LEISHMANIA VIANNIA SPECIES, AMERICAN JOURNAL OF TROPICAL MEDICINE AND HYGIENE, 64, 3-4, PP. 187-193, (2001); CASTRO NORIEGA, MARIA DEL MAR, RISK FACTORS FOR THERAPEUTIC FAILURE TO MEGLUMINE ANTIMONIATE AND MILTEFOSINE IN ADULTS AND CHILDREN WITH CUTANEOUS LEISHMANIASIS IN COLOMBIA: A COHORT STUDY, PLOS NEGLECTED TROPICAL DISEASES, 11, 4, (2017); MACHADO, PAULO ROBERTO LIMA, MILTEFOSINE IN THE TREATMENT OF CUTANEOUS LEISHMANIASIS CAUSED BY LEISHMANIA BRAZILIENSIS IN BRAZIL: A RANDOMIZED AND CONTROLLED TRIAL, PLOS NEGLECTED TROPICAL DISEASES, 4, 12, PP. 1-6, (2010); SOTO, JAIME A., SHORT REPORT: EFFICACY OF MILTEFOSINE FOR BOLIVIAN CUTANEOUS LEISHMANIASIS, AMERICAN JOURNAL OF TROPICAL MEDICINE AND HYGIENE, 78, 2, PP. 210-211, (2008); CHRUSCIAK-TALHARI, ANETTE, RANDOMIZED CONTROLLED CLINICAL TRIAL TO ACCESS EFFICACY AND SAFETY OF MILTEFOSINE IN THE TREATMENT OF CUTANEOUS LEISHMANIASIS CAUSED BY LEISHMANIA (VIANNIA) GUYANENSIS IN MANAUS, BRAZIL, AMERICAN JOURNAL OF TROPICAL MEDICINE AND HYGIENE, 84, 2, PP. 255-260, (2011); OLLIARO, PIERO L., HARMONIZED CLINICAL TRIAL METHODOLOGIES FOR LOCALIZED CUTANEOUS LEISHMANIASIS AND POTENTIAL FOR EXTENSIVE NETWORK WITH CAPACITIES FOR CLINICAL EVALUATION, PLOS NEGLECTED TROPICAL DISEASES, 12, 1, (2018)",
+          "author_keywords": "MEGLUMINE ANTIMONATE; MILTEFOSINE; PENTAMIDINE; PHOSPHORYLCHOLINE; ANTIPROTOZOAL AGENTS; MEGLUMINE ANTIMONIATE; MILTEFOSINE; PENTAMIDINE; PHOSPHORYLCHOLINE; STATA V. 14; MEGLUMINE ANTIMONATE; MILTEFOSINE; PENTAMIDINE; ANTIPROTOZOAL AGENT; PHOSPHORYLCHOLINE; ADOLESCENT; ADULT; ALLERGIC DISEASE; ANTILEISHMANIAL ACTIVITY; ARTICLE; CHILD; COHORT ANALYSIS; CONTROLLED STUDY; DEMOGRAPHICS; DRUG EFFICACY; FEMALE; FOLLOW UP; HEALTH CARE FACILITY; HOSPITALIZATION; HUMAN; LEISHMANIA BRAZILIENSIS; LEISHMANIA GUYANENSIS; LEISHMANIA PANAMENSIS; LEISHMANIASIS; MAJOR CLINICAL STUDY; MALE; OUTCOME ASSESSMENT; PREVALENCE; QUESTIONNAIRE; RANK SUM TEST; SOCIOECONOMICS; AGED; COLOMBIA; CUTANEOUS LEISHMANIASIS; DRUG THERAPY; ENDEMIC DISEASE; EPIDEMIOLOGY; INFANT; MIDDLE AGED; PRESCHOOL CHILD; RURAL POPULATION; TELEMEDICINE; TREATMENT OUTCOME; YOUNG ADULT; ADOLESCENT; ADULT; AGED; ANTIPROTOZOAL AGENTS; CHILD; CHILD, PRESCHOOL; COHORT STUDIES; ENDEMIC DISEASES; FEMALE; HUMANS; INFANT; LEISHMANIASIS, CUTANEOUS; MALE; MEGLUMINE ANTIMONIATE; MIDDLE AGED; PENTAMIDINE; PHOSPHORYLCHOLINE; RURAL POPULATION; TELEMEDICINE; TREATMENT OUTCOME; YOUNG ADULT",
+          "index_keywords": "MEGLUMINE ANTIMONATE; MILTEFOSINE; PENTAMIDINE; ANTIPROTOZOAL AGENT; PHOSPHORYLCHOLINE; ADOLESCENT; ADULT; ALLERGIC DISEASE; ANTILEISHMANIAL ACTIVITY; ARTICLE; CHILD; COHORT ANALYSIS; CONTROLLED STUDY; DEMOGRAPHICS; DRUG EFFICACY; FEMALE; FOLLOW UP; HEALTH CARE FACILITY; HOSPITALIZATION; HUMAN; LEISHMANIA BRAZILIENSIS; LEISHMANIA GUYANENSIS; LEISHMANIA PANAMENSIS; LEISHMANIASIS; MAJOR CLINICAL STUDY; MALE; OUTCOME ASSESSMENT; PREVALENCE; QUESTIONNAIRE; RANK SUM TEST; SOCIOECONOMICS; AGED; COLOMBIA; CUTANEOUS LEISHMANIASIS; DRUG THERAPY; ENDEMIC DISEASE; EPIDEMIOLOGY; INFANT; MIDDLE AGED; PRESCHOOL CHILD; RURAL POPULATION; TELEMEDICINE; TREATMENT OUTCOME; YOUNG ADULT; ADOLESCENT; ADULT; AGED; ANTIPROTOZOAL AGENTS; CHILD; CHILD, PRESCHOOL; COHORT STUDIES; ENDEMIC DISEASES; FEMALE; HUMANS; INFANT; LEISHMANIASIS, CUTANEOUS; MALE; MEGLUMINE ANTIMONIATE; MIDDLE AGED; PENTAMIDINE; PHOSPHORYLCHOLINE; RURAL POPULATION; TELEMEDICINE; TREATMENT OUTCOME; YOUNG ADULT",
+          "chemicals_cas": "MEGLUMINE ANTIMONATE, 133-51-7; MILTEFOSINE, 58066-85-6; PENTAMIDINE, 100-33-4; PHOSPHORYLCHOLINE, 107-73-3; ANTIPROTOZOAL AGENTS; MEGLUMINE ANTIMONIATE; MILTEFOSINE; PENTAMIDINE; PHOSPHORYLCHOLINE",
+          "molecular_sequence_numbers": null,
+          "funding_texts": "WE ARE GRATEFUL TO THE PERSONNEL OF HOSPITAL SAN RAFAEL AND DIRECCI\\U00F3N LOCAL DE SALUD IN PUEBLO RICO (DEPARTMENT OF RISARALDA) AND THE DEPARTMENT OF HEALTH (SECRETAR\\U00EDA DE SALUD, PROGRAMA DE CONTROL DE VECTORES) IN RISARALDA FOR THEIR SUPPORT OF PROJECT ACTIVITIES. WE ALSO THANK THE PERSONNEL FROM HOSPITAL SAN VICENTE IN ROVIRA, TOLIMA, THE DEPARTMENT OF HEALTH OF ROVIRA (SECRETAR\\U00EDA DE SALUD DE ROVIRA), AND THE DEPARTMENT OF HEALTH OF TOLIMA (SECRETAR\\U00EDA DE SALUD, PROGRAMA DE CONTROL DE VECTORES DE TOLIMA) FOR THEIR SUPPORT OF PROJECT ACTIVITIES. WE ACKNOWLEDGE WITH GRATITUDE THE PERSONNEL OF THE CLINICAL AND COMMUNITY RESEARCH UNIT OF THE CENTRO INTERNACIONAL DE ENTRENAMIENTO E INVESTIGACIONES M\\U00E9DICAS (CIDEIM) IN CALI AND TUMACO, AS WELL AS THE CIDEIM BIOBANK FOR LEISHMANIA SPECIES IDENTIFICATION. THIS STUDY WAS FINANCED BY NIH TROPICAL MEDICINE RESEARCH CENTER AWARD NUMBER U19AI129910 AND PARTLY FUNDED BY MINISTERIO DE CIENCIAS TECNOLOG\\U00EDA E INNOVACI\\U00F3N\\U2013MINCIENCIAS\\U201D (HTTPS://MINCIENCIAS.GOV.CO/) (GRANT NO. 222972553501). THE FUNDERS HAD NO ROLE IN STUDY DESIGN, DATA COLLECTION AND ANALYSIS, DECISION TO PUBLISH, OR PREPARATION OF THE MANUSCRIPT.",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 39378864,
+          "eid": "2-S2.0-85211830175",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85211830175&DOI=10.4269%2FAJTMH.24-0367&PARTNERID=40&MD5=C626E70111220369FE1A11018CA80913",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "DUQUE-GRANDA D, 2024, BIOTECHNOL REP, ",
+          "title": "INTERACTION AND EFFECTS OF TEMPERATURE PREFERENCE UNDER A CONTROLLED ENVIRONMENT ON THE DIVERSITY AND ABUNDANCE OF THE MICROBIOME IN LUTZOMYIA LONGIPALPIS (DIPTERA: PSYCHODIDAE)",
+          "abstract": "CHARACTERIZATION OF THE TEMPERATURE EFFECTS ON THE ABUNDANCE AND RICHNESS OF THE MICROBIOTA OF LUTZOMYIA LONGIPALPIS, INSECT VECTOR OF LEISHMANIA INFANTUM IN AMERICA, IS AN ASPECT OF PIVOTAL IMPORTANCE TO UNDERSTAND THE INTERACTIONS BETWEEN TEMPERATURE, BACTERIA, AND LEISHMANIA INFECTION. WE DEVELOPED AND USED A CUSTOMIZED DEVICE WITH A TEMPERATURE GRADIENT (21–34 °C) TO ASSESS THE TEMPERATURE PREFERENCES OF WILD FEMALES OF LU. LONGIPALPIS COLLECTED IN A RURAL AREA (RICAURTE, CUNDINAMARCA, COLOMBIA). EACH REPLICATE CONSISTED OF 50 FEMALES EXPOSED TO THE GRADIENT FOR AN HOUR. AT THE END OF THE EXPOSURE TIME, INSECTS WERE COLLECTED AND SEPARATED BY THE TEMPERATURE RANGES SELECTED VARYING FROM 21 °C TO 34 °C. THEY WERE ORGANIZED IN 17 POOLS FROM WHICH TOTAL DNA EXTRACTS WERE OBTAINED, AND SAMPLES WERE SUBJECTED TO 16S RRNA AMPLICON SEQUENCING ANALYZES. THE MOST ABUNDANT PHYLA ACROSS THE DIFFERENT TEMPERATURE RANGES WERE PROTEOBACTERIA (17.22–90.73 %), FIRMICUTES (5.99–77.21 %) AND ACTINOBACTERIA (1.56–59.85 %). RESULTS ALSO SHOWED AN ABUNDANCE (30 % TO 57.36 %) OF PSEUDOMONAS (MAINLY AT TEMPERATURES OF 21–29 °C AND 34 °C) THAT DECREASED TO 6.55 %-13.20 % AT TEMPERATURES OF 31–33 °C, WHILE BACILLUS INCREASE ITS ABUNDANCE TO 67.24 % AT 29–33 °C. SERRATIA ALSO HAD A GREATER REPRESENTATION (49.79 %), SPECIFICALLY IN SAND FLIES RECOVERED AT 25–27 °C. NO SIGNIFICANT DIFFERENCES WERE FOUND AT Α-DIVERSITY LEVEL WHEN COMPARING RICHNESS USING THE SHANNON-WIENER, SIMPSON, AND CHAO1 INDICES, WHILE Β-DIVERSITY DIFFERENCES WERE FOUND USING THE BRAY-CURTIS INDEX (F-VALUE OF 3.5073, P-VALUE < 0.013, R-SQUARED OF 0,4889), ESPECIALLY IN THE GROUPS OF LU. LONGIPALPIS ASSOCIATED AT HIGHER TEMPERATURES (29–33 °C). IT WAS ALSO POSSIBLE TO DETECT THE PRESENCE OF ENDOSYMBIONTS SUCH AS SPIROPLASMA AND ARSENOPHONUS IN THE RANGE OF 29–33 °C. RICKETTSIA WAS ONLY DETECTED IN LU. LONGIPALPIS SAND FLIES RECOVERED BETWEEN 25–27 °C. IT WAS POSSIBLE TO CHARACTERIZE LU. LONGIPALPIS MICROBIOTA IN RESPONSE TO INTRASPECIFIC TEMPERATURE PREFERENCES AND OBSERVE CHANGES IN BACTERIAL COMMUNITIES AND ENDOSYMBIONTS AT DIFFERENT RANGES OF SAID ENVIRONMENTAL VARIABLE, WHICH MAY BE IMPORTANT IN ITS VECTOR COMPETENCE AND ENVIRONMENTAL PLASTICITY TO ADAPT TO NEW CLIMATE CHANGE SCENARIOS. © 2024 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2024,
+          "author": "D., DUQUE-GRANDA, DANIELA; R.J., VIVERO GÓMEZ, RAFAEL JOSÉ; H., JUNCA, HOWARD; G.E., CADAVID-RESTREPO, GLORIA ESTER; C.X., MORENO-HERRERA, CLAUDIA XIMENA",
+          "author_full_names": "DUQUE-GRANDA, DANIELA (58022181000); VIVERO GÓMEZ, RAFAEL JOSÉ (56105688100); JUNCA, HOWARD (6506718181); CADAVID-RESTREPO, GLORIA ESTER (35764475500); MORENO-HERRERA, CLAUDIA XIMENA (59325602700)",
+          "authors_id": "58022181000; 56105688100; 6506718181; 35764475500; 59325602700",
+          "authors_with_affiliations": "DUQUE-GRANDA, DANIELA, GRUPO DE MICROBIODIVERSIDAD Y BIOPROSPECCIÓN, UNIVERSIDAD NACIONAL DE COLOMBIA MEDELLIN, MEDELLIN, COLOMBIA; VIVERO GÓMEZ, RAFAEL JOSÉ, GRUPO DE MICROBIODIVERSIDAD Y BIOPROSPECCIÓN, UNIVERSIDAD NACIONAL DE COLOMBIA MEDELLIN, MEDELLIN, COLOMBIA; JUNCA, HOWARD, RG MICROBIAL ECOLOGY: METABOLISM, MICROBIOMAS FOUNDATION, CHIA, COLOMBIA; CADAVID-RESTREPO, GLORIA ESTER, GRUPO DE MICROBIODIVERSIDAD Y BIOPROSPECCIÓN, UNIVERSIDAD NACIONAL DE COLOMBIA MEDELLIN, MEDELLIN, COLOMBIA; MORENO-HERRERA, CLAUDIA XIMENA, GRUPO DE MICROBIODIVERSIDAD Y BIOPROSPECCIÓN, UNIVERSIDAD NACIONAL DE COLOMBIA MEDELLIN, MEDELLIN, COLOMBIA",
+          "affiliations": "UNIVERSIDAD NACIONAL DE COLOMBIA MEDELLIN, MEDELLIN, COLOMBIA; MICROBIOMAS FOUNDATION, CHIA, COLOMBIA",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "BIOTECHNOLOGY REPORTS",
+          "source_title": "BIOTECHNOL REP,",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "E00857",
+          "doi": "10.1016/J.BTRE.2024.E00857",
+          "issn": "2215017X",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "ELSEVIER B.V.",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS",
+          "cited_by": 2,
+          "references": "CONTRERAS-GUTIÉRREZ, MARÍA ANGÉLICA, AN UPDATED CHECKLIST OF PHLEBOTOMINE SAND FLIES (DIPTERA: PSYCHODIDAE: PHLEBOTOMINAE) FROM THE COLOMBIAN ANDEAN COFFEE-GROWING REGION, BIOMEDICA, 34, 3, PP. 483-498, (2014); PIMENTA, PAULO FILEMON PAOLUCCI, BIOLOGY OF THE LEISHMANIA-SAND FLY INTERACTION, PP. 319-339, (2018); UNDEFINED, (2021); PROTOCOLO DE VIGILANCIA EN SALUD PUBLICA DE LEISHMANIASIS, (2023); UNDEFINED, (2021); GONZÁLEZ, CAMILA, DISTRIBUTION OF LEISHMANIA INFANTUM VECTOR SPECIES IN COLOMBIA, BIOMEDICA, 26 SUPPL 1, PP. 64-72, (2006); GUTIÉRREZ, MARÍA ANGÉLICA CONTRERAS, DNA BARCODING OF LUTZOMYIA LONGIPALPIS SPECIES COMPLEX (DIPTERA: PSYCHODIDAE), SUGGESTS THE EXISTENCE OF 8 CANDIDATE SPECIES, ACTA TROPICA, 221, (2021); FLÓREZ, MÓNICA, LUTZOMYIA LONGIPALPIS (DIPTERA: PSYCHODIDAE) AT A SUBURBAN FOCUS OF VISCERAL LEISHMANIASIS IN THE CHICAMOCHA CANYON, SANTANDER, COLOMBIA, BIOMEDICA, 26 SUPPL 1, PP. 109-120, (2006); SOUSA-PAULA, LUCAS CHRISTIAN DE, LUTZOMYIA LONGIPALPIS (SAND FLY), TRENDS IN PARASITOLOGY, 36, 9, PP. 796-797, (2020); UNDEFINED, (2023)",
+          "author_keywords": "BACILLUS; ENDOSYMBIONTS; MICROBIOTA; PSEUDOMONAS; SAND FLIES; THERMOCLINE-TYPE DEVICE; DNA POLYMERASE; DNA 16S; DNA POLYMERASE; RNA 16S; ACTINOBACTERIA; AEDES AEGYPTI; ARTICLE; BETAPROTEOBACTERIA; BREVIBACTERIUM; CLIMATE CHANGE; CONTROLLED STUDY; CRYPTOCOCCUS NEOFORMANS; DNA EXTRACTION; ENVIRONMENTAL FACTOR; FIRMICUTES; INTESTINE FLORA; LEISHMANIA INFANTUM; LEISHMANIASIS; LUTZOMYIA LONGIPALPIS; MICROBIAL COMMUNITY; MICROBIOME; NONHUMAN; PROTEOBACTERIA; PSYCHODIDAE; RURAL AREA; SACCHAROMYCES CEREVISIAE; TRYPANOSOMA CRUZI",
+          "index_keywords": "DNA 16S; DNA POLYMERASE; RNA 16S; ACTINOBACTERIA; AEDES AEGYPTI; ARTICLE; BETAPROTEOBACTERIA; BREVIBACTERIUM; CLIMATE CHANGE; CONTROLLED STUDY; CRYPTOCOCCUS NEOFORMANS; DNA EXTRACTION; ENVIRONMENTAL FACTOR; FIRMICUTES; INTESTINE FLORA; LEISHMANIA INFANTUM; LEISHMANIASIS; LUTZOMYIA LONGIPALPIS; MICROBIAL COMMUNITY; MICROBIOME; NONHUMAN; PROTEOBACTERIA; PSYCHODIDAE; RURAL AREA; SACCHAROMYCES CEREVISIAE; TRYPANOSOMA CRUZI",
+          "chemicals_cas": "DNA POLYMERASE, 37217-33-7",
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": "2-S2.0-85204215361",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85204215361&DOI=10.1016%2FJ.BTRE.2024.E00857&PARTNERID=40&MD5=34095B46DC437E2D4427BC64532A1C1C",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 21977,
+      "sample_rows": [
+        {
+          "sr": "CONTRERAS-GUTIÉRREZ M, 2014",
+          "authorid": "VÉLEZ_ID_IVÁN_DARÍO_VÉLEZ_0000-0003-2227-4662",
+          "authororder": 2,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "GUTIÉRREZ M, 2021, ACTA TROP",
+          "authorid": "VÉLEZ_ID_IVÁN_DARÍO_VÉLEZ_0000-0003-2227-4662",
+          "authororder": 4,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "ARBELÁEZ N, 2019, AM J TROP MED HYG",
+          "authorid": "VÉLEZ_ID_IVÁN_DARÍO_VÉLEZ_0000-0003-2227-4662",
+          "authororder": 7,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 14245,
+      "sample_rows": [
+        {
+          "authorid": "VÉLEZ_ID_IVÁN_DARÍO_VÉLEZ_0000-0003-2227-4662",
+          "authorname": "VÉLEZ I.D.",
+          "authorfullname": "IVÁN DARÍO VÉLEZ",
+          "orcid": "0000-0003-2227-4662",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "FERRO_C_CRISTINA_FERRO_0000-0002-0372-9847",
+          "authorname": "FERRO C.",
+          "authorfullname": "CRISTINA FERRO",
+          "orcid": "0000-0002-0372-9847",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "FERRO_C_C_FERRO_0000-0003-2120-0557",
+          "authorname": "FERRO C.",
+          "authorfullname": "C. FERRO",
+          "orcid": "0000-0003-2120-0557",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 4707,
+      "sample_rows": [
+        {
+          "sr": "ALEMÁN-SANTOS M, 2024, INT J TROP INSECT SCI",
+          "sr_ref": "YOUNG D, 1994"
+        },
+        {
+          "sr": "ALEMÁN-SANTOS M, 2024, INT J TROP INSECT SCI",
+          "sr_ref": "YE Y, 2015, PLOS NEGL TROP DIS"
+        },
+        {
+          "sr": "ALEMÁN-SANTOS M, 2024, INT J TROP INSECT SCI",
+          "sr_ref": "MATSUMOTO K, 2008, J MED ENTOMOL"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 617,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "BIOMÉDICA"
+        },
+        {
+          "journal_id": 2,
+          "source_title": null,
+          "journal": "INDIAN JOURNAL OF PHARMACEUTICAL SCIENCES"
+        },
+        {
+          "journal_id": 3,
+          "source_title": null,
+          "journal": "REVISTA ELECTRONICA DE VETERINARIA"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 4789,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "URANGO HJ, 2022,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "GARCÍA-LEAL J, 2022,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "LINERO JD, 2022,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 647,
+      "sample_rows": [
+        {
+          "sr": "YOUNG D, 1987, J MED ENTOMOL",
+          "tos": "root",
+          "author": "YOUNG D.G.; MORALES A.; KREUTZER R.D.; ALEXANDER J.B.; CORREDOR A.; TESH R.B.",
+          "title": "ISOLATIONS OF LEISHMANIA BRAZILIENSIS (KINETOPLASTIDA: TRYPANOSOMATIDAE) FROM CRYOPRESERVED COLOMBIAN SAND FLIES (DIPTERA: PSYCHODIDAE)",
+          "year": 1987,
+          "doi": "10.1093/JMEDENT/24.5.587",
+          "author_keywords": "PHLEBOTOMINAE"
+        },
+        {
+          "sr": "YOUNG D, 1987, J MED ENTOMOL",
+          "tos": "root",
+          "author": "YOUNG D.G.; MORALES A.",
+          "title": "NEW SPECIES AND RECORDS OF PHLEBOTOMINE SAND FLIES FROM COLOMBIA (DIPTERA: PSYCHODIDAE)",
+          "year": 1987,
+          "doi": "10.1093/JMEDENT/24.6.651",
+          "author_keywords": "SUBGENUS; LUTZOMYIA; SYNONYM (TAXONOMY)"
+        },
+        {
+          "sr": "CORREDOR A, 1990, AM J TROP MED HYG",
+          "tos": "root",
+          "author": "CORREDOR A.; KREUTZER R.D.; TESH R.B.; BÓSHELL J.; PALÁU M.T.; CÁCERES E.; DUQUE S.; PELÁEZ D.; RODRIGUEZ G.; NICHOLS S.W.; HERNÁNDEZ C.A.; MORALES A.; YOUNG D.G.; CARRASQUILLA C.F.D.",
+          "title": "DISTRIBUTION AND ETIOLOGY OF LEISHMANIASIS IN COLOMBIA",
+          "year": 1990,
+          "doi": "10.4269/AJTMH.1990.42.206",
+          "author_keywords": "ISOLATION"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 3492
+}

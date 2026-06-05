@@ -1,0 +1,1064 @@
+{
+  "db_name": "labremoto",
+  "db_path": "db\\sqlite\\labremoto.db",
+  "db_size_bytes": 26386432,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 24107,
+      "sample_rows": [
+        {
+          "sr": "BOZKURT A, 2023",
+          "authorid": "BOZKURT_A_ARAS_BOZKURT_0000-0001-9146-5089",
+          "affiliation": "ANADOLU UNIVERSITY, TR",
+          "country": "TURKEY"
+        },
+        {
+          "sr": "TLILI A, 2023",
+          "authorid": "BOZKURT_A_ARAS_BOZKURT_0000-0001-9146-5089",
+          "affiliation": "ANADOLU UNIVERSITY, TR",
+          "country": "TURKEY"
+        },
+        {
+          "sr": "BOZKURT A, 2024",
+          "authorid": "BOZKURT_A_ARAS_BOZKURT_0000-0001-9146-5089",
+          "affiliation": "ANADOLU UNIVERSITY, TR",
+          "country": "TURKEY"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 6293,
+      "sample_rows": [
+        {
+          "sr": "K RÄDEL-ABLASS, 2025, BMC MED EDUC",
+          "title": "TEACHING OPPORTUNITIES FOR ANAMNESIS INTERVIEWS THROUGH AI BASED TEACHING ROLE PLAYS: A SURVEY WITH ONLINE LEARNING STUDENTS FROM HEALTH STUDY PROGRAMS",
+          "abstract": "BACKGROUND: THIS STUDY PRESENTS A NOVEL APPROACH TO EDUCATIONAL ROLE-PLAYING THROUGH AN AI-BASED BOT, LEVERAGING GPT-4 TO SIMULATE ANAMNESIS INTERVIEWS IN VARIOUS LEARNING SCENARIOS. DEVELOPED COLLABORATIVELY BY AN INTERDISCIPLINARY TEAM OF UNIVERSITY LECTURERS AND AI EXPERTS, THE BOT PROVIDES A PLATFORM FOR STUDENTS OF DIFFERENT HEALTH STUDY PROGRAMS TO ENGAGE IN COMPLEX PATIENT-HEALTH PROFESSIONAL CONVERSATIONS, OFFERING AN ALTERNATIVE TO TRADITIONAL ROLE PLAYS WITH ACTORS OR REAL PATIENTS. METHODS: THIS STUDY UTILIZED A GPT-4 BASED DIGITAL TEACHING ASSISTANT, IMPLEMENTED THROUGH A PROPRIETARY CHATBOT DESIGN PLATFORM, TO TRAIN ANAMNESIS INTERVIEWS IN VIRTUAL SETTINGS WITH STUDENTS FROM DIFFERENT ONLINE HEALTH CARE STUDY PROGRAMS. STUDENTS’ SATISFACTION, VIRTUAL PATIENT’S ACCURACY, ITS REALISM, AND QUALITY WERE EVALUATED WITH A QUANTITATIVE SURVEY. RESULTS: THE EVALUATION OF THE BOT FOCUSED ON STUDENT FEEDBACK, HIGHLIGHTING A PREFERENCE FOR THE AI-DRIVEN METHOD DUE TO ITS IMMERSIVE AND INTERACTIVE NATURE. PRELIMINARY RESULTS SHOW THAT STUDENTS CONSISTENTLY RATE THE LANGUAGE ABILITY OF THE AI MODEL POSITIVELY. MORE THAN 80% OF STUDENTS RATED THE PROFESSIONAL AND CONTENT-RELATED PRECISION OF THE VIRTUAL PATIENT AS GOOD TO EXCELLENT. EVEN AS A TEXT-BASED CHATBOT, THE VAST MAJORITY OF STUDENTS SEE A FAIRLY CLOSE TO VERY CLOSE RELATIONSHIP TO A REAL ANAMNESIS INTERVIEW. THE RESULTS FURTHER INDICATE THAT STUDENTS EVEN PREFER THIS TRAINING APPROACH TO TRADITIONAL IN-PERSON ROLE-PLAYS. CONCLUSIONS: THE STUDY UNDERSCORES THE BOT’S POTENTIAL AS A VERSATILE TOOL FOR ENRICHING LEARNING EXPERIENCES ACROSS MULTIPLE HEALTH DISCIPLINES, SIGNALING A MEANINGFUL SHIFT IN EDUCATIONAL PRACTICES TOWARDS THE INTEGRATION OF AI TECHNOLOGIES. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "RÄDEL-ABLASS, K.; SCHLIZ, K.; SCHLICK, C.; MEINDL, B.; PAHR-HOSBACH, S.; SCHWENDEMANN, H.; RUPP, S.; RODDEWIG, M.; MIERSCH, C.",
+          "author_full_names": "RÄDEL-ABLASS, KATHARINA (59397237300); SCHLIZ, KLAUS (59396725900); SCHLICK, CORNELIA (59488392600); MEINDL, BENJAMIN (59512767700); PAHR-HOSBACH, SANDRA (58677983000); SCHWENDEMANN, HANNA E. (56801123200); RUPP, STEPHANIE (59306939500); RODDEWIG, MARION (59397376100); MIERSCH, CLAUDIA (55256352700)",
+          "orcid": null,
+          "authors_id": "59397237300; 59396725900; 59488392600; 59512767700; 58677983000; 56801123200; 59306939500; 59397376100; 55256352700",
+          "authors_with_affiliations": "RÄDEL-ABLASS, KATHARINA, NURSING CARE, IU INTERNATIONALE HOCHSCHULE GMBH, ERFURT, GERMANY; SCHLIZ, KLAUS, NURSING CARE, IU INTERNATIONALE HOCHSCHULE GMBH, ERFURT, GERMANY; SCHLICK, CORNELIA, PHYSICAL THERAPY, IU INTERNATIONALE HOCHSCHULE GMBH, ERFURT, GERMANY; MEINDL, BENJAMIN, SYNTHETIC TEACHING, IU INTERNATIONALE HOCHSCHULE GMBH, ERFURT, GERMANY; PAHR-HOSBACH, SANDRA, NUTRITIONAL PHYSIOLOGY AND DIETETICS, IU INTERNATIONALE HOCHSCHULE GMBH, ERFURT, GERMANY; SCHWENDEMANN, HANNA E., HEALTH AND NURSING EDUCATION, IU INTERNATIONALE HOCHSCHULE GMBH, ERFURT, GERMANY; RUPP, STEPHANIE, SPEECH AND LANGUAGE THERAPY, IU INTERNATIONALE HOCHSCHULE GMBH, ERFURT, GERMANY; RODDEWIG, MARION, HEALTH AND NURSING EDUCATION, IU INTERNATIONALE HOCHSCHULE GMBH, ERFURT, GERMANY; MIERSCH, CLAUDIA, NUTRITIONAL PHYSIOLOGY AND DIETETICS, IU INTERNATIONALE HOCHSCHULE GMBH, ERFURT, GERMANY",
+          "affiliations": "NURSING CARE, IU INTERNATIONALE HOCHSCHULE GMBH, ERFURT, GERMANY; PHYSICAL THERAPY, IU INTERNATIONALE HOCHSCHULE GMBH, ERFURT, GERMANY; SYNTHETIC TEACHING, IU INTERNATIONALE HOCHSCHULE GMBH, ERFURT, GERMANY; NUTRITIONAL PHYSIOLOGY AND DIETETICS, IU INTERNATIONALE HOCHSCHULE GMBH, ERFURT, GERMANY; HEALTH AND NURSING EDUCATION, IU INTERNATIONALE HOCHSCHULE GMBH, ERFURT, GERMANY; SPEECH AND LANGUAGE THERAPY, IU INTERNATIONALE HOCHSCHULE GMBH, ERFURT, GERMANY",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "BMC MEDICAL EDUCATION",
+          "source_title": "BMC MED EDUC",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "259",
+          "doi": "10.1186/S12909-025-06756-0",
+          "issn": "14726920",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "BIOMED CENTRAL LTD",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS; GREEN ACCEPTED OPEN ACCESS; GREEN OPEN ACCESS",
+          "cited_by": 5,
+          "references": "HOLDERRIED, FRIEDERIKE, A GENERATIVE PRETRAINED TRANSFORMER (GPT)-POWERED CHATBOT AS A SIMULATED PATIENT TO PRACTICE HISTORY TAKING: PROSPECTIVE, MIXED METHODS STUDY, JMIR MEDICAL EDUCATION, 10, 1, (2024); NAGI, FATIMA, APPLICATIONS OF ARTIFICIAL INTELLIGENCE (AI) IN MEDICAL EDUCATION: A SCOPING REVIEW, STUDIES IN HEALTH TECHNOLOGY AND INFORMATICS, 305, PP. 648-651, (2023); STAMER, TJORVEN, ARTIFICIAL INTELLIGENCE SUPPORTING THE TRAINING OF COMMUNICATION SKILLS IN THE EDUCATION OF HEALTH CARE PROFESSIONS: SCOPING REVIEW, JOURNAL OF MEDICAL INTERNET RESEARCH, 25, (2023); KEIFENHEIM, KATHARINA EVA, TEACHING HISTORY TAKING TO MEDICAL STUDENTS: A SYSTEMATIC REVIEW, BMC MEDICAL EDUCATION, 15, 1, (2015); KAPLONYI, JESSICA, UNDERSTANDING THE IMPACT OF SIMULATED PATIENTS ON HEALTH CARE LEARNERS’ COMMUNICATION SKILLS: A SYSTEMATIC REVIEW, MEDICAL EDUCATION, 51, 12, PP. 1209-1219, (2017); LEE, JIHYUN, EFFECTIVE VIRTUAL PATIENT SIMULATORS FOR MEDICAL COMMUNICATION TRAINING: A SYSTEMATIC REVIEW, MEDICAL EDUCATION, 54, 9, PP. 786-795, (2020); KELLY, SÍLE, A SCOPING REVIEW: VIRTUAL PATIENTS FOR COMMUNICATION SKILLS IN MEDICAL UNDERGRADUATES, BMC MEDICAL EDUCATION, 22, 1, (2022); BRÜGGE, EMILIA, LARGE LANGUAGE MODELS IMPROVE CLINICAL DECISION MAKING OF MEDICAL STUDENTS THROUGH PATIENT SIMULATION AND STRUCTURED FEEDBACK: A RANDOMIZED CONTROLLED TRIAL, BMC MEDICAL EDUCATION, 24, 1, (2024); POST MED J, (2024); PLACKETT, RUTH, THE EFFECTIVENESS OF USING VIRTUAL PATIENT EDUCATIONAL TOOLS TO IMPROVE MEDICAL STUDENTS’ CLINICAL REASONING SKILLS: A SYSTEMATIC REVIEW, BMC MEDICAL EDUCATION, 22, 1, (2022)",
+          "author_keywords": "ANAMNESIS INTERVIEW; ARTIFICIAL INTELLIGENCE PATIENTS; CHATGPT; HEALTH PROFESSIONALS; LARGE LANGUAGE MODEL; MEDICAL EDUCATION; SELF-DIRECTED LEARNING",
+          "index_keywords": "ARTIFICIAL INTELLIGENCE; DISTANCE LEARNING; FEMALE; HUMAN; INTERVIEW; MALE; QUESTIONNAIRE; ROLE PLAYING; ARTIFICIAL INTELLIGENCE; EDUCATION, DISTANCE; FEMALE; HUMANS; INTERVIEWS AS TOPIC; MALE; ROLE PLAYING; SURVEYS AND QUESTIONNAIRES",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THIS WORK WAS SUPPORTED BY IU INTERNATIONAL UNIVERSITY OF APPLIED SCIENCES INCUBATOR FUNDING (REF. ID: KI-PATIENT IPL).",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 39966894,
+          "eid": "2-S2.0-85219146411",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85219146411&DOI=10.1186%2FS12909-025-06756-0&PARTNERID=40&MD5=DF28DC70C63EF4B1656A70E821EC348D",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "KY CHAN, 2025, BMC MED EDUC",
+          "title": "USING CHATGPT FOR MEDICAL EDUCATION: THE TECHNICAL PERSPECTIVE",
+          "abstract": "BACKGROUND: THE CHATBOT APPLICATION BENNIE AND THE CHATS WAS INTRODUCED DUE TO THE OUTBREAK OF COVID-19, WHICH IS AIMED TO PROVIDE SUBSTITUTION FOR TEACHING CONVENTIONAL CLINICAL HISTORY-TAKING SKILLS. IT WAS IMPLEMENTED WITH DIALOGFLOW WITH PRESET RESPONSES, WHICH CONSISTS OF A LARGE CONSTRAINT ON RESPONDING TO DIFFERENT CONVERSATIONS. THE RAPID ADVANCEMENT OF ARTIFICIAL INTELLIGENCE, SUCH AS THE RECENT INTRODUCTION OF CHATGPT, OFFERS INNOVATIVE CONVERSATIONAL EXPERIENCES WITH COMPUTER-GENERATED RESPONSES. IT PROVIDES AN IDEA TO DEVELOP THE SECOND GENERATION OF BENNIE AND THE CHATS. AS THE EPIDEMIC SLOWS, IT CAN BECOME AN ASSISTING TOOL FOR STUDENTS AS ADDITIONAL EXERCISE. IN THIS WORK, WE PRESENT THE SECOND GENERATION OF BENNIE AND THE CHATS WITH CHATGPT, WHICH PROVIDES ROOM FOR FLEXIBLE AND EXPANDABLE IMPROVEMENT. METHODS: THE OBJECTIVE OF THIS RESEARCH IS TO EXAMINE THE INFLUENCE OF THE NEWLY PROPOSED CHATBOT ON LEARNING EFFICACY AND EXPERIENCES IN BEDSIDE TEACHING, AND ITS POTENTIAL CONTRIBUTIONS TO INTERNATIONAL TEACHING COLLABORATION. THIS STUDY EMPLOYS A MIXED-METHOD DESIGN THAT INCORPORATES BOTH QUANTITATIVE AND QUALITATIVE APPROACHES. FROM THE QUANTITATIVE APPROACH, WE LAUNCHED THE WORLD’S FIRST CROSS-TERRITORY VIRTUAL BEDSIDE TEACHING WITH OUR PROPOSED APPLICATION AND CONDUCTED A SURVEY BETWEEN THE UNIVERSITY OF HONG KONG (HKU) AND THE NATIONAL UNIVERSITY OF SINGAPORE (NUS). DESCRIPTIVE STATISTICS AND SPEARMAN’S CORRELATION WERE APPLIED FOR DATA ANALYSIS. FROM THE QUALITATIVE APPROACH, A COMPARATIVE ANALYSIS WAS CONDUCTED BETWEEN THE TWO VERSIONS OF THE CHATBOT. AND, WE DISCUSS THE INTERRELATIONSHIP BETWEEN THE QUANTITATIVE AND QUALITATIVE RESULTS. RESULTS: FOR THE QUANTITATIVE RESULT, WE COLLECTED A QUESTIONNAIRE FROM 45 STUDENTS ABOUT THE EVALUATION OF VIRTUAL BEDSIDE TEACHING BETWEEN TERRITORIES. OVER 75% OF THE STUDENTS AGREED THAT TEACHING CAN ENHANCE LEARNING EFFECTIVENESS AND EXPERIENCE. MOREOVER, BY EXCHANGING PATIENTS CASES, 82.2% OF STUDENTS AGREED THAT IT HELPS TO GAIN MORE EXPERIENCES WITH DISEASES THAT MAY NOT BE PREVALENT IN THEIR OWN LOCALITY. FOR THE QUALITATIVE RESULT, THE NEW CHATBOT PROVIDES BETTER USABILITY AND FLEXIBILITY. CONCLUSION: VIRTUAL BEDSIDE TEACHING WITH CHATBOTS HAS REVOLUTIONIZED CONVENTIONAL BEDSIDE TEACHING BY ITS ADVANTAGES AND ALLOWING INTERNATIONAL COLLABORATIONS. WE BELIEVE THAT THE TRAINING OF HISTORY TAKING SKILLS BY CHATBOT WILL BE A FEASIBLE SUPPLEMENTARY TEACHING TOOL TO CONVENTIONAL BEDSIDE TEACHING. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "CHAN, K.Y.; YUEN, T.H.; CO, M.",
+          "author_full_names": "CHAN, KWANYIN (57982814800); YUEN, TSZ HON (8902468800); CO, MICHAEL TIONG HONG (54915588000)",
+          "orcid": null,
+          "authors_id": "57982814800; 8902468800; 54915588000",
+          "authors_with_affiliations": "CHAN, KWANYIN, DEPARTMENT OF COMPUTER SCIENCE, THE UNIVERSITY OF HONG KONG, HONG KONG, HONG KONG; YUEN, TSZ HON, DEPARTMENT OF SOFTWARE SYSTEMS AND CYBERSECURITY, MONASH UNIVERSITY, MELBOURNE, AUSTRALIA; CO, MICHAEL TIONG HONG, DEPARTMENT OF SURGERY, THE UNIVERSITY OF HONG KONG, HONG KONG, HONG KONG",
+          "affiliations": "DEPARTMENT OF COMPUTER SCIENCE, THE UNIVERSITY OF HONG KONG, HONG KONG, HONG KONG; DEPARTMENT OF SOFTWARE SYSTEMS AND CYBERSECURITY, MONASH UNIVERSITY, MELBOURNE, AUSTRALIA; DEPARTMENT OF SURGERY, THE UNIVERSITY OF HONG KONG, HONG KONG, HONG KONG",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "BMC MEDICAL EDUCATION",
+          "source_title": "BMC MED EDUC",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "201",
+          "doi": "10.1186/S12909-025-06785-9",
+          "issn": "14726920",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "BIOMED CENTRAL LTD",
+          "language": "ENGLISH",
+          "open_access_indicator": "ALL OPEN ACCESS; GOLD OPEN ACCESS; GREEN ACCEPTED OPEN ACCESS; GREEN OPEN ACCESS",
+          "cited_by": 4,
+          "references": "MCCOY, LIAM G., UNDERSTANDING AND TRAINING FOR THE IMPACT OF LARGE LANGUAGE MODELS AND ARTIFICIAL INTELLIGENCE IN HEALTHCARE PRACTICE: A NARRATIVE REVIEW, BMC MEDICAL EDUCATION, 24, 1, (2024); A FULLER, KATHRYN, EXPLORING THE USE OF CHATGPT TO ANALYZE STUDENT COURSE EVALUATION COMMENTS, BMC MEDICAL EDUCATION, 24, 1, (2024); BAE, JUYEON, DEVELOPMENT OF THE CLINICAL REASONING COMPETENCY SCALE FOR NURSES, BMC NURSING, 22, 1, (2023); NG, ISAAC KAH SIANG, CLINICAL REASONING IN REAL-WORLD PRACTICE: A PRIMER FOR MEDICAL TRAINEES AND PRACTITIONERS, POSTGRADUATE MEDICAL JOURNAL, 101, 1191, PP. 68-75, (2024); RUCZYNSKI, LARISSA I.A., LEARNING CLINICAL REASONING IN THE WORKPLACE: A STUDENT PERSPECTIVE, BMC MEDICAL EDUCATION, 22, 1, (2022); KOUFIDIS, CHARILAOS, GROUNDING JUDGEMENT IN CONTEXT: A CONCEPTUAL LEARNING MODEL OF CLINICAL REASONING, MEDICAL EDUCATION, 54, 11, PP. 1019-1028, (2020); J MED EDUC CURRIC DEV, (2023); LAW, VINCENT TIN SING, TRANSITION FROM TRADITIONAL TO ONLINE LEARNING IN HONG KONG TERTIARY EDUCATIONAL INSTITUTIONS DURING COVID-19 PANDEMIC, TECHNOLOGY, KNOWLEDGE AND LEARNING, 28, 3, PP. 1425-1441, (2023); TSANG, JENNY T.Y., HIGHER EDUCATION DURING THE PANDEMIC: THE PREDICTIVE FACTORS OF LEARNING EFFECTIVENESS IN COVID-19 ONLINE LEARNING, EDUCATION SCIENCES, 11, 8, (2021); TANG, YUK MING, COMPARATIVE ANALYSIS OF STUDENT'S LIVE ONLINE LEARNING READINESS DURING THE CORONAVIRUS (COVID-19) PANDEMIC IN THE HIGHER EDUCATION SECTOR, COMPUTERS AND EDUCATION, 168, (2021)",
+          "author_keywords": "CHATGPT; CLINICAL EDUCATION; MOBILE LEARNING; SIMULATIONS",
+          "index_keywords": "ARTIFICIAL INTELLIGENCE; CORONAVIRUS DISEASE 2019; DISTANCE LEARNING; EPIDEMIOLOGY; HONG KONG; HUMAN; MEDICAL EDUCATION; MEDICAL STUDENT; PANDEMIC; PROCEDURES; SEVERE ACUTE RESPIRATORY SYNDROME CORONAVIRUS 2; SINGAPORE; ARTIFICIAL INTELLIGENCE; COVID-19; EDUCATION, DISTANCE; EDUCATION, MEDICAL; HUMANS; PANDEMICS; SARS-COV-2; STUDENTS, MEDICAL",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "NAN",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 39920711,
+          "eid": "2-S2.0-85218137120",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-85218137120&DOI=10.1186%2FS12909-025-06785-9&PARTNERID=40&MD5=F3AED7FE2C7B7C15F00275C78551F0C5",
+          "ismainarticle": "true"
+        },
+        {
+          "sr": "GH FODOR, 2025, BMC MED EDUC",
+          "title": "ARTIFICIAL INTELLIGENCE-BASED CHATBOTS IMPROVE THE EFFICIENCY OF COURSE ORIENTATION AMONG MEDICAL STUDENTS: A CROSS-SECTIONAL STUDY",
+          "abstract": "BACKGROUND: LARGE LANGUAGE MODELS (LLMS) LIKE CHATGPT OFFER NEW WAYS TO IMPROVE ACADEMIC AND ADMINISTRATIVE WORKFLOWS IN MEDICAL EDUCATION, PARTICULARLY FOR STUDENTS STUDYING IN A LANGUAGE THAT IS NOT THEIR NATIVE TONGUE. WE SET OUT TO EXAMINE WHETHER A CUSTOM-TRAINED CHATBOT COULD BETTER SUPPORT COURSE ORIENTATION COMPARED TO TRADITIONAL TEXT-BASED RESOURCES FOR AN ESL STUDENT POPULATION. METHODS: SEVENTY-FIVE FIRST-YEAR INTERNATIONAL MEDICAL STUDENTS AT THE UNIVERSITY OF SZEGED, HUNGARY PARTICIPATED DURING THE FIRST SESSION OF AN INTRODUCTORY MEDICAL INFORMATICS COURSE TO USE EITHER A CUSTOM-TRAINED CHATGPT-BASED CHATBOT (AI GROUP, N = 35) OR THE UNIVERSITY’S STANDARD E-LEARNING PLATFORM (TRADITIONAL GROUP, N = 40) TO LOCATE KEY COURSE INFORMATION. A SIX-ITEM TEST BASED ON THE SYLLABUS ASSESSED INFORMATION RETRIEVAL WITHIN A 10-MIN WINDOW. TEST SCORES, TIME PER QUESTION, AND QUESTION REVISITS WERE COMPARED USING INDEPENDENT T-TESTS AND TWO-WAY ANOVA. RESULTS: NO DIFFERENCES WERE FOUND IN PREVIOUS USE OF AI-BASED TOOLS BETWEEN THE TWO GROUPS (TRADITIONAL: 90.0% VS AI GROUP: 91.4%, P = 1). THE AI GROUP SCORED SIGNIFICANTLY HIGHER (5.0 [4.8 − 6.0], MEDIAN[IQR]) THAN THE TRADITIONAL GROUP (3.5 [2.8 − 4.3], P < 0.001). THE MAJORITY OF AI USERS (24/35) ACHIEVED 5 OR MORE CORRECT ANSWERS, COMPARED TO JUST 6/40 IN THE TRADITIONAL GROUP. THE LOWEST SCORES (0 POINTS) WERE FOUND EXCLUSIVELY IN THE TRADITIONAL GROUP. NO SIGNIFICANT DIFFERENCE WAS OBSERVED IN TOTAL TEST COMPLETION TIME (TRADITIONAL: 380.3 ± 158.6; AI: 433.7 ± 121.4; P = 0.10), TIME SPENT PER QUESTION (P = 0.90), OR QUESTION REVISITS (P = 0.99). NOTABLY, THE AI GROUP OUTPERFORMED ON SPECIFIC QUESTIONS RELATED TO COURSE LOGISTICS, SUCH AS ATTENDANCE (62.9% VS 17.5% CORRECT) AND GRADING CRITERIA (82.9% VS 55.0% CORRECT) (BOTH P < 0.001). CONCLUSIONS: ARTIFICIAL INTELLIGENCE-ASSISTED INFORMATION RETRIEVAL SIGNIFICANTLY IMPROVED STUDENTS’ ABILITY TO LOCATE AND UNDERSTAND KEY COURSE CONTENT. DESPITE COMPARABLE TIME-ON-TASK AND NAVIGATION BEHAVIOURS BETWEEN GROUPS, STUDENTS USING THE CHATGPT-BASED CHATBOT ACHIEVED MARKEDLY HIGHER TEST SCORES, LIKELY DUE TO THE SIMPLIFIED AND FOCUSED RESPONSES IT PROVIDED. THE ABSENCE OF ZERO SCORES IN THE AI GROUP AND ENHANCED PERFORMANCE ON LOGISTICAL QUESTIONS SUGGEST THAT CONVERSATIONAL INTERFACES MAY IMPROVE COMPREHENSION AND RETENTION OF PROCEDURAL INFORMATION. THESE RESULTS HIGHLIGHT THE POTENTIAL OF LLM-BASED TOOLS TO SUPPORT MORE EFFICIENT ONBOARDING IN MEDICAL EDUCATION, WITH A POTENTIAL FOR BROADER APPLICATIONS ACROSS EDUCATIONAL SETTINGS. © 2025 ELSEVIER B.V., ALL RIGHTS RESERVED.",
+          "year": 2025,
+          "author": "FODOR, G.H.; TOLNAI, J.; RÁROSI, F.; A.; PETÁK, F.",
+          "author_full_names": "FODOR, GERGELY H. (56175604300); TOLNAI, JÓZSEF (6508010126); RÁROSI, FERENC (54788371800); PETÁK, FERENC (7003884833)",
+          "orcid": null,
+          "authors_id": "56175604300; 6508010126; 54788371800; 60169425500; 7003884833",
+          "authors_with_affiliations": "FODOR, GERGELY H., DEPARTMENT OF MEDICAL PHYSICS AND INFORMATICS, SZEGEDI TUDOMÁNYEGYETEM ÁLTALÁNOS ORVOSTUDOMÁNYI KAR, SZEGED, HUNGARY; TOLNAI, JÓZSEF, DEPARTMENT OF MEDICAL PHYSICS AND INFORMATICS, SZEGEDI TUDOMÁNYEGYETEM ÁLTALÁNOS ORVOSTUDOMÁNYI KAR, SZEGED, HUNGARY; RÁROSI, FERENC, DEPARTMENT OF MEDICAL PHYSICS AND INFORMATICS, SZEGEDI TUDOMÁNYEGYETEM ÁLTALÁNOS ORVOSTUDOMÁNYI KAR, SZEGED, HUNGARY; NULL, NULL, DEPARTMENT OF MEDICAL PHYSICS AND INFORMATICS, SZEGEDI TUDOMÁNYEGYETEM ÁLTALÁNOS ORVOSTUDOMÁNYI KAR, SZEGED, HUNGARY; PETÁK, FERENC, DEPARTMENT OF MEDICAL PHYSICS AND INFORMATICS, SZEGEDI TUDOMÁNYEGYETEM ÁLTALÁNOS ORVOSTUDOMÁNYI KAR, SZEGED, HUNGARY",
+          "affiliations": "DEPARTMENT OF MEDICAL PHYSICS AND INFORMATICS, SZEGEDI TUDOMÁNYEGYETEM ÁLTALÁNOS ORVOSTUDOMÁNYI KAR, SZEGED, HUNGARY",
+          "document_type": "ARTICLE",
+          "publication_stage": "FINAL",
+          "journal": "BMC MEDICAL EDUCATION",
+          "source_title": "BMC MED EDUC",
+          "page_start": null,
+          "page_end": null,
+          "page_count": 0,
+          "article_number": "1547",
+          "doi": "10.1186/S12909-025-08146-Y",
+          "issn": "14726920",
+          "isbn": null,
+          "coden": null,
+          "source": "SCOPUS",
+          "publisher": "BIOMED CENTRAL LTD",
+          "language": "ENGLISH",
+          "open_access_indicator": "NAN",
+          "cited_by": 0,
+          "references": "KUNG, TIFFANY H., PERFORMANCE OF CHATGPT ON USMLE: POTENTIAL FOR AI-ASSISTED MEDICAL EDUCATION USING LARGE LANGUAGE MODELS, PLOS DIGITAL HEALTH, 2, 2 FEBRUARY, (2023); CHEN, TSECHIAN, ASSESSMENT OF CHATGPT’S PERFORMANCE ON NEUROLOGY WRITTEN BOARD EXAMINATION QUESTIONS, BMJ NEUROLOGY OPEN, 5, 2, (2023); BHAYANA, RAJESH, PERFORMANCE OF CHATGPT ON A RADIOLOGY BOARD-STYLE EXAMINATION: INSIGHTS INTO CURRENT STRENGTHS AND LIMITATIONS, RADIOLOGY, 307, 5, (2023); DASHTI, MAHMOOD, ASSESSING CHATGPT-4’S PERFORMANCE ON THE US PROSTHODONTIC EXAM: IMPACT OF FINE-TUNING AND CONTEXTUAL PROMPTING VS. BASE KNOWLEDGE, A CROSS-SECTIONAL STUDY, BMC MEDICAL EDUCATION, 25, 1, (2025); JIN, HYEKYUNG, PERFORMANCE OF CHATGPT-3.5 AND GPT-4 IN NATIONAL LICENSING EXAMINATIONS FOR MEDICINE, PHARMACY, DENTISTRY, AND NURSING: A SYSTEMATIC REVIEW AND META-ANALYSIS, BMC MEDICAL EDUCATION, 24, 1, (2024); QINGQUAN, TIAN, ITERATIVELY REFINED CHATGPT OUTPERFORMS CLINICAL MENTORS IN GENERATING HIGH-QUALITY INTERPROFESSIONAL EDUCATION CLINICAL SCENARIOS: A COMPARATIVE STUDY, BMC MEDICAL EDUCATION, 25, 1, (2025); JIN, ZHAOSHENG, THE UTILITY OF GENERATIVE ARTIFICIAL INTELLIGENCE CHATBOT (CHATGPT) IN GENERATING TEACHING AND LEARNING MATERIAL FOR ANESTHESIOLOGY RESIDENTS, FRONTIERS IN ARTIFICIAL INTELLIGENCE, 8, (2025); THESEN, THOMAS, LLM-BASED GENERATION OF USMLE-STYLE QUESTIONS WITH ASPET/AMSPC KNOWLEDGE OBJECTIVES: ALL RAGS AND NO RICHES, BRITISH JOURNAL OF CLINICAL PHARMACOLOGY, (2025); LIN, YOUBEI, COMPARING AI-GENERATED AND TRADITIONAL TEXTBOOK MULTIPLE-CHOICE QUESTIONS IN NURSING EDUCATION: A PROMPT ENGINEERING-BASED DELPHI STUDY, MEDICAL TEACHER, (2025); MONDAL, HIMEL, AI VERSUS HUMAN-GENERATED MCQS: THE NEED FOR PSYCHOMETRIC ANALYSIS, MEDICAL TEACHER, (2025)",
+          "author_keywords": "ARTIFICIAL INTELLIGENCE; CHATBOT; INFORMATION RETRIEVAL; LARGE LANGUAGE MODEL; MEDICAL EDUCATION",
+          "index_keywords": "ARTIFICIAL INTELLIGENCE; COMPUTER ASSISTED EDUCATION; CROSS-SECTIONAL STUDY; CURRICULUM; EDUCATION; FEMALE; GENERATIVE ARTIFICIAL INTELLIGENCE; HUMAN; HUNGARY; MALE; MEDICAL EDUCATION; MEDICAL INFORMATICS; MEDICAL STUDENT; PROCEDURES; YOUNG ADULT; ARTIFICIAL INTELLIGENCE; COMPUTER-ASSISTED INSTRUCTION; CROSS-SECTIONAL STUDIES; CURRICULUM; EDUCATION, MEDICAL, UNDERGRADUATE; EDUCATIONAL MEASUREMENT; FEMALE; GENERATIVE ARTIFICIAL INTELLIGENCE; HUMANS; MALE; MEDICAL INFORMATICS; STUDENTS, MEDICAL; YOUNG ADULT",
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": "THE WORK WAS SUPPORTED BY TWO GRANTS FROM THE HUNGARIAN BASIC RESEARCH COUNCIL GRANT (OTKA-NKFIH FK134274 AND K138032). THE WORK WAS SUPPORTED BY UNIVERSITY OF SZEGED OPEN ACCESS FUND (NO. 8121).",
+          "editors": "NAN",
+          "sponsors": "NAN",
+          "conference_name": "NAN",
+          "conference_date": "NAN",
+          "conference_location": "NAN",
+          "conference_code": null,
+          "pubmed_id": 41194059,
+          "eid": "2-S2.0-105020993358",
+          "link": "HTTPS://WWW.SCOPUS.COM/INWARD/RECORD.URI?EID=2-S2.0-105020993358&DOI=10.1186%2FS12909-025-08146-Y&PARTNERID=40&MD5=E54F34554EFF23963FA06CFE283EE0C4",
+          "ismainarticle": "true"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 24097,
+      "sample_rows": [
+        {
+          "sr": "BOZKURT A, 2023",
+          "authorid": "BOZKURT_A_ARAS_BOZKURT_0000-0001-9146-5089",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "TLILI A, 2023",
+          "authorid": "BOZKURT_A_ARAS_BOZKURT_0000-0001-9146-5089",
+          "authororder": 4,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "BOZKURT A, 2024",
+          "authorid": "BOZKURT_A_ARAS_BOZKURT_0000-0001-9146-5089",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 19708,
+      "sample_rows": [
+        {
+          "authorid": "BOZKURT_A_ARAS_BOZKURT_0000-0001-9146-5089",
+          "authorname": "BOZKURT A.",
+          "authorfullname": "ARAS BOZKURT",
+          "orcid": "0000-0001-9146-5089",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "TAN_S_SHANNON_TAN_0000-0002-1382-5592",
+          "authorname": "TAN S.",
+          "authorfullname": "SHANNON TAN",
+          "orcid": "0000-0002-1382-5592",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "TAN_S_SU-MAE_TAN_0000-0001-6648-6806",
+          "authorname": "TAN S.",
+          "authorfullname": "SU-MAE TAN",
+          "orcid": "0000-0001-6648-6806",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 7582,
+      "sample_rows": [
+        {
+          "sr": "K RÄDEL-ABLASS, 2025, BMC MED EDUC",
+          "sr_ref": "HOLDERRIED F, 2024"
+        },
+        {
+          "sr": "K RÄDEL-ABLASS, 2025, BMC MED EDUC",
+          "sr_ref": "NAGI F, 2023"
+        },
+        {
+          "sr": "K RÄDEL-ABLASS, 2025, BMC MED EDUC",
+          "sr_ref": "STAMER T, 2023, J MED INTERNET RES"
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 901,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "ARAB WORLD ENGLISH JOURNAL"
+        },
+        {
+          "journal_id": 2,
+          "source_title": null,
+          "journal": "DIGITAL ENGINEERING"
+        },
+        {
+          "journal_id": 3,
+          "source_title": null,
+          "journal": "MESOPOTAMIAN JOURNAL OF COMPUTER SCIENCE"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3542,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "K ALZUBAIDI, 2025,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "I BORKOVSKA, 2024,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "ALHARTHI S, 2024",
+          "year": 2024,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": 2024,
+          "journal_abbr": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 1059,
+      "sample_rows": [
+        {
+          "sr": "DAVIS F, 1989",
+          "tos": "root",
+          "author": "DAVIS F.D.",
+          "title": "PERCEIVED USEFULNESS, PERCEIVED EASE OF USE, AND USER ACCEPTANCE OF INFORMATION TECHNOLOGY",
+          "year": 1989,
+          "doi": "10.2307/249008",
+          "author_keywords": "TECHNOLOGY ACCEPTANCE MODEL; USABILITY; INFORMATION TECHNOLOGY; INFORMATION SYSTEM; KNOWLEDGE MANAGEMENT; BUSINESS; MARKETING; PSYCHOLOGY; COMPUTER SCIENCE; HUMAN–COMPUTER INTERACTION; ENGINEERING",
+          "abstract": "VALID MEASUREMENT SCALES FOR PREDICTING USER ACCEPTANCE OF COMPUTERS ARE IN SHORT SUPPLY. MOST SUBJECTIVE MEASURES USED IN PRACTICE ARE UNVALIDATED, AND THEIR RELATIONSHIP TO SYSTEM USAGE IS UNKNOWN. THE PRESENT RESEARCH DEVELOPS AND VALIDATES NEW SCALES FOR TWO SPECIFIC VARIABLES, PERCEIVED USEFULNESS AND PERCEIVED EASE OF USE, WHICH ARE HYPOTHESIZED TO BE FUNDAMENTAL DETERMINANTS OF USER ACCEPTANCE. DEFINITIONS OF THESE TWO VARIABLES WERE USED TO DEVELOP SCALE ITEMS THAT WERE PRETESTED FOR CONTENT VALIDITY AND THEN TESTED FOR RELIABILITY AND CONSTRUCT VALIDITY IN TWO STUDIES INVOLVING A TOTAL OF 152 USERS AND FOUR APPLICATION PROGRAMS. THE MEASURES WERE REFINED AND STREAMLINED, RESULTING IN TWO SIX-ITEM SCALES WITH RELIABILITIES OF .98 FOR USEFULNESS AND .94 FOR EASE OF USE. THE SCALES EXHIBITED HGIH CONVERGENT, DISCRIMINANT, AND FACTORIAL VALIDITY. PERCEIVED USEFULNESS WAS SIGNIFICNATLY CORRELATED WITH BOTH SELF-REPORTED CURRENT USAGE R = .63, STUDY 1) AND SELF-PREDICTED FUTURE USAGE R = .85, STUDY 2). PERCEIVED EASE OF USE WAS ALSO SIGNIFICANTLY CORRELATED WITH CURRENT USAGE R = .45, STUDY 1) AND FUTURE USAGE R = .59, STUDY 2). IN BOTH STUDIES, USEFULNESS HAD A SIGNFICNATLY GREATER CORREALTION WITH USAGE BEHAVIOR THAN DID EASE OF USE. REGRESSION ANALYSES SUGGEST THAT PERCEIVED EASE OF USE MAY ACTUALLY BE A CAUSAL ANTECDENT TO PERCEIVED USEFULNESS, AS OPPOSED TO A PARALLEL, DIRECT DETERMINANT OF SYSTEM USAGE. IMPLICATIONS ARE DRAWN FOR FUTURE RESEARCH ON USER ACCEPTANCE."
+        },
+        {
+          "sr": "BRAUN V, 2006",
+          "tos": "root",
+          "author": "BRAUN V.; CLARKE V.",
+          "title": "USING THEMATIC ANALYSIS IN PSYCHOLOGY",
+          "year": 2006,
+          "doi": "10.1191/1478088706QP063OA",
+          "author_keywords": "THEMATIC ANALYSIS; THEMATIC MAP; QUALITATIVE ANALYSIS; QUALITATIVE RESEARCH; RELATION (DATABASE); THEMATIC STRUCTURE; PSYCHOLOGY; EPISTEMOLOGY; SOCIOLOGY; COMPUTER SCIENCE; SOCIAL SCIENCE; DATA MINING; PHILOSOPHY; CARTOGRAPHY",
+          "abstract": "INCREASINGLY, ADULT INDIGENOUS LANGUAGE LEARNERS ARE BEING IDENTIFIED AS THE “MISSING GENERATION” OF LEARNERS WHO HOLD GREAT POTENTIAL TO CONTRIBUTE TO THE REVIVAL OF INDIGENOUS LANGUAGES BY ACTING AS THE MIDDLE GROUND BETWEEN ELDERS, CHILDREN AND YOUTH WITHIN THEIR COMMUNITIES. OUR RESEARCH PROJECT NEȾOLṈEW̱ ‘ONE MIND, ONE PEOPLE’ INVESTIGATED ADULT INDIGENOUS LANGUAGE LEARNING THROUGH THE POPULAR MENTOR-APPRENTICE PROGRAM (MAP) METHOD (LEANNE HINTON, 2001). OVER THE COURSE OF 14 MONTHS, OUR TEAM CONDUCTED 133 INTERVIEWS WITH FOUR GROUPS OF PARTICIPANTS INVOLVED IN MAP. THE PARTICIPANTS WERE CURRENT AND PAST APPRENTICES, MENTORS, AND ADMINISTRATORS OF MAP PROGRAMS IN BRITISH COLUMBIA, CANADA. OUR PRIMARY INTEREST WAS TO LEARN ABOUT THE SUCCESSES AND CHALLENGES OF MAP FOR LANGUAGE LEARNING, BUT WE ALSO INCLUDED INTERVIEW QUESTIONS THAT GAVE PARTICIPANTS SPACE TO SHARE HOW PARTICIPATING IN MAP MAY HAVE AFFECTED THEM. DURING THEMATIC ANALYSIS OF THE INTERVIEWS (BRAUN &AMP; CLARKE, 2006, 2014) WE NOTICED REPEATING COMMENTS ACROSS ALL FOUR PARTICIPANT GROUPS ON HOW THEIR INVOLVEMENT WITH MAP IMPACTED THEIR OWN AND THEIR COMMUNITY’S WELLBEING. SIX EXPLORATORY THEMES WERE IDENTIFIED: • LANGUAGE LOSS NEGATIVELY IMPACTS THE WELLBEING OF INDIGENOUS PEOPLE: “[THE WORD] DOESN’T JUST MEAN A BAD, MISBEHAVING CHILD, IT ALSO MEANS A POOR CHILD THAT HAS BEEN UPROOTED […] AND IS DISCONNECTED FROM THEIR CULTURE” • THE RELATIONSHIP BETWEEN BURDEN AND WELLBEING AMONG PARTICIPANTS IN MAP: “THERE’S SO MUCH TO BE DONE. […] THAT’S THE EXHAUSTING PART OF IT. IT’S TRYING TO LEARN AND TEACH AT THE SAME TIME” • STRENGTHENING MAP APPRENTICES TO BECOME FUTURE COMMUNITY LEADERS: “IT BRINGS A HUGE SENSE OF PRIDE […] AND HELPS ME BE AN INSPIRATION TO ANYONE ELSE” • ELDER’S HEALING THROUGH BECOMING LANGUAGE MENTORS: “WE ONCE AGAIN HAVE THAT BELIEVE IN OURSELVES WHERE WE CAN FEEL FREE” • CULTURAL AND SPIRITUAL HEALTH AND HEALING: “I AM KEEPING SOMETHING VERY PRECIOUS ALIVE BY SPEAKING MY LANGUAGE” • HEALTH OUTCOMES: “IT WAS […] THE LANGUAGE THAT... PUSHED ME TO SOBRIETY, […] IT GAVE ME... A SENSE OF WHO I WAS”. ALTHOUGH STUDIES HAVE REPORTED PROTECTIVE EFFECTS OF INDIGENOUS LANGUAGE USE ON HEALTH (BALL &AMP; MOSELLE, 2013; HALLETT, CHANDLER, &AMP; LALONDE, 2007; MCIVOR, 2013), HEALTH-RELATED OUTCOMES OF LANGUAGE REVITALIZATION EFFORTS, INCLUDING MAP, REMAIN UNDEREXPLORED (WHALEN, MOSS, &AMP; BALDWIN, 2016). IN ADDITION TO DISCUSSING THE SIX EXPLORATORY THEMES FROM OUR STUDY, OUR PAPER ALSO PROPOSES THAT THESE THEMES CAN INFORM FUTURE RESEARCH IN THE AREA OF LANGUAGE REVITALIZATION AND WELLBEING. REFERENCES BALL, J., &AMP; MOSELLE, K. (2013). CONTRIBUTIONS OF CULTURE AND LANGUAGE IN ABORIGINAL HEAD START IN URBAN AND NORTHERN COMMUNITIES TO CHILDREN’S HEALTH OUTCOMES: A REVIEW OF THEORY AND RESEARCH. PREPARED FOR DIVISION OF CHILDREN, SENIORS &AMP; HEALTHY DEVELOPMENT, HEALTH PROMOTION AND CHRONIC DISEASE PREVENTION BRANCH. BRAUN, V., &AMP; CLARKE, V. (2006). USING THEMATIC ANALYSIS IN PSYCHOLOGY. QUALITATIVE RESEARCH IN PSYCHOLOGY, 3, 77–101. HTTP://DOI.ORG/10.1191/1478088706QP063OA BRAUN, V., &AMP; CLARKE, V. (2014). WHAT CAN “THEMATIC ANALYSIS” OFFER HEALTH AND WELLBEING RESEARCHERS? INTERNATIONAL JOURNAL OF QUALITATIVE STUDIES ON HEALTH AND WELL-BEING, 9, 26152. HTTP://DOI.ORG/10.3402/QHW.V9.26152 HALLETT, D., CHANDLER, M. J., &AMP; LALONDE, C. E. (2007). ABORIGINAL LANGUAGE KNOWLEDGE AND YOUTH SUICIDE. COGNITIVE DEVELOPMENT, 22(3), 392–399. HTTP://DOI.ORG/10.1016/J.COGDEV.2007.02.001 HINTON, L. (2001). THE MASTER-APPRENTICE LANGUAGE LEARNING PROGRAM. IN L. HINTON &AMP; K. HALE (EDS.), THE GREEN BOOK OF LANGUAGE REVITALIZATION IN PRACTICE (PP. 217–226). SAN DIEGO, CA: ACADEMIC PRESS. MCIVOR, O. (2013). PROTECTIVE EFFECTS OF LANGUAGE LEARNING, USE AND CULTURE ON THE HEALTH AND WELL-BEING OF INDIGENOUS PEOPLE IN CANADA. IN PROCEEDINGS OF THE 17TH FEL CONFERENCE, FEL XVII: ENDANGERED LANGUAGES BEYOND BOUNDARIES: COMMUNITY CONNECTIONS, COLLABORATIVE APPROACHES AND CROSS-DISCIPLINARY RESEARCH (PP. 123–131). FOUNDATION FOR ENDANGERED LANGUAGES IN ASSOCIATION WITH THE UNIVERSITY OF CARLETON. WHALEN, D. H., MOSS, M., &AMP; BALDWIN, D. (2016). HEALING THROUGH LANGUAGE: POSITIVE PHYSICAL HEALTH EFFECTS OF INDIGENOUS LANGUAGE USE. F1000RESEARCH, 5(852). HTTP://DOI.ORG/10.12688/F1000RESEARCH.8656.1"
+        },
+        {
+          "sr": "ZAWACKI‐RICHTER O, 2019",
+          "tos": "root",
+          "author": "ZAWACKI‐RICHTER O.; MARÍN V.I.; BOND M.; GOUVERNEUR F.",
+          "title": "SYSTEMATIC REVIEW OF RESEARCH ON ARTIFICIAL INTELLIGENCE APPLICATIONS IN HIGHER EDUCATION – WHERE ARE THE EDUCATORS?",
+          "year": 2019,
+          "doi": "10.1186/S41239-019-0171-0",
+          "author_keywords": "PERSONALIZATION; PROFILING (COMPUTER PROGRAMMING); HIGHER EDUCATION; SCALE (RATIO); INCLUSION (MINERAL); CRITICAL REFLECTION; COMPUTER SCIENCE; PSYCHOLOGY; MATHEMATICS EDUCATION; ENGINEERING ETHICS; PEDAGOGY; POLITICAL SCIENCE; ENGINEERING; SOCIAL PSYCHOLOGY",
+          "abstract": null
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 6293
+}

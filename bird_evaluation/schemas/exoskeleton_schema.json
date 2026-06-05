@@ -1,0 +1,1088 @@
+{
+  "db_name": "exoskeleton",
+  "db_path": "db\\sqlite\\exoskeleton.db",
+  "db_size_bytes": 17104896,
+  "tables": {
+    "affiliation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliation",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 19583,
+      "sample_rows": [
+        {
+          "sr": "LIVOLSI C, 2022, SCI REP",
+          "authorid": "MOLTENI_F_FRANCO_MOLTENI_0000-0002-0620-6996",
+          "affiliation": "OSPEDALE VALDUCE, IT",
+          "country": "ITALY"
+        },
+        {
+          "sr": "MOLTENI F, 2018",
+          "authorid": "MOLTENI_F_FRANCO_MOLTENI_0000-0002-0620-6996",
+          "affiliation": "EKSO BIONICS (UNITED STATES), US",
+          "country": "UNITED STATES OF AMERICA"
+        },
+        {
+          "sr": "MOLTENI F, 2021",
+          "authorid": "MOLTENI_F_FRANCO_MOLTENI_0000-0002-0620-6996",
+          "affiliation": "OSPEDALE VALDUCE, IT",
+          "country": "ITALY"
+        }
+      ]
+    },
+    "article": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "abstract",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_full_names",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_id",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authors_with_affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "affiliations",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "document_type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publication_stage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_start",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_end",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "article_number",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "isbn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coden",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "language",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "open_access_indicator",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "cited_by",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "references",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "index_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "chemicals_cas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "molecular_sequence_numbers",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "funding_texts",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "editors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sponsors",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_name",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_date",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_location",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "conference_code",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "pubmed_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "link",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ismainarticle",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3349,
+      "sample_rows": [
+        {
+          "sr": "UHLENBECK G, 1930",
+          "title": "ON THE THEORY OF THE BROWNIAN MOTION",
+          "abstract": "WITH A METHOD FIRST INDICATED BY ORNSTEIN THE MEAN VALUES OF ALL THE POWERS OF THE VELOCITY $U$ AND THE DISPLACEMENT $S$ OF A FREE PARTICLE IN BROWNIAN MOTION ARE CALCULATED. IT IS SHOWN THAT $U\\ENSUREMATH{-}{U}_{0}\\MATHRM{EXP}(\\ENSUREMATH{-}\\ENSUREMATH{\\BETA}T)$ AND $S\\ENSUREMATH{-}\\FRAC{{U}_{0}}{\\ENSUREMATH{\\BETA}[1\\ENSUREMATH{-}\\MATHRM{EXP}(\\ENSUREMATH{-}\\ENSUREMATH{\\BETA}T)]}$ WHERE ${U}_{0}$ IS THE INITIAL VELOCITY AND $\\ENSUREMATH{\\BETA}$ THE FRICTION COEFFICIENT DIVIDED BY THE MASS OF THE PARTICLE, FOLLOW THE NORMAL GAUSSIAN DISTRIBUTION LAW. FOR $S$ THIS GIVES THE EXACT FREQUENCY DISTRIBUTION CORRESPONDING TO THE EXACT FORMULA FOR ${S}^{2}$ OF ORNSTEIN AND F\\\"URTH. DISCUSSION IS GIVEN OF THE CONNECTION WITH THE FOKKER-PLANCK PARTIAL DIFFERENTIAL EQUATION. BY THE SAME METHOD EXACT EXPRESSIONS ARE OBTAINED FOR THE SQUARE OF THE DEVIATION OF A HARMONICALLY BOUND PARTICLE IN BROWNIAN MOTION AS A FUNCTION OF THE TIME AND THE INITIAL DEVIATION. HERE THE PERIODIC, APERIODIC AND OVERDAMPED CASES HAVE TO BE TREATED SEPARATELY. IN THE LAST CASE, WHEN $\\ENSUREMATH{\\BETA}$ IS MUCH LARGER THAN THE FREQUENCY AND FOR VALUES OF $T\\ENSUREMATH{\\GG}{\\ENSUREMATH{\\BETA}}^{\\ENSUREMATH{-}1}$, THE FORMULA TAKES THE FORM OF THAT PREVIOUSLY GIVEN BY SMOLUCHOWSKI.",
+          "year": 1930,
+          "author": "UHLENBECK G.E.; ORNSTEIN L.S.",
+          "author_full_names": "G. E. UHLENBECK; L. S. ORNSTEIN",
+          "authors_id": null,
+          "authors_with_affiliations": "UHLENBECK G., UNIVERSITY OF MICHIGAN, US; ORNSTEIN L., UNIVERSITY OF MICHIGAN, US",
+          "affiliations": null,
+          "document_type": null,
+          "publication_stage": null,
+          "journal": "PHYSICAL REVIEW",
+          "source_title": null,
+          "page_start": "823",
+          "page_end": "823",
+          "page_count": 1,
+          "article_number": null,
+          "doi": "10.1103/PHYSREV.36.823",
+          "issn": null,
+          "isbn": null,
+          "coden": null,
+          "source": null,
+          "publisher": null,
+          "language": null,
+          "open_access_indicator": null,
+          "cited_by": 4271,
+          "references": null,
+          "author_keywords": "BETA (PROGRAMMING LANGUAGE); MEAN SQUARED DISPLACEMENT",
+          "index_keywords": null,
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": null,
+          "editors": null,
+          "sponsors": null,
+          "conference_name": null,
+          "conference_date": null,
+          "conference_location": null,
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": null,
+          "link": "HTTPS://OPENALEX.ORG/W2017957151",
+          "ismainarticle": "false"
+        },
+        {
+          "sr": "LEVENBERG K, 1944, Q APPL MATH",
+          "title": "A METHOD FOR THE SOLUTION OF CERTAIN NON-LINEAR PROBLEMS IN LEAST SQUARES",
+          "abstract": null,
+          "year": 1944,
+          "author": "LEVENBERG K.",
+          "author_full_names": "KENNETH LEVENBERG",
+          "authors_id": null,
+          "authors_with_affiliations": "LEVENBERG K., NO AFFILIATION",
+          "affiliations": null,
+          "document_type": null,
+          "publication_stage": null,
+          "journal": "QUARTERLY OF APPLIED MATHEMATICS",
+          "source_title": "Q APPL MATH",
+          "page_start": "164",
+          "page_end": "164",
+          "page_count": 1,
+          "article_number": null,
+          "doi": "10.1090/QAM/10666",
+          "issn": null,
+          "isbn": null,
+          "coden": null,
+          "source": null,
+          "publisher": null,
+          "language": null,
+          "open_access_indicator": null,
+          "cited_by": 11756,
+          "references": null,
+          "author_keywords": "LEAST-SQUARES FUNCTION APPROXIMATION",
+          "index_keywords": null,
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": null,
+          "editors": null,
+          "sponsors": null,
+          "conference_name": null,
+          "conference_date": null,
+          "conference_location": null,
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": null,
+          "link": "HTTPS://OPENALEX.ORG/W2256578114",
+          "ismainarticle": "false"
+        },
+        {
+          "sr": "TWITCHELL T, 1951, BRAIN",
+          "title": "THE RESTORATION OF MOTOR FUNCTION FOLLOWING HEMIPLEGIA IN MAN",
+          "abstract": "JOURNAL ARTICLE THE RESTORATION OF MOTOR FUNCTION FOLLOWING HEMIPLEGIA IN MAN GET ACCESS THOMAS E. TWITCHELL THOMAS E. TWITCHELL SEARCH FOR OTHER WORKS BY THIS AUTHOR ON: OXFORD ACADEMIC PUBMED GOOGLE SCHOLAR BRAIN, VOLUME 74, ISSUE 4, DECEMBER 1951, PAGES 443–480, HTTPS://DOI.ORG/10.1093/BRAIN/74.4.443 PUBLISHED: 01 DECEMBER 1951",
+          "year": 1951,
+          "author": "TWITCHELL T.E.",
+          "author_full_names": "THOMAS E. TWITCHELL",
+          "authors_id": null,
+          "authors_with_affiliations": "TWITCHELL T., NO AFFILIATION",
+          "affiliations": null,
+          "document_type": null,
+          "publication_stage": null,
+          "journal": "BRAIN",
+          "source_title": "BRAIN",
+          "page_start": "443",
+          "page_end": "443",
+          "page_count": 1,
+          "article_number": null,
+          "doi": "10.1093/BRAIN/74.4.443",
+          "issn": null,
+          "isbn": null,
+          "coden": null,
+          "source": null,
+          "publisher": null,
+          "language": null,
+          "open_access_indicator": null,
+          "cited_by": 923,
+          "references": null,
+          "author_keywords": "BRAIN FUNCTION",
+          "index_keywords": null,
+          "chemicals_cas": null,
+          "molecular_sequence_numbers": null,
+          "funding_texts": null,
+          "editors": null,
+          "sponsors": null,
+          "conference_name": null,
+          "conference_date": null,
+          "conference_location": null,
+          "conference_code": null,
+          "pubmed_id": null,
+          "eid": null,
+          "link": "HTTPS://OPENALEX.ORG/W1991396150",
+          "ismainarticle": "false"
+        }
+      ]
+    },
+    "articleauthor": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authororder",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "correspondingauthor",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 19612,
+      "sample_rows": [
+        {
+          "sr": "LIVOLSI C, 2022, SCI REP",
+          "authorid": "MOLTENI_F_FRANCO_MOLTENI_0000-0002-0620-6996",
+          "authororder": 12,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "MOLTENI F, 2018",
+          "authorid": "MOLTENI_F_FRANCO_MOLTENI_0000-0002-0620-6996",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        },
+        {
+          "sr": "MOLTENI F, 2021",
+          "authorid": "MOLTENI_F_FRANCO_MOLTENI_0000-0002-0620-6996",
+          "authororder": 1,
+          "correspondingauthor": "false"
+        }
+      ]
+    },
+    "author": {
+      "columns": [
+        {
+          "name": "authorid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "authorfullname",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "orcid",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "researcherid",
+          "type": "BIGINT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 13112,
+      "sample_rows": [
+        {
+          "authorid": "MOLTENI_F_FRANCO_MOLTENI_0000-0002-0620-6996",
+          "authorname": "MOLTENI F.",
+          "authorfullname": "FRANCO MOLTENI",
+          "orcid": "0000-0002-0620-6996",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "ENG_JJ_JANICE_J_ENG_0000-0002-2093-0788",
+          "authorname": "ENG J.J.",
+          "authorfullname": "JANICE J. ENG",
+          "orcid": "0000-0002-2093-0788",
+          "researcherid": null,
+          "email": null
+        },
+        {
+          "authorid": "GUANZIROLI_E_ELEONORA_GUANZIROLI_0000-0002-7512-5372",
+          "authorname": "GUANZIROLI E.",
+          "authorfullname": "ELEONORA GUANZIROLI",
+          "orcid": "0000-0002-7512-5372",
+          "researcherid": null,
+          "email": null
+        }
+      ]
+    },
+    "citation": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr_ref",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 4208,
+      "sample_rows": [
+        {
+          "sr": "LIVOLSI C, 2025, SCI REP",
+          "sr_ref": "PERERA S, 2006, J AM GERIATR SOC"
+        },
+        {
+          "sr": "LIVOLSI C, 2025, SCI REP",
+          "sr_ref": "SAWICKI G, 2009, EXERC SPORT SCI REV"
+        },
+        {
+          "sr": "LIVOLSI C, 2025, SCI REP",
+          "sr_ref": "SOUSA A, 2013, ARCH PHYS MED REHAB"
+        }
+      ]
+    },
+    "figure_1_data": {
+      "columns": [
+        {
+          "name": "py",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 21,
+      "sample_rows": [
+        {
+          "py": 2025,
+          "total": 33
+        },
+        {
+          "py": 2024,
+          "total": 28
+        },
+        {
+          "py": 2023,
+          "total": 26
+        }
+      ]
+    },
+    "journal": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "source_title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 490,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "source_title": null,
+          "journal": "GAIT & POSTURE"
+        },
+        {
+          "journal_id": 2,
+          "source_title": null,
+          "journal": "INTERNATIONAL JOURNAL OF ENGINEERING AND ADVANCED TECHNOLOGY"
+        },
+        {
+          "journal_id": 12029,
+          "source_title": "APPL PSYCHOL",
+          "journal": "APPLIED PSYCHOLOGY"
+        }
+      ]
+    },
+    "scimagodb": {
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "rank",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "type",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "issn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "eissn",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sjr_best_quartile",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "h_index",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_1999",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_refs",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "total_citations_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citable_docs_3years",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "citations_doc_2years",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "ref_doc",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "female",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "overton",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "sdg",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "country",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "publisher",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "coverage",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "categories",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "areas",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year_1",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "journal_abbr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title_clean",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 3811,
+      "sample_rows": [
+        {
+          "journal_id": 1,
+          "sr": "CAMARDO M, 2025,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "JOHNSON CA, 2025,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        },
+        {
+          "journal_id": 1,
+          "sr": "YAN X, 2025,",
+          "year": null,
+          "rank": null,
+          "title": null,
+          "type": null,
+          "issn": null,
+          "eissn": null,
+          "sjr": null,
+          "sjr_best_quartile": null,
+          "h_index": null,
+          "total_docs_1999": null,
+          "total_docs_3years": null,
+          "total_refs": null,
+          "total_citations_3years": null,
+          "citable_docs_3years": null,
+          "citations_doc_2years": null,
+          "ref_doc": null,
+          "female": null,
+          "overton": null,
+          "sdg": null,
+          "country": null,
+          "region": null,
+          "publisher": null,
+          "coverage": null,
+          "categories": null,
+          "areas": null,
+          "year_1": null,
+          "journal_abbr": null,
+          "title_clean": null
+        }
+      ]
+    },
+    "treeofscience": {
+      "columns": [
+        {
+          "name": "sr",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "tos",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "doi",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        },
+        {
+          "name": "author_keywords",
+          "type": "TEXT",
+          "notnull": false,
+          "pk": false
+        }
+      ],
+      "row_count": 672,
+      "sample_rows": [
+        {
+          "sr": "FUGL-MEYER A, 1975, J REHABIL MED",
+          "tos": "root",
+          "author": "FUGL-MEYER A.; JÄÄSKÖ L.; LEYMAN I.; OLSSON S.; STEGLIND S.",
+          "title": "THE POST-STROKE HEMIPLEGIC PATIENT. 1. A METHOD FOR EVALUATION OF PHYSICAL PERFORMANCE",
+          "year": 1975,
+          "doi": "10.2340/1650197771331",
+          "author_keywords": "STROKE"
+        },
+        {
+          "sr": "HOLDEN M, 1984, PHYS THER",
+          "tos": "root",
+          "author": "HOLDEN M.K.; GILL K.M.; MAGLIOZZI M.R.; NATHAN J.E.; PIEHL-BAKER L.",
+          "title": "CLINICAL GAIT ASSESSMENT IN THE NEUROLOGICALLY IMPAIRED",
+          "year": 1984,
+          "doi": "10.1093/PTJ/64.1.35",
+          "author_keywords": "STRIDE; CADENCE; INTER-RATER RELIABILITY"
+        },
+        {
+          "sr": "PERRY J, 1995, UPD INT CAR",
+          "tos": "root",
+          "author": "PERRY J.; GARRETT M.J.; GRONLEY J.K.; MULROY S.J.",
+          "title": "CLASSIFICATION OF WALKING HANDICAP IN THE STROKE POPULATION",
+          "year": 1995,
+          "doi": "10.1161/01.STR.26.6.982",
+          "author_keywords": "STROKE; PROPRIOCEPTION"
+        }
+      ]
+    }
+  },
+  "core_tables_present": [
+    "article",
+    "author",
+    "articleauthor",
+    "affiliation",
+    "journal",
+    "scimagodb",
+    "citation",
+    "treeofscience"
+  ],
+  "extra_tables": [
+    "figure_1_data"
+  ],
+  "foreign_keys": [
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "scimagodb",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "citation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "treeofscience",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "articleauthor",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "article",
+      "parent_column": "sr",
+      "child_table": "affiliation",
+      "child_column": "sr"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "articleauthor",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "author",
+      "parent_column": "authorid",
+      "child_table": "affiliation",
+      "child_column": "authorid"
+    },
+    {
+      "parent_table": "journal",
+      "parent_column": "source_title",
+      "child_table": "article",
+      "child_column": "source_title"
+    }
+  ],
+  "total_articles": 3349
+}
