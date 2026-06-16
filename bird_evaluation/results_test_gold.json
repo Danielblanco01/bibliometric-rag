@@ -265,7 +265,7 @@
           ]
         ],
         "row_count": 62,
-        "execution_time_ms": 4.83,
+        "execution_time_ms": 4.91,
         "error": null
       },
       "ex": true,
@@ -306,7 +306,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 15.36,
+        "execution_time_ms": 15.85,
         "error": null
       },
       "ex": true,
@@ -378,7 +378,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 7.73,
+        "execution_time_ms": 8.04,
         "error": null
       },
       "ex": true,
@@ -439,7 +439,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 5.93,
+        "execution_time_ms": 6.27,
         "error": null
       },
       "ex": true,
@@ -500,7 +500,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 1.02,
+        "execution_time_ms": 0.9,
         "error": null
       },
       "ex": true,
@@ -805,7 +805,7 @@
           ]
         ],
         "row_count": 71,
-        "execution_time_ms": 9.32,
+        "execution_time_ms": 9.49,
         "error": null
       },
       "ex": true,
@@ -846,7 +846,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 37.98,
+        "execution_time_ms": 36.65,
         "error": null
       },
       "ex": true,
@@ -918,7 +918,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 18.23,
+        "execution_time_ms": 18.9,
         "error": null
       },
       "ex": true,
@@ -979,7 +979,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 12.73,
+        "execution_time_ms": 12.58,
         "error": null
       },
       "ex": true,
@@ -1076,7 +1076,7 @@
           ]
         ],
         "row_count": 19,
-        "execution_time_ms": 1.21,
+        "execution_time_ms": 1.26,
         "error": null
       },
       "ex": true,
@@ -1433,7 +1433,7 @@
           ]
         ],
         "row_count": 84,
-        "execution_time_ms": 13.2,
+        "execution_time_ms": 13.81,
         "error": null
       },
       "ex": true,
@@ -1474,7 +1474,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 43.41,
+        "execution_time_ms": 43.11,
         "error": null
       },
       "ex": true,
@@ -1546,7 +1546,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 29.71,
+        "execution_time_ms": 30.55,
         "error": null
       },
       "ex": true,
@@ -1607,7 +1607,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 16.84,
+        "execution_time_ms": 17.11,
         "error": null
       },
       "ex": true,
@@ -1696,7 +1696,7 @@
           ]
         ],
         "row_count": 17,
-        "execution_time_ms": 2.01,
+        "execution_time_ms": 1.78,
         "error": null
       },
       "ex": true,
@@ -2041,7 +2041,7 @@
           ]
         ],
         "row_count": 81,
-        "execution_time_ms": 8.47,
+        "execution_time_ms": 9.09,
         "error": null
       },
       "ex": true,
@@ -2082,7 +2082,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 32.18,
+        "execution_time_ms": 31.76,
         "error": null
       },
       "ex": true,
@@ -2154,7 +2154,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 17.25,
+        "execution_time_ms": 17.73,
         "error": null
       },
       "ex": true,
@@ -2215,7 +2215,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 11.68,
+        "execution_time_ms": 11.48,
         "error": null
       },
       "ex": true,
@@ -2304,7 +2304,7 @@
           ]
         ],
         "row_count": 17,
-        "execution_time_ms": 1.21,
+        "execution_time_ms": 1.46,
         "error": null
       },
       "ex": true,
@@ -2673,7 +2673,7 @@
           ]
         ],
         "row_count": 87,
-        "execution_time_ms": 24.42,
+        "execution_time_ms": 26.23,
         "error": null
       },
       "ex": true,
@@ -2714,7 +2714,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 478.56,
+        "execution_time_ms": 497.08,
         "error": null
       },
       "ex": true,
@@ -2786,7 +2786,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 52.38,
+        "execution_time_ms": 56.62,
         "error": null
       },
       "ex": true,
@@ -2847,7 +2847,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 82.17,
+        "execution_time_ms": 84.39,
         "error": null
       },
       "ex": true,
@@ -2948,7 +2948,7 @@
           ]
         ],
         "row_count": 20,
-        "execution_time_ms": 2.04,
+        "execution_time_ms": 1.77,
         "error": null
       },
       "ex": true,
@@ -3229,7 +3229,7 @@
           ]
         ],
         "row_count": 65,
-        "execution_time_ms": 24.7,
+        "execution_time_ms": 26.49,
         "error": null
       },
       "ex": true,
@@ -3270,7 +3270,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 355.4,
+        "execution_time_ms": 357.08,
         "error": null
       },
       "ex": true,
@@ -3342,7 +3342,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 52.65,
+        "execution_time_ms": 54.45,
         "error": null
       },
       "ex": true,
@@ -3403,7 +3403,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 81.72,
+        "execution_time_ms": 81.34,
         "error": null
       },
       "ex": true,
@@ -3480,7 +3480,7 @@
           ]
         ],
         "row_count": 14,
-        "execution_time_ms": 2.17,
+        "execution_time_ms": 2.13,
         "error": null
       },
       "ex": true,
@@ -3917,7 +3917,7 @@
           ]
         ],
         "row_count": 104,
-        "execution_time_ms": 31.05,
+        "execution_time_ms": 32.33,
         "error": null
       },
       "ex": true,
@@ -3958,7 +3958,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 361.38,
+        "execution_time_ms": 368.83,
         "error": null
       },
       "ex": true,
@@ -4030,7 +4030,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 87.56,
+        "execution_time_ms": 85.13,
         "error": null
       },
       "ex": true,
@@ -4091,7 +4091,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 91.59,
+        "execution_time_ms": 93.43,
         "error": null
       },
       "ex": true,
@@ -4192,7 +4192,7 @@
           ]
         ],
         "row_count": 20,
-        "execution_time_ms": 2.29,
+        "execution_time_ms": 2.51,
         "error": null
       },
       "ex": true,
@@ -4573,7 +4573,7 @@
           ]
         ],
         "row_count": 90,
-        "execution_time_ms": 14.14,
+        "execution_time_ms": 14.85,
         "error": null
       },
       "ex": true,
@@ -4614,7 +4614,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 83.44,
+        "execution_time_ms": 85.62,
         "error": null
       },
       "ex": true,
@@ -4686,7 +4686,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 35.02,
+        "execution_time_ms": 36.57,
         "error": null
       },
       "ex": true,
@@ -4747,7 +4747,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 31.99,
+        "execution_time_ms": 34.05,
         "error": null
       },
       "ex": true,
@@ -4844,7 +4844,7 @@
           ]
         ],
         "row_count": 19,
-        "execution_time_ms": 1.37,
+        "execution_time_ms": 1.66,
         "error": null
       },
       "ex": true,
@@ -5157,7 +5157,7 @@
           ]
         ],
         "row_count": 73,
-        "execution_time_ms": 6.28,
+        "execution_time_ms": 9.19,
         "error": null
       },
       "ex": true,
@@ -5198,7 +5198,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 19.32,
+        "execution_time_ms": 19.95,
         "error": null
       },
       "ex": true,
@@ -5270,7 +5270,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 13.12,
+        "execution_time_ms": 15.03,
         "error": null
       },
       "ex": true,
@@ -5331,7 +5331,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 7.61,
+        "execution_time_ms": 7.62,
         "error": null
       },
       "ex": true,
@@ -5412,7 +5412,7 @@
           ]
         ],
         "row_count": 15,
-        "execution_time_ms": 0.97,
+        "execution_time_ms": 1.49,
         "error": null
       },
       "ex": true,
@@ -5757,7 +5757,7 @@
           ]
         ],
         "row_count": 81,
-        "execution_time_ms": 33.35,
+        "execution_time_ms": 35.98,
         "error": null
       },
       "ex": true,
@@ -5798,7 +5798,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 309.36,
+        "execution_time_ms": 320.45,
         "error": null
       },
       "ex": true,
@@ -5870,7 +5870,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 95.02,
+        "execution_time_ms": 100.69,
         "error": null
       },
       "ex": true,
@@ -5931,7 +5931,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 77.95,
+        "execution_time_ms": 76.24,
         "error": null
       },
       "ex": true,
@@ -6044,7 +6044,7 @@
           ]
         ],
         "row_count": 23,
-        "execution_time_ms": 2.84,
+        "execution_time_ms": 3.05,
         "error": null
       },
       "ex": true,
@@ -6397,7 +6397,7 @@
           ]
         ],
         "row_count": 83,
-        "execution_time_ms": 10.87,
+        "execution_time_ms": 11.5,
         "error": null
       },
       "ex": true,
@@ -6438,7 +6438,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 30.58,
+        "execution_time_ms": 30.84,
         "error": null
       },
       "ex": true,
@@ -6510,7 +6510,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 22.09,
+        "execution_time_ms": 22.61,
         "error": null
       },
       "ex": true,
@@ -6571,7 +6571,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 13.58,
+        "execution_time_ms": 11.69,
         "error": null
       },
       "ex": true,
@@ -6656,7 +6656,7 @@
           ]
         ],
         "row_count": 16,
-        "execution_time_ms": 2.03,
+        "execution_time_ms": 1.38,
         "error": null
       },
       "ex": true,
@@ -6833,7 +6833,7 @@
           ]
         ],
         "row_count": 39,
-        "execution_time_ms": 2.7,
+        "execution_time_ms": 3.1,
         "error": null
       },
       "ex": true,
@@ -6874,7 +6874,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 8.67,
+        "execution_time_ms": 8.61,
         "error": null
       },
       "ex": true,
@@ -6946,7 +6946,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 4.28,
+        "execution_time_ms": 4.33,
         "error": null
       },
       "ex": true,
@@ -7007,7 +7007,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 3.19,
+        "execution_time_ms": 3.34,
         "error": null
       },
       "ex": true,
@@ -7044,7 +7044,7 @@
           ]
         ],
         "row_count": 4,
-        "execution_time_ms": 1.04,
+        "execution_time_ms": 0.93,
         "error": null
       },
       "ex": true,
@@ -7357,7 +7357,7 @@
           ]
         ],
         "row_count": 73,
-        "execution_time_ms": 11.05,
+        "execution_time_ms": 11.79,
         "error": null
       },
       "ex": true,
@@ -7398,7 +7398,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 68.89,
+        "execution_time_ms": 70.48,
         "error": null
       },
       "ex": true,
@@ -7470,7 +7470,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 22.03,
+        "execution_time_ms": 23.83,
         "error": null
       },
       "ex": true,
@@ -7531,7 +7531,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 27.58,
+        "execution_time_ms": 24.3,
         "error": null
       },
       "ex": true,
@@ -7608,7 +7608,7 @@
           ]
         ],
         "row_count": 14,
-        "execution_time_ms": 1.3,
+        "execution_time_ms": 1.24,
         "error": null
       },
       "ex": true,
@@ -7873,7 +7873,7 @@
           ]
         ],
         "row_count": 61,
-        "execution_time_ms": 8.14,
+        "execution_time_ms": 8.49,
         "error": null
       },
       "ex": true,
@@ -7914,7 +7914,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 35.46,
+        "execution_time_ms": 35.55,
         "error": null
       },
       "ex": true,
@@ -7986,7 +7986,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 16.25,
+        "execution_time_ms": 16.41,
         "error": null
       },
       "ex": true,
@@ -8047,7 +8047,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 14.04,
+        "execution_time_ms": 14.64,
         "error": null
       },
       "ex": true,
@@ -8124,7 +8124,7 @@
           ]
         ],
         "row_count": 14,
-        "execution_time_ms": 1.34,
+        "execution_time_ms": 1.41,
         "error": null
       },
       "ex": true,
@@ -8514,7 +8514,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 166.64,
+        "execution_time_ms": 164.64,
         "error": null
       },
       "ex": true,
@@ -8586,7 +8586,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 73.74,
+        "execution_time_ms": 79.09,
         "error": null
       },
       "ex": true,
@@ -8647,7 +8647,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 78.57,
+        "execution_time_ms": 85.21,
         "error": null
       },
       "ex": true,
@@ -8740,7 +8740,7 @@
           ]
         ],
         "row_count": 18,
-        "execution_time_ms": 3.17,
+        "execution_time_ms": 3.93,
         "error": null
       },
       "ex": true,
@@ -9017,7 +9017,7 @@
           ]
         ],
         "row_count": 64,
-        "execution_time_ms": 5.84,
+        "execution_time_ms": 6.26,
         "error": null
       },
       "ex": true,
@@ -9058,7 +9058,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 18.81,
+        "execution_time_ms": 19.42,
         "error": null
       },
       "ex": true,
@@ -9130,7 +9130,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 10.27,
+        "execution_time_ms": 10.76,
         "error": null
       },
       "ex": true,
@@ -9191,7 +9191,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 6.96,
+        "execution_time_ms": 7.6,
         "error": null
       },
       "ex": true,
@@ -9248,7 +9248,7 @@
           ]
         ],
         "row_count": 9,
-        "execution_time_ms": 0.86,
+        "execution_time_ms": 0.92,
         "error": null
       },
       "ex": true,
@@ -9541,7 +9541,7 @@
           ]
         ],
         "row_count": 68,
-        "execution_time_ms": 13.39,
+        "execution_time_ms": 14.06,
         "error": null
       },
       "ex": true,
@@ -9582,7 +9582,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 49.02,
+        "execution_time_ms": 48.93,
         "error": null
       },
       "ex": true,
@@ -9654,7 +9654,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 25.44,
+        "execution_time_ms": 25.64,
         "error": null
       },
       "ex": true,
@@ -9715,7 +9715,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 17.45,
+        "execution_time_ms": 17.91,
         "error": null
       },
       "ex": true,
@@ -9800,7 +9800,7 @@
           ]
         ],
         "row_count": 16,
-        "execution_time_ms": 4.12,
+        "execution_time_ms": 3.37,
         "error": null
       },
       "ex": true,
@@ -10109,7 +10109,7 @@
           ]
         ],
         "row_count": 72,
-        "execution_time_ms": 9.91,
+        "execution_time_ms": 8.79,
         "error": null
       },
       "ex": true,
@@ -10150,7 +10150,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 40.3,
+        "execution_time_ms": 45.1,
         "error": null
       },
       "ex": true,
@@ -10222,7 +10222,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 16.63,
+        "execution_time_ms": 17.83,
         "error": null
       },
       "ex": true,
@@ -10283,7 +10283,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 17.33,
+        "execution_time_ms": 16.91,
         "error": null
       },
       "ex": true,
@@ -10356,7 +10356,7 @@
           ]
         ],
         "row_count": 13,
-        "execution_time_ms": 1.92,
+        "execution_time_ms": 1.4,
         "error": null
       },
       "ex": true,
@@ -10717,7 +10717,7 @@
           ]
         ],
         "row_count": 85,
-        "execution_time_ms": 5.71,
+        "execution_time_ms": 6.4,
         "error": null
       },
       "ex": true,
@@ -10758,7 +10758,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 15.9,
+        "execution_time_ms": 15.53,
         "error": null
       },
       "ex": true,
@@ -10830,7 +10830,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 10.96,
+        "execution_time_ms": 11.54,
         "error": null
       },
       "ex": true,
@@ -10891,7 +10891,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 6.01,
+        "execution_time_ms": 6.15,
         "error": null
       },
       "ex": true,
@@ -10964,7 +10964,7 @@
           ]
         ],
         "row_count": 13,
-        "execution_time_ms": 1.02,
+        "execution_time_ms": 0.93,
         "error": null
       },
       "ex": true,
@@ -11341,7 +11341,7 @@
           ]
         ],
         "row_count": 89,
-        "execution_time_ms": 9.45,
+        "execution_time_ms": 9.52,
         "error": null
       },
       "ex": true,
@@ -11382,7 +11382,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 40.11,
+        "execution_time_ms": 40.58,
         "error": null
       },
       "ex": true,
@@ -11454,7 +11454,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 18.05,
+        "execution_time_ms": 19.61,
         "error": null
       },
       "ex": true,
@@ -11515,7 +11515,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 17.58,
+        "execution_time_ms": 18.06,
         "error": null
       },
       "ex": true,
@@ -11584,7 +11584,7 @@
           ]
         ],
         "row_count": 12,
-        "execution_time_ms": 1.31,
+        "execution_time_ms": 1.54,
         "error": null
       },
       "ex": true,
@@ -11861,7 +11861,7 @@
           ]
         ],
         "row_count": 64,
-        "execution_time_ms": 8.25,
+        "execution_time_ms": 8.36,
         "error": null
       },
       "ex": true,
@@ -11902,7 +11902,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 25.27,
+        "execution_time_ms": 26.2,
         "error": null
       },
       "ex": true,
@@ -11974,7 +11974,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 16.77,
+        "execution_time_ms": 16.88,
         "error": null
       },
       "ex": true,
@@ -12035,7 +12035,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 10.09,
+        "execution_time_ms": 10.12,
         "error": null
       },
       "ex": true,
@@ -12112,7 +12112,7 @@
           ]
         ],
         "row_count": 14,
-        "execution_time_ms": 1.25,
+        "execution_time_ms": 1.31,
         "error": null
       },
       "ex": true,
@@ -12445,7 +12445,7 @@
           ]
         ],
         "row_count": 78,
-        "execution_time_ms": 11.62,
+        "execution_time_ms": 12.35,
         "error": null
       },
       "ex": true,
@@ -12486,7 +12486,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 43.89,
+        "execution_time_ms": 44.2,
         "error": null
       },
       "ex": true,
@@ -12558,7 +12558,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 25.16,
+        "execution_time_ms": 25.6,
         "error": null
       },
       "ex": true,
@@ -12619,7 +12619,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 16.96,
+        "execution_time_ms": 16.82,
         "error": null
       },
       "ex": true,
@@ -12720,7 +12720,7 @@
           ]
         ],
         "row_count": 20,
-        "execution_time_ms": 1.63,
+        "execution_time_ms": 1.69,
         "error": null
       },
       "ex": true,
@@ -13001,7 +13001,7 @@
           ]
         ],
         "row_count": 65,
-        "execution_time_ms": 3.56,
+        "execution_time_ms": 3.86,
         "error": null
       },
       "ex": true,
@@ -13042,7 +13042,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 9.5,
+        "execution_time_ms": 9.11,
         "error": null
       },
       "ex": true,
@@ -13114,7 +13114,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 6.0,
+        "execution_time_ms": 6.29,
         "error": null
       },
       "ex": true,
@@ -13175,7 +13175,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 3.98,
+        "execution_time_ms": 4.22,
         "error": null
       },
       "ex": true,
@@ -13256,7 +13256,7 @@
           ]
         ],
         "row_count": 15,
-        "execution_time_ms": 0.99,
+        "execution_time_ms": 1.2,
         "error": null
       },
       "ex": true,
@@ -13613,7 +13613,7 @@
           ]
         ],
         "row_count": 84,
-        "execution_time_ms": 10.3,
+        "execution_time_ms": 13.17,
         "error": null
       },
       "ex": true,
@@ -13654,7 +13654,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 60.05,
+        "execution_time_ms": 60.56,
         "error": null
       },
       "ex": true,
@@ -13726,7 +13726,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 24.67,
+        "execution_time_ms": 25.14,
         "error": null
       },
       "ex": true,
@@ -13787,7 +13787,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 23.06,
+        "execution_time_ms": 23.48,
         "error": null
       },
       "ex": true,
@@ -13868,7 +13868,7 @@
           ]
         ],
         "row_count": 15,
-        "execution_time_ms": 1.41,
+        "execution_time_ms": 1.43,
         "error": null
       },
       "ex": true,
@@ -14233,7 +14233,7 @@
           ]
         ],
         "row_count": 86,
-        "execution_time_ms": 3.51,
+        "execution_time_ms": 4.01,
         "error": null
       },
       "ex": true,
@@ -14274,7 +14274,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 10.37,
+        "execution_time_ms": 10.49,
         "error": null
       },
       "ex": true,
@@ -14346,7 +14346,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 6.03,
+        "execution_time_ms": 6.18,
         "error": null
       },
       "ex": true,
@@ -14407,7 +14407,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 4.42,
+        "execution_time_ms": 4.57,
         "error": null
       },
       "ex": true,
@@ -14468,7 +14468,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 1.3,
+        "execution_time_ms": 0.93,
         "error": null
       },
       "ex": true,
@@ -14817,7 +14817,7 @@
           ]
         ],
         "row_count": 82,
-        "execution_time_ms": 8.8,
+        "execution_time_ms": 9.0,
         "error": null
       },
       "ex": true,
@@ -14858,7 +14858,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 26.58,
+        "execution_time_ms": 26.56,
         "error": null
       },
       "ex": true,
@@ -14930,7 +14930,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 18.63,
+        "execution_time_ms": 19.47,
         "error": null
       },
       "ex": true,
@@ -14991,7 +14991,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 10.9,
+        "execution_time_ms": 11.08,
         "error": null
       },
       "ex": true,
@@ -15080,7 +15080,7 @@
           ]
         ],
         "row_count": 17,
-        "execution_time_ms": 1.33,
+        "execution_time_ms": 1.18,
         "error": null
       },
       "ex": true,
@@ -15345,7 +15345,7 @@
           ]
         ],
         "row_count": 61,
-        "execution_time_ms": 7.22,
+        "execution_time_ms": 8.05,
         "error": null
       },
       "ex": true,
@@ -15386,7 +15386,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 27.93,
+        "execution_time_ms": 29.22,
         "error": null
       },
       "ex": true,
@@ -15458,7 +15458,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 13.26,
+        "execution_time_ms": 16.66,
         "error": null
       },
       "ex": true,
@@ -15519,7 +15519,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 10.58,
+        "execution_time_ms": 13.16,
         "error": null
       },
       "ex": true,
@@ -15604,7 +15604,7 @@
           ]
         ],
         "row_count": 16,
-        "execution_time_ms": 1.29,
+        "execution_time_ms": 1.43,
         "error": null
       },
       "ex": true,
@@ -15753,7 +15753,7 @@
           ]
         ],
         "row_count": 32,
-        "execution_time_ms": 2.96,
+        "execution_time_ms": 3.53,
         "error": null
       },
       "ex": true,
@@ -15794,7 +15794,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 4.14,
+        "execution_time_ms": 5.74,
         "error": null
       },
       "ex": true,
@@ -15866,7 +15866,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 4.67,
+        "execution_time_ms": 4.36,
         "error": null
       },
       "ex": true,
@@ -15927,7 +15927,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 3.84,
+        "execution_time_ms": 2.09,
         "error": null
       },
       "ex": true,
@@ -15964,7 +15964,7 @@
           ]
         ],
         "row_count": 4,
-        "execution_time_ms": 1.0,
+        "execution_time_ms": 1.15,
         "error": null
       },
       "ex": true,
@@ -16277,7 +16277,7 @@
           ]
         ],
         "row_count": 73,
-        "execution_time_ms": 8.44,
+        "execution_time_ms": 10.31,
         "error": null
       },
       "ex": true,
@@ -16318,7 +16318,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 25.15,
+        "execution_time_ms": 29.28,
         "error": null
       },
       "ex": true,
@@ -16390,7 +16390,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 18.15,
+        "execution_time_ms": 20.83,
         "error": null
       },
       "ex": true,
@@ -16451,7 +16451,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 10.78,
+        "execution_time_ms": 10.64,
         "error": null
       },
       "ex": true,
@@ -16532,7 +16532,7 @@
           ]
         ],
         "row_count": 15,
-        "execution_time_ms": 1.72,
+        "execution_time_ms": 1.38,
         "error": null
       },
       "ex": true,
@@ -16877,7 +16877,7 @@
           ]
         ],
         "row_count": 81,
-        "execution_time_ms": 6.09,
+        "execution_time_ms": 6.17,
         "error": null
       },
       "ex": true,
@@ -16918,7 +16918,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 18.21,
+        "execution_time_ms": 17.72,
         "error": null
       },
       "ex": true,
@@ -16990,7 +16990,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 11.35,
+        "execution_time_ms": 11.74,
         "error": null
       },
       "ex": true,
@@ -17051,7 +17051,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 6.72,
+        "execution_time_ms": 6.98,
         "error": null
       },
       "ex": true,
@@ -17132,7 +17132,7 @@
           ]
         ],
         "row_count": 15,
-        "execution_time_ms": 2.07,
+        "execution_time_ms": 1.3,
         "error": null
       },
       "ex": true,
@@ -17397,7 +17397,7 @@
           ]
         ],
         "row_count": 61,
-        "execution_time_ms": 13.86,
+        "execution_time_ms": 14.53,
         "error": null
       },
       "ex": true,
@@ -17438,7 +17438,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 109.95,
+        "execution_time_ms": 113.55,
         "error": null
       },
       "ex": true,
@@ -17451,15 +17451,70 @@
       "difficulty": "medium",
       "predicted_sql": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
       "execution": {
-        "success": false,
-        "columns": [],
-        "rows": [],
-        "row_count": 0,
-        "execution_time_ms": 0,
-        "error": "no such column: s.sjr_best_quartile"
+        "success": true,
+        "columns": [
+          "title",
+          "year",
+          "citations"
+        ],
+        "rows": [
+          [
+            "ANALYSIS OF RELATIVE GENE EXPRESSION DATA USING REAL-TIME QUANTITATIVE PCR AND THE 2−ΔΔCT METHOD",
+            2001,
+            164905
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            80769
+          ],
+          [
+            "HALLMARKS OF CANCER: THE NEXT GENERATION",
+            2011,
+            61246
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            57208
+          ],
+          [
+            "PREFERRED REPORTING ITEMS FOR SYSTEMATIC REVIEWS AND META-ANALYSES: THE PRISMA STATEMENT",
+            2009,
+            57208
+          ],
+          [
+            "THE PRISMA 2020 STATEMENT: AN UPDATED GUIDELINE FOR REPORTING SYSTEMATIC REVIEWS",
+            2021,
+            56829
+          ],
+          [
+            "MEASURING INCONSISTENCY IN META-ANALYSES",
+            2003,
+            56518
+          ],
+          [
+            "MEASURING INCONSISTENCY IN META-ANALYSES",
+            2003,
+            56518
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 29.13,
+        "error": null
       },
-      "ex": false,
-      "ves": 0.0
+      "ex": true,
+      "ves": 1.0
     },
     {
       "question_id": "wom_Q4",
@@ -17468,15 +17523,59 @@
       "difficulty": "hard",
       "predicted_sql": "SELECT aff.country, COUNT(DISTINCT aff.sr) AS num_articles FROM affiliation aff WHERE aff.country IS NOT NULL AND aff.country != '' AND aff.country != 'NO COUNTRY' GROUP BY aff.country ORDER BY num_articles DESC LIMIT 10;",
       "execution": {
-        "success": false,
-        "columns": [],
-        "rows": [],
-        "row_count": 0,
-        "execution_time_ms": 0,
-        "error": "no such column: aff.country"
+        "success": true,
+        "columns": [
+          "country",
+          "num_articles"
+        ],
+        "rows": [
+          [
+            "UNITED STATES OF AMERICA",
+            2024
+          ],
+          [
+            "CHINA",
+            901
+          ],
+          [
+            "UNITED KINGDOM",
+            744
+          ],
+          [
+            "ITALY",
+            432
+          ],
+          [
+            "GERMANY",
+            404
+          ],
+          [
+            "FRANCE",
+            351
+          ],
+          [
+            "NETHERLANDS",
+            338
+          ],
+          [
+            "SPAIN",
+            336
+          ],
+          [
+            "JAPAN",
+            321
+          ],
+          [
+            "CANADA",
+            317
+          ]
+        ],
+        "row_count": 10,
+        "execution_time_ms": 41.3,
+        "error": null
       },
-      "ex": false,
-      "ves": 0.0
+      "ex": true,
+      "ves": 1.0
     },
     {
       "question_id": "wom_Q5",
@@ -17545,7 +17644,7 @@
           ]
         ],
         "row_count": 13,
-        "execution_time_ms": 1.02,
+        "execution_time_ms": 1.64,
         "error": null
       },
       "ex": true,
@@ -17838,7 +17937,7 @@
           ]
         ],
         "row_count": 68,
-        "execution_time_ms": 5.7,
+        "execution_time_ms": 10.67,
         "error": null
       },
       "ex": true,
@@ -17879,7 +17978,7 @@
           ]
         ],
         "row_count": 5,
-        "execution_time_ms": 17.14,
+        "execution_time_ms": 18.77,
         "error": null
       },
       "ex": true,
@@ -17951,7 +18050,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 11.68,
+        "execution_time_ms": 16.44,
         "error": null
       },
       "ex": true,
@@ -18012,7 +18111,7 @@
           ]
         ],
         "row_count": 10,
-        "execution_time_ms": 7.51,
+        "execution_time_ms": 7.96,
         "error": null
       },
       "ex": true,
@@ -18085,7 +18184,7 @@
           ]
         ],
         "row_count": 13,
-        "execution_time_ms": 1.37,
+        "execution_time_ms": 1.19,
         "error": null
       },
       "ex": true,

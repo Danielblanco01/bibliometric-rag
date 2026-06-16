@@ -1,0 +1,49 @@
+{
+  "total_questions": 160,
+  "execution_accuracy": 0.5687,
+  "valid_efficiency_score": 0.5837,
+  "by_difficulty": {
+    "simple": {
+      "ex": 0.78125,
+      "ves": 0.7561249999999999,
+      "total": 32
+    },
+    "medium": {
+      "ex": 0.375,
+      "ves": 0.3774734375,
+      "total": 64
+    },
+    "hard": {
+      "ex": 0.65625,
+      "ves": 0.7036421874999998,
+      "total": 64
+    }
+  },
+  "by_category": {
+    "basic_count": {
+      "ex": 0.78125,
+      "ves": 0.7561249999999999,
+      "total": 32
+    },
+    "author_ranking": {
+      "ex": 0.28125,
+      "ves": 0.2809125,
+      "total": 32
+    },
+    "quartile_filter": {
+      "ex": 0.46875,
+      "ves": 0.474034375,
+      "total": 32
+    },
+    "country_analysis": {
+      "ex": 0.8125,
+      "ves": 0.8629249999999999,
+      "total": 32
+    },
+    "tree_of_science": {
+      "ex": 0.5,
+      "ves": 0.5443593750000001,
+      "total": 32
+    }
+  }
+}

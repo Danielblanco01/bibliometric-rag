@@ -17,6 +17,7 @@ dist/
 venv/
 env/
 ENV/
+.env.example
 
 # ─────────────────────────────────────────
 # Datos sensibles / generados
@@ -55,3 +56,9 @@ htmlcov/
 # ─────────────────────────────────────────
 # Los archivos Docker SÍ van al repo; solo ignoramos artefactos de build
 *.tar
+
+# ─────────────────────────────────────────
+# Docker
+# ─────────────────────────────────────────
+.opencode/
+

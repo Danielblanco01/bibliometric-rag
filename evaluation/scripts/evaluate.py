@@ -191,7 +191,7 @@ def evaluate_gold(dataset: list[dict]) -> list[dict]:
 def evaluate_zero_shot_ollama(
     dataset: list[dict],
     base_url: str = "http://localhost:11434",
-    model: str = "qwen2.5-coder:3b",
+    model: str = "glm4:9b",
     temperature: float = 0.0,
     num_predict: int = 512,
 ) -> list[dict]:
@@ -324,7 +324,7 @@ def extract_sql(raw: str) -> str:
 
 def _get_rag_schema_text(db_id: str, item: dict = None) -> str:
     """
-    Construye el esquema en formato RAG (tabla(col1, col2, ...) + FKs).
+    Construye el esquema en formato CREATE TABLE (con tipos).
     """
     schema_path = OUTPUT_DIR / "schemas" / f"{db_id}_schema.json"
     if not schema_path.exists():
@@ -335,8 +335,15 @@ def _get_rag_schema_text(db_id: str, item: dict = None) -> str:
 
     lines = []
     for tname, tinfo in schema["tables"].items():
-        col_names = [col["name"] for col in tinfo["columns"]]
-        lines.append(f"  {tname}({', '.join(col_names)})")
+        cols = []
+        for col in tinfo["columns"]:
+            col_def = f"  `{col['name']}` {col['type']}"
+            cols.append(col_def)
+
+        create_stmt = f"CREATE TABLE {tname} (\n"
+        create_stmt += ",\n".join(cols)
+        create_stmt += "\n);"
+        lines.append(create_stmt)
 
     if "foreign_keys" in schema and schema["foreign_keys"]:
         lines.append("")
@@ -344,7 +351,7 @@ def _get_rag_schema_text(db_id: str, item: dict = None) -> str:
         for fk in schema["foreign_keys"]:
             lines.append(f"  {fk}")
 
-    return "\n".join(lines)
+    return "\n\n".join(lines)
 
 
 def _search_relevant_articles(db_path: str, question: str, top_k: int = 3) -> str:
@@ -393,8 +400,12 @@ REGLAS ESTRICTAS:
 3. Usa JOINs basándote SOLO en las foreign keys proporcionadas.
 4. cited_by y year pueden ser TEXT — usa CAST(columna AS INTEGER) si es necesario.
 5. Si la pregunta pide "top", "más", "mejores", incluye ORDER BY ... DESC y LIMIT.
-6. Si la pregunta pide un conteo, usa COUNT(*).
-7. Responde ÚNICAMENTE con el SQL, nada más."""
+6. Para conteos usa COUNT(1) o COUNT(*). Para artículos distintos usa COUNT(DISTINCT columna).
+7. Usa ALIAS EXACTOS para columnas calculadas:
+   - Conteo de artículos → AS num_articles
+   - Conteo en Tree of Science → AS total (columna tos se llama tos, no la renombres)
+   - La columna de clasificación ToS se llama tos, no la cambies a category
+8. Responde ÚNICAMENTE con el SQL, nada más."""
 
 RAG_REFINE_PROMPT = """Tu SQL anterior falló al ejecutarse. Corrígelo.
 
@@ -409,6 +420,8 @@ ERROR:
 ESQUEMA DISPONIBLE:
 {schema}
 
+{hints}
+
 CORRIGE EL SQL. Responde ÚNICAMENTE con el SQL corregido, nada más.
 
 SQL CORREGIDO:"""
@@ -417,7 +430,7 @@ SQL CORREGIDO:"""
 def evaluate_rag_system(
     dataset: list[dict],
     base_url: str = "http://localhost:11434",
-    model: str = "qwen2.5-coder:7b",
+    model: str = "glm4:9b",
     temperature: float = 0.0,
     num_predict: int = 512,
     max_retries: int = 3,
@@ -472,6 +485,7 @@ def evaluate_rag_system(
                         failed_sql=sql,
                         error=last_error,
                         schema=schema_text,
+                        hints=hints,
                     )
                 )
 
@@ -643,7 +657,7 @@ def main():
         default="bird_evaluation/results.json",
         help="Archivo de salida para resultados",
     )
-    parser.add_argument("--model", type=str, default="qwen2.5-coder:3b")
+    parser.add_argument("--model", type=str, default="glm4:9b")
     parser.add_argument("--ollama-url", type=str, default="http://localhost:11434")
     args = parser.parse_args()
 

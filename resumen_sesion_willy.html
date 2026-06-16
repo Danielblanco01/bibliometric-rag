@@ -3,221 +3,473 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Resumen de Sesión - Evaluación BIRD + RAG</title>
+<title>Resumen de Sesión — Evaluación BIRD + RAG</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Fira+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #0d1117;
-    --card: #161b22;
-    --border: #30363d;
-    --text: #e6edf3;
-    --text-muted: #8b949e;
-    --green: #3fb950;
-    --red: #f85149;
-    --blue: #58a6ff;
-    --orange: #d29922;
-    --purple: #bc8cff;
-    --cyan: #39d2c0;
-    --pink: #f778ba;
+    --bg: #000000;
+    --bg-alt: #0a0a0f;
+    --card: rgba(18,18,27,0.85);
+    --card-border: rgba(255,255,255,0.06);
+    --card-hover: rgba(30,30,45,0.9);
+    --text: #e8ecf1;
+    --text-muted: #7f8a9a;
+    --text-dim: #4a5568;
+    --green: #22c55e;
+    --green-dim: rgba(34,197,94,0.12);
+    --red: #ef4444;
+    --red-dim: rgba(239,68,68,0.12);
+    --blue: #3b82f6;
+    --blue-dim: rgba(59,130,246,0.12);
+    --orange: #f59e0b;
+    --orange-dim: rgba(245,158,11,0.12);
+    --purple: #a78bfa;
+    --purple-dim: rgba(167,139,250,0.12);
+    --cyan: #2dd4bf;
+    --cyan-dim: rgba(45,212,191,0.12);
+    --pink: #f472b6;
+    --pink-dim: rgba(244,114,182,0.12);
+    --radius: 12px;
+    --radius-lg: 18px;
+    --glow-blue: 0 0 20px rgba(59,130,246,0.15);
+    --glow-green: 0 0 20px rgba(34,197,94,0.15);
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-family: 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     background: var(--bg);
     color: var(--text);
-    line-height: 1.6;
-    padding: 20px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
-  .container { max-width: 1200px; margin: 0 auto; }
-  h1 { font-size: 1.8rem; margin-bottom: 4px; color: #fff; }
-  .subtitle { color: var(--text-muted); margin-bottom: 24px; font-size: 0.95rem; }
+  ::selection { background: var(--blue); color: #fff; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+  header {
+    padding: 48px 0 32px;
+    text-align: center;
+    position: relative;
+  }
+  header::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--blue), transparent);
+  }
+  h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, #fff 30%, var(--blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .subtitle {
+    color: var(--text-muted);
+    margin-top: 8px;
+    font-size: 1rem;
+    font-weight: 300;
+  }
+
   h2 {
-    font-size: 1.3rem;
-    margin: 32px 0 16px;
-    padding-bottom: 8px;
-    border-bottom: 1px solid var(--border);
+    font-size: 1.35rem;
+    font-weight: 600;
+    margin: 48px 0 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
   }
-  h3 { font-size: 1.05rem; margin: 20px 0 10px; color: var(--cyan); }
+  h2::before {
+    content: '';
+    display: inline-block;
+    width: 4px;
+    height: 22px;
+    background: var(--blue);
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+  h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin: 0 0 10px;
+  }
+
   .card {
     background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 20px;
-    margin-bottom: 16px;
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 18px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: border-color 0.3s, background 0.3s, box-shadow 0.3s;
   }
-  .timeline { position: relative; padding-left: 28px; }
-  .timeline::before {
-    content: '';
-    position: absolute;
-    left: 8px;
-    top: 0;
-    bottom: 0;
-    width: 2px;
-    background: var(--border);
+  .card:hover {
+    border-color: rgba(255,255,255,0.1);
+    background: var(--card-hover);
   }
-  .tl-item {
-    position: relative;
-    margin-bottom: 20px;
-    padding: 14px 16px;
+
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+  .kpi {
     background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 8px;
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius);
+    padding: 20px 16px;
+    text-align: center;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: transform 0.3s, box-shadow 0.3s;
   }
-  .tl-item::before {
-    content: '';
-    position: absolute;
-    left: -24px;
-    top: 18px;
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background: var(--blue);
-    border: 2px solid var(--bg);
+  .kpi:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
   }
-  .tl-item.problem::before { background: var(--red); }
-  .tl-item.fix::before { background: var(--green); }
-  .tl-item.result::before { background: var(--purple); }
-  .tl-label {
-    font-size: 0.75rem;
+  .kpi .value {
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: 'Fira Code', monospace;
+    letter-spacing: -0.03em;
+  }
+  .kpi .label {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-top: 4px;
+    font-weight: 400;
     text-transform: uppercase;
     letter-spacing: 0.5px;
-    font-weight: 600;
-    display: inline-block;
-    padding: 1px 8px;
-    border-radius: 4px;
-    margin-bottom: 6px;
   }
-  .label-problem { background: rgba(248,81,73,0.15); color: var(--red); }
-  .label-fix { background: rgba(63,185,80,0.15); color: var(--green); }
-  .label-phase { background: rgba(88,166,255,0.15); color: var(--blue); }
-  .label-result { background: rgba(188,140,255,0.15); color: var(--purple); }
+
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+
+  .note {
+    border-left: 3px solid var(--blue);
+    padding: 16px 20px;
+    margin: 16px 0;
+    background: var(--blue-dim);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-size: 0.92rem;
+    line-height: 1.6;
+  }
+  .note.green { border-left-color: var(--green); background: var(--green-dim); }
+  .note.red { border-left-color: var(--red); background: var(--red-dim); }
+  .note.orange { border-left-color: var(--orange); background: var(--orange-dim); }
+
+  .badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.75rem;
+    font-family: 'Fira Code', monospace;
+    letter-spacing: 0.3px;
+  }
+  .badge-green { background: var(--green-dim); color: var(--green); }
+  .badge-blue { background: var(--blue-dim); color: var(--blue); }
+  .badge-red { background: var(--red-dim); color: var(--red); }
+  .badge-purple { background: var(--purple-dim); color: var(--purple); }
+  .badge-cyan { background: var(--cyan-dim); color: var(--cyan); }
+  .badge-pink { background: var(--pink-dim); color: var(--pink); }
+
+  .tag {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 500;
+    border: 1px solid var(--card-border);
+  }
+  .tag-model { background: var(--purple-dim); border-color: rgba(167,139,250,0.2); color: var(--purple); }
+  .tag-rag { background: var(--pink-dim); border-color: rgba(244,114,182,0.2); color: var(--pink); }
+  .tag-db { background: var(--cyan-dim); border-color: rgba(45,212,191,0.2); color: var(--cyan); }
+  .tag-gold { background: var(--blue-dim); border-color: rgba(59,130,246,0.2); color: var(--blue); }
+
+  .table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: var(--radius);
+    border: 1px solid var(--card-border);
+  }
+  .table-wrap table { margin: 0; border: none; }
   table {
     width: 100%;
     border-collapse: collapse;
-    margin: 10px 0;
-    font-size: 0.9rem;
+    font-size: 0.88rem;
   }
   th, td {
-    padding: 8px 12px;
-    border: 1px solid var(--border);
+    padding: 10px 14px;
+    border: 1px solid var(--card-border);
     text-align: center;
+    white-space: nowrap;
   }
   th {
-    background: rgba(255,255,255,0.04);
+    background: rgba(255,255,255,0.03);
     font-weight: 600;
     color: var(--text-muted);
-    font-size: 0.8rem;
+    font-size: 0.75rem;
     text-transform: uppercase;
-    letter-spacing: 0.3px;
+    letter-spacing: 0.5px;
+    position: sticky;
+    top: 0;
   }
-  td { background: rgba(255,255,255,0.02); }
-  .num { font-variant-numeric: tabular-nums; }
-  .up { color: var(--green); font-weight: 600; }
-  .down { color: var(--red); }
-  .badge {
+  td { background: rgba(255,255,255,0.01); }
+  td.left { text-align: left; white-space: normal; }
+  tr.highlight td {
+    background: rgba(59,130,246,0.06);
+    font-weight: 600;
+  }
+  tr:hover td { background: rgba(255,255,255,0.03); }
+
+  code, .code {
+    font-family: 'Fira Code', 'SF Mono', monospace;
+    font-size: 0.85em;
+    padding: 2px 6px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 4px;
+    color: var(--cyan);
+  }
+  pre {
+    font-family: 'Fira Code', 'SF Mono', monospace;
+    font-size: 0.78rem;
+    background: rgba(0,0,0,0.4);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius);
+    padding: 16px;
+    overflow-x: auto;
+    margin: 12px 0;
+    line-height: 1.5;
+    color: var(--text);
+  }
+  pre .hl { color: var(--green); }
+  pre .hl2 { color: var(--blue); }
+
+  .progress-bar {
+    height: 8px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 4px;
+    overflow: hidden;
+    min-width: 60px;
+  }
+  .progress-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 1s ease;
+  }
+
+  .flex { display: flex; gap: 10px; flex-wrap: wrap; }
+  .gap-2 { gap: 8px; }
+
+  .timeline { position: relative; }
+  .timeline-line {
+    position: absolute;
+    left: 19px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--card-border), rgba(255,255,255,0.08));
+  }
+  .tl-item {
+    position: relative;
+    padding: 0 0 20px 52px;
+  }
+  .tl-item:last-child { padding-bottom: 0; }
+  .tl-dot {
+    position: absolute;
+    left: 12px;
+    top: 4px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--blue);
+    border: 3px solid var(--bg);
+    z-index: 1;
+    transition: box-shadow 0.3s;
+  }
+  .tl-item.problem .tl-dot { background: var(--red); }
+  .tl-item.fix .tl-dot { background: var(--green); }
+  .tl-item.result .tl-dot { background: var(--purple); }
+  .tl-item.phase .tl-dot { background: var(--blue); }
+  .tl-item:hover .tl-dot { box-shadow: 0 0 12px currentColor; }
+  .tl-content {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius);
+    padding: 14px 18px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: border-color 0.3s;
+  }
+  .tl-content:hover {
+    border-color: rgba(255,255,255,0.12);
+  }
+  .tl-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    font-weight: 600;
     display: inline-block;
     padding: 2px 8px;
     border-radius: 4px;
+    margin-bottom: 4px;
+  }
+  .tl-label.problem { background: var(--red-dim); color: var(--red); }
+  .tl-label.fix { background: var(--green-dim); color: var(--green); }
+  .tl-label.phase { background: var(--blue-dim); color: var(--blue); }
+  .tl-label.result { background: var(--purple-dim); color: var(--purple); }
+  .tl-title {
     font-weight: 600;
-    font-size: 0.8rem;
+    font-size: 0.92rem;
+    display: block;
+    margin-bottom: 2px;
   }
-  .bg-green { background: rgba(63,185,80,0.2); color: var(--green); }
-  .bg-red { background: rgba(248,81,73,0.2); color: var(--red); }
-  .bg-blue { background: rgba(88,166,255,0.2); color: var(--blue); }
-  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
-  .grid-4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 16px; }
-  .metric-box {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 16px;
-    text-align: center;
+  .tl-desc {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    line-height: 1.5;
   }
-  .metric-box .value { font-size: 2rem; font-weight: 700; line-height: 1.2; }
-  .metric-box .label { font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; }
-  .progress-bar {
-    height: 10px;
-    background: rgba(255,255,255,0.06);
-    border-radius: 5px;
-    overflow: hidden;
-    margin: 4px 0;
-  }
-  .progress-fill { height: 100%; border-radius: 5px; transition: width 0.4s; }
-  .flex { display: flex; gap: 10px; flex-wrap: wrap; }
-  .tag {
-    padding: 2px 10px;
-    border-radius: 12px;
-    font-size: 0.8rem;
-    border: 1px solid var(--border);
-  }
-  .tag-db { background: rgba(57,210,192,0.1); border-color: rgba(57,210,192,0.3); color: var(--cyan); }
-  .tag-model { background: rgba(188,140,255,0.1); border-color: rgba(188,140,255,0.3); color: var(--purple); }
-  .tag-cat { background: rgba(210,153,34,0.1); border-color: rgba(210,153,34,0.3); color: var(--orange); }
-  .tag-rag { background: rgba(247,120,186,0.1); border-color: rgba(247,120,186,0.3); color: var(--pink); }
-  code {
-    font-family: 'SF Mono', 'Fira Code', monospace;
-    font-size: 0.85em;
-    padding: 1px 4px;
-    background: rgba(255,255,255,0.06);
-    border-radius: 3px;
-  }
-  pre {
-    font-family: 'SF Mono', 'Fira Code', monospace;
-    font-size: 0.8rem;
-    background: rgba(0,0,0,0.3);
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    padding: 12px;
-    overflow-x: auto;
-    margin: 8px 0;
-  }
-  .note {
-    border-left: 3px solid var(--blue);
-    padding: 10px 14px;
+
+  .layers {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
     margin: 12px 0;
-    background: rgba(88,166,255,0.05);
-    border-radius: 0 6px 6px 0;
-    font-size: 0.9rem;
   }
-  .highlight-row td { font-weight: 600; }
-  @media (max-width: 700px) {
-    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
-    body { padding: 12px; }
-    h1 { font-size: 1.4rem; }
-    table { font-size: 0.7rem; }
-    th, td { padding: 4px 4px; }
+  .layer {
+    flex: 1;
+    min-width: 130px;
+    padding: 14px 12px;
+    border-radius: var(--radius);
+    text-align: center;
+    border: 1px solid var(--card-border);
+    background: rgba(255,255,255,0.02);
+    transition: transform 0.3s;
+  }
+  .layer:hover { transform: translateY(-2px); }
+  .layer .num { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; opacity: 0.6; }
+  .layer .name { font-weight: 600; font-size: 0.9rem; margin-top: 2px; }
+
+  .str-list { list-style: none; padding: 0; }
+  .str-list li {
+    padding: 6px 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .str-list li svg {
+    flex-shrink: 0;
+    margin-top: 3px;
+  }
+
+  .pipeline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    padding: 14px;
+    background: rgba(0,0,0,0.3);
+    border-radius: var(--radius);
+    border: 1px solid var(--card-border);
+    margin: 10px 0;
+  }
+  .pipeline .step {
+    padding: 4px 10px;
+    border-radius: 4px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--card-border);
+    font-family: 'Fira Code', monospace;
+    font-size: 0.75rem;
+  }
+  .pipeline .arrow { color: var(--text-muted); font-family: 'Fira Code', monospace; }
+  .pipeline .branch { color: var(--text-dim); }
+
+  .scripts-table td:first-child code { color: var(--orange); }
+  .scripts-table td:nth-child(2) {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+  }
+
+  footer {
+    text-align: center;
+    padding: 48px 0 32px;
+    color: var(--text-dim);
+    font-size: 0.78rem;
+    border-top: 1px solid var(--card-border);
+    margin-top: 48px;
+  }
+
+  @media (max-width: 900px) {
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    .grid-2 { grid-template-columns: 1fr; }
+    .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    h1 { font-size: 1.6rem; }
+    .container { padding: 0 16px; }
+  }
+  @media (max-width: 500px) {
+    .kpi-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .kpi { padding: 14px 10px; }
+    .kpi .value { font-size: 1.5rem; }
+    header { padding: 32px 0 24px; }
+    h1 { font-size: 1.3rem; }
+    h2 { font-size: 1.1rem; margin-top: 32px; }
+    .card { padding: 16px; border-radius: 12px; }
+    .tl-item { padding-left: 40px; }
+    th, td { padding: 6px 8px; font-size: 0.7rem; }
+    .grid-4 { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .layers { flex-direction: column; }
+    .layer { min-width: auto; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    html { scroll-behavior: auto; }
   }
 </style>
 </head>
 <body>
 <div class="container">
 
-<h1>Resumen Completo de la Sesión</h1>
-<p class="subtitle">
-  Evaluación BIRD + RAG &mdash; 32 bases de datos, 160 preguntas, 4 métodos comparados
-</p>
+<header>
+  <h1>Resumen Completo de la Sesión</h1>
+  <p class="subtitle">Evaluación BIRD + RAG — 32 bases de datos, 160 preguntas, 4 métodos comparados</p>
+</header>
 
 <div class="note">
-  <strong>Propósito:</strong> Construir un dataset estilo <strong>BIRD</strong> (Benchmark for Interactive
-  Text-to-SQL) con 32 bases de datos bibliométricas reales (Scopus), generar 160 preguntas con gold SQLs,
-  y evaluar 4 configuraciones de modelos LLM: 3b zero-shot, 7b zero-shot, 7b con evidence, y el
-  <strong>sistema RAG real</strong> de 4 capas (schema linking + SQL generation + retry + article retrieval).
+  <strong>Propósito:</strong> Construir un dataset estilo <strong>BIRD</strong> (Benchmark for Interactive Text-to-SQL) con 32 bases de datos bibliométricas reales (Scopus), generar 160 preguntas con gold SQLs, y evaluar 4 configuraciones de modelos LLM: 3b zero-shot, 7b zero-shot, 7b con evidence, y el <strong>sistema RAG real</strong> de 4 capas (schema linking + SQL generation + retry + article retrieval).
 </div>
 
-<div class="grid-4">
-  <div class="metric-box">
+<div class="kpi-grid">
+  <div class="kpi">
     <div class="value" style="color:var(--blue);">32</div>
     <div class="label">Bases de datos</div>
   </div>
-  <div class="metric-box">
+  <div class="kpi">
     <div class="value" style="color:var(--purple);">160</div>
     <div class="label">Preguntas generadas</div>
   </div>
-  <div class="metric-box">
+  <div class="kpi">
     <div class="value" style="color:var(--green);">51.88%</div>
     <div class="label">Mejor EX (7b + evidence)</div>
   </div>
-  <div class="metric-box">
+  <div class="kpi">
     <div class="value" style="color:var(--pink);">31.88%</div>
     <div class="label">RAG real (7b)</div>
   </div>
@@ -226,203 +478,327 @@
 <h2>¿Qué es BIRD?</h2>
 <div class="card">
   <p><strong>BIRD</strong> (<em>Benchmark for Interactive Text-to-SQL</em>) es un benchmark creado por investigadores de Alibaba, UC Berkeley y otras instituciones para evaluar la capacidad de los modelos de lenguaje de generar SQL a partir de lenguaje natural.</p>
-  <p style="margin-top:8px;">Se diferencia de benchmarks anteriores (como <strong>Spider</strong>) porque:</p>
-  <ul style="padding-left:20px;margin-top:6px;">
+  <p style="margin-top:10px;">Se diferencia de benchmarks anteriores (como <strong>Spider</strong>) porque:</p>
+  <ul style="padding-left:20px;margin-top:8px;">
     <li>Usa bases de datos <strong>reales</strong> con datos desordenados, valores nulos y esquemas complejos</li>
     <li>Introduce <strong>evidence</strong>: pistas externas para ayudar al modelo</li>
     <li>Mide no solo si la consulta es correcta (<strong>EX</strong>), sino también su <strong>eficiencia</strong> relativa (<strong>VES</strong>)</li>
   </ul>
-  <p style="margin-top:8px;">Adaptamos el formato BIRD a <strong>32 bases de datos bibliométricas</strong> extraídas de Scopus.</p>
+  <p style="margin-top:10px;">Adaptamos el formato BIRD a <strong>32 bases de datos bibliométricas</strong> extraídas de Scopus.</p>
 </div>
 
 <h2>¿Qué son EX y VES?</h2>
 <div class="grid-2">
   <div class="card">
-    <h3 style="margin:0 0 8px;color:var(--green);">Execution Accuracy (EX)</h3>
-    <p>Proporción de preguntas donde el resultado de la SQL generada coincide exactamente con el de la gold SQL.</p>
-    <div style="background:rgba(255,255,255,0.04);padding:12px;border-radius:6px;margin:8px 0;"><code>EX = correctas / total</code></div>
-    <p style="color:var(--text-muted);font-size:0.85rem;">No importa si la SQL se ve diferente &mdash; solo importa que los datos devueltos sean idénticos.</p>
+    <h3 style="color:var(--green);">Execution Accuracy (EX)</h3>
+    <p style="font-size:0.92rem;">Proporción de preguntas donde el resultado de la SQL generada coincide exactamente con el de la gold SQL.</p>
+    <div style="background:rgba(255,255,255,0.03);padding:12px 16px;border-radius:8px;margin:10px 0;font-family:'Fira Code',monospace;font-size:0.85rem;color:var(--green);">EX = correctas / total</div>
+    <p style="color:var(--text-muted);font-size:0.82rem;">No importa si la SQL se ve diferente — solo importa que los datos devueltos sean idénticos.</p>
   </div>
   <div class="card">
-    <h3 style="margin:0 0 8px;color:var(--blue);">Valid Efficiency Score (VES)</h3>
-    <p>Mide la eficiencia relativa de las SQLs correctas comparando tiempos de ejecución.</p>
-    <div style="background:rgba(255,255,255,0.04);padding:12px;border-radius:6px;margin:8px 0;"><code>VES = (1/N) * sum(gold_time / max(pred_time, 1ms))</code></div>
-    <p style="color:var(--text-muted);font-size:0.85rem;">Si la SQL predicha es más rápida que la gold, VES puede ser &gt;1.0. Si es incorrecta, VES=0.</p>
+    <h3 style="color:var(--blue);">Valid Efficiency Score (VES)</h3>
+    <p style="font-size:0.92rem;">Mide la eficiencia relativa de las SQLs correctas comparando tiempos de ejecución.</p>
+    <div style="background:rgba(255,255,255,0.03);padding:12px 16px;border-radius:8px;margin:10px 0;font-family:'Fira Code',monospace;font-size:0.75rem;color:var(--blue);">VES = (1/N) · Σ(gold_time / max(pred_time, 1ms))</div>
+    <p style="color:var(--text-muted);font-size:0.82rem;">Si la SQL predicha es más rápida que la gold, VES puede ser &gt;1.0. Si es incorrecta, VES=0.</p>
   </div>
 </div>
 
 <h2>¿Qué es Zero-Shot?</h2>
 <div class="card">
   <p><strong>Zero-shot</strong> significa que el modelo recibe solo el esquema de la base de datos y la pregunta en lenguaje natural, <strong>sin ejemplos previos</strong>.</p>
-  <div style="background:rgba(255,255,255,0.04);padding:14px;border-radius:6px;margin:10px 0;">
-    <p style="font-size:0.85rem;font-weight:600;margin-bottom:6px;">Estructura del prompt:</p>
-    <pre style="margin:0;font-size:0.8rem;">System: You are an SQLite expert. Generate ONLY the SQL query...
+  <div style="background:rgba(255,255,255,0.02);padding:16px;border-radius:var(--radius);margin:12px 0;">
+    <p style="font-size:0.8rem;font-weight:600;margin-bottom:8px;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.5px;">Estructura del prompt</p>
+    <pre style="margin:0;">System: You are an SQLite expert. Generate ONLY the SQL query...
 
-### Database schema:
+<span class="hl2">### Database schema:</span>
 CREATE TABLE article (id TEXT, title TEXT, year INTEGER, ...)
 
-### Hints:
+<span class="hl2">### Hints:</span>
 [evidence opcional con pistas]
 
-### Question:
+<span class="hl2">### Question:</span>
 [pregunta en lenguaje natural]
 
-### SQL:</pre>
+<span class="hl2">### SQL:</span></pre>
   </div>
 </div>
 
 <h2>¿Qué es el Sistema RAG?</h2>
 <div class="card">
   <p>El sistema <strong>RAG</strong> (Retrieval-Augmented Generation) es una arquitectura de 4 capas que combina:</p>
-  <div style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;">
-    <div style="flex:1;min-width:140px;background:rgba(88,166,255,0.08);padding:12px;border-radius:6px;text-align:center;">
-      <strong style="color:var(--blue);">Capa 1</strong><br><small style="color:var(--text-muted);">Schema Linking</small>
+  <div class="layers">
+    <div class="layer" style="border-color:rgba(59,130,246,0.2);">
+      <div class="num" style="color:var(--blue);">Capa 1</div>
+      <div class="name" style="color:var(--blue);">Schema Linking</div>
     </div>
-    <div style="flex:1;min-width:140px;background:rgba(188,140,255,0.08);padding:12px;border-radius:6px;text-align:center;">
-      <strong style="color:var(--purple);">Capa 2</strong><br><small style="color:var(--text-muted);">SQL Generator + Refiner</small>
+    <div class="layer" style="border-color:rgba(167,139,250,0.2);">
+      <div class="num" style="color:var(--purple);">Capa 2</div>
+      <div class="name" style="color:var(--purple);">SQL Generator + Refiner</div>
     </div>
-    <div style="flex:1;min-width:140px;background:rgba(247,120,186,0.08);padding:12px;border-radius:6px;text-align:center;">
-      <strong style="color:var(--pink);">Capa 3</strong><br><small style="color:var(--text-muted);">Article Retrieval</small>
+    <div class="layer" style="border-color:rgba(244,114,182,0.2);">
+      <div class="num" style="color:var(--pink);">Capa 3</div>
+      <div class="name" style="color:var(--pink);">Article Retrieval</div>
     </div>
-    <div style="flex:1;min-width:140px;background:rgba(57,210,192,0.08);padding:12px;border-radius:6px;text-align:center;">
-      <strong style="color:var(--cyan);">Capa 4</strong><br><small style="color:var(--text-muted);">UI (stub)</small>
+    <div class="layer" style="border-color:rgba(45,212,191,0.2);">
+      <div class="num" style="color:var(--cyan);">Capa 4</div>
+      <div class="name" style="color:var(--cyan);">UI (stub)</div>
     </div>
   </div>
-  <p>El pipeline completo orquestado con <strong>LangGraph</strong>:</p>
-  <pre style="margin:6px 0;font-size:0.78rem;">Query → Schema Linking → Intent Classifier
-  ├─ [sql/hybrid] → SQL Generator → Validator → [error? → Refiner (3x)] → Synthesizer
-  └─ [rag] → Article Search (ChromaDB) → Synthesizer</pre>
-  <p style="margin-top:8px;color:var(--text-muted);font-size:0.85rem;">
-    Para la evaluación BIRD, se adaptó el generador SQL del RAG (prompt + retry) y se añadió
-    búsqueda de artículos relevantes por LIKE en cada base de datos.
-  </p>
+  <p>Pipeline completo orquestado con <strong>LangGraph</strong>:</p>
+  <div class="pipeline">
+    <span class="step">Query</span>
+    <span class="arrow">→</span>
+    <span class="step">Schema Linking</span>
+    <span class="arrow">→</span>
+    <span class="step">Intent Classifier</span>
+    <span class="branch">┐</span>
+    <br style="display:none;">
+    <span style="padding-left:12px;color:var(--text-dim);">├─</span>
+    <span class="step">[sql/hybrid]</span>
+    <span class="arrow">→</span>
+    <span class="step">SQL Generator</span>
+    <span class="arrow">→</span>
+    <span class="step">Validator</span>
+    <span class="branch">→</span>
+    <span class="step" style="border-color:rgba(239,68,68,0.3);">[error? → Refiner ×3]</span>
+    <span class="arrow">→</span>
+    <span class="step">Synthesizer</span>
+    <br>
+    <span style="padding-left:12px;color:var(--text-dim);">└─</span>
+    <span class="step">[rag]</span>
+    <span class="arrow">→</span>
+    <span class="step">Article Search (ChromaDB)</span>
+    <span class="arrow">→</span>
+    <span class="step">Synthesizer</span>
+  </div>
+  <p style="margin-top:10px;color:var(--text-muted);font-size:0.85rem;">Para la evaluación BIRD, se adaptó el generador SQL del RAG (prompt + retry) y se añadió búsqueda de artículos relevantes por LIKE en cada base de datos.</p>
 </div>
 
 <h2>Las 5 Plantillas de Preguntas</h2>
 <div class="card">
-  <p>Cada base de datos tiene <strong>5 preguntas</strong> parametrizadas, una por categoría:</p>
+  <p style="margin-bottom:12px;">Cada base de datos tiene <strong>5 preguntas</strong> parametrizadas, una por categoría:</p>
+  <div class="table-wrap">
   <table>
-    <tr><th>ID</th><th>Categoría</th><th>Pregunta (template)</th><th>SQL Gold (template)</th></tr>
+    <tr><th>ID</th><th>Categoría</th><th style="text-align:left;min-width:200px;">Pregunta (template)</th><th style="text-align:left;min-width:260px;">SQL Gold (template)</th></tr>
     <tr>
-      <td><span class="badge bg-green">Q1</span></td>
+      <td><span class="badge badge-green">Q1</span></td>
       <td><code>basic_count</code></td>
-      <td style="text-align:left;font-size:0.8rem;">&ldquo;¿Cuántos artículos hay en {db}?&rdquo;</td>
-      <td style="text-align:left;font-size:0.78rem;"><code>SELECT COUNT(*) FROM article;</code></td>
+      <td class="left">“¿Cuántos artículos hay en {db}?”</td>
+      <td class="left"><code>SELECT COUNT(*) FROM article;</code></td>
     </tr>
     <tr>
-      <td><span class="badge bg-blue">Q2</span></td>
+      <td><span class="badge badge-blue">Q2</span></td>
       <td><code>author_ranking</code></td>
-      <td style="text-align:left;font-size:0.8rem;">&ldquo;¿Top 5 autores con más publicaciones en {db}?&rdquo;</td>
-      <td style="text-align:left;font-size:0.78rem;"><code>SELECT a.name, COUNT(aa.sr) FROM author a JOIN articleauthor aa ON a.id = aa.authorid GROUP BY a.id ORDER BY 2 DESC LIMIT 5;</code></td>
+      <td class="left">“¿Top 5 autores con más publicaciones en {db}?”</td>
+      <td class="left"><code>SELECT a.name, COUNT(aa.sr) FROM author a JOIN articleauthor aa ON a.id = aa.authorid GROUP BY a.id ORDER BY 2 DESC LIMIT 5;</code></td>
     </tr>
     <tr>
-      <td><span class="badge bg-blue">Q3</span></td>
+      <td><span class="badge badge-blue">Q3</span></td>
       <td><code>quartile_filter</code></td>
-      <td style="text-align:left;font-size:0.8rem;">&ldquo;Top 10 artículos más citados del Q1 en {db}?&rdquo;</td>
-      <td style="text-align:left;font-size:0.78rem;"><code>SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY 3 DESC LIMIT 10;</code></td>
+      <td class="left">“Top 10 artículos más citados del Q1 en {db}?”</td>
+      <td class="left"><code>SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY 3 DESC LIMIT 10;</code></td>
     </tr>
     <tr>
-      <td><span class="badge bg-red">Q4</span></td>
+      <td><span class="badge badge-red">Q4</span></td>
       <td><code>country_analysis</code></td>
-      <td style="text-align:left;font-size:0.8rem;">&ldquo;Top 10 países con más artículos en {db}?&rdquo;</td>
-      <td style="text-align:left;font-size:0.78rem;"><code>SELECT aff.country, COUNT(DISTINCT aff.sr) FROM affiliation aff WHERE aff.country NOT IN ('', 'NO COUNTRY') AND aff.country IS NOT NULL GROUP BY aff.country ORDER BY 2 DESC LIMIT 10;</code></td>
+      <td class="left">“Top 10 países con más artículos en {db}?”</td>
+      <td class="left"><code>SELECT aff.country, COUNT(DISTINCT aff.sr) FROM affiliation aff WHERE aff.country NOT IN ('', 'NO COUNTRY') AND aff.country IS NOT NULL GROUP BY aff.country ORDER BY 2 DESC LIMIT 10;</code></td>
     </tr>
     <tr>
-      <td><span class="badge bg-red">Q5</span></td>
+      <td><span class="badge badge-red">Q5</span></td>
       <td><code>tree_of_science</code></td>
-      <td style="text-align:left;font-size:0.8rem;">&ldquo;Top 5 áreas temáticas con más artículos en {db}?&rdquo;</td>
-      <td style="text-align:left;font-size:0.78rem;"><code>SELECT t.field_name, COUNT(a.sr) FROM treeofscience t JOIN article a ON a.sr = t.sr GROUP BY t.field_name ORDER BY 2 DESC LIMIT 5;</code></td>
+      <td class="left">“Top 5 áreas temáticas con más artículos en {db}?”</td>
+      <td class="left"><code>SELECT t.field_name, COUNT(a.sr) FROM treeofscience t JOIN article a ON a.sr = t.sr GROUP BY t.field_name ORDER BY 2 DESC LIMIT 5;</code></td>
     </tr>
   </table>
-  <div class="note" style="margin-top:12px;">
-    <strong>Evidence:</strong> Cada pregunta incluye <code>evidence_es</code>/<code>evidence_en</code> con pistas.
-    Ej. Q4: <em>"Usar COUNT(DISTINCT sr). Excluir filas donde country sea NULL, vacío o 'NO COUNTRY'."</em>
+  </div>
+  <div class="note" style="margin-top:14px;">
+    <strong>Evidence:</strong> Cada pregunta incluye <code>evidence_es</code>/<code>evidence_en</code> con pistas. Ej. Q4: <em>"Usar COUNT(DISTINCT sr). Excluir filas donde country sea NULL, vacío o 'NO COUNTRY'."</em>
   </div>
 </div>
 
 <h2>Línea de Tiempo</h2>
 <div class="timeline">
+  <div class="timeline-line"></div>
 
-  <div class="tl-item"><span class="tl-label label-phase">FASE 1</span><strong>Extracción de esquemas</strong><div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">32 BDs analizadas con PRAGMA table_info.</div></div>
-
-  <div class="tl-item"><span class="tl-label label-phase">FASE 2</span><strong>Generación de 160 preguntas</strong><div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">5 plantillas parametrizadas con validación gold.</div></div>
-
-  <div class="tl-item problem">
-    <span class="tl-label label-problem">PROBLEMA 1</span><strong>Gold SQLs inválidas: 98.75% EX</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">wom.db corrupta: affiliation y scimagodb con datos reales como nombres de columna.</div>
-  </div>
-
-  <div class="tl-item fix">
-    <span class="tl-label label-fix">SOLUCIÓN 1</span><strong>Reparación de wom.db</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Script _fix_wom.py recreó ambas tablas. Gold validation subió a 100%.</div>
-  </div>
-
-  <div class="tl-item problem">
-    <span class="tl-label label-problem">PROBLEMA 2</span><strong>UnicodeEncodeError cp1252</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Iconos ✓/✗ no imprimibles en consola Windows.</div>
-  </div>
-
-  <div class="tl-item fix">
-    <span class="tl-label label-fix">SOLUCIÓN 2</span><strong>Reemplazo por [OK]/[ER] + PYTHONUTF8=1</strong></div>
-
-  <div class="tl-item problem">
-    <span class="tl-label label-problem">PROBLEMA 3</span><strong>Módulo httpx faltante + Docker detenido</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">pip install httpx + docker compose up -d + ollama pull.</div>
-  </div>
-
-  <div class="tl-item result">
-    <span class="tl-label label-result">RESULTADOS 3b</span><strong>Zero-shot 3b: 5.63% EX en test</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Modelo muy pequeño para SQL complejo.</div>
-  </div>
-
-  <div class="tl-item result">
-    <span class="tl-label label-result">RESULTADOS 7b</span><strong>Zero-shot 7b: 30.00% EX en test</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Mejor que 3b pero country_analysis al 0%.</div>
-  </div>
-
-  <div class="tl-item"><span class="tl-label label-phase">FASE 5</span><strong>Inclusión de evidence en el prompt</strong></div>
-
-  <div class="tl-item problem">
-    <span class="tl-label label-problem">PROBLEMA 5</span><strong>Country analysis seguía al 0%</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Evidence no mencionaba filtros != '' AND != 'NO COUNTRY'.</div>
-  </div>
-
-  <div class="tl-item fix">
-    <span class="tl-label label-fix">SOLUCIÓN 5</span><strong>Evidence corregida + regeneración</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Se añadieron filtros a la evidencia. Country analysis subió a 65.62%.</div>
-  </div>
-
-  <div class="tl-item result">
-    <span class="tl-label label-result">RESULTADO 7b+evidence</span><strong>7b + evidence: 51.88% EX en test</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Mejor resultado global. Todas las categorías mejoraron sustancialmente.</div>
-  </div>
-
-  <div class="tl-item"><span class="tl-label label-phase">FASE RAG</span><strong>Implementación del evaluador RAG</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">Se implementó evaluate_rag_system() con prompt estilo RAG, retry logic (3 intentos), y búsqueda de artículos.</div>
-  </div>
-
-  <div class="tl-item result">
-    <span class="tl-label label-result">RESULTADO RAG</span><strong>RAG (7b): 31.88% EX en test</strong>
-    <div style="margin-top:4px;color:var(--text-muted);font-size:0.9rem;">
-      Similar a 7b bare, pero con diferencias importantes por categoría.<br>
-      <strong style="color:var(--green);">basic_count: 87.50%</strong> — el sistema prompt del RAG ayuda en queries simples.<br>
-      <strong style="color:var(--red);">author_ranking: 9.38%</strong> — el formato de esquema del RAG (table(cols)) es menos efectivo.
+  <div class="tl-item phase">
+    <div class="tl-dot"></div>
+    <div class="tl-content">
+      <span class="tl-label phase">FASE 1</span>
+      <span class="tl-title">Extracción de esquemas</span>
+      <div class="tl-desc">32 BDs analizadas con PRAGMA table_info.</div>
     </div>
   </div>
 
+  <div class="tl-item phase">
+    <div class="tl-dot"></div>
+    <div class="tl-content">
+      <span class="tl-label phase">FASE 2</span>
+      <span class="tl-title">Generación de 160 preguntas</span>
+      <div class="tl-desc">5 plantillas parametrizadas con validación gold.</div>
+    </div>
+  </div>
+
+  <div class="tl-item problem">
+    <div class="tl-dot"></div>
+    <div class="tl-content">
+      <span class="tl-label problem">PROBLEMA 1</span>
+      <span class="tl-title">Gold SQLs inválidas: 98.75% EX</span>
+      <div class="tl-desc">wom.db corrupta: affiliation y scimagodb con datos reales como nombres de columna.</div>
+    </div>
+  </div>
+
+  <div class="tl-item fix">
+    <div class="tl-dot"></div>
+    <div class="tl-content">
+      <span class="tl-label fix">SOLUCIÓN 1</span>
+      <span class="tl-title">Reparación de wom.db</span>
+      <div class="tl-desc">Script _fix_wom.py recreó ambas tablas. Gold validation subió a 100%.</div>
+    </div>
+  </div>
+
+  <div class="tl-item problem">
+    <div class="tl-dot"></div>
+    <div class="tl-content">
+      <span class="tl-label problem">PROBLEMA 2</span>
+      <span class="tl-title">UnicodeEncodeError cp1252</span>
+      <div class="tl-desc">Iconos ✓/✗ no imprimibles en consola Windows.</div>
+    </div>
+  </div>
+
+  <div class="tl-item fix">
+    <div class="tl-dot"></div>
+    <div class="tl-content">
+      <span class="tl-label fix">SOLUCIÓN 2</span>
+      <span class="tl-title">Reemplazo por [OK]/[ER] + PYTHONUTF8=1</span>
+    </div>
+  </div>
+
+  <div class="tl-item problem">
+    <div class="tl-dot"></div>
+    <div class="tl-content">
+      <span class="tl-label problem">PROBLEMA 3</span>
+      <span class="tl-title">Módulo httpx faltante + Docker detenido</span>
+      <div class="tl-desc">pip install httpx + docker compose up -d + ollama pull.</div>
+    </div>
+  </div>
+
+  <div class="tl-item result">
+    <div class="tl-dot"></div>
+    <div class="tl-content">
+      <span class="tl-label result">RESULTADOS 3b</span>
+      <span class="tl-title">Zero-shot 3b: 5.63% EX en test</span>
+      <div class="tl-desc">Modelo muy pequeño para SQL complejo.</div>
+    </div>
+  </div>
+
+  <div class="tl-item result">
+    <div class="tl-dot"></div>
+    <div class="tl-content">
+      <span class="tl-label result">RESULTADOS 7b</span>
+      <span class="tl-title">Zero-shot 7b: 30.00% EX en test</span>
+      <div class="tl-desc">Mejor que 3b pero country_analysis al 0%.</div>
+    </div>
+  </div>
+
+  <div class="tl-item phase">
+    <div class="tl-dot"></div>
+    <div class="tl-content">
+      <span class="tl-label phase">FASE 5</span>
+      <span class="tl-title">Inclusión de evidence en el prompt</span>
+    </div>
+  </div>
+
+  <div class="tl-item problem">
+    <div class="tl-dot"></div>
+    <div class="tl-content">
+      <span class="tl-label problem">PROBLEMA 5</span>
+      <span class="tl-title">Country analysis seguía al 0%</span>
+      <div class="tl-desc">Evidence no mencionaba filtros != '' AND != 'NO COUNTRY'.</div>
+    </div>
+  </div>
+
+  <div class="tl-item fix">
+    <div class="tl-dot"></div>
+    <div class="tl-content">
+      <span class="tl-label fix">SOLUCIÓN 5</span>
+      <span class="tl-title">Evidence corregida + regeneración</span>
+      <div class="tl-desc">Se añadieron filtros a la evidencia. Country analysis subió a 65.62%.</div>
+    </div>
+  </div>
+
+  <div class="tl-item result">
+    <div class="tl-dot"></div>
+    <div class="tl-content">
+      <span class="tl-label result">RESULTADO 7b+evidence</span>
+      <span class="tl-title">7b + evidence: 51.88% EX en test</span>
+      <div class="tl-desc">Mejor resultado global. Todas las categorías mejoraron sustancialmente.</div>
+    </div>
+  </div>
+
+  <div class="tl-item phase">
+    <div class="tl-dot"></div>
+    <div class="tl-content">
+      <span class="tl-label phase">FASE RAG</span>
+      <span class="tl-title">Implementación del evaluador RAG</span>
+      <div class="tl-desc">Se implementó evaluate_rag_system() con prompt estilo RAG, retry logic (3 intentos), y búsqueda de artículos.</div>
+    </div>
+  </div>
+
+  <div class="tl-item result">
+    <div class="tl-dot"></div>
+    <div class="tl-content">
+      <span class="tl-label result">RESULTADO RAG</span>
+      <span class="tl-title">RAG (7b): 31.88% EX en test</span>
+      <div class="tl-desc">
+        Similar a 7b bare, pero con diferencias importantes por categoría.<br>
+        <strong style="color:var(--green);">basic_count: 87.50%</strong> — el sistema prompt del RAG ayuda en queries simples.<br>
+        <strong style="color:var(--red);">author_ranking: 9.38%</strong> — el formato de esquema del RAG (table(cols)) es menos efectivo.
+      </div>
+    </div>
+  </div>
 </div>
 
 <h2>Comparativa Final: 4 Métodos</h2>
 
 <div class="card">
-  <h3>EX global en test set (160 preguntas)</h3>
+  <h3 style="margin-bottom:14px;">EX global en test set (160 preguntas)</h3>
+  <div class="table-wrap">
   <table>
     <tr><th>Método</th><th>EX</th><th>VES</th><th>simple</th><th>medium</th><th>hard</th></tr>
-    <tr><td><span class="badge bg-blue">Gold SQLs</span></td><td><strong>100%</strong></td><td><strong>1.000</strong></td><td>100%</td><td>100%</td><td>100%</td></tr>
-    <tr><td><span class="tag tag-model">3b</span> zero-shot</td><td>5.63%</td><td>0.058</td><td>3.12%</td><td>7.81%</td><td>4.69%</td></tr>
-    <tr><td><span class="tag tag-model">7b</span> zero-shot</td><td>30.00%</td><td>0.305</td><td>12.50%</td><td>31.25%</td><td>37.50%</td></tr>
-    <tr><td><span class="tag tag-model">7b</span> + evidence</td><td><strong style="color:var(--green);">51.88%</strong></td><td><strong style="color:var(--green);">0.504</strong></td><td>31.25%</td><td>56.25%</td><td>57.81%</td></tr>
-    <tr class="highlight-row">
+    <tr>
+      <td><span class="badge badge-blue">Gold SQLs</span></td>
+      <td><strong>100%</strong></td>
+      <td><strong>1.000</strong></td>
+      <td>100%</td>
+      <td>100%</td>
+      <td>100%</td>
+    </tr>
+    <tr>
+      <td><span class="tag tag-model">3b</span> zero-shot</td>
+      <td>5.63%</td>
+      <td>0.058</td>
+      <td>3.12%</td>
+      <td>7.81%</td>
+      <td>4.69%</td>
+    </tr>
+    <tr>
+      <td><span class="tag tag-model">7b</span> zero-shot</td>
+      <td>30.00%</td>
+      <td>0.305</td>
+      <td>12.50%</td>
+      <td>31.25%</td>
+      <td>37.50%</td>
+    </tr>
+    <tr>
+      <td><span class="tag tag-model">7b</span> + evidence</td>
+      <td><strong style="color:var(--green);">51.88%</strong></td>
+      <td><strong style="color:var(--green);">0.504</strong></td>
+      <td>31.25%</td>
+      <td>56.25%</td>
+      <td>57.81%</td>
+    </tr>
+    <tr class="highlight">
       <td><span class="tag tag-rag">RAG (7b)</span></td>
       <td><strong>31.88%</strong></td>
       <td><strong>0.311</strong></td>
@@ -431,47 +807,56 @@ CREATE TABLE article (id TEXT, title TEXT, year INTEGER, ...)
       <td>18.75%</td>
     </tr>
   </table>
+  </div>
 </div>
 
 <div class="card">
-  <h3>Por categoría</h3>
+  <h3 style="margin-bottom:14px;">Por categoría</h3>
+  <div class="table-wrap">
   <table>
     <tr><th>Categoría</th><th>3b</th><th>7b</th><th>7b+evidence</th><th>RAG</th></tr>
     <tr>
       <td><code>basic_count</code></td>
-      <td>3.12%</td><td>12.50%</td>
+      <td>3.12%</td>
+      <td>12.50%</td>
       <td>31.25%</td>
       <td><strong style="color:var(--green);font-size:1.05em;">87.50%</strong></td>
     </tr>
     <tr>
       <td><code>author_ranking</code></td>
-      <td>12.50%</td><td>28.12%</td>
+      <td>12.50%</td>
+      <td>28.12%</td>
       <td><strong>43.75%</strong></td>
       <td>9.38%</td>
     </tr>
     <tr>
       <td><code>quartile_filter</code></td>
-      <td>0.00%</td><td>56.25%</td>
+      <td>0.00%</td>
+      <td>56.25%</td>
       <td><strong>68.75%</strong></td>
       <td>25.00%</td>
     </tr>
     <tr>
       <td><code>country_analysis</code></td>
-      <td>0.00%</td><td>0.00%</td>
+      <td>0.00%</td>
+      <td>0.00%</td>
       <td><strong style="color:var(--green);font-size:1.05em;">65.62%</strong></td>
       <td>12.50%</td>
     </tr>
     <tr>
       <td><code>tree_of_science</code></td>
-      <td>12.50%</td><td>53.12%</td>
+      <td>12.50%</td>
+      <td>53.12%</td>
       <td><strong>50.00%</strong></td>
       <td>25.00%</td>
     </tr>
   </table>
+  </div>
 </div>
 
 <div class="card">
-  <h3>Barras de progreso por categoría</h3>
+  <h3 style="margin-bottom:14px;">Barras de progreso por categoría</h3>
+  <div class="table-wrap">
   <table>
     <tr><th>Categoría</th><th>3b</th><th>7b</th><th>7b+ev</th><th>RAG</th></tr>
     <tr>
@@ -510,53 +895,82 @@ CREATE TABLE article (id TEXT, title TEXT, year INTEGER, ...)
       <td><div class="progress-bar"><div class="progress-fill" style="width:25%;background:var(--orange);"></div></div></td>
     </tr>
   </table>
+  </div>
 </div>
 
 <h2>Análisis del RAG vs Zero-Shot</h2>
 <div class="grid-2">
   <div class="card">
-    <h3 style="color:var(--green);margin:0 0 8px;">Fortalezas del RAG</h3>
-    <ul style="list-style:none;padding:0;">
-      <li style="padding:4px 0;">&bull; <strong>basic_count 87.50%</strong>: el prompt del RAG con reglas explícitas ayuda en consultas simples</li>
-      <li style="padding:4px 0;">&bull; <strong>Retry logic</strong>: corrige hasta 3 intentos cuando el SQL falla (11 preguntas beneficiadas)</li>
-      <li style="padding:4px 0;">&bull; <strong>Article search</strong>: contexto adicional que ayuda en preguntas específicas</li>
-      <li style="padding:4px 0;">&bull; <strong>Sin evidence explícita</strong>: el RAG genera SQL sin depender de evidence externa</li>
+    <h3 style="color:var(--green);margin-bottom:12px;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-right:6px;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      Fortalezas del RAG
+    </h3>
+    <ul class="str-list">
+      <li>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <span><strong>basic_count 87.50%</strong>: el prompt del RAG con reglas explícitas ayuda en consultas simples</span>
+      </li>
+      <li>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <span><strong>Retry logic</strong>: corrige hasta 3 intentos cuando el SQL falla (11 preguntas beneficiadas)</span>
+      </li>
+      <li>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <span><strong>Article search</strong>: contexto adicional que ayuda en preguntas específicas</span>
+      </li>
+      <li>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <span><strong>Sin evidence explícita</strong>: el RAG genera SQL sin depender de evidence externa</span>
+      </li>
     </ul>
   </div>
   <div class="card">
-    <h3 style="color:var(--red);margin:0 0 8px;">Debilidades del RAG</h3>
-    <ul style="list-style:none;padding:0;">
-      <li style="padding:4px 0;">&bull; <strong>author_ranking 9.38%</strong>: el formato de esquema table(cols) confunde al modelo con JOINs</li>
-      <li style="padding:4px 0;">&bull; <strong>country_analysis 12.50%</strong>: evidencia insuficiente sobre filtros especiales</li>
-      <li style="padding:4px 0;">&bull; <strong>Prompt muy restrictivo</strong>: las reglas de CAST pueden causar errores</li>
-      <li style="padding:4px 0;">&bull; <strong>Schema format</strong>: CREATE TABLE es más efectivo que table(col1, col2)</li>
+    <h3 style="color:var(--red);margin-bottom:12px;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-right:6px;"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+      Debilidades del RAG
+    </h3>
+    <ul class="str-list">
+      <li>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        <span><strong>author_ranking 9.38%</strong>: el formato de esquema table(cols) confunde al modelo con JOINs</span>
+      </li>
+      <li>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        <span><strong>country_analysis 12.50%</strong>: evidencia insuficiente sobre filtros especiales</span>
+      </li>
+      <li>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        <span><strong>Prompt muy restrictivo</strong>: las reglas de CAST pueden causar errores</span>
+      </li>
+      <li>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        <span><strong>Schema format</strong>: CREATE TABLE es más efectivo que table(col1, col2)</span>
+      </li>
     </ul>
   </div>
 </div>
 
-<div class="note">
-  <strong>Conclusión:</strong> El sistema RAG real obtiene 31.88% EX en el test BIRD. Su fortaleza principal está en consultas
-  simples (basic_count 87.50%), pero necesita mejoras en el formato del prompt y manejo de JOINs para competir
-  con zero-shot + evidence (51.88%). La brecha de ~20pp se debe principalmente al formato del esquema
-  y la falta de evidence detallada. El RAG fue diseñado para <code>bibliometria.db</code> unificada, no para
-  32 BDs separadas &mdash; su rendimiento mejoraría significativamente con el schema linking real.
+<div class="note" style="border-left-color:var(--purple);background:var(--purple-dim);">
+  <strong>Conclusión:</strong> El sistema RAG real obtiene 31.88% EX en el test BIRD. Su fortaleza principal está en consultas simples (basic_count 87.50%), pero necesita mejoras en el formato del prompt y manejo de JOINs para competir con zero-shot + evidence (51.88%). La brecha de ~20pp se debe principalmente al formato del esquema y la falta de evidence detallada. El RAG fue diseñado para <code style="background:rgba(0,0,0,0.2);">bibliometria.db</code> unificada, no para 32 BDs separadas — su rendimiento mejoraría significativamente con el schema linking real.
 </div>
 
 <h2>Scripts Creados</h2>
 <div class="card">
-  <table>
+  <div class="table-wrap">
+  <table class="scripts-table">
     <tr><th>Script</th><th>Fase</th><th>Función</th></tr>
-    <tr><td><code>extract_schemas.py</code></td><td>F1</td><td>Analiza las 32 BDs y extrae esquemas detallados</td></tr>
-    <tr><td><code>generate_questions.py</code></td><td>F2</td><td>Genera 160 preguntas con gold SQLs validados</td></tr>
-    <tr><td><code>build_bird_dataset.py</code></td><td>F3</td><td>Estructura dataset BIRD (train/dev/test/tables)</td></tr>
-    <tr><td><code>evaluate.py</code></td><td>F4</td><td>Motor de evaluación: EX + VES + zero-shot + RAG</td></tr>
-    <tr><td><code>run_pipeline.py</code></td><td>F5</td><td>Pipeline completo + reporte HTML comparativo</td></tr>
+    <tr><td><code>extract_schemas.py</code></td><td>F1</td><td class="left">Analiza las 32 BDs y extrae esquemas detallados</td></tr>
+    <tr><td><code>generate_questions.py</code></td><td>F2</td><td class="left">Genera 160 preguntas con gold SQLs validados</td></tr>
+    <tr><td><code>build_bird_dataset.py</code></td><td>F3</td><td class="left">Estructura dataset BIRD (train/dev/test/tables)</td></tr>
+    <tr><td><code>evaluate.py</code></td><td>F4</td><td class="left">Motor de evaluación: EX + VES + zero-shot + RAG</td></tr>
+    <tr><td><code>run_pipeline.py</code></td><td>F5</td><td class="left">Pipeline completo + reporte HTML comparativo</td></tr>
   </table>
+  </div>
 </div>
 
-<p style="text-align:center;color:var(--text-muted);margin-top:40px;font-size:0.8rem;">
-  Generado el 5 de junio de 2026 &mdash; Evaluación BIRD + RAG sobre 32 bases de datos bibliométricas
-</p>
+<footer>
+  Generado el 5 de junio de 2026 — Evaluación BIRD + RAG sobre 32 bases de datos bibliométricas
+</footer>
 
 </div>
 </body>

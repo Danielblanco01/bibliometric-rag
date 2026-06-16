@@ -34,9 +34,9 @@ REGLAS ESTRICTAS:
 3. Usa JOINs basándote SOLO en las foreign keys proporcionadas.
 4. Para texto, usa LIKE con % para búsquedas parciales.
 5. Siempre incluye LIMIT si la pregunta pide "top", "más", "mejores" (default LIMIT 10).
-6. cited_by es TEXT en la BD — usa CAST(cited_by AS INTEGER) para ordenar numéricamente.
-7. year es TEXT — usa CAST(year AS INTEGER) para filtros numéricos.
-8. Si la pregunta pide un conteo, usa COUNT(*).
+6. cited_by puede ser TEXT — usa CAST(cited_by AS INTEGER) para ordenar numéricamente.
+7. year puede ser TEXT — usa CAST(year AS INTEGER) para filtros numéricos.
+8. Para conteos usa COUNT(1) o COUNT(*). Para contar artículos distintos usa COUNT(DISTINCT columna).
 9. Si la pregunta pide un ranking, usa ORDER BY ... DESC.
 10. Responde ÚNICAMENTE con el SQL, nada más."""
 
@@ -46,7 +46,7 @@ PREGUNTA: {query}
 
 ESQUEMA DISPONIBLE (usa SOLO estas tablas y columnas):
 {schema}
-
+{hints}
 SQL:"""
 
 
@@ -100,7 +100,7 @@ def extract_sql_from_response(response: str) -> str:
     return response.strip()
 
 
-def generate_sql(ctx: SchemaContext) -> str:
+def generate_sql(ctx: SchemaContext, evidence: str = "") -> str:
     """
     Genera una consulta SQL a partir del SchemaContext.
 
@@ -108,6 +108,8 @@ def generate_sql(ctx: SchemaContext) -> str:
     ----------
     ctx : SchemaContext
         Contexto producido por la Capa 1 con tablas, columnas, FKs y entidades.
+    evidence : str
+        Pistas adicionales sobre el esquema (evidence del dataset BIRD).
 
     Retorna
     -------
@@ -122,9 +124,12 @@ def generate_sql(ctx: SchemaContext) -> str:
 
     schema_text = _build_schema_text(ctx)
 
+    hints = f"\n### PISTAS:\n{evidence}\n" if evidence else ""
+
     user_msg = SQL_USER_TEMPLATE.format(
         query=ctx.query,
         schema=schema_text,
+        hints=hints,
     )
 
     response = llm.invoke([

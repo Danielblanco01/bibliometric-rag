@@ -45,7 +45,7 @@ services:
       - "8501:8501"
     environment:
       OLLAMA_BASE_URL: http://ollama:11434
-      OLLAMA_MODEL: qwen2.5-coder:7b
+      OLLAMA_MODEL: glm4:9b
       OLLAMA_EMBED_MODEL: nomic-embed-text
       DB_PATH: data/db/bibliometria.db
       CHROMA_DIR: chroma_db
@@ -79,8 +79,8 @@ services:
         echo '=== Descargando modelos ===' &&
         curl -s http://ollama:11434/api/pull -d '{\"name\":\"nomic-embed-text\"}' &&
         echo '' && echo 'nomic-embed-text OK' &&
-        curl -s http://ollama:11434/api/pull -d '{\"name\":\"qwen2.5-coder:7b\"}' &&
-        echo '' && echo 'qwen2.5-coder:7b OK' &&
+        curl -s http://ollama:11434/api/pull -d '{\"name\":\"glm4\"}' &&
+        echo '' && echo 'glm4 OK' &&
         echo '=== Modelos listos ==='
       "
     restart: "no"

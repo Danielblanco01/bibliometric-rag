@@ -56,81 +56,80 @@ SCHEMA_COLLECTION = "bibliometric_schema"   # colección separada de abstracts
 SCHEMA_DOCUMENTS = [
     {
         "id":    "table_article",
-        "table": "Article",
+        "table": "article",
         "text": (
-            "Tabla Article: contiene los artículos científicos del corpus bibliométrico. "
-            "Cada fila es un paper único identificado por SR (clave primaria). "
-            "Columnas principales: SR (identificador único del artículo), title (título del paper), "
+            "Tabla article: contiene los artículos científicos del corpus bibliométrico. "
+            "Cada fila es un paper único identificado por sr (clave primaria). "
+            "Columnas principales: sr (identificador único del artículo), title (título del paper), "
             "abstract (resumen del artículo), year (año de publicación), "
             "cited_by (número de citas recibidas, útil para medir impacto e influencia), "
-            "author_keywords (palabras clave del autor), index_keywords (palabras clave del índice), "
-            "doi (identificador digital), document_type (tipo: article, review, etc), "
-            "source_title (nombre abreviado de la revista), language (idioma), "
-            "ismainarticle (1 si es artículo principal del corpus), publisher (editorial). "
+            "author_keywords (palabras clave del autor), doi (identificador digital), "
+            "document_type (tipo: article, review, etc), "
+            "source_title (nombre abreviado de la revista), "
+            "ismainarticle (1 si es artículo principal del corpus). "
             "Usar para: contar artículos, filtrar por año, buscar por tipo de documento, "
             "obtener los más citados, analizar tendencias temporales."
         ),
         "metadata": {
-            "table": "Article",
-            "pk": "SR",
+            "table": "article",
+            "pk": "sr",
             "type": "main",
             "keywords": "articulo paper titulo abstract año citado impacto revista journal"
         }
     },
     {
         "id":    "table_author",
-        "table": "Author",
+        "table": "author",
         "text": (
-            "Tabla Author: contiene los investigadores y autores del corpus. "
-            "Columnas: AuthorID (clave primaria, ID de Scopus), "
-            "AuthorName (nombre corto: Apellido Iniciales), "
-            "AuthorFullName (nombre completo del investigador), "
-            "Orcid (identificador ORCID del investigador), "
-            "ResearcherID (identificador ResearcherID), Email (correo del autor). "
+            "Tabla author: contiene los investigadores y autores del corpus. "
+            "Columnas: authorid (clave primaria, ID de Scopus), "
+            "authorname (nombre corto: Apellido Iniciales), "
+            "authorfullname (nombre completo del investigador), "
+            "orcid (identificador ORCID del investigador). "
             "Usar para: buscar un autor específico por nombre, listar todos los autores, "
-            "identificar investigadores colombianos o de un país, buscar por ORCID."
+            "identificar investigadores por país, buscar por ORCID."
         ),
         "metadata": {
-            "table": "Author",
-            "pk": "AuthorID",
+            "table": "author",
+            "pk": "authorid",
             "type": "entity",
             "keywords": "autor investigador nombre orcid investigador colombiano"
         }
     },
     {
         "id":    "table_articleauthor",
-        "table": "ArticleAuthor",
+        "table": "articleauthor",
         "text": (
-            "Tabla ArticleAuthor: tabla de relación many-to-many entre artículos y autores. "
+            "Tabla articleauthor: tabla de relación many-to-many entre artículos y autores. "
             "Conecta cada artículo con sus autores. "
-            "Columnas: SR (FK a Article), AuthorID (FK a Author), "
-            "AuthorOrder (posición del autor: 1 = primer autor, 2 = segundo, etc), "
-            "CorrespondingAuthor (1 si es el autor de correspondencia). "
+            "Columnas: sr (FK a article), authorid (FK a author), "
+            "authororder (posición del autor: 1 = primer autor, 2 = segundo, etc), "
+            "correspondingauthor (1 si es el autor de correspondencia). "
             "Usar para: saber cuántos artículos tiene un autor, quién es el primer autor, "
             "encontrar colaboraciones, contar publicaciones por autor, "
             "identificar el autor más prolífico o más citado."
         ),
         "metadata": {
-            "table": "ArticleAuthor",
-            "pk": "SR,AuthorID",
+            "table": "articleauthor",
+            "pk": "sr,authorid",
             "type": "relation",
             "keywords": "autor articulo relacion coautoria prolífico primer autor"
         }
     },
     {
         "id":    "table_affiliation",
-        "table": "Affiliation",
+        "table": "affiliation",
         "text": (
-            "Tabla Affiliation: contiene las afiliaciones institucionales de los autores. "
-            "Columnas: SR (FK a Article), AuthorID (FK a Author), "
-            "Affiliation (nombre de la universidad, empresa o institución), "
-            "Country (país de la afiliación, código ISO o nombre). "
-            "Usar para: buscar autores de un país específico (Colombia, United States, etc), "
+            "Tabla affiliation: contiene las afiliaciones institucionales de los autores. "
+            "Columnas: sr (FK a article), authorid (FK a author), "
+            "affiliation (nombre de la universidad, empresa o institución), "
+            "country (país de la afiliación). "
+            "Usar para: buscar autores de un país específico, "
             "identificar universidades o instituciones más productivas, "
-            "analizar colaboración internacional, encontrar autores colombianos."
+            "analizar colaboración internacional."
         ),
         "metadata": {
-            "table": "Affiliation",
+            "table": "affiliation",
             "pk": "id",
             "type": "entity",
             "keywords": "afiliacion universidad pais institución Colombia internacional"
@@ -141,19 +140,19 @@ SCHEMA_DOCUMENTS = [
         "table": "scimagodb",
         "text": (
             "Tabla scimagodb: contiene métricas de calidad de las revistas científicas según Scimago. "
-            "Columnas: SR (FK a Article), SJR (SCImago Journal Rank, índice de impacto de la revista), "
-            "'SJR Best Quartile' (cuartil de la revista: Q1, Q2, Q3, Q4 — Q1 es el mejor), "
-            "'H index' (índice H de la revista), "
-            "'Citations / Doc. (2years)' (citas promedio por documento en 2 años). "
+            "Columnas: sr (FK a article), sjr (SCImago Journal Rank), "
+            "sjr_best_quartile (cuartil: Q1, Q2, Q3, Q4 — Q1 es el mejor), "
+            "h_index (índice H de la revista), "
+            "citations_doc_2years (citas promedio por documento en 2 años). "
             "Usar para: filtrar artículos por cuartil (Q1, Q2), "
             "encontrar revistas de alto impacto, analizar calidad de las publicaciones, "
             "listar journals Q1, comparar impacto de revistas."
         ),
         "metadata": {
             "table": "scimagodb",
-            "pk": "SR",
+            "pk": "sr",
             "type": "metrics",
-            "keywords": "cuartil Q1 Q2 impacto SJR scimago revista calidad indice"
+            "keywords": "cuartil Q1 Q2 impacto sjr scimago revista calidad indice"
         }
     },
     {
@@ -162,7 +161,7 @@ SCHEMA_DOCUMENTS = [
         "text": (
             "Tabla journal: catálogo de revistas científicas del corpus. "
             "Columnas: journal_id (clave primaria autoincremental), "
-            "source_title (nombre abreviado de la revista, igual al de Article.source_title), "
+            "source_title (nombre abreviado de la revista), "
             "journal (nombre completo de la revista). "
             "Usar para: buscar por nombre de revista, "
             "obtener el nombre completo de una revista abreviada, "
@@ -177,33 +176,33 @@ SCHEMA_DOCUMENTS = [
     },
     {
         "id":    "table_citation",
-        "table": "Citation",
+        "table": "citation",
         "text": (
-            "Tabla Citation: red de citas internas entre artículos del corpus. "
-            "Columnas: SR (artículo citante, FK a Article), "
-            "SR_ref (artículo citado, FK a Article). "
-            "Cada fila indica que el artículo SR cita al artículo SR_ref. "
+            "Tabla citation: red de citas internas entre artículos del corpus. "
+            "Columnas: sr (artículo citante, FK a article), "
+            "sr_ref (artículo citado, FK a article). "
+            "Cada fila indica que el artículo sr cita al artículo sr_ref. "
             "Usar para: analizar redes de citación, encontrar artículos semilla, "
             "calcular in-degree (veces citado dentro del corpus), "
             "identificar artículos altamente referenciados internamente."
         ),
         "metadata": {
-            "table": "Citation",
-            "pk": "SR,SR_ref",
+            "table": "citation",
+            "pk": "sr,sr_ref",
             "type": "network",
             "keywords": "citas red citacion referencia semilla impacto interno"
         }
     },
     {
         "id":    "table_treeofscience",
-        "table": "TreeOfScience",
+        "table": "treeofscience",
         "text": (
-            "Tabla TreeOfScience: resultados del algoritmo Tree of Science del profesor Robledo. "
+            "Tabla treeofscience: resultados del algoritmo Tree of Science del profesor Robledo. "
             "Clasifica los artículos en tres roles dentro de la estructura del conocimiento. "
-            "Columnas: SR (FK a Article), "
-            "tos (clasificación: 'root' = artículos fundacionales que sientan las bases, "
-            "'trunk' = artículos estructurales que conectan, "
-            "'leaf' = artículos de frontera con desarrollos recientes), "
+            "Columnas: sr (FK a article), "
+            "tos (clasificación: 'root' = artículos fundacionales, "
+            "'trunk' = artículos estructurales, "
+            "'leaf' = artículos de frontera), "
             "author (autor del artículo según ToS), title (título), "
             "doi (identificador), author_keywords (palabras clave). "
             "Usar para: encontrar artículos fundacionales (root), "
@@ -211,8 +210,8 @@ SCHEMA_DOCUMENTS = [
             "análisis del árbol de la ciencia."
         ),
         "metadata": {
-            "table": "TreeOfScience",
-            "pk": "SR",
+            "table": "treeofscience",
+            "pk": "sr",
             "type": "analysis",
             "keywords": "tree of science raiz tronco hoja fundacional frontera robledo algoritmo"
         }
@@ -243,14 +242,14 @@ SCHEMA_DOCUMENTS = [
 # Relaciones FK (para inyectar en el prompt del LLM)
 # ─────────────────────────────────────────────────────────────────────────────
 FOREIGN_KEYS = [
-    "ArticleAuthor.SR → Article.SR",
-    "ArticleAuthor.AuthorID → Author.AuthorID",
-    "Affiliation.SR → Article.SR",
-    "Affiliation.AuthorID → Author.AuthorID",
-    "scimagodb.SR → Article.SR",
-    "Citation.SR → Article.SR",
-    "Citation.SR_ref → Article.SR",
-    "TreeOfScience.SR → Article.SR",
+    "articleauthor.sr → article.sr",
+    "articleauthor.authorid → author.authorid",
+    "affiliation.sr → article.sr",
+    "affiliation.authorid → author.authorid",
+    "scimagodb.sr → article.sr",
+    "citation.sr → article.sr",
+    "citation.sr_ref → article.sr",
+    "treeofscience.sr → article.sr",
 ]
 
 # Mapa de FK por tabla (para el schema linker)
@@ -259,7 +258,7 @@ for fk in FOREIGN_KEYS:
     tabla = fk.split(".")[0]
     FK_MAP.setdefault(tabla, []).append(fk)
 # Article también aparece como destino
-FK_MAP["Article"] = [fk for fk in FOREIGN_KEYS if "→ Article.SR" in fk]
+FK_MAP["article"] = [fk for fk in FOREIGN_KEYS if "→ article.sr" in fk]
 
 
 # ─────────────────────────────────────────────────────────────────────────────

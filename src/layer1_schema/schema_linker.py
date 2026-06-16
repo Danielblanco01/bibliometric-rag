@@ -45,20 +45,20 @@ SCHEMA_SIMILARITY_THRESHOLD = float(os.getenv("SCHEMA_SIMILARITY_THRESHOLD", "0.
 # ─────────────────────────────────────────────────────────────────────────────
 
 TABLE_COLUMNS: dict[str, list[str]] = {
-    "Article": [
-        "SR", "title", "abstract", "year", "cited_by",
+    "article": [
+        "sr", "title", "abstract", "year", "cited_by",
         "author_keywords", "doi", "document_type", "source_title",
         "ismainarticle",
     ],
-    "Author": ["AuthorID", "AuthorName", "AuthorFullName", "Orcid"],
-    "ArticleAuthor": ["SR", "AuthorID", "AuthorOrder", "CorrespondingAuthor"],
-    "Affiliation": ["SR", "AuthorID", "Affiliation", "Country"],
-    "scimagodb": ["SR", "SJR", "SJR Best Quartile", "H index",
-                  "Citations / Doc. (2years)"],
+    "author": ["authorid", "authorname", "authorfullname", "orcid"],
+    "articleauthor": ["sr", "authorid", "authororder", "correspondingauthor"],
+    "affiliation": ["sr", "authorid", "affiliation", "country"],
+    "scimagodb": ["sr", "sjr", "sjr_best_quartile", "h_index",
+                  "citations_doc_2years"],
     "journal": ["journal_id", "source_title", "journal"],
-    "Citation": ["SR", "SR_ref"],
-    "TreeOfScience": ["SR", "tos", "author", "title", "doi", "author_keywords"],
-    "egosauthors": ["Source", "Target", "Type", "Weight"],
+    "citation": ["sr", "sr_ref"],
+    "treeofscience": ["sr", "tos", "author", "title", "doi", "author_keywords"],
+    "egosauthors": ["source", "target", "type", "weight"],
 }
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -236,26 +236,26 @@ def link_schema(query: str, top_k: int = SCHEMA_TOP_K) -> SchemaContext:
     # Si hay entidades que implican tablas específicas, forzar su inclusión
 
     entity_table_hints = {
-        "author":    ["Author", "ArticleAuthor"],
-        "country":   ["Affiliation"],
-        "quartile":  ["scimagodb", "Article"],
-        "tos_class": ["TreeOfScience"],
-        "year":      ["Article"],
-        "year_range":["Article"],
+        "author":    ["author", "articleauthor"],
+        "country":   ["affiliation"],
+        "quartile":  ["scimagodb", "article"],
+        "tos_class": ["treeofscience"],
+        "year":      ["article"],
+        "year_range":["article"],
     }
 
     # Hints por palabras clave en la query (independiente del NER)
     query_lower = query.lower()
     if any(w in query_lower for w in ("autor", "autores", "investigador", "author")):
-        for t in ["Author", "ArticleAuthor"]:
+        for t in ["author", "articleauthor"]:
             if t not in selected_tables:
                 selected_tables.append(t)
     if any(w in query_lower for w in ("journal", "revista", "fuente")):
         if "journal" not in selected_tables:
             selected_tables.append("journal")
     if any(w in query_lower for w in ("pais", "país", "afiliacion", "universidad")):
-        if "Affiliation" not in selected_tables:
-            selected_tables.append("Affiliation")
+        if "affiliation" not in selected_tables:
+            selected_tables.append("affiliation")
 
     for entity_key, hint_tables in entity_table_hints.items():
         if entity_key in entities:
