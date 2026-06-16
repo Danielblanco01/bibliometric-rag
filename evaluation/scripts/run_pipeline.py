@@ -27,7 +27,8 @@ from pathlib import Path
 
 EVAL_SCRIPT = Path("evaluation/scripts/evaluate.py")
 OUTPUT_DIR = Path("bird_evaluation")
-PYTHON = r"C:\Users\PAE ML SQL RAG\AppData\Local\Programs\Python\Python312\python.exe"
+# Usar el mismo intérprete con el que se lanza este script (portable entre máquinas)
+PYTHON = sys.executable
 
 
 def run_command(cmd: list[str], description: str) -> dict:

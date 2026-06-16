@@ -17,7 +17,7 @@ from src.layer1_schema.models import SchemaContext
 load_dotenv()
 
 OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
-OLLAMA_MODEL    = os.getenv("OLLAMA_MODEL", "qwen2.5-coder:3b")
+OLLAMA_MODEL    = os.getenv("OLLAMA_MODEL", "glm4:9b")
 
 INTENT_SYSTEM_PROMPT = """Eres un clasificador de intención para un sistema de consulta bibliométrica.
 Dada una pregunta del usuario, determina el canal de respuesta.
@@ -43,7 +43,7 @@ ENTIDADES DETECTADAS: {entities}
 CANAL (responde solo sql, rag o hybrid):"""
 
 
-def classify_intent(ctx: SchemaContext) -> str:
+def classify_intent(ctx: SchemaContext, history: list[dict] | None = None) -> str:
     """
     Re-clasifica la intención de la query usando el LLM.
 
@@ -54,19 +54,24 @@ def classify_intent(ctx: SchemaContext) -> str:
     ----------
     ctx : SchemaContext
         Contexto producido por la Capa 1.
+    history : list[dict] | None
+        Turnos previos de la conversación, para clasificar bien preguntas
+        de seguimiento que dependen del contexto anterior.
 
     Retorna
     -------
     str
         "sql", "rag" o "hybrid"
     """
+    from src.layer2_agent.answer_synthesizer import _format_history
+
     llm = ChatOllama(
         base_url=OLLAMA_BASE_URL,
         model=OLLAMA_MODEL,
         temperature=0.0,
     )
 
-    user_msg = INTENT_USER_TEMPLATE.format(
+    user_msg = _format_history(history) + INTENT_USER_TEMPLATE.format(
         query=ctx.query,
         entities=ctx.entities,
     )

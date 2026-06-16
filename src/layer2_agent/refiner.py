@@ -19,7 +19,7 @@ from src.layer2_agent.sql_validator import execute_sql, SQLResult
 load_dotenv()
 
 OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
-OLLAMA_MODEL    = os.getenv("OLLAMA_MODEL", "qwen2.5-coder:3b")
+OLLAMA_MODEL    = os.getenv("OLLAMA_MODEL", "glm4:9b")
 SQL_MAX_RETRIES = int(os.getenv("SQL_MAX_RETRIES", "3"))
 
 # ── Prompt para corrección ────────────────────────────────────────────────────

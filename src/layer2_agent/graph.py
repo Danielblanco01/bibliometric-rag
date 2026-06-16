@@ -29,6 +29,8 @@ from src.layer2_agent.answer_synthesizer import synthesize_answer
 load_dotenv()
 
 SQL_MAX_RETRIES = int(os.getenv("SQL_MAX_RETRIES", "3"))
+# Máximo de regeneraciones disparadas por la auto-reflexión (además del refine por error)
+REFLECT_MAX_RETRIES = int(os.getenv("REFLECT_MAX_RETRIES", "1"))
 
 
 # ── Estado del grafo ──────────────────────────────────────────────────────────
@@ -49,6 +51,14 @@ class AgentState:
     retry_count: int = 0
     rag_results: list[str] = field(default_factory=list)
 
+    # Memoria conversacional (multi-turno)
+    history: list[dict] = field(default_factory=list)
+
+    # Auto-reflexión
+    reflection_feedback: str = ""
+    reflect_count: int = 0
+    reflection_adequate: bool = True
+
     # Salida
     answer: str = ""
     sql_visible: str = ""          # SQL para mostrar al usuario
@@ -68,13 +78,17 @@ def node_schema_linking(state: dict) -> dict:
 
 def node_classify_intent(state: dict) -> dict:
     ctx = state["schema_context"]
-    intent = classify_intent(ctx)
+    intent = classify_intent(ctx, history=state.get("history"))
     state["intent"] = intent
     return state
 
 def node_generate_sql(state: dict) -> dict:
     ctx = state["schema_context"]
-    sql = generate_sql(ctx)
+    sql = generate_sql(
+        ctx,
+        history=state.get("history"),
+        feedback=state.get("reflection_feedback") or None,
+    )
     state["generated_sql"] = sql
     return state
 
@@ -96,17 +110,74 @@ def node_refine_sql(state: dict) -> dict:
 def node_synthesize(state: dict) -> dict:
     ctx = state["schema_context"]
     result = state["sql_result"]
-    answer = synthesize_answer(ctx, result)
+    answer = synthesize_answer(ctx, result, history=state.get("history"))
     state["answer"] = answer
     state["success"] = result.success if result else False
+    return state
+
+
+def node_reflect(state: dict) -> dict:
+    """
+    Nodo de auto-reflexión: juzga si la respuesta realmente responde la pregunta.
+    Si no, marca para regenerar el SQL (hasta REFLECT_MAX_RETRIES veces).
+    """
+    from src.layer2_agent.answer_synthesizer import reflect_on_answer
+
+    result = state.get("sql_result")
+    reflect_count = state.get("reflect_count", 0)
+
+    # No reflexionar si no hubo SQL exitoso o ya se agotaron los reintentos
+    if not result or not result.success or reflect_count >= REFLECT_MAX_RETRIES:
+        state["reflection_adequate"] = True
+        return state
+
+    ctx = state["schema_context"]
+    adequate, critique = reflect_on_answer(
+        ctx, result, state.get("answer", ""), history=state.get("history")
+    )
+    state["reflection_adequate"] = adequate
+    if not adequate:
+        state["reflection_feedback"] = critique
+        state["reflect_count"] = reflect_count + 1
+    return state
+
+
+def node_hybrid(state: dict) -> dict:
+    """
+    Nodo hybrid: combina una consulta SQL (cifras exactas) con búsqueda
+    semántica RAG (contexto temático) en una sola respuesta.
+    """
+    from src.layer3_rag.retriever import search_articles
+    from src.layer2_agent.refiner import generate_and_validate
+    from src.layer2_agent.answer_synthesizer import synthesize_hybrid
+
+    ctx = state["schema_context"]
+
+    # Lado SQL (con generación + validación + refine por error)
+    sql_result = generate_and_validate(ctx)
+    state["sql_result"] = sql_result
+    state["sql_visible"] = sql_result.query if sql_result else ""
+
+    # Lado RAG (búsqueda semántica sobre abstracts)
+    rag_result = search_articles(ctx.query, top_k=int(os.getenv("RAG_TOP_K", "5")))
+    if getattr(rag_result, "success", False):
+        state["rag_results"] = [a.get("title", "") for a in rag_result.articles]
+
+    # Síntesis combinada
+    state["answer"] = synthesize_hybrid(ctx, sql_result, rag_result, state.get("history"))
+    state["success"] = bool(
+        (sql_result and sql_result.success) or getattr(rag_result, "success", False)
+    )
     return state
 
 def node_rag_search(state: dict) -> dict:
     """Nodo RAG: búsqueda semántica sobre abstracts."""
     from src.layer3_rag.retriever import search_articles, format_rag_context
 
+    from src.layer2_agent.answer_synthesizer import _format_history
+
     ctx = state["schema_context"]
-    rag_result = search_articles(ctx.query, top_k=5)
+    rag_result = search_articles(ctx.query, top_k=int(os.getenv("RAG_TOP_K", "5")))
 
     if rag_result.success:
         context_text = format_rag_context(rag_result)
@@ -114,12 +185,13 @@ def node_rag_search(state: dict) -> dict:
         from langchain_ollama import ChatOllama
         llm = ChatOllama(
             base_url=os.getenv("OLLAMA_BASE_URL", "http://localhost:11434"),
-            model=os.getenv("OLLAMA_MODEL", "qwen2.5-coder:3b"),
+            model=os.getenv("OLLAMA_MODEL", "glm4:9b"),
             temperature=0.3,
         )
+        history_text = _format_history(state.get("history"))
         response = llm.invoke([
             {"role": "system", "content": "Eres un experto en bibliometria. Responde en espanol, citando los articulos encontrados con titulo, ano y revista. Se conciso."},
-            {"role": "user", "content": f"PREGUNTA: {ctx.query}\n\nARTICULOS ENCONTRADOS:\n{context_text}\n\nRESPUESTA:"},
+            {"role": "user", "content": f"{history_text}PREGUNTA: {ctx.query}\n\nARTICULOS ENCONTRADOS:\n{context_text}\n\nRESPUESTA:"},
         ])
         state["answer"] = response.content.strip()
         state["rag_results"] = [a.get("title", "") for a in rag_result.articles]
@@ -137,7 +209,8 @@ def route_by_intent(state: dict) -> str:
     intent = state.get("intent", "sql")
     if intent == "rag":
         return "rag"
-    # sql y hybrid pasan por generación SQL
+    if intent == "hybrid":
+        return "hybrid"
     return "sql"
 
 
@@ -151,6 +224,13 @@ def route_after_validation(state: dict) -> str:
     if retry >= SQL_MAX_RETRIES:
         return "max_retries"
     return "refine"
+
+
+def route_after_reflect(state: dict) -> str:
+    """Tras la auto-reflexión: terminar o regenerar el SQL con la crítica."""
+    if state.get("reflection_adequate", True):
+        return "done"
+    return "retry"
 
 
 # ── Construcción del grafo ────────────────────────────────────────────────────
@@ -172,7 +252,9 @@ def build_graph() -> StateGraph:
     graph.add_node("validate_sql",     node_validate_sql)
     graph.add_node("refine_sql",       node_refine_sql)
     graph.add_node("synthesize",       node_synthesize)
+    graph.add_node("reflect",          node_reflect)
     graph.add_node("rag_search",       node_rag_search)
+    graph.add_node("hybrid",           node_hybrid)
 
     # Flujo principal
     graph.set_entry_point("schema_linking")
@@ -185,6 +267,7 @@ def build_graph() -> StateGraph:
         {
             "sql": "generate_sql",
             "rag": "rag_search",
+            "hybrid": "hybrid",
         }
     )
 
@@ -205,14 +288,25 @@ def build_graph() -> StateGraph:
     # Refinar vuelve a validar
     graph.add_edge("refine_sql", "validate_sql")
 
+    # Tras sintetizar: auto-reflexión
+    graph.add_edge("synthesize", "reflect")
+    graph.add_conditional_edges(
+        "reflect",
+        route_after_reflect,
+        {
+            "done":  END,
+            "retry": "generate_sql",   # regenerar con la crítica de la reflexión
+        }
+    )
+
     # Nodos finales
-    graph.add_edge("synthesize",  END)
     graph.add_edge("rag_search",  END)
+    graph.add_edge("hybrid",      END)
 
     return graph
 
 
-def run_agent(query: str) -> dict:
+def run_agent(query: str, history: list[dict] | None = None) -> dict:
     """
     Ejecuta el agente completo para una query.
 
@@ -220,14 +314,20 @@ def run_agent(query: str) -> dict:
     ----------
     query : str
         Pregunta del usuario en español.
+    history : list[dict] | None
+        Turnos previos de la conversación, cada uno {"question", "answer"}.
+        Habilita la memoria conversacional (preguntas de seguimiento).
 
     Retorna
     -------
     dict
-        Estado final con answer, sql_visible, success, etc.
+        Estado final con answer, sql_visible, success, etc. Incluye `history`
+        con el turno actual ya agregado, listo para la siguiente llamada.
     """
     graph = build_graph()
     app = graph.compile()
+
+    history = list(history or [])
 
     initial_state = {
         "user_query": query,
@@ -237,12 +337,22 @@ def run_agent(query: str) -> dict:
         "sql_result": None,
         "retry_count": 0,
         "rag_results": [],
+        "history": history,
+        "reflection_feedback": "",
+        "reflect_count": 0,
+        "reflection_adequate": True,
         "answer": "",
         "sql_visible": "",
         "success": False,
     }
 
     final_state = app.invoke(initial_state)
+
+    # Agregar el turno actual al historial para la siguiente interacción
+    final_state["history"] = history + [{
+        "question": query,
+        "answer": final_state.get("answer", ""),
+    }]
     return final_state
 
 

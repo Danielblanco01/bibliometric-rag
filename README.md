@@ -36,7 +36,7 @@ Sistema:  → detecta tablas relevantes (Article, ArticleAuthor, Author)
 
 | Componente | Tecnología |
 |---|---|
-| LLM | Ollama + llama3.1:8b (100% local) |
+| LLM | Ollama + glm4:9b (100% local) |
 | Embeddings | nomic-embed-text (Ollama) |
 | Orquestación | LangGraph + LangChain |
 | BD | SQLite |
@@ -61,7 +61,7 @@ cp .env.example .env
 # Editar .env según tu entorno
 
 # 3. Asegurarse de que Ollama esté corriendo con los modelos descargados
-ollama pull llama3.1:8b
+ollama pull glm4:9b
 ollama pull nomic-embed-text
 
 # 4. Poner el Excel de Scopus en data/raw/ y cargar la BD

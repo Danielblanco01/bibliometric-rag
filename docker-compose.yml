@@ -79,8 +79,8 @@ services:
         echo '=== Descargando modelos ===' &&
         curl -s http://ollama:11434/api/pull -d '{\"name\":\"nomic-embed-text\"}' &&
         echo '' && echo 'nomic-embed-text OK' &&
-        curl -s http://ollama:11434/api/pull -d '{\"name\":\"glm4\"}' &&
-        echo '' && echo 'glm4 OK' &&
+        curl -s http://ollama:11434/api/pull -d '{\"name\":\"qwen2.5-coder:7b\"}' &&
+        echo '' && echo 'qwen2.5-coder:7b OK' &&
         echo '=== Modelos listos ==='
       "
     restart: "no"

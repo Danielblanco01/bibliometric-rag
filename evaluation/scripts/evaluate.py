@@ -27,7 +27,7 @@ import sqlite3
 import time
 from pathlib import Path
 
-DB_DIR = Path("db/sqlite")
+DB_DIR = Path("data/db")
 OUTPUT_DIR = Path("bird_evaluation")
 
 

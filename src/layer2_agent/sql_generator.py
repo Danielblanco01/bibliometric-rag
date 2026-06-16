@@ -19,7 +19,7 @@ from src.layer2_agent.sql_validator import SQLResult
 load_dotenv()
 
 OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
-OLLAMA_MODEL    = os.getenv("OLLAMA_MODEL", "qwen2.5-coder:3b")
+OLLAMA_MODEL    = os.getenv("OLLAMA_MODEL", "glm4:9b")
 LLM_TEMPERATURE = float(os.getenv("LLM_TEMPERATURE", "0.0"))
 
 # ── Prompt template ───────────────────────────────────────────────────────────
@@ -100,7 +100,7 @@ def extract_sql_from_response(response: str) -> str:
     return response.strip()
 
 
-def generate_sql(ctx: SchemaContext, evidence: str = "") -> str:
+def generate_sql(ctx: SchemaContext) -> str:
     """
     Genera una consulta SQL a partir del SchemaContext.
 
@@ -108,14 +108,14 @@ def generate_sql(ctx: SchemaContext, evidence: str = "") -> str:
     ----------
     ctx : SchemaContext
         Contexto producido por la Capa 1 con tablas, columnas, FKs y entidades.
-    evidence : str
-        Pistas adicionales sobre el esquema (evidence del dataset BIRD).
 
     Retorna
     -------
     str
         Consulta SQL generada por el LLM.
     """
+    from src.layer2_agent.answer_synthesizer import _format_history
+
     llm = ChatOllama(
         base_url=OLLAMA_BASE_URL,
         model=OLLAMA_MODEL,
@@ -126,7 +126,13 @@ def generate_sql(ctx: SchemaContext, evidence: str = "") -> str:
 
     hints = f"\n### PISTAS:\n{evidence}\n" if evidence else ""
 
-    user_msg = SQL_USER_TEMPLATE.format(
+    user_msg = _format_history(history)
+    if feedback:
+        user_msg += (
+            f"IMPORTANTE: un intento previo NO respondió bien la pregunta. "
+            f"Crítica: {feedback}. Genera una consulta SQL DISTINTA que la responda mejor.\n\n"
+        )
+    user_msg += SQL_USER_TEMPLATE.format(
         query=ctx.query,
         schema=schema_text,
         hints=hints,
