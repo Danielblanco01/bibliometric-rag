@@ -62,7 +62,7 @@ def get_distinct_values(db_path: str, table: str, column: str, limit: int = 10) 
 
 
 def get_sample_quartile(db_path: str) -> str:
-    vals = get_distinct_values(db_path, "scimagodb", "sjr_best_quartile")
+    vals = get_distinct_values(db_path, "scimagodb", "SJR Best Quartile")
     for v in vals:
         sv = str(v).strip().upper()
         if sv in ("Q1", "Q2", "Q3", "Q4"):
@@ -194,12 +194,12 @@ QUESTION_TEMPLATES = [
             "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations "
                    "FROM article a "
                    "JOIN scimagodb s ON a.sr = s.sr "
-                   "WHERE s.sjr_best_quartile = 'Q1' "
+                    'WHERE s."SJR Best Quartile" = \'Q1\' '
                    "ORDER BY citations DESC LIMIT 10;",
-            "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil "
-                          "Scimago. cited_by está como INTEGER.",
-            "evidence_en": "sjr_best_quartile in scimagodb indicates the "
-                          "Scimago quartile. cited_by is stored as INTEGER.",
+             "evidence_es": '"SJR Best Quartile" en scimagodb indica el cuartil '
+                           'Scimago. cited_by está como INTEGER.',
+             "evidence_en": '"SJR Best Quartile" in scimagodb indicates the '
+                           'Scimago quartile. cited_by is stored as INTEGER.',
         },
     },
 

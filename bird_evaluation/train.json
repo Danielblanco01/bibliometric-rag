@@ -83,9 +83,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de exoskeleton publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the exoskeleton corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "womm_Q4",
@@ -380,9 +380,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de ai publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the ai corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "mosquito_Q5",
@@ -453,9 +453,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de labremoto publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the labremoto corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "paper_Q4",
@@ -585,9 +585,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de renacuajos publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the renacuajos corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "coffee_Q2",
@@ -658,9 +658,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de digitaltwin publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the digitaltwin corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "ai_Q1",
@@ -747,9 +747,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de desnutricioninfantil publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the desnutricioninfantil corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "highenthropy_Q3",
@@ -762,9 +762,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de highenthropy publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the highenthropy corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "citricola_Q2",
@@ -806,9 +806,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de sostenibilidad publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the sostenibilidad corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "sales_Q3",
@@ -821,9 +821,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de sales publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the sales corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "sales_Q1",
@@ -912,9 +912,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de plantas publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the plantas corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "highenthropy_Q2",
@@ -956,9 +956,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de singlanguages publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the singlanguages corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "biomarcadores_Q5",
@@ -985,9 +985,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de agrovoltaics publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the agrovoltaics corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "citricola_Q3",
@@ -1000,9 +1000,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de citricola publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the citricola corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "networking_Q1",
@@ -1044,9 +1044,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de leishman publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the leishman corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "paper_Q2",
@@ -1090,9 +1090,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de microcontent publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the microcontent corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "singlanguages_Q4",
@@ -1151,9 +1151,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de paper publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the paper corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "pendulo_Q2",
@@ -1209,9 +1209,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de networking publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the networking corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "leishman_Q1",
@@ -1314,9 +1314,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de womm publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the womm corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "mosquito_Q1",
@@ -1434,9 +1434,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de time publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the time corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "wom_Q3",
@@ -1449,9 +1449,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de wom publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the wom corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "iaa_Q3",
@@ -1464,9 +1464,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de iaa publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the iaa corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "renacuajos_Q1",
@@ -1522,9 +1522,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de pendulo publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the pendulo corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "articulodel5_Q4",
@@ -1567,9 +1567,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de smm publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the smm corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "smm_Q4",
@@ -1598,9 +1598,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de articulodel5 publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the articulodel5 corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "articienti_Q1",
@@ -1641,9 +1641,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de biomarcadores publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the biomarcadores corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "microcontent_Q1",
@@ -1745,9 +1745,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de coffee publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the coffee corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "articulodel5_Q5",
@@ -1862,9 +1862,9 @@
     ],
     "question_es": "Lista los 10 artículos del corpus de mosquito publicados en revistas Q1 (primer cuartil), ordenados por número de citas de mayor a menor. Muestra el título, año y citas.",
     "question_en": "List the top 10 articles in the mosquito corpus published in Q1 journals (first quartile), ordered by citation count from highest to lowest. Show the title, year, and citations.",
-    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.sjr_best_quartile = 'Q1' ORDER BY citations DESC LIMIT 10;",
-    "evidence_es": "sjr_best_quartile en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
-    "evidence_en": "sjr_best_quartile in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
+    "SQL": "SELECT a.title, a.year, CAST(a.cited_by AS INTEGER) AS citations FROM article a JOIN scimagodb s ON a.sr = s.sr WHERE s.\"SJR Best Quartile\" = 'Q1' ORDER BY citations DESC LIMIT 10;",
+    "evidence_es": "\"SJR Best Quartile\" en scimagodb indica el cuartil Scimago. cited_by está como INTEGER.",
+    "evidence_en": "\"SJR Best Quartile\" in scimagodb indicates the Scimago quartile. cited_by is stored as INTEGER."
   },
   {
     "question_id": "bioinformatics_Q5",

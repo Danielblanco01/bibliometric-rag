@@ -33,33 +33,24 @@ PYTHON = sys.executable
 
 def run_command(cmd: list[str], description: str) -> dict:
     """
-    Ejecuta un comando y captura su salida.
+    Ejecuta un comando mostrando su salida en tiempo real.
     """
     print(f"\n{'='*60}")
     print(f"  {description}")
     print(f"{'='*60}\n")
 
     start = time.perf_counter()
-    result = subprocess.run(
+    process = subprocess.Popen(
         cmd,
-        capture_output=True,
-        text=True,
-        cwd=OUTPUT_DIR.parent,  # raíz del proyecto
+        stdout=None,
+        stderr=None,
+        cwd=OUTPUT_DIR.parent,
     )
+    process.wait()
     elapsed = time.perf_counter() - start
 
-    stdout = result.stdout.strip()
-    stderr = result.stderr.strip()
-
-    if stdout:
-        print(stdout)
-    if stderr and result.returncode != 0:
-        print(f"  STDERR: {stderr}", file=sys.stderr)
-
     return {
-        "returncode": result.returncode,
-        "stdout": stdout,
-        "stderr": stderr,
+        "returncode": process.returncode,
         "elapsed_s": round(elapsed, 2),
     }
 
@@ -241,12 +232,14 @@ def main():
     )
     parser.add_argument("--skip-rag", action="store_true", help="Omitir evaluación RAG")
     parser.add_argument("--skip-zero-shot", action="store_true", help="Omitir zero-shot")
+    parser.add_argument("--model", type=str, default="glm4:9b", help="Modelo Ollama para zero-shot y RAG")
     args = parser.parse_args()
 
     dataset_path = Path(args.dataset)
     dataset_name = dataset_path.stem
     print(f"Pipeline de evaluación BIRD")
-    print(f"Dataset: {dataset_path}\n")
+    print(f"Dataset: {dataset_path}")
+    print(f"Modelo:  {args.model}\n")
 
     all_metrics = {}
 
@@ -270,7 +263,8 @@ def main():
             [str(PYTHON), str(EVAL_SCRIPT),
              "--mode", "zero-shot",
              "--dataset", str(dataset_path),
-             "--output", str(zs_output)],
+             "--output", str(zs_output),
+             "--model", args.model],
             "FASE 2: Zero-shot con Ollama",
         )
         m = load_metrics(zs_output.with_name("metrics.json"))
@@ -284,7 +278,8 @@ def main():
             [str(PYTHON), str(EVAL_SCRIPT),
              "--mode", "rag",
              "--dataset", str(dataset_path),
-             "--output", str(rag_output)],
+             "--output", str(rag_output),
+             "--model", args.model],
             "FASE 3: Sistema RAG actual",
         )
         m = load_metrics(rag_output.with_name("metrics.json"))

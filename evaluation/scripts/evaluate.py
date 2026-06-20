@@ -188,6 +188,14 @@ def evaluate_gold(dataset: list[dict]) -> list[dict]:
     return results
 
 
+def _format_elapsed(seconds: float) -> str:
+    m, s = divmod(int(seconds), 60)
+    h, m = divmod(m, 60)
+    if h:
+        return f"{h}h{m:02d}m{s:02d}s"
+    return f"{m:02d}:{s:02d}"
+
+
 def evaluate_zero_shot_ollama(
     dataset: list[dict],
     base_url: str = "http://localhost:11434",
@@ -206,10 +214,13 @@ def evaluate_zero_shot_ollama(
         "Use only the tables and columns provided."
     )
 
+    total = len(dataset)
     results = []
-    http_client = httpx.Client(base_url=base_url, timeout=60)
+    http_client = httpx.Client(base_url=base_url, timeout=120)
+    eval_start = time.perf_counter()
+    correct_count = 0
 
-    for item in dataset:
+    for idx, item in enumerate(dataset, 1):
         db_id = item["db_id"]
         question = item.get("question_en") or item.get("question_es", "")
         schema = get_schema_prompt(db_id)
@@ -224,7 +235,7 @@ def evaluate_zero_shot_ollama(
         )
 
         try:
-            start = time.perf_counter()
+            q_start = time.perf_counter()
             response = http_client.post(
                 "/api/generate",
                 json={
@@ -235,7 +246,7 @@ def evaluate_zero_shot_ollama(
                     "stream": False,
                 },
             )
-            llm_time = (time.perf_counter() - start) * 1000
+            llm_time = (time.perf_counter() - q_start) * 1000
 
             resp_data = response.json()
             raw_sql = resp_data.get("response", "").strip()
@@ -258,6 +269,9 @@ def evaluate_zero_shot_ollama(
                 ex_correct,
             )
 
+            if ex_correct:
+                correct_count += 1
+
             results.append({
                 "question_id": item["question_id"],
                 "db_id": db_id,
@@ -274,9 +288,13 @@ def evaluate_zero_shot_ollama(
                 "pred_execution": pred_result,
             })
 
+            elapsed = time.perf_counter() - eval_start
             status = "OK" if ex_correct else "ER"
-            print(f"  [{status}] {item['question_id']}: EX={ex_correct}, "
-                  f"VES={ves:.4f}, LLM={llm_time:.0f}ms")
+            sql_short = sql[:80].replace('\n', ' ') + ('...' if len(sql) > 80 else '')
+            print(f"  [{idx:>4}/{total} | {_format_elapsed(elapsed):>8}] [{status}] "
+                  f"{item['question_id']}: EX={ex_correct}, VES={ves:.4f}, "
+                  f"LLM={llm_time:.0f}ms")
+            print(f"         SQL: {sql_short}")
 
         except Exception as e:
             results.append({
@@ -286,9 +304,15 @@ def evaluate_zero_shot_ollama(
                 "ex": False,
                 "ves": 0.0,
             })
-            print(f"  [ER] {item['question_id']}: ERROR {e}")
+            elapsed = time.perf_counter() - eval_start
+            print(f"  [{idx:>4}/{total} | {_format_elapsed(elapsed):>8}] [ER] "
+                  f"{item['question_id']}: ERROR {e}")
 
+    total_elapsed = time.perf_counter() - eval_start
     http_client.close()
+    print(f"\n  {'='*50}")
+    print(f"  Resumen: {total} preguntas en {_format_elapsed(total_elapsed)} | "
+          f"EX parcial={correct_count/max(total,1):.2%}")
     return results
 
 
@@ -441,10 +465,13 @@ def evaluate_rag_system(
     """
     import httpx
 
+    total = len(dataset)
     results = []
-    http_client = httpx.Client(base_url=base_url, timeout=60)
+    http_client = httpx.Client(base_url=base_url, timeout=120)
+    eval_start = time.perf_counter()
+    correct_count = 0
 
-    for item in dataset:
+    for idx, item in enumerate(dataset, 1):
         db_id = item["db_id"]
         question = item.get("question_en") or item.get("question_es", "")
         db_path = str(DB_DIR / f"{db_id}.db")
@@ -489,7 +516,7 @@ def evaluate_rag_system(
                     )
                 )
 
-                start = time.perf_counter()
+                q_start = time.perf_counter()
                 response = http_client.post(
                     "/api/generate",
                     json={
@@ -500,7 +527,7 @@ def evaluate_rag_system(
                         "stream": False,
                     },
                 )
-                llm_time = (time.perf_counter() - start) * 1000
+                llm_time = (time.perf_counter() - q_start) * 1000
 
                 resp_data = response.json()
                 raw_sql = resp_data.get("response", "").strip()
@@ -528,6 +555,9 @@ def evaluate_rag_system(
             ex_correct,
         )
 
+        if ex_correct:
+            correct_count += 1
+
         results.append({
             "question_id": item["question_id"],
             "db_id": db_id,
@@ -546,12 +576,20 @@ def evaluate_rag_system(
             "pred_execution": pred_result,
         })
 
+        elapsed = time.perf_counter() - eval_start
         status = "OK" if ex_correct else "ER"
         retry_info = f" (retries={attempts})" if attempts > 0 else ""
-        print(f"  [{status}] {item['question_id']}: EX={ex_correct}, "
-              f"VES={ves:.4f}, LLM={llm_time:.0f}ms{retry_info}")
+        sql_short = sql[:80].replace('\n', ' ') + ('...' if len(sql) > 80 else '')
+        print(f"  [{idx:>4}/{total} | {_format_elapsed(elapsed):>8}] [{status}] "
+              f"{item['question_id']}: EX={ex_correct}, VES={ves:.4f}, "
+              f"LLM={llm_time:.0f}ms{retry_info}")
+        print(f"         SQL: {sql_short}")
 
+    total_elapsed = time.perf_counter() - eval_start
     http_client.close()
+    print(f"\n  {'='*50}")
+    print(f"  Resumen: {total} preguntas en {_format_elapsed(total_elapsed)} | "
+          f"EX parcial={correct_count/max(total,1):.2%}")
     return results
 
 
